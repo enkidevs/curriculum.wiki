@@ -9,3 +9,4 @@ Proposed Topics
 | Angular      | [[Angular Topic]] |                        |
 | Security      | [[Security Topic]] |                        |
 | Machine Learning      | [[Machine Learning Topic]] |                        |
+| Blockchain      | [[Blockchain Topic]] |                 |
