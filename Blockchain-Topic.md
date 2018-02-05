@@ -11,7 +11,7 @@ Proposed Standards (goals):
 - Identify the process through which miners are paid
 - Explain the smart contract inception and fulfillment flow
 
-The first draft of the curriculum is as follows:
+## Curriculum:
 - The Blockchain
   - What is a blockchain?
   - What is a block?
