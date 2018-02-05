@@ -1,3 +1,5 @@
+You can check the PR of what has been done so far [here](https://github.com/enkidevs/curriculum/pull/498). If you would like to jump in and contribute to make this a kick-ass course, [here](https://github.com/enkidevs/curriculum/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3ABlockchain) you can find the open issues.
+
 Proposed Standards (goals):
 
 ## Fundamentals Course
