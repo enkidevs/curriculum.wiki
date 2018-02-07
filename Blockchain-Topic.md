@@ -4,11 +4,11 @@ Proposed Standards (goals):
 
 ## Fundamentals Course
 - Identify blockchain components
-- Use processing units for mining purposes
 - Evaluate potential applications of the blockchain
+- Identify the process through which miners are paid
+- Use processing units for mining purposes
 - Identify differences between cryptocurrencies
 - Architect a theoretical blockchain
-- Identify the process through which miners are paid
 - Explain the smart contract inception and fulfillment flow
 
 ## Curriculum:
@@ -17,10 +17,10 @@ Proposed Standards (goals):
   - What is a block?
   - What can be stored on the ledger?
   - Why is the blockchain useful?
-- Building the ledger
-  - What components make up the ledger?
+- Building the Ledger
+  - Who is managing the blockchain?
   - How are transactions verified?
-  - How does the blockchain stay together? (the 51% issue)
+  - What is consensus? (the 51% issue)
 - Mining
   - What is mining?
   - Why do people mine?
