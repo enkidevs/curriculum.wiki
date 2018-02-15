@@ -66,6 +66,8 @@ Proposed Standards (goals):
   - What are ERC20 tokens?
   - How do they work?
   - What are ICOs?
+- Blockchain on the Web
+  - Web3.js API
 
 The ordering is subject to change as the content creation moves forward. So far, there are a total of:
 - 12/13 Workouts covered
