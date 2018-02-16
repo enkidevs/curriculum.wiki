@@ -28,11 +28,10 @@ Proposed Standards (goals):
     - Mining hardware
   - What are pools?
   - Energy consumption and ecology
-- Mining Techniques
-  - What are reward algorithms?
-  - Who makes the tokens?
-  - How does PoW algorithm function?
-  - How does PoS algorithm work?
+- Consensus Algorithms
+  - What are consensus algorithms?
+  - What is the block reward and who creates it?
+  - How do some algorithms work?
 - Cryptocurrencies I
   - What are crypto currencies?
   - Altcoins
