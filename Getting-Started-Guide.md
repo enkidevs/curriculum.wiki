@@ -12,6 +12,7 @@ Standards are the skills you learn in each course or subtopic. [[Workouts|Workou
 
 You can also help extend and write the curriculum! There are a few ways to contribute:
 
+### Work on an Issue: [[Issue Process]]
 ### Add a Workout: [[Workout Documentation]]
 ### Add an Insight: [[Insight Documentation]]
 ### Write what you know: [[Filling in Stubs]]
