@@ -15,44 +15,41 @@ Proposed Standards (goals):
 
 - The Blockchain
   - What is a blockchain?
+  - Blockchain components
   - What is a block?
-  - Blockchain applications
 - The Bitcoin blockchain
+  - What is Bitcoin?
   - The Bitcoin blockchain
-  - The Bitcoin block
-  - The Bitcoin Ledger
+  - The Bitcoin ecosystem
 - Building the Bitcoin Ledger
+  - What is a ledger?
   - The UTXO model
   - How are transactions verified?
-  - Consensus
+  - Consensus and identity
   - Common attacks against the blockchain
 - Building A Basic Blockchain - External resource
   - OOP Tutorial in JS/Python/Java
 - Mining
   - What is mining?
   - What is mining in the context of Bitcoin?
-  - Why do people mine Bitcoin?
+  - What are pools?
+  - Energy consumption and ecology
 - Wallets
   - What is a wallet?
   - How do you track coin balance?
-- Identity
+- Identity and Anonimity
   - Identity on the blockchain
   - Anonymity and Mixing
   - Anonymity on the Bitcoin blockchain
-- Cryptocurrencies I
+- Altcoins
   - What are crypto currencies?
   - Altcoins
 - Consensus Algorithms
   - What are consensus algorithms?
-  - Who creates the tokens?
   - PoW
   - PoS
   - PoA
   - Byzantine Fault Tolerance
-- Mining Bitcoin
-  - Mining hardware
-  - What are pools?
-  - Energy consumption and ecology
 - Forking
   - What is soft-forking?
   - What is hard-forking?
