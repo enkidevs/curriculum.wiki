@@ -23,17 +23,15 @@ A **course** represents a more specific area of content. Every **course** folder
 
 ## `yaml`-based Metadata
 
-The metadata at the top of every insight file is parsed using YAML. It's a human-readable, markdown-format data transport language. Below are some of the properties of an insight and what they're used for.
+The metadata at the top of every insight file is parsed using YAML. It's a human-readable, markdown-format data transport language. The YAML section must have breaks `---` at the top and bottom to be parsed properly. Below are some of the properties of an insight and what they're used for.
 
-### **Title**
-Titles are Mandatory.
+### **Author [M]**
 
-The title should indicate to the user what the **Article** and **Questions* cover.
-It must be between `4` and `120` characters long. The title can use `code blocks` inside it. 
+This field should specify the username of the user creating the insight.
 
-The title is specified at the top of the insight file preceded with an `#`
+The author is specified by the following line:
 
-*Note*: Keep in mind that the title of the insight is also shown with the **Revise Question**. That being said, you should take care when writing titles such that the title doesn’t directly give away the answer.  
+    author: catalin
 
 ### **Levels** (deprecated)
 
@@ -41,10 +39,10 @@ The **levels** field indicates the target audience of an insight, experience-wis
 
 The levels currently available for an insight are:
 
-- `beginner`
-- `basic`
-- `medium`
-- `advanced`
+    - `beginner`
+    - `basic`
+    - `medium`
+    - `advanced`
 
 This allows different recipes of level combinations such as:
 
@@ -65,6 +63,21 @@ This field should look like:
 ```
     type: normal
 ```
+### **Standards**
+
+A Topic's [**standards**](https://github.com/sagelabs/standards/) represent major concepts within the topic that the user should understand. These standards are broken down into more granular ideas as **Objectives** (See [Standards Repo](https://github.com/sagelabs/standards/) for a comprehensive list of standards). All content should have an associated standard.
+
+Standards are defined with the following syntax:
+
+`<topic>.<standard>.<objective #>: <points value>`
+
+This insight, [Double and single quotes](https://raw.githubusercontent.com/enkidevs/curriculum/f4beeefe8bfdf191d6498dc35d0815ed57fa12e5/javascript/core/syntax/double-and-single-quotes.md), is associated with the `2nd` objective of the `javascript-syntax` standard in the `js` topic, so it will list `js.javascript-syntax.2` as one of its standards. 
+
+#### **Points**
+
+Points are a great way to **weight content within a standard**. 
+
+As a general rule, **Insights** are worth **10 points**, while more hands-on **Exercises** and other assessment are worth **1000** points.
 
 ### Stub
 **Stubs** are insights that have questions but no accompanying text. Setting the `stub` flag to `true` will only show this insight (and it's entire containing workout) to people who have finished the last section of the course the workout is contained in. It will also show up in the [[List of Stubs]] for others to work on. If you've created a set of questions, create an insight for each question set (a PQ, an RQ, and a QQ) and set the `stub` boolean to `true`, like so:
@@ -157,6 +170,18 @@ To attach **links**, the following format must be used:
     //   [short-name](full-url){resource-type}
 ```
 
+## `Markdown`-based data
+
+## **Title**
+Titles are Mandatory.
+
+The title should indicate to the user what the **Article** and **Questions* cover.
+It must be between `4` and `120` characters long. The title can use `code blocks` inside it. 
+
+The title is specified at the top of the insight file preceded with an `#`
+
+*Note*: Keep in mind that the title of the insight is also shown with the **Revision Question**. That being said, you should take care when writing titles such that the title doesn’t directly give away the answer.
+
 ## Content
 
 Content should be short and SEXI. 
@@ -223,8 +248,8 @@ Print "hello world" to the console:
 
 ```
 
-### Revise Question
-Revise questions are _assessment questions_. They are presented without the insight. Make sure they cover the same information as the practice question, and make sure it's not about trivia in the insight. They're used for placement tests, and to give points in a standard, and for other dynamic assessment. 
+### Revision Question
+Revision questions are _assessment questions_. They are presented without the insight. Make sure they cover the same information as the practice question, and make sure it's not about trivia in the insight. They're used for placement tests, and to give points in a standard, and for other dynamic assessment. 
 Try to make these questions require as much _critical thought_ as possible- the user should _figure something out_, not just be relied upon to recall details (unless the objective is to memorize the details). Don't include "remembering obscure terminal flags" in this kind of question, instead focus on what a person can be expected to recall before they've had their coffee.
 
 Revision questions are formatted like:
