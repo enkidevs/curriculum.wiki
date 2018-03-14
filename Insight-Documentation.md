@@ -170,6 +170,17 @@ To attach **links**, the following format must be used:
     //   [short-name](full-url){resource-type}
 ```
 
+
+The following options are available for `resource-type`
+
+|key|resource-type|emoji|
+|:-:|:-----------:|:---:|
+|`website`| Catch-all for any resource not otherwise specified |`N/A`|
+|`video`| Video resource exploring the topic | :movie_camera: |
+|`documentation`| Official docs, including MDN | :books: |
+|`article`| An article that discusses the _application_ of a subject (i.e. tutorial) | :page_facing_up: |
+|`discussion`| An online thread related to the subject (StackOverflow) | :email: |
+
 ## `Markdown`-based data
 
 ## **Title**
