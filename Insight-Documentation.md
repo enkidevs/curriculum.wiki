@@ -163,8 +163,7 @@ To attach **links**, the following format must be used:
 ```
     links:
 
-      - >-
-        [facebook.github.io](https://facebook.github.io/react/tips/false-in-jsx.html){website}
+      - '[facebook.github.io](https://facebook.github.io/react/tips/false-in-jsx.html){website}'
 
     //  - >-
     //   [short-name](full-url){resource-type}
@@ -179,7 +178,7 @@ The following options are available for `resource-type`
 |`video`| Video resource exploring the topic | :movie_camera: |
 |`documentation`| Official docs, including MDN | :books: |
 |`article`| An article that discusses the _application_ of a subject (i.e. tutorial) | :page_facing_up: |
-|`discussion`| An online thread related to the subject (StackOverflow) | :email: |
+|`discussion`| An online thread related to the subject (StackOverflow) | :speech_balloon: | 
 
 ## `Markdown`-based data
 
