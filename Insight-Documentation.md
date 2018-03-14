@@ -174,7 +174,7 @@ The following options are available for `resource-type`
 
 |key|resource-type|emoji|
 |:-:|:-----------:|:---:|
-|`website`| Catch-all for any resource not otherwise specified |`N/A`|
+|`website`| Catch-all for any resource not otherwise specified | :earth_americas: |
 |`video`| Video resource exploring the topic | :movie_camera: |
 |`documentation`| Official docs, including MDN | :books: |
 |`article`| An article that discusses the _application_ of a subject (i.e. tutorial) | :page_facing_up: |
