@@ -7,9 +7,7 @@ An exercises is an assessment of standards previously covered by [Insights](http
 
 ## YAML
 
-The YAML section of a exercises is contained between two breaks (`---`) at the top of the document. Once it enters the system, the YAML section will be parsed as key-value pairs, in a JSON object.
-
-Exercises can contain different properties on a situational basis, but **all** Exercises must have different properties.
+The YAML section of a exercises is contained between two breaks (`---`) at the top of the document. Once it enters the system, the YAML section will be parsed as key-value pairs, in a JSON object. Headers including an `[M]` are **Mandatory** and must be included in an exercise.
 
 ### **Author [M]**
 
@@ -20,7 +18,7 @@ The author is specified by the following line:
     author: catalin
 ```
 
-### **Type**
+### **Type [M]**
 
 For **exercises**, this field should be set to `exercise`.
 
@@ -30,7 +28,7 @@ This field should look like:
     type: exercise
 ```
 
-### **Standards**
+### **Standards [M]**
 
 A Topic's [**standards**](https://github.com/sagelabs/standards/) represent major concepts within the topic that the user should understand. These standards are broken down into more granular ideas as **Objectives** (See [Standards Repo](https://github.com/sagelabs/standards/) for a comprehensive list of standards). All content should have an associated standard.
 
@@ -40,13 +38,22 @@ Standards are defined with the following syntax:
 
 This exercises, [Double and single quotes](https://raw.githubusercontent.com/enkidevs/curriculum/f4beeefe8bfdf191d6498dc35d0815ed57fa12e5/javascript/core/syntax/double-and-single-quotes.md), is associated with the `2nd` objective of the `javascript-syntax` standard in the `js` topic, so it will list `js.javascript-syntax.2` as one of its standards. 
 
-#### **Points**
+#### **Points [M]**
 
 Points are a great way to **weight content within a standard**. 
 
 As a general rule, **Exercises** and other assessment are worth **1000** points.
 
-### **Link**
+### **Answer**
+
+Include an `answer` property if the user is expected to respond to the bot via text. Answers should always be strings.
+
+Example:
+```
+answer: 42
+```
+
+### **Link [M]**
 
 Not to be confused with `links`, an Exercise's link designates where a user should be set to in order to assess their   skills (ex. SQLFiddle, Codewars, Nodeschool). `Link` must always be a hyperlink
 
@@ -56,7 +63,7 @@ An exercise's link will look like this:
 link: http://www.enki.com/
 ```
 
-### **Link Type**
+### **Link Type [M]**
 `linkType` specifies the source of the `link` property. Link Type is a plaintext property that should be all lowercase with no spaces.
 
 Example
@@ -94,13 +101,15 @@ The following options are available for `resource-type`
 |`discussion`| An online thread related to the subject (StackOverflow) | :speech_balloon: | 
 
 
-## Optional Metadata Fields
+## Optional YAML Fields
 
 
 ## `Markdown`-based data
 
-## **Title**
+### **Title**
 Titles are Mandatory.
 
 The title should indicate to the user what the **Article** and **Questions* cover.
 It must be between `4` and `120` characters long. The title can use `code blocks` inside it. 
+
+Title must be placed after the YAM section,preceeded by a #.
