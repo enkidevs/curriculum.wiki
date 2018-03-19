@@ -1,0 +1,106 @@
+### What is an Exercise?
+
+An exercises is an assessment of standards previously covered by [Insights](https://github.com/enkidevs/curriculum/wiki/Insight-Documentation). Exercises are broken down into two sections: 
+
+1. [YAML Metadata](#YAML)
+2. Markdown Content
+
+## YAML
+
+The YAML section of a exercises is contained between two breaks (`---`) at the top of the document. Once it enters the system, the YAML section will be parsed as key-value pairs, in a JSON object.
+
+Exercises can contain different properties on a situational basis, but **all** Exercises must have different properties.
+
+### **Author [M]**
+
+This field should specify the username of the user creating the exercise.
+
+The author is specified by the following line:
+```
+    author: catalin
+```
+
+### **Type**
+
+For **exercises**, this field should be set to `exercise`.
+
+
+This field should look like:
+```
+    type: exercise
+```
+
+### **Standards**
+
+A Topic's [**standards**](https://github.com/sagelabs/standards/) represent major concepts within the topic that the user should understand. These standards are broken down into more granular ideas as **Objectives** (See [Standards Repo](https://github.com/sagelabs/standards/) for a comprehensive list of standards). All content should have an associated standard.
+
+Standards are defined with the following syntax:
+
+`<topic>.<standard>.<objective #>: <points value>`
+
+This exercises, [Double and single quotes](https://raw.githubusercontent.com/enkidevs/curriculum/f4beeefe8bfdf191d6498dc35d0815ed57fa12e5/javascript/core/syntax/double-and-single-quotes.md), is associated with the `2nd` objective of the `javascript-syntax` standard in the `js` topic, so it will list `js.javascript-syntax.2` as one of its standards. 
+
+#### **Points**
+
+Points are a great way to **weight content within a standard**. 
+
+As a general rule, **Exercises** and other assessment are worth **1000** points.
+
+### **Link**
+
+Not to be confused with `links`, an Exercise's link designates where a user should be set to in order to assess their   skills (ex. SQLFiddle, Codewars, Nodeschool). `Link` must always be a hyperlink
+
+An exercise's link will look like this:
+
+```
+link: http://www.enki.com/
+```
+
+### **Link Type**
+`linkType` specifies the source of the `link` property. Link Type is a plaintext property that should be all lowercase with no spaces.
+
+Example
+```
+linkType: codewars
+```
+
+### **Links**
+
+The Links field is where you can put additional resources. These links should include:
+- When possible, link to **canonical documentation**
+- Link to a walkthrough or overview article that goes into depth
+- Link to a **free** course or book that covers the information in the insight
+
+
+To attach **links**, the following format must be used:
+```
+    links:
+
+      - '[facebook.github.io](https://facebook.github.io/react/tips/false-in-jsx.html){website}'
+
+    //  - >-
+    //   [short-name](full-url){resource-type}
+```
+
+
+The following options are available for `resource-type`
+
+|key|resource-type|emoji|
+|:-:|:-----------:|:---:|
+|`website`| Catch-all for any resource not otherwise specified | :earth_americas: |
+|`video`| Video resource exploring the topic | :movie_camera: |
+|`documentation`| Official docs, including MDN | :books: |
+|`article`| An article that discusses the _application_ of a subject (i.e. tutorial) | :page_facing_up: |
+|`discussion`| An online thread related to the subject (StackOverflow) | :speech_balloon: | 
+
+
+## Optional Metadata Fields
+
+
+## `Markdown`-based data
+
+## **Title**
+Titles are Mandatory.
+
+The title should indicate to the user what the **Article** and **Questions* cover.
+It must be between `4` and `120` characters long. The title can use `code blocks` inside it. 
