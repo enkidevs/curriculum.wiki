@@ -188,7 +188,7 @@ Titles are Mandatory.
 The title should indicate to the user what the **Article** and **Questions* cover.
 It must be between `4` and `120` characters long. The title can use `code blocks` inside it. 
 
-The title is specified at the top of the insight file preceded with an `#`
+The title is specified after the YAML field, preceded with an `#`
 
 *Note*: Keep in mind that the title of the insight is also shown with the **Revision Question**. That being said, you should take care when writing titles such that the title doesn’t directly give away the answer.
 
@@ -196,7 +196,8 @@ The title is specified at the top of the insight file preceded with an `#`
 
 Content should be short and SEXI. 
 
-Short means that they should cover the smallest possible idea in a non-exhaustive way. Typically less than 500 words, plus an image or code example. Brevity is key, because these aren't meant to be a wall of text. **An insight is meant to cover only enough for the user to correctly answer the questions attached**.
+Short means that they should cover the smallest possibl
+Exercises can contain different properties on a situational basis, but **all** Exercises must have different properties.e idea in a non-exhaustive way. Typically less than 500 words, plus an image or code example. Brevity is key, because these aren't meant to be a wall of text. **An insight is meant to cover only enough for the user to correctly answer the questions attached**.
 
 SEXI is an acroynm for how explainations should be structured. This is a general guideline, not a rule.
 - **S** State: State or define the concept. "Functions are a way to encapsulate and reuse code."
