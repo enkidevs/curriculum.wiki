@@ -101,9 +101,6 @@ The following options are available for `resource-type`
 |`discussion`| An online thread related to the subject (StackOverflow) | :speech_balloon: | 
 
 
-## Optional YAML Fields
-
-
 ## `Markdown`-based data
 
 ### **Title**
@@ -112,4 +109,4 @@ Titles are Mandatory.
 The title should indicate to the user what the **Article** and **Questions* cover.
 It must be between `4` and `120` characters long. The title can use `code blocks` inside it. 
 
-Title must be placed after the YAM section,preceeded by a #.
+Title must be placed after the YAM section,preceeded by a `#`.
