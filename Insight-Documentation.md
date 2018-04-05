@@ -291,16 +291,14 @@ Answers are always multiple-choice, as these questions are often presented in in
 ---
 ## Quiz
 
-headline: How well do you understand the `++` operator?
+### How well do you understand the `++` operator?
 
-question: |
-  x = 1;
-  x++;
-  // what is the value of x
+x = 1;
+x++;
+// what is the value of x?
 
-answers:
-  - 2
-  - 3
-  - 4
-  - 1 
+* 2
+* 3
+* 4
+* 1 
 ```
