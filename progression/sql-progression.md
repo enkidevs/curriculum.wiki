@@ -45,10 +45,10 @@
 
 | no | name | type | objectives | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [what-is-sql](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-sql.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [what-is-an-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-an-rdbms.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [what-is-a-database-server](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-a-database-server.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [database-server-types](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/database-server-types.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [what-is-sql](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-sql.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [what-is-an-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-an-rdbms.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [what-is-a-database-server](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-a-database-server.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [database-server-types](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/database-server-types.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [what-is-a-database-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-a-database-client.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [sql-practice-what-is-sql](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/sql-practice-what-is-sql.md) | exercise | :baby: | not applicable | not applicable | not applicable |
 
@@ -300,35 +300,31 @@
 
 #### [DQL](https://github.com/enkidevs/curriculum/tree/master/sql/dql/README.md)
 - Insights:
-  1. [what-is-sql](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-sql.md)
-  2. [what-is-an-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-an-rdbms.md)
-  3. [what-is-a-database-server](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-a-database-server.md)
-  4. [database-server-types](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/database-server-types.md)
-  5. [select](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/select.md)
-  6. [where](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where.md)
-  7. [where-2](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-2.md)
-  8. [where-3](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-3.md)
-  9. [order-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/order-by-clause.md)
-  10. [insert](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/insert.md)
-  11. [update-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/update-clause.md)
-  12. [delete-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/delete-clause.md)
-  13. [group-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/group-by-clause.md)
-  14. [sum-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/sum-clause.md)
-  15. [count-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/count-clause.md)
-  16. [min-and-max-clauses](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/min-and-max-clauses.md)
-  17. [distinct-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/distinct-clause.md)
-  18. [avg-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/avg-clause.md)
-  19. [inner-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/inner-join.md)
-  20. [left-and-right-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/left-and-right-joins.md)
-  21. [full-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/full-join.md)
-  22. [multiple-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/multiple-joins.md)
-  23. [union](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/union.md)
-  24. [connection-strings](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/connection-strings.md)
-  25. [gui-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/gui-client.md)
-  26. [command-line-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/command-line-client.md)
-  27. [python-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/python-database-packages.md)
-  28. [node-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/node-database-packages.md)
-  29. [java-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/java-database-packages.md)
+  1. [select](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/select.md)
+  2. [where](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where.md)
+  3. [where-2](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-2.md)
+  4. [where-3](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-3.md)
+  5. [order-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/order-by-clause.md)
+  6. [insert](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/insert.md)
+  7. [update-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/update-clause.md)
+  8. [delete-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/delete-clause.md)
+  9. [group-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/group-by-clause.md)
+  10. [sum-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/sum-clause.md)
+  11. [count-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/count-clause.md)
+  12. [min-and-max-clauses](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/min-and-max-clauses.md)
+  13. [distinct-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/distinct-clause.md)
+  14. [avg-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/avg-clause.md)
+  15. [inner-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/inner-join.md)
+  16. [left-and-right-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/left-and-right-joins.md)
+  17. [full-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/full-join.md)
+  18. [multiple-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/multiple-joins.md)
+  19. [union](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/union.md)
+  20. [connection-strings](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/connection-strings.md)
+  21. [gui-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/gui-client.md)
+  22. [command-line-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/command-line-client.md)
+  23. [python-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/python-database-packages.md)
+  24. [node-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/node-database-packages.md)
+  25. [java-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/java-database-packages.md)
 - Exercises:
   1. [sql-practice-select](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/sql-practice-select.md)
   2. [sql-practice-order-results](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/sql-practice-order-results.md)
@@ -444,5 +440,5 @@
 :exclamation: There are no insights in topic SQL tagged with this aspect.
 
 
-> :robot: Last generated at Thu, 05 Apr 2018 20:56:21 GMT
+> :robot: Last generated at Sat, 07 Apr 2018 17:02:08 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
