@@ -2,16 +2,8 @@
 # [Security](https://github.com/enkidevs/curriculum/tree/master/security/README.md) topic content progression
 
 ## Table of Contents
-- [ Linear content progression ](#linear-content-progression)
+- [ Courses structure ](#courses-structure)
    - [ Course I: Securing Unix, the OSI model](#course-i-securing-unix-the-osi-model)
-     - [  1. osi-model](#1-osi-model)
-     - [  2. physical-layer](#2-physical-layer)
-     - [  3. data-link-layer](#3-data-link-layer)
-     - [  4. network-layer](#4-network-layer)
-     - [  5. transport-layer](#5-transport-layer)
-     - [  6. session-layer](#6-session-layer)
-     - [  7. presentation-layer](#7-presentation-layer)
-     - [  8. application-layer](#8-application-layer)
 - [ Progression by aspects](#progression-by-aspects)
    - [ :baby: Introduction](#baby-introduction)
    - [ :muscle: Workout](#muscle-workout)
@@ -20,7 +12,7 @@
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
 
 
-## Linear content progression 
+## Courses structure 
 > The linear progression of content aims to cover all content, course by course, workout by workout as follows:
   > - first course is the only **core** one, denoted by its manifest
   > - the next course is denoted by the first item of the **next** array in each course manifest
@@ -31,14 +23,14 @@
 
  #### 1. [osi-model](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/osi-model/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [introducing-the-osi-model](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/osi-model/introducing-the-osi-model.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 
  #### 2. [physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [identifying-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/identifying-the-physical-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [securing-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/securing-the-physical-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -46,7 +38,7 @@
 
  #### 3. [data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [identifying-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/identifying-the-data-link-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [securing-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/securing-the-data-link-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -54,7 +46,7 @@
 
  #### 4. [network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [identifying-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/identifying-the-network-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [securing-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/securing-the-network-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -62,7 +54,7 @@
 
  #### 5. [transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [identifying-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/identifying-the-transport-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [securing-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/securing-the-transport-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -70,7 +62,7 @@
 
  #### 6. [session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [identifying-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/identifying-the-session-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [securing-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/securing-the-session-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -78,7 +70,7 @@
 
  #### 7. [presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [identifying-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/identifying-the-presentation-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [securing-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/securing-the-presentation-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -86,7 +78,7 @@
 
  #### 8. [application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [identifying-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/identifying-the-application-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [securing-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/securing-the-application-layer.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -123,5 +115,5 @@
 :exclamation: There are no insights in topic Security tagged with this aspect.
 
 
-> :robot: Last generated at Sat, 07 Apr 2018 17:02:08 GMT
+> :robot: Last generated at Sat, 07 Apr 2018 17:44:36 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

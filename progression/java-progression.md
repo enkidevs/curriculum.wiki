@@ -2,63 +2,11 @@
 # [Java](https://github.com/enkidevs/curriculum/tree/master/java/README.md) topic content progression
 
 ## Table of Contents
-- [ Linear content progression ](#linear-content-progression)
+- [ Courses structure ](#courses-structure)
    - [ Course I: Fundamentals](#course-i-fundamentals)
-     - [  1. intro-to-java](#1-intro-to-java)
-     - [  2. java-basics](#2-java-basics)
-     - [  3. operators-i](#3-operators-i)
-     - [  4. operators-ii](#4-operators-ii)
-     - [  5. tips-i](#5-tips-i)
-     - [  6. tips-ii](#6-tips-ii)
-     - [  7. tips-iii](#7-tips-iii)
-     - [  8. default-methods](#8-default-methods)
-     - [  9. iteration](#9-iteration)
-     - [  10. memory](#10-memory)
-     - [  11. object-oriented-paradigm](#11-object-oriented-paradigm)
-     - [  12. modifiers](#12-modifiers)
-     - [  13. class-dependency-i](#13-class-dependency-i)
-     - [  14. class-dependency-ii](#14-class-dependency-ii)
-     - [  15. exceptions-i](#15-exceptions-i)
-     - [  16. exceptions-ii](#16-exceptions-ii)
-     - [  17. patterns](#17-patterns)
-     - [  18. tips-iv](#18-tips-iv)
-     - [  19. class-interface-tips](#19-class-interface-tips)
-     - [  20. abstract-keyword](#20-abstract-keyword)
-     - [  21. immutability](#21-immutability)
-     - [  22. serialization](#22-serialization)
-     - [  23. tips-v](#23-tips-v)
-     - [  24. annotations-i](#24-annotations-i)
-     - [  25. annotations-ii](#25-annotations-ii)
-     - [  26. annotations-iii](#26-annotations-iii)
    - [ Course II: Data Management](#course-ii-data-management)
-     - [  1. arrays](#1-arrays)
-     - [  2. byte-operations-i](#2-byte-operations-i)
-     - [  3. file-management](#3-file-management)
-     - [  4. numbers-i](#4-numbers-i)
-     - [  5. numbers-ii](#5-numbers-ii)
-     - [  6. strings-i](#6-strings-i)
-     - [  7. strings-ii](#7-strings-ii)
-     - [  8. strings-iii](#8-strings-iii)
-     - [  9. data-tips-i](#9-data-tips-i)
-     - [  10. wildcards-generic-code](#10-wildcards-generic-code)
-     - [  11. writing-generic-code](#11-writing-generic-code)
-     - [  12. buffered-streams](#12-buffered-streams)
-     - [  13. data-structures-implementation](#13-data-structures-implementation)
-     - [  14. file-system-i](#14-file-system-i)
-     - [  15. file-system-ii](#15-file-system-ii)
-     - [  16. data-tips-ii](#16-data-tips-ii)
-     - [  17. tools-i](#17-tools-i)
-     - [  18. tools-ii](#18-tools-ii)
-     - [  19. file-system-iii](#19-file-system-iii)
    - [ Course III: Testing](#course-iii-testing)
-     - [  1. testing-i](#1-testing-i)
-     - [  2. testing-ii](#2-testing-ii)
    - [ Course IV: Threading](#course-iv-threading)
-     - [  1. threading](#1-threading)
-     - [  2. multithreading](#2-multithreading)
-     - [  3. synchronization-i](#3-synchronization-i)
-     - [  4. synchronization-ii](#4-synchronization-ii)
-     - [  5. deadlocks](#5-deadlocks)
 - [ Progression by aspects](#progression-by-aspects)
    - [ :baby: Introduction](#baby-introduction)
    - [ :muscle: Workout](#muscle-workout)
@@ -67,7 +15,7 @@
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
 
 
-## Linear content progression 
+## Courses structure 
 > The linear progression of content aims to cover all content, course by course, workout by workout as follows:
   > - first course is the only **core** one, denoted by its manifest
   > - the next course is denoted by the first item of the **next** array in each course manifest
@@ -78,7 +26,7 @@
 
  #### 1. [intro-to-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/what-is-java.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [why-should-i-learn-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/why-should-i-learn-java.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -89,7 +37,7 @@
 
  #### 2. [java-basics](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [java-identifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-identifiers.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [java-primitives](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-primitives.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -100,7 +48,7 @@
 
  #### 3. [operators-i](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [difference-between-jre-and-jdk](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/difference-between-jre-and-jdk.md) | insight |  | :x: | :x: | :x: |
 | 2 | [different-types-of-variables-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/different-types-of-variables-in-java.md) | insight |  | :x: | :x: | :x: |
@@ -111,7 +59,7 @@
 
  #### 4. [operators-ii](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [equals-operation-on-different-data-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/equals-operation-on-different-data-types.md) | insight |  | :x: | :x: | :x: |
 | 2 | [from-is-included-while-to-is-excluded](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/from-is-included-while-to-is-excluded.md) | insight |  | :x: | :x: | :x: |
@@ -122,7 +70,7 @@
 
  #### 5. [tips-i](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [use-comments-to-explain-the-purpose-of-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/use-comments-to-explain-the-purpose-of-code.md) | insight |  | :x: | :x: | :x: |
 | 2 | [avoid-excessively-long-comments](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-excessively-long-comments.md) | insight |  | :x: | :x: | :x: |
@@ -134,7 +82,7 @@
 
  #### 6. [tips-ii](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [always-specify-type-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/always-specify-type-parameter.md) | insight |  | :x: | :x: | :x: |
 | 2 | [common-mistake-on-switch-statements](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/common-mistake-on-switch-statements.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -145,7 +93,7 @@
 
  #### 7. [tips-iii](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [the-trade-off-between-short-and-descriptive-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/the-trade-off-between-short-and-descriptive-names.md) | insight |  | :white_check_mark: | :x: | :x: |
 | 2 | [supply-tostring-in-all-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/supply-tostring-in-all-classes.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -156,7 +104,7 @@
 
  #### 8. [default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [updating-interfaces-by-using-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/updating-interfaces-by-using-default-methods.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [instance-methods-are-preferred-over-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/instance-methods-are-preferred-over-default-methods.md) | insight |  | :x: | :x: | :x: |
@@ -167,7 +115,7 @@
 
  #### 9. [iteration](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [two-ways-to-use-an-iterator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/two-ways-to-use-an-iterator.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [iterate-without-an-index](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/iterate-without-an-index.md) | insight |  | :x: | :x: | :x: |
@@ -178,7 +126,7 @@
 
  #### 10. [memory](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [java-memory-management](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/java-memory-management.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [distinction-between-stack-and-heap-memory](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/distinction-between-stack-and-heap-memory.md) | insight |  | :x: | :x: | :x: |
@@ -189,7 +137,7 @@
 
  #### 11. [object-oriented-paradigm](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-a-class](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-a-class.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [what-is-an-object](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-an-object.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -200,7 +148,7 @@
 
  #### 12. [modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [java-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/java-modifiers.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [default-and-public-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/default-and-public-modifiers.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -212,7 +160,7 @@
 
  #### 13. [class-dependency-i](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [loose-and-tight-coupling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/loose-and-tight-coupling.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [cohesion](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/cohesion.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -223,7 +171,7 @@
 
  #### 14. [class-dependency-ii](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [uses-of-the-final-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/uses-of-the-final-keyword.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [sibling-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/sibling-classes.md) | insight |  | :x: | :x: | :x: |
@@ -234,7 +182,7 @@
 
  #### 15. [exceptions-i](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [catch-multiple-exceptions-in-a-single-catch-block](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/catch-multiple-exceptions-in-a-single-catch-block.md) | insight |  | :x: | :x: | :x: |
 | 2 | [avoid-empty-catch-blocks](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/avoid-empty-catch-blocks.md) | insight |  | :x: | :x: | :x: |
@@ -245,7 +193,7 @@
 
  #### 16. [exceptions-ii](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [avoid-unnecessary-exception-handling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/avoid-unnecessary-exception-handling.md) | insight |  | :x: | :x: | :x: |
 | 2 | [use-descriptive-error-messages-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-descriptive-error-messages-when-catching-exceptions.md) | insight |  | :x: | :x: | :x: |
@@ -256,7 +204,7 @@
 
  #### 17. [patterns](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [singleton-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/singleton-pattern.md) | insight |  | :x: | :x: | :x: |
 | 2 | [static-factory-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/static-factory-methods.md) | insight |  | :x: | :x: | :x: |
@@ -267,7 +215,7 @@
 
  #### 18. [tips-iv](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [converting-stack-trace-to-a-string](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/converting-stack-trace-to-a-string.md) | insight |  | :x: | :x: | :x: |
 | 2 | [getting-time-based-on-time-zones](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/getting-time-based-on-time-zones.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -278,7 +226,7 @@
 
  #### 19. [class-interface-tips](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [limit-accessibility-of-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/limit-accessibility-of-fields.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [private-constructors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/private-constructors.md) | insight |  | :x: | :x: | :x: |
@@ -287,7 +235,7 @@
 
  #### 20. [abstract-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [compare-classes-and-not-class-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/compare-classes-and-not-class-names.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [the-abstract-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/the-abstract-keyword.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -298,7 +246,7 @@
 
  #### 21. [immutability](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [defining-static-methods-within-an-interface](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/defining-static-methods-within-an-interface.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [fields-with-java-reflection-api](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/fields-with-java-reflection-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -309,7 +257,7 @@
 
  #### 22. [serialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-serialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/what-is-serialization.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [serializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serializing.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -320,7 +268,7 @@
 
  #### 23. [tips-v](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [java-8-lambda-expressions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/java-8-lambda-expressions.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [use-lazy-initialization-to-defer-creating-an-object-until-it-s-used](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/use-lazy-initialization-to-defer-creating-an-object-until-it-s-used.md) | insight |  | :x: | :x: | :x: |
@@ -331,7 +279,7 @@
 
  #### 24. [annotations-i](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-are-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/what-are-annotations.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [retention-and-inherited-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/retention-and-inherited-annotations.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -340,7 +288,7 @@
 
  #### 25. [annotations-ii](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method.md) | insight |  | :x: | :x: | :x: |
 | 2 | [use-override-to-explicitly-indicate-that-a-method-has-been-overridden](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-override-to-explicitly-indicate-that-a-method-has-been-overridden.md) | insight |  | :x: | :x: | :x: |
@@ -351,7 +299,7 @@
 
  #### 26. [annotations-iii](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [declaring-repeatable-annotation-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/declaring-repeatable-annotation-types.md) | insight |  | :x: | :x: | :x: |
 | 2 | [including-annotations-in-javadoc](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/including-annotations-in-javadoc.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -365,7 +313,7 @@
 
  #### 1. [arrays](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [collections-vs-arrays](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/collections-vs-arrays.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [using-arrays-parallelsort](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/using-arrays-parallelsort.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -376,7 +324,7 @@
 
  #### 2. [byte-operations-i](https://github.com/enkidevs/curriculum/tree/master/java/data-management/byte-operations-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [avoid-numerical-overflows-with-java8-exact-methods](https://github.com/enkidevs/curriculum/tree/master/java/data-management/byte-operations-i/avoid-numerical-overflows-with-java8-exact-methods.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [detect-or-prevent-integer-overflow](https://github.com/enkidevs/curriculum/tree/master/java/data-management/byte-operations-i/detect-or-prevent-integer-overflow.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -387,7 +335,7 @@
 
  #### 3. [file-management](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-management/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [reading-and-writing-text-files](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-management/reading-and-writing-text-files.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [how-to-create-directories-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-management/how-to-create-directories-in-java.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -398,7 +346,7 @@
 
  #### 4. [numbers-i](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [default-values-for-unassigned-data-types](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-i/default-values-for-unassigned-data-types.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [autoboxing-and-unboxing](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-i/autoboxing-and-unboxing.md) | insight |  | :x: | :white_check_mark: | :white_check_mark: |
@@ -409,7 +357,7 @@
 
  #### 5. [numbers-ii](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [using-valueof-to-convert-strings-to-numeric-values](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-ii/using-valueof-to-convert-strings-to-numeric-values.md) | insight |  | :x: | :x: | :x: |
 | 2 | [checking-a-double-for-nan-value](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-ii/checking-a-double-for-nan-value.md) | insight |  | :x: | :x: | :x: |
@@ -420,7 +368,7 @@
 
  #### 6. [strings-i](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [replace-a-substring](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-i/replace-a-substring.md) | insight |  | :x: | :x: | :x: |
 | 2 | [use-string-split-to-split-a-string-using-regular-expressions](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-i/use-string-split-to-split-a-string-using-regular-expressions.md) | insight |  | :x: | :x: | :white_check_mark: |
@@ -431,7 +379,7 @@
 
  #### 7. [strings-ii](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [converting-numbers-to-strings](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-ii/converting-numbers-to-strings.md) | insight |  | :x: | :x: | :x: |
 | 2 | [converting-a-string-to-upper-or-lower-case](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-ii/converting-a-string-to-upper-or-lower-case.md) | insight |  | :x: | :x: | :x: |
@@ -442,7 +390,7 @@
 
  #### 8. [strings-iii](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-iii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [avoid-floating-point-when-calculating-exact-quantities-such-as-money](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-iii/avoid-floating-point-when-calculating-exact-quantities-such-as-money.md) | insight |  | :x: | :x: | :x: |
 | 2 | [express-binary-literals-with-0b-and-hexadecimal-literals-with-0x](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-iii/express-binary-literals-with-0b-and-hexadecimal-literals-with-0x.md) | insight |  | :x: | :x: | :x: |
@@ -453,7 +401,7 @@
 
  #### 9. [data-tips-i](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [translating-scanner-tokens-into-primitive-types](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-i/translating-scanner-tokens-into-primitive-types.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [the-console-class](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-i/the-console-class.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -464,7 +412,7 @@
 
  #### 10. [wildcards-generic-code](https://github.com/enkidevs/curriculum/tree/master/java/data-management/wildcards-generic-code/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [wildcards-vs-objects](https://github.com/enkidevs/curriculum/tree/master/java/data-management/wildcards-generic-code/wildcards-vs-objects.md) | insight |  | :x: | :x: | :x: |
 | 2 | [using-unbounded-wildcards](https://github.com/enkidevs/curriculum/tree/master/java/data-management/wildcards-generic-code/using-unbounded-wildcards.md) | insight |  | :x: | :x: | :x: |
@@ -475,7 +423,7 @@
 
  #### 11. [writing-generic-code](https://github.com/enkidevs/curriculum/tree/master/java/data-management/writing-generic-code/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [writing-generic-methods](https://github.com/enkidevs/curriculum/tree/master/java/data-management/writing-generic-code/writing-generic-methods.md) | insight |  | :x: | :x: | :x: |
 | 2 | [type-inference-in-generic-methods](https://github.com/enkidevs/curriculum/tree/master/java/data-management/writing-generic-code/type-inference-in-generic-methods.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -486,7 +434,7 @@
 
  #### 12. [buffered-streams](https://github.com/enkidevs/curriculum/tree/master/java/data-management/buffered-streams/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [using-buffered-streams](https://github.com/enkidevs/curriculum/tree/master/java/data-management/buffered-streams/using-buffered-streams.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [flushing-buffered-streams](https://github.com/enkidevs/curriculum/tree/master/java/data-management/buffered-streams/flushing-buffered-streams.md) | insight |  | :x: | :x: | :x: |
@@ -496,7 +444,7 @@
 
  #### 13. [data-structures-implementation](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-structures-implementation/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [java-treemap-and-treeset-overview](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-structures-implementation/java-treemap-and-treeset-overview.md) | insight |  | :x: | :x: | :x: |
 | 2 | [hashing](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-structures-implementation/hashing.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -507,7 +455,7 @@
 
  #### 14. [file-system-i](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [renaming-a-file](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-i/renaming-a-file.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [how-to-list-all-files-in-a-directory-that-match-a-filename-extension-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-i/how-to-list-all-files-in-a-directory-that-match-a-filename-extension-in-java.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -518,7 +466,7 @@
 
  #### 15. [file-system-ii](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [reading-file-attributes](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-ii/reading-file-attributes.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [retrieving-file-store-attributes](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-ii/retrieving-file-store-attributes.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -529,7 +477,7 @@
 
  #### 16. [data-tips-ii](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [do-not-perform-bitwise-and-arithmetic-operations-on-the-same-data](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-ii/do-not-perform-bitwise-and-arithmetic-operations-on-the-same-data.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [math-vs-strictmath-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-ii/math-vs-strictmath-in-java.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -540,7 +488,7 @@
 
  #### 17. [tools-i](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [how-to-retrieve-running-java-processes-with-jps](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/how-to-retrieve-running-java-processes-with-jps.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [cpus-count-in-a-system](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/cpus-count-in-a-system.md) | insight |  | :x: | :x: | :x: |
@@ -551,7 +499,7 @@
 
  #### 18. [tools-ii](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [the-jinfo-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jinfo-tool.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [intro-to-jstack-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/intro-to-jstack-tool.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -562,7 +510,7 @@
 
  #### 19. [file-system-iii](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [control-os-process-es-in-java8](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/control-os-process-es-in-java8.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -576,7 +524,7 @@
 
  #### 1. [testing-i](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [junit](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [writing-junit-tests-using-assert](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/writing-junit-tests-using-assert.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -587,7 +535,7 @@
 
  #### 2. [testing-ii](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [focus-testing-on-key-areas](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/focus-testing-on-key-areas.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [testing-private-methods-and-fields](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/testing-private-methods-and-fields.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -601,7 +549,7 @@
 
  #### 1. [threading](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [threading](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/threading.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [implementing-the-runnable-interface](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/implementing-the-runnable-interface.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -612,7 +560,7 @@
 
  #### 2. [multithreading](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [multithreading-use-local-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-use-local-variables.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -623,7 +571,7 @@
 
  #### 3. [synchronization-i](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [thread-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/thread-synchronization.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [using-synchronized-statements](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/using-synchronized-statements.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -634,7 +582,7 @@
 
  #### 4. [synchronization-ii](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [more-on-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/more-on-synchronization.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [declaring-volatile-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/declaring-volatile-variables.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -645,7 +593,7 @@
 
  #### 5. [deadlocks](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [deadlocks](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlocks.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [deadlock-prevention](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-prevention.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -685,5 +633,5 @@
 :exclamation: There are no insights in topic Java tagged with this aspect.
 
 
-> :robot: Last generated at Sat, 07 Apr 2018 17:02:08 GMT
+> :robot: Last generated at Sat, 07 Apr 2018 17:44:35 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

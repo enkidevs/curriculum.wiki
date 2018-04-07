@@ -2,25 +2,9 @@
 # [Comp. Sci.](https://github.com/enkidevs/curriculum/tree/master/comp-sci/README.md) topic content progression
 
 ## Table of Contents
-- [ Linear content progression ](#linear-content-progression)
+- [ Courses structure ](#courses-structure)
    - [ Course I: Data Structures and Algorithms](#course-i-data-structures-and-algorithms)
-     - [  1. intro-data-structures](#1-intro-data-structures)
-     - [  2. intro-graphs](#2-intro-graphs)
-     - [  3. algorithms-i](#3-algorithms-i)
-     - [  4. binary-search-tree](#4-binary-search-tree)
-     - [  5. heap-and-trie](#5-heap-and-trie)
-     - [  6. tree-traversals](#6-tree-traversals)
-     - [  7. algorithms-ii](#7-algorithms-ii)
-     - [  8. graph-algorithms](#8-graph-algorithms)
-     - [  9. mst-algorithms](#9-mst-algorithms)
    - [ Course II: networking](#course-ii-networking)
-     - [  1. fundamentals-i](#1-fundamentals-i)
-     - [  2. fundamentals-ii](#2-fundamentals-ii)
-     - [  3. metrics](#3-metrics)
-     - [  4. tools](#4-tools)
-     - [  5. intro-to-http](#5-intro-to-http)
-     - [  6. requests-responses](#6-requests-responses)
-     - [  7. http-status-codes](#7-http-status-codes)
 - [ Progression by aspects](#progression-by-aspects)
    - [ :baby: Introduction](#baby-introduction)
    - [ :muscle: Workout](#muscle-workout)
@@ -29,7 +13,7 @@
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
 
 
-## Linear content progression 
+## Courses structure 
 > The linear progression of content aims to cover all content, course by course, workout by workout as follows:
   > - first course is the only **core** one, denoted by its manifest
   > - the next course is denoted by the first item of the **next** array in each course manifest
@@ -40,7 +24,7 @@
 
  #### 1. [intro-data-structures](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-a-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/what-is-a-data-structure.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [the-array-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-array-data-structure.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -51,7 +35,7 @@
 
  #### 2. [intro-graphs](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [the-graph-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-graph-data-structure.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [the-components-of-a-graph](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-components-of-a-graph.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -63,7 +47,7 @@
 
  #### 3. [algorithms-i](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [approximating-memory-and-time-required-by-data-types](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximating-memory-and-time-required-by-data-types.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [approximation-methods](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximation-methods.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -74,7 +58,7 @@
 
  #### 4. [binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [the-binary-search-tree-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/the-binary-search-tree-data-structure.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [verifying-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/verifying-a-binary-search-tree.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -86,7 +70,7 @@
 
  #### 5. [heap-and-trie](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [the-heap-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/the-heap-data-structure.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [inserting-data-into-a-heap-with-the-upheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/inserting-data-into-a-heap-with-the-upheap-operation.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -97,7 +81,7 @@
 
  #### 6. [tree-traversals](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [tree-traversals](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/tree-traversals.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [depth-first-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/depth-first-traversal.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -108,7 +92,7 @@
 
  #### 7. [algorithms-ii](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/reverse-polish-notation.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [parsing-reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/parsing-reverse-polish-notation.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -119,7 +103,7 @@
 
  #### 8. [graph-algorithms](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [dijkstras-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-algorithm.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [dijkstras-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-iteration.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -130,7 +114,7 @@
 
  #### 9. [mst-algorithms](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [kruskals-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-algorithm.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [kruskals-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-iteration.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -144,7 +128,7 @@
 
  #### 1. [fundamentals-i](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-a-computer-network](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-a-computer-network.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [what-is-a-packet](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-a-packet.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -155,7 +139,7 @@
 
  #### 2. [fundamentals-ii](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-an-ip-address](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-is-an-ip-address.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [what-is-a-port](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-is-a-port.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -166,7 +150,7 @@
 
  #### 3. [metrics](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [important-networking-metrics](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/important-networking-metrics.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [what-are-latency-and-ping](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-are-latency-and-ping.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -177,7 +161,7 @@
 
  #### 4. [tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [tools-to-interact-with-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/tools-to-interact-with-networks.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [network-statistics-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-statistics-tools.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -189,7 +173,7 @@
 
  #### 5. [intro-to-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-http.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [what-is-an-url](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-an-url.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -200,7 +184,7 @@
 
  #### 6. [requests-responses](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [http-request](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-request.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [a-request-example](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/a-request-example.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -211,7 +195,7 @@
 
  #### 7. [http-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [informational-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/informational-status-codes.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [successful-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/successful-status-codes.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -251,5 +235,5 @@
 :exclamation: There are no insights in topic Comp. Sci. tagged with this aspect.
 
 
-> :robot: Last generated at Sat, 07 Apr 2018 17:02:08 GMT
+> :robot: Last generated at Sat, 07 Apr 2018 17:44:35 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

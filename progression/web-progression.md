@@ -2,35 +2,9 @@
 # [Web](https://github.com/enkidevs/curriculum/tree/master/web/README.md) topic content progression
 
 ## Table of Contents
-- [ Linear content progression ](#linear-content-progression)
+- [ Courses structure ](#courses-structure)
    - [ Course I: HTML and CSS basics](#course-i-html-and-css-basics)
-     - [  1. box-model](#1-box-model)
-     - [  2. css-basics](#2-css-basics)
-     - [  3. html-basics](#3-html-basics)
-     - [  4. intro-css](#4-intro-css)
-     - [  5. positioning](#5-positioning)
-     - [  6. dimensioning-and-box-sizing](#6-dimensioning-and-box-sizing)
-     - [  7. features](#7-features)
-     - [  8. practical-css](#8-practical-css)
-     - [  9. pseudo-classes-i](#9-pseudo-classes-i)
-     - [  10. pseudo-classes-ii](#10-pseudo-classes-ii)
-     - [  11. pseudo-elements](#11-pseudo-elements)
-     - [  12. typography](#12-typography)
-     - [  13. animations](#13-animations)
-     - [  14. flexbox](#14-flexbox)
    - [ Course II: Styling](#course-ii-styling)
-     - [  1. centring-recipes](#1-centring-recipes)
-     - [  2. colors-tips](#2-colors-tips)
-     - [  3. positioning-tips](#3-positioning-tips)
-     - [  4. styling-i](#4-styling-i)
-     - [  5. styling-ii](#5-styling-ii)
-     - [  6. styling-iii](#6-styling-iii)
-     - [  7. recipes](#7-recipes)
-     - [  8. responsive-design-tips](#8-responsive-design-tips)
-     - [  9. sass-i](#9-sass-i)
-     - [  10. sass-ii](#10-sass-ii)
-     - [  11. sass-iii](#11-sass-iii)
-     - [  12. css-animation](#12-css-animation)
 - [ Progression by aspects](#progression-by-aspects)
    - [ :baby: Introduction](#baby-introduction)
    - [ :muscle: Workout](#muscle-workout)
@@ -39,7 +13,7 @@
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
 
 
-## Linear content progression 
+## Courses structure 
 > The linear progression of content aims to cover all content, course by course, workout by workout as follows:
   > - first course is the only **core** one, denoted by its manifest
   > - the next course is denoted by the first item of the **next** array in each course manifest
@@ -50,7 +24,7 @@
 
  #### 1. [box-model](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/box-model/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [the-box-model](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/box-model/the-box-model.md) | insight |  | :x: | :white_check_mark: | :white_check_mark: |
 | 2 | [borders](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/box-model/borders.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -61,7 +35,7 @@
 
  #### 2. [css-basics](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/css-basics/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [applying-css](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/css-basics/applying-css.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [internal-css](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/css-basics/internal-css.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -73,7 +47,7 @@
 
  #### 3. [html-basics](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/html-basics/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [hypertext-markup-language](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/html-basics/hypertext-markup-language.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [headings-and-paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/html-basics/headings-and-paragraphs.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -84,7 +58,7 @@
 
  #### 4. [intro-css](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/intro-css/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-css](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/intro-css/what-is-css.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [css-declaration](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/intro-css/css-declaration.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -95,7 +69,7 @@
 
  #### 5. [positioning](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/positioning/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/positioning/block-elements-characteristics.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [inline-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/positioning/inline-elements-characteristics.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -106,7 +80,7 @@
 
  #### 6. [dimensioning-and-box-sizing](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/dimensioning-and-box-sizing/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [vh-and-vw-vmin-and-vmax](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/dimensioning-and-box-sizing/vh-and-vw-vmin-and-vmax.md) | insight |  | :x: | :x: | :x: |
 | 2 | [use-em-instead-of-px-for-sizes](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/dimensioning-and-box-sizing/use-em-instead-of-px-for-sizes.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -117,7 +91,7 @@
 
  #### 7. [features](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/features/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [use-z-index-to-specify-the-stack-order-of-elements-that-overlap](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/features/use-z-index-to-specify-the-stack-order-of-elements-that-overlap.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [calc-for-simpler-maths](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/features/calc-for-simpler-maths.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -128,7 +102,7 @@
 
  #### 8. [practical-css](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/practical-css/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [debug-with-the-selector](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/practical-css/debug-with-the-selector.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [add-line-height-to-body](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/practical-css/add-line-height-to-body.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -140,7 +114,7 @@
 
  #### 9. [pseudo-classes-i](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [use-pseudo-classes-to-describe-a-special-state-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-i/use-pseudo-classes-to-describe-a-special-state-of-an-element.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [the-hover-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-i/the-hover-pseudo-class.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -151,7 +125,7 @@
 
  #### 10. [pseudo-classes-ii](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [drag-and-drop-pseudo-class-drop](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-ii/drag-and-drop-pseudo-class-drop.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [matches-any-pseudo-class-matches](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-ii/matches-any-pseudo-class-matches.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -162,7 +136,7 @@
 
  #### 11. [pseudo-elements](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-elements/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [use-pseudo-elements-to-style-specific-parts-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-elements/use-pseudo-elements-to-style-specific-parts-of-an-element.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [styling-elements-using-before-and-after](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-elements/styling-elements-using-before-and-after.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -173,7 +147,7 @@
 
  #### 12. [typography](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/typography/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [a-great-font-resource-google-font-api](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/typography/a-great-font-resource-google-font-api.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [letter-spacing-property](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/typography/letter-spacing-property.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -185,7 +159,7 @@
 
  #### 13. [animations](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/animations/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [animation-basics-in-css](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/animations/animation-basics-in-css.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [chaining-animations](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/animations/chaining-animations.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -196,7 +170,7 @@
 
  #### 14. [flexbox](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/flexbox/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [flexbox-flex-wrap](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/flexbox/flexbox-flex-wrap.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [flexbox-justify-content](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/flexbox/flexbox-justify-content.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -211,7 +185,7 @@
 
  #### 1. [centring-recipes](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [horizontal-centering-fluid-blocks](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/horizontal-centering-fluid-blocks.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [horizontal-centering-with-margin-0-auto](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/horizontal-centering-with-margin-0-auto.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -223,7 +197,7 @@
 
  #### 2. [colors-tips](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [hexadecimal-color-system](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/hexadecimal-color-system.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [determine-the-opacity-of-background-colors-using-the-rgba-declaration](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/determine-the-opacity-of-background-colors-using-the-rgba-declaration.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -234,7 +208,7 @@
 
  #### 3. [positioning-tips](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [clearfix-for-layouts](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/clearfix-for-layouts.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [position-elements-with-position-sticky](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/position-elements-with-position-sticky.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -245,7 +219,7 @@
 
  #### 4. [styling-i](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [change-the-style-of-borders-using-border-style](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/change-the-style-of-borders-using-border-style.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [use-border-radius-to-style-rounded-corners-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/use-border-radius-to-style-rounded-corners-of-an-element.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -256,7 +230,7 @@
 
  #### 5. [styling-ii](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [underline-feature-on-html-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/underline-feature-on-html-elements.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [make-text-unselectable](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/make-text-unselectable.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -267,7 +241,7 @@
 
  #### 6. [styling-iii](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [border-radius-circle](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-circle.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [border-radius-property-can-use-slash-syntax](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-property-can-use-slash-syntax.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -278,7 +252,7 @@
 
  #### 7. [recipes](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [load-custom-fonts-on-a-web-page-using-font-face](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/load-custom-fonts-on-a-web-page-using-font-face.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [disclose-file-format-of-links](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/disclose-file-format-of-links.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -289,7 +263,7 @@
 
  #### 8. [responsive-design-tips](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [disabling-default-callouts-using-webkit-touch-callout](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/disabling-default-callouts-using-webkit-touch-callout.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [prevent-text-enlargement-on-an-iphone](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/prevent-text-enlargement-on-an-iphone.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -300,7 +274,7 @@
 
  #### 9. [sass-i](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-sass](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/what-is-sass.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [rules-and-directives](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/rules-and-directives.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -311,7 +285,7 @@
 
  #### 10. [sass-ii](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [referencing-parent-selectors](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/referencing-parent-selectors.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [sass-mixins](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/sass-mixins.md) | insight |  | :x: | :white_check_mark: | :x: |
@@ -322,7 +296,7 @@
 
  #### 11. [sass-iii](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [sass-operators](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sass-operators.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [sassscript-number-functions](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-number-functions.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -333,7 +307,7 @@
 
  #### 12. [css-animation](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [making-shapes-with-transform](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/making-shapes-with-transform.md) | insight |  | :x: | :white_check_mark: | :x: |
 | 2 | [pause-and-play-css-animations](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/pause-and-play-css-animations.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -374,5 +348,5 @@
 :exclamation: There are no insights in topic Web tagged with this aspect.
 
 
-> :robot: Last generated at Sat, 07 Apr 2018 17:02:08 GMT
+> :robot: Last generated at Sat, 07 Apr 2018 17:44:36 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

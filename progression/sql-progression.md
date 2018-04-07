@@ -2,37 +2,18 @@
 # [SQL](https://github.com/enkidevs/curriculum/tree/master/sql/README.md) topic content progression
 
 ## Table of Contents
-- [ Linear content progression ](#linear-content-progression)
+- [ Courses structure ](#courses-structure)
    - [ Course I: DQL](#course-i-dql)
-     - [  1. what-is-sql](#1-what-is-sql)
-     - [  2. basic-selects](#2-basic-selects)
-     - [  3. basic-queries](#3-basic-queries)
-     - [  4. write](#4-write)
-     - [  5. aggregate-queries](#5-aggregate-queries)
-     - [  6. joins](#6-joins)
-     - [  7. database-clients](#7-database-clients)
    - [ Course II: DDL](#course-ii-ddl)
-     - [  1. create](#1-create)
-     - [  2. data-types](#2-data-types)
-     - [  3. alter](#3-alter)
-     - [  4. indices](#4-indices)
-     - [  5. storing-blobs](#5-storing-blobs)
-     - [  6. storing-json](#6-storing-json)
 - [ Progression by aspects](#progression-by-aspects)
    - [ :baby: Introduction](#baby-introduction)
-     - [ DQL](#dql)
-     - [ DDL](#ddl)
    - [ :muscle: Workout](#muscle-workout)
-     - [ DQL](#dql)
-     - [ DDL](#ddl)
    - [ :squid: Deep](#squid-deep)
-     - [ DQL](#dql)
-     - [ DDL](#ddl)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
 
 
-## Linear content progression 
+## Courses structure 
 > The linear progression of content aims to cover all content, course by course, workout by workout as follows:
   > - first course is the only **core** one, denoted by its manifest
   > - the next course is denoted by the first item of the **next** array in each course manifest
@@ -43,7 +24,7 @@
 
  #### 1. [what-is-sql](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-sql](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-sql.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [what-is-an-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-an-rdbms.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
@@ -55,7 +36,7 @@
 
  #### 2. [basic-selects](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-selects/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [select-all](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-selects/select-all.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [select-cols](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-selects/select-cols.md) | insight | :baby: | :white_check_mark: | :x: | :x: |
@@ -67,7 +48,7 @@
 
  #### 3. [basic-queries](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [select](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/select.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [where](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -81,7 +62,7 @@
 
  #### 4. [write](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [insert](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/insert.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [update-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/update-clause.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
@@ -93,7 +74,7 @@
 
  #### 5. [aggregate-queries](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [group-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/group-by-clause.md) | insight | :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [sum-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/sum-clause.md) | insight | :muscle: | :white_check_mark: | :white_check_mark: | :x: |
@@ -111,7 +92,7 @@
 
  #### 6. [joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [inner-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/inner-join.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [left-and-right-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/left-and-right-joins.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -126,7 +107,7 @@
 
  #### 7. [database-clients](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [connection-strings](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/connection-strings.md) | insight | :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [gui-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/gui-client.md) | insight | :muscle: | :white_check_mark: | :white_check_mark: | :x: |
@@ -141,7 +122,7 @@
 
  #### 1. [create](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/create/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [create-a-database](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/create/create-a-database.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [create-a-table](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/create/create-a-table.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
@@ -157,7 +138,7 @@
 
  #### 2. [data-types](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [sql-numeric-data-types](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/sql-numeric-data-types.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [sql-string-data-types](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/sql-string-data-types.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
@@ -168,7 +149,7 @@
 
  #### 3. [alter](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [add-column](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-column.md) | insight | :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [add-constraint](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-constraint.md) | insight | :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
@@ -185,7 +166,7 @@
 
  #### 4. [indices](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/indices/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [create-indexes](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/indices/create-indexes.md) | insight | :muscle: :squid: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [when-to-add-indexes](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/indices/when-to-add-indexes.md) | insight | :muscle: :squid: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -195,7 +176,7 @@
 
  #### 5. [storing-blobs](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [blobs-in-a-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/blobs-in-a-rdbms.md) | insight | :baby: :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [storing-blobs-in-psql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-psql.md) | insight | :baby: :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
@@ -205,7 +186,7 @@
 
  #### 6. [storing-json](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/README.md)
 
-| no | name | type | objectives | PQ | RQ | Quiz |
+| no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [storing-json-in-an-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-an-rdbms.md) | insight | :baby: :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [storing-json-in-postgresql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-postgresql.md) | insight | :baby: :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
@@ -440,5 +421,5 @@
 :exclamation: There are no insights in topic SQL tagged with this aspect.
 
 
-> :robot: Last generated at Sat, 07 Apr 2018 17:02:08 GMT
+> :robot: Last generated at Sat, 07 Apr 2018 17:44:36 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
