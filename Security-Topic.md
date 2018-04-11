@@ -8,4 +8,4 @@
 
 
 ## In Planning
-- [[Hacking]]
+- [[Hacking Course]]
