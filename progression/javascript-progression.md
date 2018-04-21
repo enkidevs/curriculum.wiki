@@ -30,10 +30,10 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [why-learn-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/why-learn-javascript.md) | insight | :baby: | :x: | :white_check_mark: | :x: |
+| 1 | [why-learn-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/why-learn-javascript.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [javascript-history](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-history.md) | insight | :baby: :muscle: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [javascript-or-ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-or-ecmascript.md) | insight | :baby: :muscle: :crystal_ball: | :x: | :white_check_mark: | :x: |
-| 4 | [using-javascript-on-a-web-page](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/using-javascript-on-a-web-page.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 3 | [javascript-or-ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-or-ecmascript.md) | insight | :baby: :muscle: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [using-javascript-on-a-web-page](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/using-javascript-on-a-web-page.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [console-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/console-in-javascript.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
@@ -41,8 +41,8 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [javascript-basics-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/javascript-basics-part-1.md) | insight | :baby: :muscle: | :x: | :x: | :x: |
-| 2 | [javascript-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/javascript-basics-part-2.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 1 | [javascript-basics-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/javascript-basics-part-1.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 2 | [javascript-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/javascript-basics-part-2.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [double-and-single-quotes](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/double-and-single-quotes.md) | insight | :crystal_ball: :baby: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [infix-operators-are-left-associative](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/infix-operators-are-left-associative.md) | insight | :baby: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/strict-mode.md) | insight | :baby: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
@@ -52,9 +52,9 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [types-introduction](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-introduction.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 1 | [types-introduction](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-introduction.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 3 | [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [types-string](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-string.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [be-careful-when-using-typeof](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/be-careful-when-using-typeof.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [taking-precedence](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/taking-precedence.md) | game |  | not applicable | not applicable | not applicable |
@@ -83,7 +83,7 @@
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [declaring-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/declaring-functions.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [function-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-arguments.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [access-a-function-s-arguments-as-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/access-a-function-s-arguments-as-an-array.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 3 | [access-a-function-s-arguments-as-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/access-a-function-s-arguments-as-an-array.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [functions-can-be-declared-after-use](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/functions-can-be-declared-after-use.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [function-constructor-vs-function-expression](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-constructor-vs-function-expression.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [js-practice-bind](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/js-practice-bind.md) | exercise |  | not applicable | not applicable | not applicable |
@@ -116,9 +116,9 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [object-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-1.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [object-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-2.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 2 | [object-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-2.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [deleting-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/deleting-properties.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [keywords-in-hash-keys](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/keywords-in-hash-keys.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 4 | [keywords-in-hash-keys](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/keywords-in-hash-keys.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [hasownproperty-method](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/hasownproperty-method.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [js-practice-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/js-practice-objects.md) | exercise | :baby: | not applicable | not applicable | not applicable |
 
@@ -129,7 +129,7 @@
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/weak-vs-strict-equality-operator.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [truthy-falsy](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [truthy-falsy-gotchas](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy-gotchas.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 3 | [truthy-falsy-gotchas](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy-gotchas.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [the-difference-between-null-undefined-and-nan](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/the-difference-between-null-undefined-and-nan.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [you-can-t-handle-the-truth](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/you-can-t-handle-the-truth.md) | game | :baby: :muscle: | not applicable | not applicable | not applicable |
 
@@ -140,7 +140,7 @@
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [string-replace](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings/string-replace.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [multi-line-string-variables](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings/multi-line-string-variables.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [most-efficient-way-to-build-html-strings](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings/most-efficient-way-to-build-html-strings.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 3 | [most-efficient-way-to-build-html-strings](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings/most-efficient-way-to-build-html-strings.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [using-test-with-regexp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings/using-test-with-regexp.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [js-practice-string-slice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings/js-practice-string-slice.md) | exercise |  | not applicable | not applicable | not applicable |
 | 6 | [js-practice-string-indexof](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings/js-practice-string-indexof.md) | exercise |  | not applicable | not applicable | not applicable |
@@ -157,7 +157,7 @@
 | 1 | [base-conversion](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/base-conversion.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [inaccuracy-of-binary-floating-point-format](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/inaccuracy-of-binary-floating-point-format.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 3 | [parsing-numbers-and-ieee-754](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/parsing-numbers-and-ieee-754.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [nan-is-a-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/nan-is-a-number.md) | insight |  | :x: | :white_check_mark: | :white_check_mark: |
+| 4 | [nan-is-a-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/nan-is-a-number.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 5 | [infinity-game](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/infinity-game.md) | game |  | not applicable | not applicable | not applicable |
 | 6 | [js-practice-math-max](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-max.md) | exercise |  | not applicable | not applicable | not applicable |
 | 7 | [js-practice-math-pow](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-pow.md) | exercise |  | not applicable | not applicable | not applicable |
@@ -172,8 +172,8 @@
 | 1 | [get-a-random-item-from-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/get-a-random-item-from-an-array.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [apply-map-function-to-array-items](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/apply-map-function-to-array-items.md) | insight | :baby: :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [filtering-items-out-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/filtering-items-out-of-an-array.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [how-to-merge-two-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/how-to-merge-two-arrays.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :white_check_mark: |
-| 5 | [shuffle-an-array-using-sort-and-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/shuffle-an-array-using-sort-and-random.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 4 | [how-to-merge-two-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/how-to-merge-two-arrays.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 5 | [shuffle-an-array-using-sort-and-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/shuffle-an-array-using-sort-and-random.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [js-practice-array-reverse](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-reverse.md) | exercise |  | not applicable | not applicable | not applicable |
 | 7 | [js-practice-array-map](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-map.md) | exercise |  | not applicable | not applicable | not applicable |
 | 8 | [js-practice-array-filter](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-filter.md) | exercise |  | not applicable | not applicable | not applicable |
@@ -186,10 +186,10 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [functions-return-undefined-by-default](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-return-undefined-by-default.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 1 | [functions-return-undefined-by-default](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-return-undefined-by-default.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [check-if-a-function-exists](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/check-if-a-function-exists.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/setting-default-values-with-short-circuiting.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [anonymous-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/anonymous-functions.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 4 | [anonymous-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/anonymous-functions.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [iife-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/iife-pattern.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [functions-are-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-are-objects.md) | insight | :baby: :muscle: :squid: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -200,7 +200,7 @@
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [hoisting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [hoisting-applies-only-to-variable-declarations-not-initializations](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting-applies-only-to-variable-declarations-not-initializations.md) | insight | :muscle: :squid: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [no-block-scope](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/no-block-scope.md) | insight | :muscle: :squid: :crystal_ball: | :x: | :white_check_mark: | :x: |
+| 3 | [no-block-scope](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/no-block-scope.md) | insight | :muscle: :squid: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [scope-and-strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/scope-and-strict-mode.md) | insight | :muscle: :squid: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [closures](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/closures.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [think-you-know-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/think-you-know-javascript.md) | game |  | not applicable | not applicable | not applicable |
@@ -214,7 +214,7 @@
 | 2 | [debugging](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/debugging.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [detect-an-error-type](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/detect-an-error-type.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [catch-is-block-scoped](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/catch-is-block-scoped.md) | insight | :muscle: :squid: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [online-debugging-options](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/online-debugging-options.md) | insight | :baby: :crystal_ball: | :x: | :x: | :x: |
+| 5 | [online-debugging-options](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/online-debugging-options.md) | insight | :baby: :crystal_ball: | :white_check_mark: | :x: | :x: |
 
 
  #### 15. [functions-iii](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/README.md)
@@ -247,7 +247,7 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [method-chaining](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/method-chaining.md) | insight | :baby: :muscle: | :x: | :white_check_mark: | :x: |
+| 1 | [method-chaining](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/method-chaining.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [javascript-compilation](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/javascript-compilation.md) | insight | :squid: :muscle: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [prototype-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/prototype-methods.md) | insight | :baby: :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [meaning-of-polyfill](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/meaning-of-polyfill.md) | insight | :squid: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
@@ -259,7 +259,7 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [milliseconds-since-epoch](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/milliseconds-since-epoch.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md) | insight | :muscle: | :x: | :white_check_mark: | :white_check_mark: |
+| 2 | [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md) | insight | :muscle: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 3 | [performing-a-function-at-timed-intervals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/performing-a-function-at-timed-intervals.md) | insight | :muscle: :baby: :squid: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [avoid-using-with](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/avoid-using-with.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [js-practice-date](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/js-practice-date.md) | exercise |  | not applicable | not applicable | not applicable |
@@ -282,23 +282,25 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [error-first-callbacks](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/error-first-callbacks.md) | insight | :baby: :muscle: :squid: | :x: | :white_check_mark: | :x: |
-| 2 | [name-your-callback-functions-to-avoid-callback-hell](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/name-your-callback-functions-to-avoid-callback-hell.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 1 | [error-first-callbacks](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/error-first-callbacks.md) | insight | :baby: :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [name-your-callback-functions-to-avoid-callback-hell](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/name-your-callback-functions-to-avoid-callback-hell.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [transform-values-into-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/transform-values-into-promises.md) | insight | :baby: :muscle: :squid: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 4 | [using-timers-with-extra-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/using-timers-with-extra-arguments.md) | insight | :baby: :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/inversion-of-control.md) | insight | :muscle: :squid: :crystal_ball: | :x: | :white_check_mark: | :x: |
+| 5 | [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/inversion-of-control.md) | insight | :muscle: :squid: :crystal_ball: | :white_check_mark: | :white_check_mark: | :x: |
 
 
 
 ### Course II: [Ecmascript 2015](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/README.md)
 
- #### 1. [array-updates](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/README.md)
+ #### 1. [intro-ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/README.md)
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md) | insight | :baby: :muscle: :sparkles: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [array-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-extensions.md) | insight | :muscle: | :x: | :x: | :x: |
-| 3 | [array-copywithin](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-copywithin.md) | insight | :baby: :muscle: :sparkles: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [ecmascript-6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/ecmascript-6.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [const-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/const-part-1.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [const-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/const-part-2.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [let-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/let-part-1.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [let-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/let-part-2.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 2. [function-improvements](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/README.md)
@@ -307,40 +309,38 @@
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [arrow-functions-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/arrow-functions-part-1.md) | insight | :muscle: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [arrow-functions-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/arrow-functions-part-2.md) | insight | :baby: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [default-function-parameters](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/default-function-parameters.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 4 | [method-shorthand](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/method-shorthand.md) | insight |  | :x: | :x: | :x: |
-| 5 | [property-value-shorthand](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/property-value-shorthand.md) | insight |  | :x: | :x: | :x: |
+| 3 | [default-function-parameters](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/default-function-parameters.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [method-shorthand](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/method-shorthand.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [property-value-shorthand](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/property-value-shorthand.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
- #### 3. [intro-ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/README.md)
-
-| no | name | type | aspects | PQ | RQ | Quiz |
-|:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [ecmascript-6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/ecmascript-6.md) | insight |  | :x: | :x: | :x: |
-| 2 | [const-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/const-part-1.md) | insight | :baby: | :x: | :x: | :x: |
-| 3 | [const-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/const-part-2.md) | insight | :baby: | :x: | :x: | :x: |
-| 4 | [let-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/let-part-1.md) | insight |  | :x: | :x: | :x: |
-| 5 | [let-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/let-part-2.md) | insight |  | :x: | :x: | :x: |
-
-
- #### 4. [string-number-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/README.md)
+ #### 3. [string-number-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/README.md)
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [string-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/string-extensions.md) | insight |  | :x: | :x: | :x: |
-| 2 | [template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/template-literals.md) | insight |  | :x: | :x: | :x: |
+| 1 | [string-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/string-extensions.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/template-literals.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/binary-and-octal-notation-in-es6.md) | insight | :baby: :sparkles: :muscle: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [number-extensions-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/number-extensions-part-1.md) | insight |  | :x: | :x: | :x: |
-| 5 | [number-extensions-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/number-extensions-part-2.md) | insight |  | :x: | :x: | :x: |
+| 4 | [number-extensions-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/number-extensions-part-1.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [number-extensions-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/number-extensions-part-2.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+
+
+ #### 4. [array-updates](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/README.md)
+
+| no | name | type | aspects | PQ | RQ | Quiz |
+|:--- | --- | --- | --- | --- | --- | --- |
+| 1 | [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md) | insight | :baby: :muscle: :sparkles: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [array-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-extensions.md) | insight | :muscle: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [array-copywithin](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-copywithin.md) | insight | :baby: :muscle: :sparkles: | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 5. [destructuring](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/README.md)
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [destructuring-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-1.md) | insight |  | :x: | :x: | :x: |
-| 2 | [destructuring-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-2.md) | insight |  | :x: | :x: | :x: |
-| 3 | [destructuring-part-3](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-3.md) | insight |  | :x: | :x: | :x: |
+| 1 | [destructuring-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-1.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [destructuring-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-2.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [destructuring-part-3](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-3.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [destructuring-assignments](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-assignments.md) | game |  | not applicable | not applicable | not applicable |
 
 
@@ -348,11 +348,11 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [spread-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-1.md) | insight |  | :x: | :x: | :x: |
-| 2 | [spread-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-2.md) | insight |  | :x: | :x: | :x: |
-| 3 | [map-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/map-data-structure.md) | insight |  | :x: | :x: | :x: |
-| 4 | [set-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/set-data-structure.md) | insight |  | :x: | :x: | :x: |
-| 5 | [math-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/math-extensions.md) | insight |  | :x: | :x: | :x: |
+| 1 | [spread-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-1.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [spread-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-2.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [map-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/map-data-structure.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [set-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/set-data-structure.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [math-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/math-extensions.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [map-set-weakmap-weakset](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/map-set-weakmap-weakset.md) | game |  | not applicable | not applicable | not applicable |
 
 
@@ -361,8 +361,8 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [tagged-template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals.md) | insight | :sparkles: :muscle: :baby: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [tagged-template-literals-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals-2.md) | insight | :muscle: :squid: | :x: | :x: | :x: |
-| 3 | [string-raw](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/string-raw.md) | insight |  | :x: | :x: | :x: |
+| 2 | [tagged-template-literals-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals-2.md) | insight | :muscle: :squid: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [string-raw](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/string-raw.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [stringing-it-all-together](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/stringing-it-all-together.md) | game |  | not applicable | not applicable | not applicable |
 
 
@@ -370,10 +370,10 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [classes-and-constructor](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/classes-and-constructor.md) | insight | :baby: | :x: | :x: | :x: |
-| 2 | [extends-super-and-static](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/extends-super-and-static.md) | insight |  | :x: | :x: | :x: |
-| 3 | [introducing-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/introducing-modules.md) | insight |  | :x: | :x: | :x: |
-| 4 | [multiple-functions-in-single-module](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/multiple-functions-in-single-module.md) | insight |  | :x: | :x: | :x: |
+| 1 | [classes-and-constructor](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/classes-and-constructor.md) | insight | :baby: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [extends-super-and-static](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/extends-super-and-static.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [introducing-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/introducing-modules.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [multiple-functions-in-single-module](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/multiple-functions-in-single-module.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [js-practice-classes-i](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/js-practice-classes-i.md) | exercise |  | not applicable | not applicable | not applicable |
 | 6 | [js-practice-class-inheritance-i](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/js-practice-class-inheritance-i.md) | exercise |  | not applicable | not applicable | not applicable |
 | 7 | [js-practice-getters](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/js-practice-getters.md) | exercise |  | not applicable | not applicable | not applicable |
@@ -387,7 +387,7 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [unicode-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/es6-quirks/unicode-in-es6.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [internationalization-localization](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/es6-quirks/internationalization-localization.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 2 | [internationalization-localization](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/es6-quirks/internationalization-localization.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [defaults-values-apply-only-to-undefined-and-not-to-null](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/es6-quirks/defaults-values-apply-only-to-undefined-and-not-to-null.md) | insight |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 4 | [es6-dynamic-property-keys-in-mongo-like-set-clauses](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/es6-quirks/es6-dynamic-property-keys-in-mongo-like-set-clauses.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [weakmap-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/es6-quirks/weakmap-in-es6.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -398,11 +398,11 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [introducing-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/introducing-promises.md) | insight |  | :x: | :x: | :x: |
-| 2 | [how-to-create-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/how-to-create-promises.md) | insight |  | :x: | :x: | :x: |
-| 3 | [promises-reject](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promises-reject.md) | insight |  | :x: | :x: | :x: |
-| 4 | [chaining-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/chaining-promises.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 5 | [promise-api-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promise-api-methods.md) | insight |  | :x: | :x: | :x: |
+| 1 | [introducing-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/introducing-promises.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [how-to-create-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/how-to-create-promises.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [promises-reject](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promises-reject.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [chaining-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/chaining-promises.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [promise-api-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promise-api-methods.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [js-practice-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/js-practice-promises.md) | exercise |  | not applicable | not applicable | not applicable |
 | 7 | [js-practice-async-await](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/js-practice-async-await.md) | exercise |  | not applicable | not applicable | not applicable |
 
@@ -411,35 +411,35 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [symbol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol.md) | insight |  | :x: | :x: | :x: |
-| 2 | [symbol-registry](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-registry.md) | insight |  | :x: | :x: | :x: |
-| 3 | [why-use-symbols](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols.md) | insight |  | :x: | :x: | :x: |
-| 4 | [why-use-symbols-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols-2.md) | insight |  | :x: | :x: | :x: |
-| 5 | [symbol-special-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-special-properties.md) | insight |  | :x: | :x: | :x: |
+| 1 | [symbol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [symbol-registry](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-registry.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [why-use-symbols](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [why-use-symbols-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols-2.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [symbol-special-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-special-properties.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
- #### 12. [generators-proxy](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/README.md)
-
-| no | name | type | aspects | PQ | RQ | Quiz |
-|:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [yield](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/yield.md) | insight |  | :x: | :x: | :x: |
-| 2 | [passing-values-to-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/passing-values-to-generators.md) | insight |  | :x: | :x: | :x: |
-| 3 | [generators-and-exceptions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-exceptions.md) | insight |  | :x: | :x: | :x: |
-| 4 | [introducing-proxy](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/introducing-proxy.md) | insight |  | :x: | :x: | :x: |
-| 5 | [proxy-interception-points](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/proxy-interception-points.md) | insight |  | :x: | :x: | :x: |
-| 6 | [generators-and-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-promises.md) | game |  | not applicable | not applicable | not applicable |
-
-
- #### 13. [iterators-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/README.md)
+ #### 12. [iterators-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/README.md)
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [introducing-iterators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-iterators.md) | insight |  | :x: | :x: | :x: |
-| 2 | [iterator-protocol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-protocol.md) | insight |  | :x: | :x: | :x: |
-| 3 | [iterables](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterables.md) | insight |  | :x: | :x: | :x: |
-| 4 | [iterator-usages](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-usages.md) | insight |  | :x: | :x: | :x: |
-| 5 | [introducing-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-generators.md) | insight |  | :x: | :x: | :x: |
+| 1 | [introducing-iterators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-iterators.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [iterator-protocol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-protocol.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [iterables](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterables.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [iterator-usages](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-usages.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [introducing-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-generators.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [iterators-for-of-spreads](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterators-for-of-spreads.md) | game |  | not applicable | not applicable | not applicable |
+
+
+ #### 13. [generators-proxy](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/README.md)
+
+| no | name | type | aspects | PQ | RQ | Quiz |
+|:--- | --- | --- | --- | --- | --- | --- |
+| 1 | [yield](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/yield.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [passing-values-to-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/passing-values-to-generators.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [generators-and-exceptions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-exceptions.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [introducing-proxy](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/introducing-proxy.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [proxy-interception-points](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/proxy-interception-points.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [generators-and-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-promises.md) | game |  | not applicable | not applicable | not applicable |
 
 
  #### 14. [master-es6-features](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/README.md)
@@ -447,11 +447,10 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [es6-generator-transpiler](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/es6-generator-transpiler.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [revokable-proxies-and-usages](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/revokable-proxies-and-usages.md) | insight |  | :x: | :x: | :x: |
-| 3 | [reflect-api-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/reflect-api-in-es6.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [tail-call-optimisation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/tail-call-optimisation-in-es6.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [typed-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/typed-arrays.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 6 | [javascript-hard-mode-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/javascript-hard-mode-ii.md) | game |  | not applicable | not applicable | not applicable |
+| 2 | [reflect-api-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/reflect-api-in-es6.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [tail-call-optimisation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/tail-call-optimisation-in-es6.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [typed-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/typed-arrays.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [javascript-hard-mode-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/javascript-hard-mode-ii.md) | game |  | not applicable | not applicable | not applicable |
 
 
 
@@ -464,7 +463,7 @@
 | 1 | [form-a-url-from-its-parts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/form-a-url-from-its-parts.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [navigating-the-browser-history](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/navigating-the-browser-history.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [modify-a-website-s-url](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/modify-a-website-s-url.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [warn-user-if-back-button-is-pressed](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/warn-user-if-back-button-is-pressed.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 4 | [warn-user-if-back-button-is-pressed](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/warn-user-if-back-button-is-pressed.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [top-location-href](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/top-location-href.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
@@ -472,47 +471,36 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [notifications-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/notifications-api.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 2 | [geolocation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/geolocation.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 1 | [notifications-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/notifications-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [geolocation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/geolocation.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [vibration-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/vibration-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [battery-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/battery-api.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 4 | [battery-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/battery-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [page-visibility-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/page-visibility-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
- #### 3. [user-interaction](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/README.md)
-
-| no | name | type | aspects | PQ | RQ | Quiz |
-|:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [interaction-with-the-user](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/interaction-with-the-user.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [handling-click-events](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/handling-click-events.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [drag-and-drop-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/drag-and-drop-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [mediadevices-getusermedia](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/mediadevices-getusermedia.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [social-sharing-without-widgets](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/social-sharing-without-widgets.md) | insight |  | :x: | :white_check_mark: | :x: |
-
-
- #### 4. [measuring-performance](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/README.md)
+ #### 3. [measuring-performance](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/README.md)
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [async-and-defer-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/async-and-defer-scripts.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [high-resolution-time-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/high-resolution-time-api.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 2 | [high-resolution-time-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/high-resolution-time-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [navigation-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/navigation-timing-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [user-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/user-timing-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [progress-event](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/progress-event.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
- #### 5. [reading-writing](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/README.md)
+ #### 4. [reading-writing](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/README.md)
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [blobs](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/blobs.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [filereader-readasdataurl](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasdataurl.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [filereader-readastext](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readastext.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [filereader-readasarraybuffer](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasarraybuffer.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 4 | [filereader-readasarraybuffer](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasarraybuffer.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [window-localstorage](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/window-localstorage.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
- #### 6. [toolbox-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/README.md)
+ #### 5. [toolbox-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/README.md)
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
@@ -523,7 +511,7 @@
 | 5 | [network-information-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/network-information-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
- #### 7. [user-interaction](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/README.md)
+ #### 6. [user-interaction](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/README.md)
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
@@ -531,7 +519,6 @@
 | 2 | [handling-click-events](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/handling-click-events.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [drag-and-drop-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/drag-and-drop-api.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [mediadevices-getusermedia](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/mediadevices-getusermedia.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [social-sharing-without-widgets](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/social-sharing-without-widgets.md) | insight |  | :x: | :white_check_mark: | :x: |
 
 
 
@@ -544,7 +531,7 @@
 | 1 | [what-is-nodejs](https://github.com/enkidevs/curriculum/tree/master/javascript/node/intro-node/what-is-nodejs.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [installing-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/intro-node/installing-node-js.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [the-repl-terminal](https://github.com/enkidevs/curriculum/tree/master/javascript/node/intro-node/the-repl-terminal.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [executing-programs-with-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/intro-node/executing-programs-with-node.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 4 | [executing-programs-with-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/intro-node/executing-programs-with-node.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [npm-nodes-package-manager](https://github.com/enkidevs/curriculum/tree/master/javascript/node/intro-node/npm-nodes-package-manager.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
@@ -552,9 +539,9 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [synchronous-file-write-read-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/file-io/synchronous-file-write-read-in-node-js.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 2 | [asynchronous-file-write-read-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/file-io/asynchronous-file-write-read-in-node-js.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 3 | [async-file-write-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/file-io/async-file-write-in-node-js.md) | insight |  | :x: | :x: | :x: |
+| 1 | [synchronous-file-write-read-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/file-io/synchronous-file-write-read-in-node-js.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [asynchronous-file-write-read-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/file-io/asynchronous-file-write-read-in-node-js.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [async-file-write-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/file-io/async-file-write-in-node-js.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 3. [events](https://github.com/enkidevs/curriculum/tree/master/javascript/node/events/README.md)
@@ -582,9 +569,9 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [what-are-node-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/what-are-node-modules.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 1 | [what-are-node-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/what-are-node-modules.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [requiring-and-exporting](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/requiring-and-exporting.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [local-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/local-modules.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 3 | [local-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/local-modules.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [exports-vs-module-exports-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/exports-vs-module-exports-in-node.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [module-patterns](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/module-patterns.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -593,9 +580,9 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [what-are-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/what-are-streams.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 1 | [what-are-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/what-are-streams.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/readable-streams.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [piping-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/piping-readable-streams.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 3 | [piping-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/piping-readable-streams.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [chaining-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/chaining-readable-streams.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [writable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/writable-streams.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -605,10 +592,10 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [try-catch-only-for-sync-code](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/try-catch-only-for-sync-code.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [first-error-callbacks-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/first-error-callbacks-in-node.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 2 | [first-error-callbacks-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/first-error-callbacks-in-node.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [wrapping-errors-in-node-js-using-node-verror](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/wrapping-errors-in-node-js-using-node-verror.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [handle-json-parse-error-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/handle-json-parse-error-in-node-js.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [uncaughtexception-listener-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/uncaughtexception-listener-in-node-js.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 5 | [uncaughtexception-listener-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/uncaughtexception-listener-in-node-js.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 8. [express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/README.md)
@@ -616,7 +603,7 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [easy-way-to-deliver-html-pages-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/easy-way-to-deliver-html-pages-with-express.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [response-object-additional-properties-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/response-object-additional-properties-in-express.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 2 | [response-object-additional-properties-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/response-object-additional-properties-in-express.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [body-parser-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/body-parser-in-express.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [error-handler-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/error-handler-in-express.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [using-express-4-0-router](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/using-express-4-0-router.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -628,8 +615,8 @@
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [session-handling-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/session-handling-in-express.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [cookie-session-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/cookie-session-in-express.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [gzip-compression-for-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/gzip-compression-for-express.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 4 | [log-with-morgan-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/log-with-morgan-in-express.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 3 | [gzip-compression-for-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/gzip-compression-for-express.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [log-with-morgan-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/log-with-morgan-in-express.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [vhost-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/vhost-in-express.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
@@ -637,8 +624,8 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [factories-design-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/factories-design-pattern.md) | insight |  | :x: | :x: | :x: |
-| 2 | [middleware-pipeline-design-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/middleware-pipeline-design-pattern.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 1 | [factories-design-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/factories-design-pattern.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [middleware-pipeline-design-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/middleware-pipeline-design-pattern.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [process-nexttick-callback-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/process-nexttick-callback-pattern.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [use-conventional-property-names-for-error-handling-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/use-conventional-property-names-for-error-handling-in-node-js.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [global-objects-and-environment-variables-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/global-objects-and-environment-variables-in-node.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -650,7 +637,7 @@
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [manage-child-processes-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/manage-child-processes-in-node.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [clustering](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/clustering.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [the-worker-class](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/the-worker-class.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 3 | [the-worker-class](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/the-worker-class.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [master-processes-and-worker-processes](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/master-processes-and-worker-processes.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [master-and-worker-process-communication](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/master-and-worker-process-communication.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -659,8 +646,8 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 2 | [avoid-command-injection](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/avoid-command-injection.md) | insight |  | :white_check_mark: | :x: | :x: |
+| 1 | [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [avoid-command-injection](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/avoid-command-injection.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [node-os-module](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-os-module.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
@@ -669,7 +656,7 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [automatic-compilation-for-node-with-nodemon](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/automatic-compilation-for-node-with-nodemon.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 2 | [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [bulk-write-in-node-with-cork](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/bulk-write-in-node-with-cork.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -682,8 +669,8 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [what-is-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/what-is-npm.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [why-use-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/why-use-npm.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 3 | [setting-up-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/setting-up-npm.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 2 | [why-use-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/why-use-npm.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [setting-up-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/setting-up-npm.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [package-json](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/package-json.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [semantic-versioning](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/semantic-versioning.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -692,11 +679,11 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [npm-scripting](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-i/npm-scripting.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 1 | [npm-scripting](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-i/npm-scripting.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [available-binaries-for-scripting](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-i/available-binaries-for-scripting.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [npm-variables](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-i/npm-variables.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [scripts-lifecycle](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-i/scripts-lifecycle.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [remote-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-i/remote-scripts.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 5 | [remote-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-i/remote-scripts.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 3. [packages-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/packages-modules/README.md)
@@ -704,7 +691,7 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [packages-vs-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/packages-modules/packages-vs-modules.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [private-packages](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/packages-modules/private-packages.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 2 | [private-packages](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/packages-modules/private-packages.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [dependencies](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/packages-modules/dependencies.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [deprecated-peer-dependencies](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/packages-modules/deprecated-peer-dependencies.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [how-npm3-handles-dependencies](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/packages-modules/how-npm3-handles-dependencies.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -715,10 +702,10 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [optionaldependencies-in-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-ii/optionaldependencies-in-npm.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [environmental-variables-and-flags-for-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-ii/environmental-variables-and-flags-for-npm.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 3 | [passing-through-command-line-arguments-in-npm-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-ii/passing-through-command-line-arguments-in-npm-scripts.md) | insight |  | :x: | :x: | :x: |
+| 2 | [environmental-variables-and-flags-for-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-ii/environmental-variables-and-flags-for-npm.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [passing-through-command-line-arguments-in-npm-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-ii/passing-through-command-line-arguments-in-npm-scripts.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [abbreviate-commands-in-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-ii/abbreviate-commands-in-npm.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [npm-verifies-sha1-hashes-of-packages](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-ii/npm-verifies-sha1-hashes-of-packages.md) | insight |  | :x: | :x: | :x: |
+| 5 | [npm-verifies-sha1-hashes-of-packages](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/features-ii/npm-verifies-sha1-hashes-of-packages.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 5. [publishing](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/publishing/README.md)
@@ -726,9 +713,9 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [creating-a-node-module](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/publishing/creating-a-node-module.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [prepare-your-module-for-publishing](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/publishing/prepare-your-module-for-publishing.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 3 | [tests](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/publishing/tests.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 4 | [how-to-publish-your-own-packages](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/publishing/how-to-publish-your-own-packages.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 2 | [prepare-your-module-for-publishing](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/publishing/prepare-your-module-for-publishing.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [tests](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/publishing/tests.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [how-to-publish-your-own-packages](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/publishing/how-to-publish-your-own-packages.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [check-data-about-a-package](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/publishing/check-data-about-a-package.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
@@ -736,8 +723,8 @@
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [manage-local-node-modules-with-npm-link](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/tools-i/manage-local-node-modules-with-npm-link.md) | insight |  | :x: | :x: | :x: |
-| 2 | [manipulate-npm-packages-cache](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/tools-i/manipulate-npm-packages-cache.md) | insight |  | :x: | :x: | :x: |
+| 1 | [manage-local-node-modules-with-npm-link](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/tools-i/manage-local-node-modules-with-npm-link.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [manipulate-npm-packages-cache](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/tools-i/manipulate-npm-packages-cache.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [lock-down-dependency-versions-by-shrinkwrapping](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/tools-i/lock-down-dependency-versions-by-shrinkwrapping.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [bump-package-version-in-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/tools-i/bump-package-version-in-npm.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [deprecate-npm-packages](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/tools-i/deprecate-npm-packages.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -753,8 +740,8 @@
 | 1 | [what-is-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-is-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [what-is-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-is-jsx.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [one-way-data-binding](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/one-way-data-binding.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [what-i-need-to-use-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-i-need-to-use-react.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 5 | [why-use-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/why-use-react.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 4 | [what-i-need-to-use-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-i-need-to-use-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [why-use-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/why-use-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 2. [fundamentals](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/README.md)
@@ -795,8 +782,8 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [immutability-helpers-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/immutability-helpers-in-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [load-initial-data-via-ajax](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/load-initial-data-via-ajax.md) | insight |  | :x: | :x: | :x: |
-| 3 | [reactdom-render-ref](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/reactdom-render-ref.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 2 | [load-initial-data-via-ajax](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/load-initial-data-via-ajax.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [reactdom-render-ref](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/reactdom-render-ref.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [null-value-for-controlled-components-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/null-value-for-controlled-components-in-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [keyed-fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/keyed-fragments-in-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -806,10 +793,10 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [dangerously-set-innerhtml](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/dangerously-set-innerhtml.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/if-else-statements-in-jsx-and-react.md) | insight |  | :x: | :x: | :x: |
+| 2 | [if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/if-else-statements-in-jsx-and-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/self-closing-tags-in-jsx.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [using-false-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/using-false-in-jsx.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/react-in-line-styles.md) | insight |  | :x: | :x: | :x: |
+| 5 | [react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/react-in-line-styles.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 7. [props-i](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/README.md)
@@ -820,7 +807,7 @@
 | 2 | [default-values-for-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/default-values-for-props.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [enhanced-prop-validation](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/enhanced-prop-validation.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [custom-validations-for-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-validations-for-props.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [custom-proptype-s-to-be-required](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-proptype-s-to-be-required.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 5 | [custom-proptype-s-to-be-required](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-proptype-s-to-be-required.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 8. [props-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/README.md)
@@ -829,9 +816,9 @@
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [children-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/children-in-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [dealing-with-this-props-children](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/dealing-with-this-props-children.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [type-of-the-children-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/type-of-the-children-props.md) | insight |  | :x: | :x: | :x: |
+| 3 | [type-of-the-children-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/type-of-the-children-props.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [specify-a-single-child](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/specify-a-single-child.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [props-in-getinitialstate-is-an-anti-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/props-in-getinitialstate-is-an-anti-pattern.md) | insight |  | :x: | :x: | :x: |
+| 5 | [props-in-getinitialstate-is-an-anti-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/props-in-getinitialstate-is-an-anti-pattern.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 9. [props-iii](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/README.md)
@@ -839,9 +826,9 @@
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [clone-elements-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/clone-elements-in-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [componentwillreceiveprops-not-triggered-after-mounting](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/componentwillreceiveprops-not-triggered-after-mounting.md) | insight |  | :x: | :x: | :x: |
+| 2 | [componentwillreceiveprops-not-triggered-after-mounting](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/componentwillreceiveprops-not-triggered-after-mounting.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [shallow-compare-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shallow-compare-in-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md) | insight |  | :x: | :x: | :x: |
+| 4 | [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [use-proptypes-on-stateless-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/use-proptypes-on-stateless-components.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
@@ -851,15 +838,15 @@
 |:--- | --- | --- | --- | --- | --- | --- |
 | 1 | [use-redux-with-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/use-redux-with-react.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [the-redux-store](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/the-redux-store.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [understanding-pure-impure-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/understanding-pure-impure-functions.md) | insight |  | :x: | :white_check_mark: | :x: |
-| 4 | [export-selectors-with-related-reducers](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/export-selectors-with-related-reducers.md) | insight |  | :x: | :white_check_mark: | :x: |
+| 3 | [understanding-pure-impure-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/understanding-pure-impure-functions.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [export-selectors-with-related-reducers](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/export-selectors-with-related-reducers.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 
 
  #### 11. [redux-tips](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/README.md)
 
 | no | name | type | aspects | PQ | RQ | Quiz |
 |:--- | --- | --- | --- | --- | --- | --- |
-| 1 | [async-flow-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/async-flow-in-redux.md) | insight |  | :x: | :x: | :x: |
+| 1 | [async-flow-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/async-flow-in-redux.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [avoid-array-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-array-mutations.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [avoid-object-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-object-mutations.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [combine-reducers-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/combine-reducers-in-redux.md) | insight |  | :white_check_mark: | :white_check_mark: | :x: |
@@ -947,12 +934,12 @@
   5. [js-practice-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/js-practice-objects.md)
 #### [Ecmascript 2015](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/README.md)
 - Insights:
-  1. [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md)
-  2. [array-copywithin](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-copywithin.md)
+  1. [const-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/const-part-1.md)
+  2. [const-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/const-part-2.md)
   3. [arrow-functions-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/arrow-functions-part-2.md)
-  4. [const-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/const-part-1.md)
-  5. [const-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/const-part-2.md)
-  6. [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/binary-and-octal-notation-in-es6.md)
+  4. [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/binary-and-octal-notation-in-es6.md)
+  5. [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md)
+  6. [array-copywithin](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-copywithin.md)
   7. [tagged-template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals.md)
   8. [classes-and-constructor](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/classes-and-constructor.md)
 ### :muscle: Workout
@@ -1030,12 +1017,12 @@
   68. [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/inversion-of-control.md)
 #### [Ecmascript 2015](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/README.md)
 - Insights:
-  1. [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md)
-  2. [array-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-extensions.md)
-  3. [array-copywithin](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-copywithin.md)
-  4. [arrow-functions-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/arrow-functions-part-1.md)
-  5. [arrow-functions-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/arrow-functions-part-2.md)
-  6. [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/binary-and-octal-notation-in-es6.md)
+  1. [arrow-functions-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/arrow-functions-part-1.md)
+  2. [arrow-functions-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/arrow-functions-part-2.md)
+  3. [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/binary-and-octal-notation-in-es6.md)
+  4. [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md)
+  5. [array-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-extensions.md)
+  6. [array-copywithin](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-copywithin.md)
   7. [tagged-template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals.md)
   8. [tagged-template-literals-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals-2.md)
 ### :squid: Deep
@@ -1070,9 +1057,9 @@
 
 #### [Ecmascript 2015](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/README.md)
 - Insights:
-  1. [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md)
-  2. [array-copywithin](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-copywithin.md)
-  3. [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/binary-and-octal-notation-in-es6.md)
+  1. [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-number-extensions/binary-and-octal-notation-in-es6.md)
+  2. [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md)
+  3. [array-copywithin](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-copywithin.md)
   4. [tagged-template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals.md)
 ### :crystal_ball: Obscura
 > Stories, obscure details that don’t specifically relate to a learning objective
@@ -1097,5 +1084,5 @@
   16. [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/inversion-of-control.md)
 
 
-> :robot: Last generated at Fri, 20 Apr 2018 10:01:23 GMT
+> :robot: Last generated at Sat, 21 Apr 2018 10:01:18 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
