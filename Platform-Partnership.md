@@ -59,3 +59,5 @@ There are many ways to use writing insights as a learning task, which in turn su
 
 ### Alright, I'm in, what's next?
 Take a look at our open-source curriculum repo, our standards repo (how we determine student performance) and our open issues to let us know if your team can contribute. Get in touch by dropping us an email (content at enki.com) if you'd like to add a new topic or course, or if you'd like to discuss a platform partnership.
+
+The terms of this are subject to change (it's on a wiki, after all), we're still working on the details. We'd love your feedback, send it to content at enki.com.
