@@ -2,6 +2,7 @@
 [[Getting Started Guide]]  
 [[Insight Documentation]]  
 [[Workout Documentation]]  
+[[Exercise Documentation]]  
 [[List of Topics]]  
 [[Proposed Topics]]  
 [[List of Stubs]]  
