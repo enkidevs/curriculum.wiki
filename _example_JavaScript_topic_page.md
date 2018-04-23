@@ -12,6 +12,7 @@
 - [Stubs for this topic](#)
 - [Standards Coverage](#)
 - [Topic Sequence](#)
+- [Issues](link_to_the_issue_label)
 
 ## Courses
 List courses here in the order of the progression
