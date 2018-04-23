@@ -58,4 +58,4 @@ You can also use insights as a basis for starting discussion groups, so you coul
 There are many ways to use writing insights as a learning task, which in turn supports the open-source community. Top contributors and top slack groups will be recognized in an email roundup, so if your students are seeking work, this will also help them with exposure and comfort with using github.
 
 ### Alright, I'm in, what's next?
-Take a look at our open-source curriculum repo, our standards repo (how we determine student performance) and our open issues to let us know if your team can contribute. Get in touch by replying to this email if you'd like to add a new topic or course, or if you'd like to discuss a platform partnership.
+Take a look at our open-source curriculum repo, our standards repo (how we determine student performance) and our open issues to let us know if your team can contribute. Get in touch by dropping us an email (content at enki.com) if you'd like to add a new topic or course, or if you'd like to discuss a platform partnership.
