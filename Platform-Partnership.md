@@ -4,7 +4,11 @@ Don't worry, we've got a plan, and it's very simple.
 
 Enki products will be free for contributors to our open source curriculum.  
 
-Enki’s core educational product philosophy revolves around learner dedication, community, and transparency. Organizations who share these values are well-situated for a harmonious relationship of mutual community building. We hope to create meaningful feedback loops and material exchange between organizations who want to use the Enki platform to bring free or low-cost education to aspiring or current engineers.
+### Why are you doing this?
+
+Basically, we want to give it away to anyone who needs it, while requiring some commitment to learning in the process.
+
+Enki’s core educational product philosophy revolves around learner dedication, community, and transparency. Organizations who share these values are well-situated for a harmonious relationship of mutual community building. We hope to create meaningful feedback loops and material exchange between organizations who want to use the Enki platform to bring free or low-cost education to aspiring or current engineers.  
 
 ### How will this work?
 Educational slack groups will be granted a month of access to our Enki for Teams platform of products (EnkiApp, EnkiBot) if they've contributed at least 1 significant pull request per platform-using learner. 
