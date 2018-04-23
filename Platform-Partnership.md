@@ -46,7 +46,7 @@ Once these features are available in the bot, mentors can earn a free bot member
 
 #### Referral Contributions
 One paid slackbot = 1 month of free access for the number of paid slots.
-This means if a team signs up with your referral code, and they pay for 5 team members, your team gets 5 paid slots for a month. If you sign up 5 teams, and they pay for one team member each, your get 5 paid slots for a month.
+This means if a team signs up with your referral code, and they pay for 5 team members, your team gets 5 paid slots for a month. If you sign up 5 teams, and they pay for one team member each, your team gets 5 paid slots for a month.
 
 We'll credit past contributions, so those of you who have been participating can get recognized.
 
