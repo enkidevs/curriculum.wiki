@@ -1,4 +1,4 @@
-Most educators don't have a lot of budget to throw around at software, and we want Enki's platform to be extremely useful and accessible for educators.
+We want Enki's platform to be extremely useful and accessible for educators, even if you don't have the budget for Enki for Teams.
 
 Don't worry, we've got a plan, and it's very simple.  
 
