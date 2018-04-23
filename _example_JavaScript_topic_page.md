@@ -5,7 +5,7 @@ The courses below are live, the emoji indicates what standards and objectives ha
 - [The Course Folder](https://github.com/enkidevs/curriculum/tree/master/javascript)
 - [Standards](https://github.com/sagelabs/standards/tree/master/javascript)
 
-# Live Courses
+# Standards Coverage
 ## Browser APIs
 
  #### ❌  Use browser APIs to store and manage data on the client
