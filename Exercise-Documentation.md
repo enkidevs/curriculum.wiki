@@ -18,7 +18,7 @@
 
 ## What is an Exercise?
 
-An exercises is an assessment of standards previously covered by [Insights](https://github.com/enkidevs/curriculum/wiki/Insight-Documentation). Exercises are broken down into two sections: [YAML](#yaml) and [Markdown](#markdown)
+An exercises is an assessment of standards previously covered by [Insights](https://github.com/enkidevs/curriculum/wiki/Insight-Documentation). Exercises are broken down into two sections: [YAML](#yaml) and [Markdown](#markdown-based-data)
 
 ## YAML
 
