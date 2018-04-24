@@ -1,7 +1,5 @@
-### What is an Exercise?
-
-An exercises is an assessment of standards previously covered by [Insights](https://github.com/enkidevs/curriculum/wiki/Insight-Documentation). Exercises are broken down into two sections: 
-
+# Overview
+1. [_"What is an Exercise?"_](#what-is-an-exercise)
 1. [YAML Metadata](#YAML)
     1. [Author](#author-m) - m
     1. [Type](#type-m) - m
@@ -11,9 +9,16 @@ An exercises is an assessment of standards previously covered by [Insights](http
     1. [Link](#link-m) - m
     1. [Link Type](#link-type-m) - m
     1. [Links](#links)
-2. [Markdown Content](#markdown-based-data)
+1. [Markdown Content](#markdown-based-data)
     1. [Title](#title-m) - m
     1. [Instructions](#instructions-m) - m
+1. [Example](#example)
+
+
+
+## What is an Exercise?
+
+An exercises is an assessment of standards previously covered by [Insights](https://github.com/enkidevs/curriculum/wiki/Insight-Documentation). Exercises are broken down into two sections: [YAML](#yaml) and [Markdown](#markdown)
 
 ## YAML
 
@@ -124,4 +129,49 @@ Title must be placed after the YAML section,preceeded by a `#`.
 ### **Instructions [M]**
 Instructions are what will be served to the user on platforms such as Slack. With these instructions in hand, the user will open the given [link to the platform](#link-m).
 
-**Note:** Instructions on how to operate a platform such as CodeWars or SQLFiddle should be given sparingly-- the Exercise will be served with static instructions on how to do so, as a presentation concern.
+**Note:** Instructions on how to operate a 3rd party platform such as CodeWars or SQLFiddle should be given sparingly. Only do so in the first few exercises a user will see. Exercises will be served with a broad overview on how to operate a 3rd party, as a presentation concern. Designing exercises to work on a single service (i.e. Slack) is also ill-advised, as it will only cost us as we branch out to different services.
+
+
+## Example:
+```
+---
+author: SebaRaba
+
+levels:
+  - beginner
+  - basic
+
+tags:
+  - introduction
+  - workout
+
+type: exercise
+
+linkType: sqlfiddle
+
+link: http://sqlfiddle.com/#!9/315b7c/1
+
+answer: 100
+
+standards:
+  sql.read-single-table.0: 1000
+  sql.read-single-table.1: 1000
+
+links:
+  - '[MySQL SELECT documentation](https://dev.mysql.com/doc/mysql-tutorial-excerpt/5.6/en/selecting-rows.html){documentation}'
+  - '[blog post tutorial on SELECT](http://www.dofactory.com/sql/select){website}'
+  - '[video tutorial on MySQL SELECT](https://www.youtube.com/watch?v=BgK88mlgA6I){video}'
+
+---
+
+# SQL Practice Select
+
+---        
+## Exercise
+
+Click *Launch Exercise* to open SQLFiddle. Run *Build Schema*. This creates and populates the Pokemon database.
+
+In the right-hand window, write a SQL query that answers the following question:
+
+What is the `accuracy` of the move having `id` equal to 10?
+```
