@@ -3,15 +3,15 @@
 ## Content counts
 | Topic | Courses | Workouts | Insights | Exercises | Games | Insight Aspect | Insight Standards | Insight PQ | Insight RQ | Insight Quiz |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| [Comp. Sci.]([[Comp. Sci.-Topic]]) | 2 | 16 | 80 | 0 | 3 | 0 | 0 | 61 | 80 | 4 |
-| [Git]([[Git-Topic]]) | 2 | 19 | 97 | 0 | 1 | 0 | 0 | 81 | 96 | 3 |
-| [Java]([[Java-Topic]]) | 4 | 52 | 255 | 0 | 2 | 0 | 0 | 111 | 158 | 13 |
-| [JavaScript]([[JavaScript-Topic]]) | 6 | 73 | 338 | 50 | 13 | 170 | 186 | 336 | 337 | 12 |
-| [Linux]([[Linux-Topic]]) | 4 | 40 | 198 | 0 | 3 | 60 | 0 | 98 | 192 | 11 |
-| [Python]([[Python-Topic]]) | 2 | 38 | 183 | 23 | 0 | 0 | 134 | 139 | 169 | 8 |
-| [Security]([[Security-Topic]]) | 1 | 8 | 15 | 0 | 0 | 0 | 0 | 15 | 15 | 15 |
-| [SQL]([[SQL-Topic]]) | 2 | 13 | 55 | 36 | 0 | 55 | 54 | 53 | 54 | 12 |
-| [Web]([[Web-Topic]]) | 2 | 26 | 133 | 0 | 3 | 0 | 0 | 79 | 132 | 5 |
+| [Comp. Sci.](Comp. Sci.-Topic) | 2 | 16 | 80 | 0 | 3 | 0 | 0 | 61 | 80 | 4 |
+| [Git](Git-Topic) | 2 | 19 | 97 | 0 | 1 | 0 | 0 | 81 | 96 | 3 |
+| [Java](Java-Topic) | 4 | 52 | 255 | 0 | 2 | 0 | 0 | 111 | 158 | 13 |
+| [JavaScript](JavaScript-Topic) | 6 | 73 | 338 | 50 | 13 | 170 | 186 | 336 | 337 | 12 |
+| [Linux](Linux-Topic) | 4 | 40 | 198 | 0 | 3 | 60 | 0 | 98 | 192 | 11 |
+| [Python](Python-Topic) | 2 | 38 | 183 | 23 | 0 | 0 | 134 | 139 | 169 | 8 |
+| [Security](Security-Topic) | 1 | 8 | 15 | 0 | 0 | 0 | 0 | 15 | 15 | 15 |
+| [SQL](SQL-Topic) | 2 | 13 | 55 | 36 | 0 | 55 | 54 | 53 | 54 | 12 |
+| [Web](Web-Topic) | 2 | 26 | 133 | 0 | 3 | 0 | 0 | 79 | 132 | 5 |
 
 
 ## Progress ratio
@@ -30,4 +30,4 @@
 
 
 
-> :robot: Last generated at Tue, 24 Apr 2018 16:51:47 GMT
+> :robot: Last generated at Tue, 24 Apr 2018 16:56:55 GMT
