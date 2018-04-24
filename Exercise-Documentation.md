@@ -13,6 +13,8 @@ An exercises is an assessment of standards previously covered by [Insights](http
     1. [Links](#links)
 2. [Markdown Content](#markdown-based-data)
     1. [Title](#title-m) - m
+    1. [Instructions](#instructions-m) - m
+
 ## YAML
 
 The YAML section of a exercises is contained between two breaks (`---`) at the top of the document. Once it enters the system, the YAML section will be parsed as key-value pairs, in a JSON object. Headers including an `[M]` are **Mandatory** and must be included in an exercise.
