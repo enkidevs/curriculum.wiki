@@ -114,7 +114,12 @@ The following options are available for `resource-type`
 ### **Title [M]**
 Titles are Mandatory.
 
-The title should indicate to the user what the **Article** and **Questions* cover.
+The title should indicate to the user what the **Article** and **Questions** cover.
 It must be between `4` and `120` characters long. The title can use `code blocks` inside it. 
 
-Title must be placed after the YAM section,preceeded by a `#`.
+Title must be placed after the YAML section,preceeded by a `#`.
+
+### **Instructions [M]**
+Instructions are what will be served to the user on platforms such as Slack. With these instructions in hand, the user will open the given [link to the platform](#link-m).
+
+**Note:** Instructions on how to operate a platform such as CodeWars or SQLFiddle should be given sparingly-- the Exercise will be served with static instructions on how to do so, as a presentation concern.
