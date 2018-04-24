@@ -8,7 +8,7 @@
 [[List of Stubs]]
 
 
-Topics:
+Topic pages:
 - [[Comp. Sci.-Topic]]
 - [[Git-Topic]]
 - [[Java-Topic]]
