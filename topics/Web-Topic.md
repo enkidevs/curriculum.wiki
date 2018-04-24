@@ -36,7 +36,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [the-box-model](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/box-model/the-box-model.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [borders](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/box-model/borders.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [margin-and-padding](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/box-model/margin-and-padding.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -56,7 +56,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [applying-css](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/css-basics/applying-css.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [internal-css](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/css-basics/internal-css.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [css-specificity](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/css-basics/css-specificity.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
@@ -78,7 +78,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [hypertext-markup-language](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/html-basics/hypertext-markup-language.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [headings-and-paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/html-basics/headings-and-paragraphs.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/html-basics/hyperlinks.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -98,7 +98,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-css](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/intro-css/what-is-css.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [css-declaration](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/intro-css/css-declaration.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [what-is-cascading](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/intro-css/what-is-cascading.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -118,7 +118,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/positioning/block-elements-characteristics.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [inline-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/positioning/inline-elements-characteristics.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [inline-block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/positioning/inline-block-elements-characteristics.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -138,7 +138,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [vh-and-vw-vmin-and-vmax](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/dimensioning-and-box-sizing/vh-and-vw-vmin-and-vmax.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [use-em-instead-of-px-for-sizes](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/dimensioning-and-box-sizing/use-em-instead-of-px-for-sizes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [vertical-percentages-are-relative-to-container-width-not-height](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/dimensioning-and-box-sizing/vertical-percentages-are-relative-to-container-width-not-height.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -158,7 +158,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [use-z-index-to-specify-the-stack-order-of-elements-that-overlap](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/features/use-z-index-to-specify-the-stack-order-of-elements-that-overlap.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [calc-for-simpler-maths](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/features/calc-for-simpler-maths.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [at-rules](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/features/at-rules.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -178,7 +178,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [debug-with-the-selector](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/practical-css/debug-with-the-selector.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [add-line-height-to-body](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/practical-css/add-line-height-to-body.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [difference-between-initial-and-inherit](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/practical-css/difference-between-initial-and-inherit.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
@@ -200,7 +200,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [use-pseudo-classes-to-describe-a-special-state-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-i/use-pseudo-classes-to-describe-a-special-state-of-an-element.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [the-hover-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-i/the-hover-pseudo-class.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [use-not-to-apply-unapply-styles](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-i/use-not-to-apply-unapply-styles.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -220,7 +220,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [drag-and-drop-pseudo-class-drop](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-ii/drag-and-drop-pseudo-class-drop.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [matches-any-pseudo-class-matches](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-ii/matches-any-pseudo-class-matches.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [highlight-input-forms-using-focus-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-classes-ii/highlight-input-forms-using-focus-pseudo-class.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -240,7 +240,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [use-pseudo-elements-to-style-specific-parts-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-elements/use-pseudo-elements-to-style-specific-parts-of-an-element.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [styling-elements-using-before-and-after](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-elements/styling-elements-using-before-and-after.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [drop-caps-with-first-letter](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/pseudo-elements/drop-caps-with-first-letter.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -260,7 +260,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [a-great-font-resource-google-font-api](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/typography/a-great-font-resource-google-font-api.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [letter-spacing-property](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/typography/letter-spacing-property.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [change-the-color-of-the-decoration-with-text-decoration-color](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/typography/change-the-color-of-the-decoration-with-text-decoration-color.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -282,7 +282,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [animation-basics-in-css](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/animations/animation-basics-in-css.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [chaining-animations](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/animations/chaining-animations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [using-animation-delay-in-debugging](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/animations/using-animation-delay-in-debugging.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -302,7 +302,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [flexbox-flex-wrap](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/flexbox/flexbox-flex-wrap.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [flexbox-justify-content](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/flexbox/flexbox-justify-content.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [flexbox-order](https://github.com/enkidevs/curriculum/tree/master/web/html-and-css-basics/flexbox/flexbox-order.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -326,7 +326,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [horizontal-centering-fluid-blocks](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/horizontal-centering-fluid-blocks.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [horizontal-centering-with-margin-0-auto](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/horizontal-centering-with-margin-0-auto.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [vertical-centering-fluid-blocks](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertical-centering-fluid-blocks.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -347,7 +347,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [hexadecimal-color-system](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/hexadecimal-color-system.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [determine-the-opacity-of-background-colors-using-the-rgba-declaration](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/determine-the-opacity-of-background-colors-using-the-rgba-declaration.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [currentcolor-improves-code-reusability](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/currentcolor-improves-code-reusability.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -367,7 +367,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [clearfix-for-layouts](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/clearfix-for-layouts.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [position-elements-with-position-sticky](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/position-elements-with-position-sticky.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [controlling-cellpadding-and-cellspacing-in-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/controlling-cellpadding-and-cellspacing-in-css.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -387,7 +387,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [change-the-style-of-borders-using-border-style](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/change-the-style-of-borders-using-border-style.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [use-border-radius-to-style-rounded-corners-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/use-border-radius-to-style-rounded-corners-of-an-element.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [use-list-style-type-to-change-the-marker-type-in-lists](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/use-list-style-type-to-change-the-marker-type-in-lists.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -407,7 +407,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [underline-feature-on-html-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/underline-feature-on-html-elements.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [make-text-unselectable](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/make-text-unselectable.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [disable-resizable-property-of-textarea](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/disable-resizable-property-of-textarea.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -427,7 +427,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [border-radius-circle](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-circle.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [border-radius-property-can-use-slash-syntax](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-property-can-use-slash-syntax.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [declaring-linear-gradients-using-the-background-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/declaring-linear-gradients-using-the-background-property.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -447,7 +447,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [load-custom-fonts-on-a-web-page-using-font-face](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/load-custom-fonts-on-a-web-page-using-font-face.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [disclose-file-format-of-links](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/disclose-file-format-of-links.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [fixed-navigation-bar](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/fixed-navigation-bar.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -467,7 +467,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [disabling-default-callouts-using-webkit-touch-callout](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/disabling-default-callouts-using-webkit-touch-callout.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [prevent-text-enlargement-on-an-iphone](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/prevent-text-enlargement-on-an-iphone.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [using-media-rule-to-create-cross-platform-responsiveness](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/using-media-rule-to-create-cross-platform-responsiveness.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -487,7 +487,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-sass](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/what-is-sass.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [rules-and-directives](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/rules-and-directives.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [partials](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/partials.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -507,7 +507,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [referencing-parent-selectors](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/referencing-parent-selectors.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [sass-mixins](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/sass-mixins.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [using-sassscripts-interactive-shell](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/using-sassscripts-interactive-shell.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -527,7 +527,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [sass-operators](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sass-operators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [sassscript-number-functions](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-number-functions.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [sassscript-color-operations](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-color-operations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -547,7 +547,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [making-shapes-with-transform](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/making-shapes-with-transform.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [pause-and-play-css-animations](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/pause-and-play-css-animations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [manipulating-shapes-using-css-border](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/manipulating-shapes-using-css-border.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -766,5 +766,5 @@
 62. [animations-in-webkit-browsers](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/animations-in-webkit-browsers.md)
 
 
-> :robot: Last generated at Tue, 24 Apr 2018 16:35:25 GMT
+> :robot: Last generated at Tue, 24 Apr 2018 16:51:47 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

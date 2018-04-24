@@ -34,7 +34,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/what-is-java.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [why-should-i-learn-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/why-should-i-learn-java.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [java-versions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/java-versions.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -54,7 +54,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [java-identifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-identifiers.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [java-primitives](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-primitives.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [java-strings](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-strings.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -74,7 +74,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [difference-between-jre-and-jdk](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/difference-between-jre-and-jdk.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [different-types-of-variables-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/different-types-of-variables-in-java.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [constant-notation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/constant-notation.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -94,7 +94,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [equals-operation-on-different-data-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/equals-operation-on-different-data-types.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [from-is-included-while-to-is-excluded](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/from-is-included-while-to-is-excluded.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [multiple-relational-operators](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/multiple-relational-operators.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -114,7 +114,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [use-comments-to-explain-the-purpose-of-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/use-comments-to-explain-the-purpose-of-code.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [avoid-excessively-long-comments](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-excessively-long-comments.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [avoid-similar-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-similar-names.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -136,7 +136,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [always-specify-type-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/always-specify-type-parameter.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [common-mistake-on-switch-statements](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/common-mistake-on-switch-statements.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [how-range-operations-work](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/how-range-operations-work.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -156,7 +156,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [the-trade-off-between-short-and-descriptive-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/the-trade-off-between-short-and-descriptive-names.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :x: | :x: | :x: |
 | 2 | [supply-tostring-in-all-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/supply-tostring-in-all-classes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [package-naming-conventions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/package-naming-conventions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -176,7 +176,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [updating-interfaces-by-using-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/updating-interfaces-by-using-default-methods.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [instance-methods-are-preferred-over-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/instance-methods-are-preferred-over-default-methods.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [using-static-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/using-static-fields.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -196,7 +196,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [two-ways-to-use-an-iterator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/two-ways-to-use-an-iterator.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [iterate-without-an-index](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/iterate-without-an-index.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [double-brace-initialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/double-brace-initialization.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -216,7 +216,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [java-memory-management](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/java-memory-management.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [distinction-between-stack-and-heap-memory](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/distinction-between-stack-and-heap-memory.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [only-objects-that-are-not-referenced-are-to-be-garbage-collected](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/only-objects-that-are-not-referenced-are-to-be-garbage-collected.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -236,7 +236,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-a-class](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-a-class.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [what-is-an-object](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-an-object.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [inheritance](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/inheritance.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -256,7 +256,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [java-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/java-modifiers.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [default-and-public-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/default-and-public-modifiers.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-private-and-protected-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-private-and-protected-modifiers.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -277,7 +277,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [loose-and-tight-coupling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/loose-and-tight-coupling.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [cohesion](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/cohesion.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [do-not-return-references-to-private-mutable-class-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/do-not-return-references-to-private-mutable-class-members.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
@@ -297,7 +297,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [uses-of-the-final-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/uses-of-the-final-keyword.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [sibling-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/sibling-classes.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [utility-classes-and-static-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/utility-classes-and-static-methods.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -317,7 +317,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [catch-multiple-exceptions-in-a-single-catch-block](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/catch-multiple-exceptions-in-a-single-catch-block.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [avoid-empty-catch-blocks](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/avoid-empty-catch-blocks.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [creating-new-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/creating-new-exceptions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -337,7 +337,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [avoid-unnecessary-exception-handling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/avoid-unnecessary-exception-handling.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [use-descriptive-error-messages-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-descriptive-error-messages-when-catching-exceptions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [retrieving-the-cause-of-an-exception](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/retrieving-the-cause-of-an-exception.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -357,7 +357,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [singleton-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/singleton-pattern.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [static-factory-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/static-factory-methods.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [facade-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/facade-pattern.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -377,7 +377,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [converting-stack-trace-to-a-string](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/converting-stack-trace-to-a-string.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [getting-time-based-on-time-zones](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/getting-time-based-on-time-zones.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [measuring-time](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/measuring-time.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -397,7 +397,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [limit-accessibility-of-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/limit-accessibility-of-fields.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [private-constructors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/private-constructors.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [the-distinction-between-overloading-and-overriding-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/the-distinction-between-overloading-and-overriding-methods.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -415,7 +415,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [compare-classes-and-not-class-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/compare-classes-and-not-class-names.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [the-abstract-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/the-abstract-keyword.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [abstract-classes-can-have-static-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/abstract-classes-can-have-static-members.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -435,7 +435,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [defining-static-methods-within-an-interface](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/defining-static-methods-within-an-interface.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [fields-with-java-reflection-api](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/fields-with-java-reflection-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [floating-garbage-and-how-to-deal-with-it](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/floating-garbage-and-how-to-deal-with-it.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -455,7 +455,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-serialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/what-is-serialization.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [serializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serializing.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [deserializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/deserializing.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -475,7 +475,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [java-8-lambda-expressions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/java-8-lambda-expressions.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [use-lazy-initialization-to-defer-creating-an-object-until-it-s-used](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/use-lazy-initialization-to-defer-creating-an-object-until-it-s-used.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [prevent-exceptions-while-logging-data](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/prevent-exceptions-while-logging-data.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -495,7 +495,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-are-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/what-are-annotations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [retention-and-inherited-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/retention-and-inherited-annotations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [variable-argument-function](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/variable-argument-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -513,7 +513,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [use-override-to-explicitly-indicate-that-a-method-has-been-overridden](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-override-to-explicitly-indicate-that-a-method-has-been-overridden.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [the-distinction-between-checked-and-unchecked-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/the-distinction-between-checked-and-unchecked-exceptions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -533,7 +533,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [declaring-repeatable-annotation-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/declaring-repeatable-annotation-types.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [including-annotations-in-javadoc](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/including-annotations-in-javadoc.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [restricting-an-annotation-s-application-by-using-target](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/restricting-an-annotation-s-application-by-using-target.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -556,7 +556,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [collections-vs-arrays](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/collections-vs-arrays.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [using-arrays-parallelsort](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/using-arrays-parallelsort.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [multidimensional-array-declaration](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/multidimensional-array-declaration.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -576,7 +576,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [avoid-numerical-overflows-with-java8-exact-methods](https://github.com/enkidevs/curriculum/tree/master/java/data-management/byte-operations-i/avoid-numerical-overflows-with-java8-exact-methods.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [detect-or-prevent-integer-overflow](https://github.com/enkidevs/curriculum/tree/master/java/data-management/byte-operations-i/detect-or-prevent-integer-overflow.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [bitwise-and-bit-shift-operations-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/byte-operations-i/bitwise-and-bit-shift-operations-in-java.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -596,7 +596,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [reading-and-writing-text-files](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-management/reading-and-writing-text-files.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [how-to-create-directories-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-management/how-to-create-directories-in-java.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [checking-for-the-existence-of-files-and-directories](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-management/checking-for-the-existence-of-files-and-directories.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
@@ -616,7 +616,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [default-values-for-unassigned-data-types](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-i/default-values-for-unassigned-data-types.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [autoboxing-and-unboxing](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-i/autoboxing-and-unboxing.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [use-primitive-types-instead-of-wrapper-classes-when-possible](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-i/use-primitive-types-instead-of-wrapper-classes-when-possible.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -636,7 +636,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [using-valueof-to-convert-strings-to-numeric-values](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-ii/using-valueof-to-convert-strings-to-numeric-values.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [checking-a-double-for-nan-value](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-ii/checking-a-double-for-nan-value.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [careful-numeric-data-conversions](https://github.com/enkidevs/curriculum/tree/master/java/data-management/numbers-ii/careful-numeric-data-conversions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :white_check_mark: | :x: |
@@ -656,7 +656,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [replace-a-substring](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-i/replace-a-substring.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [use-string-split-to-split-a-string-using-regular-expressions](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-i/use-string-split-to-split-a-string-using-regular-expressions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :white_check_mark: | :x: |
 | 3 | [finding-a-substring-in-a-string](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-i/finding-a-substring-in-a-string.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -676,7 +676,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [converting-numbers-to-strings](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-ii/converting-numbers-to-strings.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [converting-a-string-to-upper-or-lower-case](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-ii/converting-a-string-to-upper-or-lower-case.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [using-printstream-format-to-format-a-string-before-printing](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-ii/using-printstream-format-to-format-a-string-before-printing.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -696,7 +696,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [avoid-floating-point-when-calculating-exact-quantities-such-as-money](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-iii/avoid-floating-point-when-calculating-exact-quantities-such-as-money.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [express-binary-literals-with-0b-and-hexadecimal-literals-with-0x](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-iii/express-binary-literals-with-0b-and-hexadecimal-literals-with-0x.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [use-decimalformat-class-to-format-numbers](https://github.com/enkidevs/curriculum/tree/master/java/data-management/strings-iii/use-decimalformat-class-to-format-numbers.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -716,7 +716,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [translating-scanner-tokens-into-primitive-types](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-i/translating-scanner-tokens-into-primitive-types.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [the-console-class](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-i/the-console-class.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [system-out-vs-system-err](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-i/system-out-vs-system-err.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -736,7 +736,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [wildcards-vs-objects](https://github.com/enkidevs/curriculum/tree/master/java/data-management/wildcards-generic-code/wildcards-vs-objects.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [using-unbounded-wildcards](https://github.com/enkidevs/curriculum/tree/master/java/data-management/wildcards-generic-code/using-unbounded-wildcards.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [upper-bounded-wildcards](https://github.com/enkidevs/curriculum/tree/master/java/data-management/wildcards-generic-code/upper-bounded-wildcards.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -756,7 +756,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [writing-generic-methods](https://github.com/enkidevs/curriculum/tree/master/java/data-management/writing-generic-code/writing-generic-methods.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [type-inference-in-generic-methods](https://github.com/enkidevs/curriculum/tree/master/java/data-management/writing-generic-code/type-inference-in-generic-methods.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [using-bounded-type-parameters-in-generic-methods](https://github.com/enkidevs/curriculum/tree/master/java/data-management/writing-generic-code/using-bounded-type-parameters-in-generic-methods.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -776,7 +776,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [using-buffered-streams](https://github.com/enkidevs/curriculum/tree/master/java/data-management/buffered-streams/using-buffered-streams.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [flushing-buffered-streams](https://github.com/enkidevs/curriculum/tree/master/java/data-management/buffered-streams/flushing-buffered-streams.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [stringbuffer-vs-stringbuilder](https://github.com/enkidevs/curriculum/tree/master/java/data-management/buffered-streams/stringbuffer-vs-stringbuilder.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -795,7 +795,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [java-treemap-and-treeset-overview](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-structures-implementation/java-treemap-and-treeset-overview.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [hashing](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-structures-implementation/hashing.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [difference-between-hashmap-and-hashtable](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-structures-implementation/difference-between-hashmap-and-hashtable.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -815,7 +815,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [renaming-a-file](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-i/renaming-a-file.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [how-to-list-all-files-in-a-directory-that-match-a-filename-extension-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-i/how-to-list-all-files-in-a-directory-that-match-a-filename-extension-in-java.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [list-contents-of-a-directory-with-newdirectorystream](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-i/list-contents-of-a-directory-with-newdirectorystream.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -835,7 +835,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [reading-file-attributes](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-ii/reading-file-attributes.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [retrieving-file-store-attributes](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-ii/retrieving-file-store-attributes.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [metadata-creating-a-user-defined-file-attribute](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-ii/metadata-creating-a-user-defined-file-attribute.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -855,7 +855,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [do-not-perform-bitwise-and-arithmetic-operations-on-the-same-data](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-ii/do-not-perform-bitwise-and-arithmetic-operations-on-the-same-data.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [math-vs-strictmath-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-ii/math-vs-strictmath-in-java.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [retrieve-the-component-type-of-an-array](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-tips-ii/retrieve-the-component-type-of-an-array.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -875,7 +875,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [how-to-retrieve-running-java-processes-with-jps](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/how-to-retrieve-running-java-processes-with-jps.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [cpus-count-in-a-system](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/cpus-count-in-a-system.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [intro-to-hprof](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/intro-to-hprof.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -895,7 +895,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [the-jinfo-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jinfo-tool.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [intro-to-jstack-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/intro-to-jstack-tool.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-jmap-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jmap-tool.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -915,7 +915,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [control-os-process-es-in-java8](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/control-os-process-es-in-java8.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [java8-s-new-stampedlock](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/java8-s-new-stampedlock.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -938,7 +938,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [junit](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [writing-junit-tests-using-assert](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/writing-junit-tests-using-assert.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [junit-prefer-test-over-extends-testcase](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit-prefer-test-over-extends-testcase.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -958,7 +958,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [focus-testing-on-key-areas](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/focus-testing-on-key-areas.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [testing-private-methods-and-fields](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/testing-private-methods-and-fields.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [junit-specifying-file-locations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/junit-specifying-file-locations.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -981,7 +981,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [threading](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/threading.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [implementing-the-runnable-interface](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/implementing-the-runnable-interface.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [extending-thread-class](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/extending-thread-class.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -1001,7 +1001,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [multithreading-use-local-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-use-local-variables.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [multithreading-minimize-locking-scope](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-minimize-locking-scope.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -1022,7 +1022,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [thread-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/thread-synchronization.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [using-synchronized-statements](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/using-synchronized-statements.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [synchronization-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/synchronization-methods.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -1042,7 +1042,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [more-on-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/more-on-synchronization.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [declaring-volatile-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/declaring-volatile-variables.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [final-fields-do-not-need-to-be-read-through-synchronized-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/final-fields-do-not-need-to-be-read-through-synchronized-methods.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -1062,7 +1062,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [deadlocks](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlocks.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [deadlock-prevention](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-prevention.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [how-to-avoid-a-deadlock](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/how-to-avoid-a-deadlock.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -1372,5 +1372,5 @@
 25. [detection-and-recovery](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/detection-and-recovery.md)
 
 
-> :robot: Last generated at Tue, 24 Apr 2018 16:35:24 GMT
+> :robot: Last generated at Tue, 24 Apr 2018 16:51:46 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

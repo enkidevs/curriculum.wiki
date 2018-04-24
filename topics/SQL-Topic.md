@@ -34,7 +34,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-sql](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-sql.md) | :white_check_mark: | :baby: introduction | read-single-table.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [what-is-an-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-an-rdbms.md) | :white_check_mark: | :baby: introduction | define-tables.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [what-is-a-database-server](https://github.com/enkidevs/curriculum/tree/master/sql/dql/what-is-sql/what-is-a-database-server.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -56,7 +56,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [select-all](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-selects/select-all.md) | :white_check_mark: | :baby: introduction | read-single-table.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [select-cols](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-selects/select-cols.md) | :white_check_mark: | :baby: introduction | read-single-table.0: 10<br />read-single-table.2: 10 | :white_check_mark: | :x: | :x: | :x: |
 | 3 | [select-where](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-selects/select-where.md) | :white_check_mark: | :baby: introduction | read-single-table.0: 10<br />read-single-table.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -78,7 +78,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [select](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/select.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-single-table.0: 10<br />read-single-table.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [where](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-single-table.0: 10<br />read-single-table.1: 10<br />read-single-table.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 3 | [where-2](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-single-table.0: 10<br />read-single-table.1: 10<br />read-single-table.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -102,7 +102,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [insert](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/insert.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | write.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [update-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/update-clause.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | write.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [delete-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/delete-clause.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | write.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -124,7 +124,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [group-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/group-by-clause.md) | :white_check_mark: | :muscle: workout | aggregate-single-table.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [sum-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/sum-clause.md) | :white_check_mark: | :muscle: workout | aggregate-single-table.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [count-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/count-clause.md) | :white_check_mark: | :muscle: workout | aggregate-single-table.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -152,7 +152,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [inner-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/inner-join.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-multiple-tables.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [left-and-right-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/left-and-right-joins.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-multiple-tables.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 3 | [full-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/full-join.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | read-multiple-tables.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -177,7 +177,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [connection-strings](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/connection-strings.md) | :white_check_mark: | :muscle: workout | connect-client.0: 10<br />connect-client.1: 10<br />connect-client.2: 10<br />connect-client.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [gui-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/gui-client.md) | :white_check_mark: | :muscle: workout | connect-client.0: 10<br />connect-client.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [command-line-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/command-line-client.md) | :white_check_mark: | :muscle: workout | connect-client.0: 10<br />connect-client.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -201,7 +201,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [create-a-database](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/create/create-a-database.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | create-database.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [create-a-table](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/create/create-a-table.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | define-tables.0: 10<br />define-tables.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
@@ -227,7 +227,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [sql-numeric-data-types](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/sql-numeric-data-types.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | choose-sql-datatype.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [sql-string-data-types](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/sql-string-data-types.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | choose-sql-datatype.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [sql-text-data-type](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/sql-text-data-type.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -247,7 +247,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [add-column](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-column.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | define-columns.0: 10<br />define-columns.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [add-constraint](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-constraint.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | define-relationships.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [add-default-value](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-default-value.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | define-columns.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -274,7 +274,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [create-indexes](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/indices/create-indexes.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | define-indices.0: 10<br />define-indices.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [when-to-add-indexes](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/indices/when-to-add-indexes.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | define-indices.0: 10<br />define-indices.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
@@ -294,7 +294,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [blobs-in-a-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/blobs-in-a-rdbms.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [storing-blobs-in-psql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-psql.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [storing-blobs-in-mysql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-mysql.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -313,7 +313,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [storing-json-in-an-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-an-rdbms.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [storing-json-in-postgresql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-postgresql.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [storing-json-in-mysql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-mysql.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -664,5 +664,5 @@
 :white_check_mark: All content has been tagged with aspects.
 
 
-> :robot: Last generated at Tue, 24 Apr 2018 16:35:25 GMT
+> :robot: Last generated at Tue, 24 Apr 2018 16:51:46 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

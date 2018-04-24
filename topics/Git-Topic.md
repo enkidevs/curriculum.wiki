@@ -32,7 +32,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [installing-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/installing-git.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [basic-git-configuration](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/basic-git-configuration.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [initializing-a-git-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/initializing-a-git-repository.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -52,7 +52,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-stored-in-a-commit](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/what-is-stored-in-a-commit.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [how-to-write-a-git-commit-message](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/how-to-write-a-git-commit-message.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [custom-commit-template](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/custom-commit-template.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -72,7 +72,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-version-control](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/what-is-version-control.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [what-is-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/what-is-git.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [how-does-git-work](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/how-does-git-work.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -92,7 +92,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [the-local-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/the-local-repository.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [working-in-the-local-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/working-in-the-local-repository.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [tracking-and-staging-files](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/tracking-and-staging-files.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -112,7 +112,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [introduction-to-remote-repositories](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/introduction-to-remote-repositories.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [working-with-remotes](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/working-with-remotes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [tracking-and-staging-files](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/tracking-and-staging-files.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -134,7 +134,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [fetching-a-remote-branch](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/fetching-a-remote-branch.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [managing-branches](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/managing-branches.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [pulling-a-remote-branch](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/pulling-a-remote-branch.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
@@ -155,7 +155,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [get-the-most-out-of-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/get-the-most-out-of-git.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [git-ignore](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/git-ignore.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [check-the-reflog](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/check-the-reflog.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -175,7 +175,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [let-s-play-the-blame-game](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/let-s-play-the-blame-game.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [dates-in-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/dates-in-git.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [debug-using-binary-search](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/debug-using-binary-search.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -195,7 +195,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-a-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/what-is-a-hook.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [useful-commit-hooks](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/useful-commit-hooks.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [create-a-global-git-commit-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/create-a-global-git-commit-hook.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -219,7 +219,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [workflow-long-running-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-long-running-branches.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [workflow-topic-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-topic-branches.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [squashing-commits](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/squashing-commits.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -239,7 +239,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [solving-basic-merge-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/solving-basic-merge-conflicts.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [merging-under-the-hood](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/merging-under-the-hood.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/rebasing.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -259,7 +259,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [getting-help](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/getting-help.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [modifying-a-previous-commit](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/modifying-a-previous-commit.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [how-to-unstage-a-staged-file](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/how-to-unstage-a-staged-file.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -279,7 +279,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [search-by-commit-message-keyword](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-by-commit-message-keyword.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [search-for-commits-by-author](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-for-commits-by-author.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [locate-a-commit-by-its-hash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/locate-a-commit-by-its-hash.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -299,7 +299,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [viewing-your-tracking-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/viewing-your-tracking-branches.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [checkout-the-previous-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/checkout-the-previous-branch.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [move-the-last-commit-to-a-new-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/move-the-last-commit-to-a-new-branch.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -319,7 +319,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [logging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/logging.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [limiting-log-output-by-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/limiting-log-output-by-time.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [make-your-log-output-pretty](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/make-your-log-output-pretty.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -339,7 +339,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [intent-to-add](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/intent-to-add.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [interactive-staging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactive-staging.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [interactively-stage-patches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-stage-patches.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -359,7 +359,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [untrack-a-directory-file-without-deleting-it](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/untrack-a-directory-file-without-deleting-it.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [delete-all-untracked-files](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/delete-all-untracked-files.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [create-a-new-branch-from-a-stash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/create-a-new-branch-from-a-stash.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -379,7 +379,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [cache-your-authentication-details-to-save-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/cache-your-authentication-details-to-save-time.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [sign-your-work-using-gpg](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/sign-your-work-using-gpg.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [avoiding-whitespace-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/avoiding-whitespace-issues.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -399,7 +399,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [you-can-use-git-offline](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/you-can-use-git-offline.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [tracking-shorthands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/tracking-shorthands.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [upstream-tracking-shorthand](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/upstream-tracking-shorthand.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -548,5 +548,5 @@
 50. [add-autocorrect-to-git](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/add-autocorrect-to-git.md)
 
 
-> :robot: Last generated at Tue, 24 Apr 2018 16:35:24 GMT
+> :robot: Last generated at Tue, 24 Apr 2018 16:51:46 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

@@ -39,7 +39,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [customizing-bash-via-bashrc](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/customizing-bash-via-bashrc.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [what-are-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/what-are-environment-variables.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [understanding-the-path-environment-variable](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/understanding-the-path-environment-variable.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
@@ -59,7 +59,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [the-directory-tree](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/the-directory-tree.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [matching-multiple-files-with-wildcards](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/matching-multiple-files-with-wildcards.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [using-which-to-find-executables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-which-to-find-executables.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
@@ -79,7 +79,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [set-file-permissions-for-users](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/set-file-permissions-for-users.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -97,7 +97,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [deleting-non-empty-directories](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/deleting-non-empty-directories.md) | :white_check_mark: | :muscle: workout<br />:baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [using-touch-to-alter-files-modification-time](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/using-touch-to-alter-files-modification-time.md) | :white_check_mark: | :muscle: workout<br />:baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [wrap-text-with-fold](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/wrap-text-with-fold.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -117,7 +117,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-a-shell](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/what-is-a-shell.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [the-basics-of-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/the-basics-of-environment-variables.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [quick-cd-tips](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/quick-cd-tips.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -137,7 +137,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [the-standard-streams-stdin-stdout-and-stderr](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-standard-streams-stdin-stdout-and-stderr.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [the-basics-of-the-pipe-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-basics-of-the-pipe-operator.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [input-and-output-redirection-with-and](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/input-and-output-redirection-with-and.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -158,7 +158,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [adding-new-users-with-useradd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/adding-new-users-with-useradd.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [changing-user-passwords-with-passwd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/changing-user-passwords-with-passwd.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [linux-user-management](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/linux-user-management.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -178,7 +178,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [users-and-groups-on-linux](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/users-and-groups-on-linux.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [file-ownership](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/file-ownership.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [changing-file-ownership-with-chown](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-file-ownership-with-chown.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -198,7 +198,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [quick-bash-shortcuts](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/quick-bash-shortcuts.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [clear-the-terminal-instantly](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/clear-the-terminal-instantly.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [retrieve-previous-arguments](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/retrieve-previous-arguments.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -218,7 +218,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [conditional-command-execution-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/conditional-command-execution-operator.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [else-statements-using-the-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/else-statements-using-the-operator.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [sequential-execution-using-the-statement-separator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/sequential-execution-using-the-statement-separator.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -238,7 +238,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [easy-way-of-sharing-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/easy-way-of-sharing-files.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [finding-file-with-regexes](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/finding-file-with-regexes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [identify-files-using-the-file-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/identify-files-using-the-file-command.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -258,7 +258,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [understanding-umask](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/understanding-umask.md) | :white_check_mark: | :crystal_ball: obscura<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [the-setgid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setgid-permission.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-setuid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setuid-permission.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -278,7 +278,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [su-vs-sudo](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/su-vs-sudo.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [get-file-permissions-in-octal-form](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/get-file-permissions-in-octal-form.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [granting-root-access-to-a-user](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/granting-root-access-to-a-user.md) | :white_check_mark: | :muscle: workout<br />:baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -300,7 +300,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [bash-history-reverse-search](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/bash-history-reverse-search.md) | :white_check_mark: | :muscle: workout<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [keep-useful-commands-in-your-shell-history-with-tags](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/keep-useful-commands-in-your-shell-history-with-tags.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [execute-a-command-without-saving-it-in-history](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/execute-a-command-without-saving-it-in-history.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -320,7 +320,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [using-xargs-to-build-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/using-xargs-to-build-commands.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [progress-of-data-through-a-pipe-with-pv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/progress-of-data-through-a-pipe-with-pv.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :x: | :x: | :x: |
 | 3 | [duplicate-pipe-content-with-tee](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/duplicate-pipe-content-with-tee.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -340,7 +340,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [get-to-know-your-commands-with-type](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/get-to-know-your-commands-with-type.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [fast-file-indexing-with-updatedb-and-locate](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/fast-file-indexing-with-updatedb-and-locate.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [best-password-generation-utilities](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/best-password-generation-utilities.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -363,7 +363,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [listing-processes-using-ps](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/listing-processes-using-ps.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [the-process-tree](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/the-process-tree.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-basics-of-process-ownership](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/the-basics-of-process-ownership.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -383,7 +383,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [the-head-and-tail-commands](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/the-head-and-tail-commands.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [paging-through-long-output-using-less](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/paging-through-long-output-using-less.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [selecting-portions-of-a-line-using-cut](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/selecting-portions-of-a-line-using-cut.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -403,7 +403,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [short-intro-to-grep](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/short-intro-to-grep.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [viewing-resource-usage-with-top](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/viewing-resource-usage-with-top.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [backgrounding-tasks](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/backgrounding-tasks.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -423,7 +423,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [repeating-commands-with-watch](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/repeating-commands-with-watch.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [get-disk-space-usage-with-df](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/get-disk-space-usage-with-df.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [image-manipulation-using-convert](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/image-manipulation-using-convert.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -443,7 +443,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [sort-lines-in-a-text-file](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/sort-lines-in-a-text-file.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [get-rid-of-duplicate-lines](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/get-rid-of-duplicate-lines.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [count-non-empty-lines-with-nl-utility](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/count-non-empty-lines-with-nl-utility.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -463,7 +463,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [clean-configuration-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/clean-configuration-files.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [cleaning-up-comments-on-config-files-with-grep](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/cleaning-up-comments-on-config-files-with-grep.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [how-to-analyse-a-server-s-log-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/how-to-analyse-a-server-s-log-files.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -483,7 +483,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [practical-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/practical-cron.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [fixing-the-shell-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/fixing-the-shell-in-cron.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [common-issue-with-scripts-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/common-issue-with-scripts-in-cron.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -506,7 +506,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [list-installed-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/list-installed-packages.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [check-the-version-of-a-package-on-a-debian-based-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/check-the-version-of-a-package-on-a-debian-based-system.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [installing-a-deb-package-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/installing-a-deb-package-from-the-terminal.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -526,7 +526,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [test-disk-speed](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/test-disk-speed.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [using-dd-to-create-disk-images](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/using-dd-to-create-disk-images.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [incorrect-time-on-dual-boot-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/incorrect-time-on-dual-boot-systems.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -546,7 +546,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [detect-your-linux-distribution](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/detect-your-linux-distribution.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [find-out-if-the-system-s-architecture-is-32-or-64-bit](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/find-out-if-the-system-s-architecture-is-32-or-64-bit.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [system-uptime](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/system-uptime.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -566,7 +566,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [get-hardware-stack-details-with-lspci](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/get-hardware-stack-details-with-lspci.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [check-the-hdd-with-badblocks](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/check-the-hdd-with-badblocks.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [list-currently-logged-in-users](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/list-currently-logged-in-users.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -588,7 +588,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [basic-service-management-with-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/basic-service-management-with-systemd.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [preventing-a-user-from-logging-into-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/preventing-a-user-from-logging-into-the-system.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [get-apt-to-use-a-mirror-faster-mirror](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/get-apt-to-use-a-mirror-faster-mirror.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -608,7 +608,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-ppa](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/what-is-ppa.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [using-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/using-ppas.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [removing-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/removing-ppas.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -628,7 +628,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [using-tasksel-for-software-installation](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/using-tasksel-for-software-installation.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [removing-old-kernels-in-debian-based-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/removing-old-kernels-in-debian-based-systems.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [fixing-locale-issues-in-debian-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/fixing-locale-issues-in-debian-systems.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -648,7 +648,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [change-your-hostname-on-systems-using-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/change-your-hostname-on-systems-using-systemd.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [executing-scripts-on-system-boot-using-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/executing-scripts-on-system-boot-using-systemd.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [changing-the-tmp-cleanup-frequency](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/changing-the-tmp-cleanup-frequency.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -671,7 +671,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-a-network-interface](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/what-is-a-network-interface.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [the-loopback-network-interface-lo](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/the-loopback-network-interface-lo.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [using-curl-to-make-http-requests](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-curl-to-make-http-requests.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -691,7 +691,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-ssh](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/what-is-ssh.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [aliasing-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/aliasing-ssh-connections.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [staying-connected-remotely-via-ssh-without-an-interactive-shell](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/staying-connected-remotely-via-ssh-without-an-interactive-shell.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -711,7 +711,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [setting-up-password-free-authentication](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/setting-up-password-free-authentication.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [extracting-the-public-key-from-the-private-key](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/extracting-the-public-key-from-the-private-key.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [track-ssh-log-in-attempts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/track-ssh-log-in-attempts.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -731,7 +731,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [bandwidth-monitoring-tools](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/bandwidth-monitoring-tools.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [get-real-network-statistics-with-slurm](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/get-real-network-statistics-with-slurm.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [make-use-of-ss](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/make-use-of-ss.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -751,7 +751,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [intro-to-iptables](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/intro-to-iptables.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [check-iptables-firewall-status](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/check-iptables-firewall-status.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [how-to-clear-iptables-rules](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/how-to-clear-iptables-rules.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -771,7 +771,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [run-local-scripts-remotely](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/run-local-scripts-remotely.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [find-services-running-on-your-host](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/find-services-running-on-your-host.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [proxifying-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/proxifying-ssh-connections.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -791,7 +791,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [short-introduction-to-wget](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/short-introduction-to-wget.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [limit-the-wget-download-rate](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/limit-the-wget-download-rate.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [getting-the-connection-speed-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/getting-the-connection-speed-from-the-terminal.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -811,7 +811,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [multiple-ip-address-with-aliasing](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/multiple-ip-address-with-aliasing.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [quick-port-test-with-netcat](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/quick-port-test-with-netcat.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [sending-emails-from-terminal-scripts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/sending-emails-from-terminal-scripts.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -832,7 +832,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [selinux-modes](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/selinux-modes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [lockdown-cronjobs](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/lockdown-cronjobs.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [private-key-encryption-with-openssl](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/private-key-encryption-with-openssl.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -1267,5 +1267,5 @@
 46. [security-news-delivered-via-dns](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/security-news-delivered-via-dns.md)
 
 
-> :robot: Last generated at Tue, 24 Apr 2018 16:35:24 GMT
+> :robot: Last generated at Tue, 24 Apr 2018 16:51:46 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

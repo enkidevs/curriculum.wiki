@@ -34,7 +34,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [introducing-the-osi-model](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/osi-model/introducing-the-osi-model.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
@@ -50,7 +50,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [identifying-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/identifying-the-physical-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [securing-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/securing-the-physical-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -67,7 +67,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [identifying-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/identifying-the-data-link-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [securing-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/securing-the-data-link-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -84,7 +84,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [identifying-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/identifying-the-network-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [securing-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/securing-the-network-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -101,7 +101,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [identifying-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/identifying-the-transport-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [securing-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/securing-the-transport-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -118,7 +118,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [identifying-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/identifying-the-session-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [securing-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/securing-the-session-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -135,7 +135,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [identifying-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/identifying-the-presentation-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [securing-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/securing-the-presentation-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -152,7 +152,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [identifying-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/identifying-the-application-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [securing-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/securing-the-application-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
@@ -264,5 +264,5 @@
 15. [securing-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/securing-the-application-layer.md)
 
 
-> :robot: Last generated at Tue, 24 Apr 2018 16:35:25 GMT
+> :robot: Last generated at Tue, 24 Apr 2018 16:51:46 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

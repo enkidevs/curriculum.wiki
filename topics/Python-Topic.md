@@ -35,7 +35,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-python](https://github.com/enkidevs/curriculum/tree/master/python/core/meet-python/what-is-python.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [why-learn-python](https://github.com/enkidevs/curriculum/tree/master/python/core/meet-python/why-learn-python.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [python-2](https://github.com/enkidevs/curriculum/tree/master/python/core/meet-python/python-2.md) | :white_check_mark: | :x: | developer-environment.0: 10 | :x: | :white_check_mark: | :x: | :x: |
@@ -55,7 +55,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [printing-to-the-console](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/printing-to-the-console.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/arithmetic-operators.md) | :white_check_mark: | :x: | native-types-operations.2: 10 | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [more-complex-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/more-complex-arithmetic-operators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -76,7 +76,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [if-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/if-statements.md) | :white_check_mark: | :x: | identify-python-syntax.0: 10<br />native-types-operations.0: 10<br />control-structures.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [boolean-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/boolean-operators.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/chain-comparison-operators.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :x: | :white_check_mark: | :x: | :x: |
@@ -101,7 +101,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [variables-and-types](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/variables-and-types.md) | :white_check_mark: | :x: | native-types-operations.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/lists.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-fundamental-tuples](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/the-fundamental-tuples.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
@@ -127,7 +127,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [built-in-list-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/built-in-list-methods.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :x: | :x: | :x: |
 | 2 | [del-statement-for-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/del-statement-for-lists.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :x: | :x: | :x: |
 | 3 | [review-of-sets](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/review-of-sets.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -147,7 +147,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [for-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/for-loops.md) | :white_check_mark: | :x: | control-structures.2: 10<br />identify-python-syntax.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [while-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/while-loops.md) | :white_check_mark: | :x: | control-structures.3: 10<br />identify-python-syntax.0: 10 | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [break-and-continue-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/break-and-continue-statements.md) | :white_check_mark: | :x: | control-structures.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -173,7 +173,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [defining-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/defining-functions.md) | :white_check_mark: | :x: | functions.0: 10<br />identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [calling-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/calling-functions.md) | :white_check_mark: | :x: | functions.1: 10 | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [py-function-arguments](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-function-arguments.md) | :white_check_mark: | :x: | functions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -199,7 +199,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-are-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/what-are-modules.md) | :white_check_mark: | :x: | modules.0: 10<br />modules.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [the-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-import-statement.md) | :white_check_mark: | :x: | modules.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-from-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-from-import-statement.md) | :white_check_mark: | :x: | modules.0: 10<br />modules.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -223,7 +223,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [i-o-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/i-o-functions.md) | :white_check_mark: | :x: | standard-library-operating-system.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [how-to-open-a-file-object](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/how-to-open-a-file-object.md) | :white_check_mark: | :x: | standard-library-operating-system.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [reading-from-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/reading-from-files.md) | :white_check_mark: | :x: | standard-library-operating-system.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -243,7 +243,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [playing-with-time](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/playing-with-time.md) | :white_check_mark: | :x: | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [datetime-module](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-module.md) | :white_check_mark: | :x: | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [time-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/time-object.md) | :white_check_mark: | :x: | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -263,7 +263,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [string-formatting](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-formatting.md) | :white_check_mark: | :x: | standard-library-data.6: 10<br />data-structures-uses.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [string-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-operations.md) | :white_check_mark: | :x: | standard-library-data.5: 10<br />standard-library-data.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [three-ways-to-substitute-a-substring-of-a-string](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/three-ways-to-substitute-a-substring-of-a-string.md) | :white_check_mark: | :x: | standard-library-data.6: 10<br />data-structures-uses.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -283,7 +283,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [creating-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/creating-classes.md) | :white_check_mark: | :x: | identify-python-syntax.2: 10<br />object-oriented.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [class-keywords](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/class-keywords.md) | :white_check_mark: | :x: | object-oriented.0: 10 | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [using-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/using-classes.md) | :white_check_mark: | :x: | object-oriented.6: 10 | :x: | :white_check_mark: | :x: | :x: |
@@ -303,7 +303,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [class-vs-instance-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/class-vs-instance-variables.md) | :white_check_mark: | :x: | object-oriented.2: 10<br />object-oriented.3: 10 | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [instance-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/instance-objects.md) | :white_check_mark: | :x: | object-oriented.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [method-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/method-objects.md) | :white_check_mark: | :x: | object-oriented.3: 10 | :x: | :white_check_mark: | :x: | :x: |
@@ -322,7 +322,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [check-available-python-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/check-available-python-modules.md) | :white_check_mark: | :x: | modules.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [how-to-count](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/how-to-count.md) | :white_check_mark: | :x: | store-manipulate-data.5: 10<br />modules.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [schedule-events-with-sched](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/schedule-events-with-sched.md) | :white_check_mark: | :x: | control-structures.5: 10<br />modules.0: 10 | :x: | :x: | :x: | :x: |
@@ -341,7 +341,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [errors-and-execeptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/errors-and-execeptions.md) | :white_check_mark: | :x: | native-types-operations.10: 10<br />identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [exception-handling](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/exception-handling.md) | :white_check_mark: | :x: | native-types-operations.10: 10<br />identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [built-in-exceptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/built-in-exceptions.md) | :white_check_mark: | :x: | native-types-operations.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -364,7 +364,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [unit-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/unit-testing.md) | :white_check_mark: | :x: | testing.1: 10<br />testing.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [doctests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/doctests.md) | :white_check_mark: | :x: | testing.1: 10<br />testing.4: 10 | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [pytest](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/pytest.md) | :white_check_mark: | :x: | testing.1: 10<br />testing.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -384,7 +384,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [generating-random-numbers](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/generating-random-numbers.md) | :white_check_mark: | :x: | standard-library-data.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [python-s-math](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/python-s-math.md) | :white_check_mark: | :x: | standard-library-data.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [python-s-fractions](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/python-s-fractions.md) | :white_check_mark: | :x: | standard-library-data.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -406,7 +406,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [regular-expressions](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/regular-expressions.md) | :white_check_mark: | :x: | data-structures-uses.5: 10<br />native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [recipe-to-normalize-text](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/recipe-to-normalize-text.md) | :white_check_mark: | :x: | data-structures-uses.5: 10<br />native-types-operations.4: 10<br />store-manipulate-data.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [format-text-paragraphs-with-textwrap](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/format-text-paragraphs-with-textwrap.md) | :white_check_mark: | :x: | data-structures-uses.5: 10<br />native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -426,7 +426,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [using-lists-as-queues](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-lists-as-queues.md) | :white_check_mark: | :x: | implement-linear-collection-data-structures.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [using-a-list-as-a-stack](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-a-list-as-a-stack.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :x: | :x: | :x: |
 | 3 | [lists-vs-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/lists-vs-dictionaries.md) | :white_check_mark: | :x: | analyze-complexity-search-sort-algorithms.0: 10<br />analyze-complexity-data-structure-access-operations.1: 10<br />analyze-complexity-data-structure-access-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -444,7 +444,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/set-operations.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [complex-set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/complex-set-operations.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [immutable-sets-with-frozenset](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/immutable-sets-with-frozenset.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :x: | :white_check_mark: | :x: | :x: |
@@ -463,7 +463,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [dictionary-view-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/dictionary-view-objects.md) | :white_check_mark: | :x: | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [dictionaries-from-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/dictionaries-from-lists.md) | :white_check_mark: | :x: | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [keep-things-in-order-with-ordereddict](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/keep-things-in-order-with-ordereddict.md) | :white_check_mark: | :x: | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -481,7 +481,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [keep-large-lists-sorted-with-bisect](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/keep-large-lists-sorted-with-bisect.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture.md) | :white_check_mark: | :x: | standard-library-data.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [parallel-sorting-of-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/parallel-sorting-of-lists.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -500,7 +500,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [get-more-with-collections](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/get-more-with-collections.md) | :white_check_mark: | :x: | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [enhance-your-tuple-s](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/enhance-your-tuple-s.md) | :white_check_mark: | :x: | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [enum](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/enum.md) | :white_check_mark: | :x: | native-types-operations.9: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -520,7 +520,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [a-thread-safe-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/a-thread-safe-queue.md) | :white_check_mark: | :x: | identify-linear-collection-data-structures-usage.2: 10<br />implement-linear-collection-data-structures.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [queue-s-and-threads](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/queue-s-and-threads.md) | :white_check_mark: | :x: | control-structures.5: 10<br />implement-linear-collection-data-structures.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [prioritize-your-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/prioritize-your-queue.md) | :white_check_mark: | :x: | identify-linear-collection-data-structures-usage.2: 10 | :x: | :white_check_mark: | :x: | :x: |
@@ -540,7 +540,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [exiting-the-interpreter](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/exiting-the-interpreter.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [dynamic-typing](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/dynamic-typing.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [following-pep-8-styling-guideline](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/following-pep-8-styling-guideline.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
@@ -559,7 +559,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [metaclasses](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/metaclasses.md) | :white_check_mark: | :x: | object-oriented.5: 10 | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [special-attributes-of-objects-and-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/special-attributes-of-objects-and-classes.md) | :white_check_mark: | :x: | object-oriented.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [custom-exceptions-as-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/custom-exceptions-as-classes.md) | :white_check_mark: | :x: | object-oriented.1: 10<br />object-oriented.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -578,7 +578,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [get-the-most-of-int-s](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/get-the-most-of-int-s.md) | :white_check_mark: | :x: | data-structures-uses.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [get-the-most-of-float-s](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/get-the-most-of-float-s.md) | :white_check_mark: | :x: | data-structures-uses.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [bytes-type](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/bytes-type.md) | :white_check_mark: | :x: | data-structures-uses.3: 10<br />native-types-operations.11: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -598,7 +598,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [pointers-and-references-python](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/pointers-and-references-python.md) | :white_check_mark: | :x: | store-manipulate-data.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [memory-management-of-mutable-types](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/memory-management-of-mutable-types.md) | :white_check_mark: | :x: | store-manipulate-data.0: 10<br />store-manipulate-data.1: 10<br />store-manipulate-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [copy-vs-deepcopy](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/copy-vs-deepcopy.md) | :white_check_mark: | :x: | store-manipulate-data.0: 10<br />store-manipulate-data.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -618,7 +618,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [there-is-more-to-copying](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/there-is-more-to-copying.md) | :white_check_mark: | :x: | store-manipulate-data.0: 10<br />store-manipulate-data.1: 10<br />store-manipulate-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [context-manager-types-with](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/context-manager-types-with.md) | :white_check_mark: | :x: | store-manipulate-data.5: 10<br />object-oriented.5: 10<br />native-types-operations.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [implementing-weak-references](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/implementing-weak-references.md) | :white_check_mark: | :x: | store-manipulate-data.5: 10<br />store-manipulate-data.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
@@ -638,7 +638,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [use-struct-to-work-with-binary-data](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/use-struct-to-work-with-binary-data.md) | :white_check_mark: | :x: | native-types-operations.11: 10<br />modules.0: 10<br />data-structures-uses.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [coroutine-utility-function](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/coroutine-utility-function.md) | :white_check_mark: | :x: | control-structures.5: 10<br />modules.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [compare-sequences-with-difflib](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/compare-sequences-with-difflib.md) | :white_check_mark: | :x: | data-structures-uses.5: 10<br />modules.0: 10<br />native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -661,7 +661,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [the-slice-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-slice-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [the-reversed-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-reversed-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-zip-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-zip-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -681,7 +681,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [the-map-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-map-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [the-filter-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-filter-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-reduce-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-reduce-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -701,7 +701,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 2 | [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
 | 3 | [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
@@ -721,7 +721,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-a-closure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-is-a-closure.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [what-are-decorators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-are-decorators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [decorators-syntax](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-syntax.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -741,7 +741,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/what-is-functional-programming.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -761,7 +761,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-are-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/what-are-generators.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [yield-and-next](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/yield-and-next.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [recursive-generator](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/recursive-generator.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -781,7 +781,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -801,7 +801,7 @@
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-an-iterable](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-is-an-iterable.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [what-are-iterators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-are-iterators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -1207,5 +1207,5 @@
 40. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
 
 
-> :robot: Last generated at Tue, 24 Apr 2018 16:35:24 GMT
+> :robot: Last generated at Tue, 24 Apr 2018 16:51:46 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
