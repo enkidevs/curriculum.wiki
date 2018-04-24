@@ -13,7 +13,7 @@
     1. [Title](#title-m) - m
     1. [Instructions](#instructions-m) - m
 1. [Example](#example)
-
+###### Headers including an `[M]` are **Mandatory** and must be included in an exercise.
 
 
 ## What is an Exercise?
@@ -22,7 +22,7 @@ An exercises is an assessment of standards previously covered by [Insights](http
 
 ## YAML
 
-The YAML section of a exercises is contained between two breaks (`---`) at the top of the document. Once it enters the system, the YAML section will be parsed as key-value pairs, in a JSON object. Headers including an `[M]` are **Mandatory** and must be included in an exercise.
+The YAML section of a exercises is contained between two breaks (`---`) at the top of the document. Once it enters the system, the YAML section will be parsed as key-value pairs, in a JSON object. 
 
 ### **Author [M]**
 
