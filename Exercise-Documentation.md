@@ -2,17 +2,17 @@
 
 An exercises is an assessment of standards previously covered by [Insights](https://github.com/enkidevs/curriculum/wiki/Insight-Documentation). Exercises are broken down into two sections: 
 
-- [YAML Metadata](#YAML)
-    1. [Author](#author-m)
-    1. [Type](#type-m)
-    1. [Standards](#standards-m)
-        1. [Points](#points-m)
+1. [YAML Metadata](#YAML)
+    1. [Author](#author-m) - m
+    1. [Type](#type-m) - m
+    1. [Standards](#standards-m) - m
+        1. [Points](#points-m) - m
     1. [Answer](#answer)
-    1. [Link](#link-m)
-    1. [Link Type](#link-type-m)
+    1. [Link](#link-m) - m
+    1. [Link Type](#link-type-m) - m
     1. [Links](#links)
-- [Markdown Content](#markdown-based-data)
-    1. [Title](#title-m)
+2. [Markdown Content](#markdown-based-data)
+    1. [Title](#title-m) - m
 ## YAML
 
 The YAML section of a exercises is contained between two breaks (`---`) at the top of the document. Once it enters the system, the YAML section will be parsed as key-value pairs, in a JSON object. Headers including an `[M]` are **Mandatory** and must be included in an exercise.
