@@ -7,8 +7,12 @@ An exercises is an assessment of standards previously covered by [Insights](http
     1. [Type](#type-m)
     1. [Standards](#standards-m)
         1. [Points](#points-m)
+    1. [Answer](#answer)
+    1. [Link](#link-m)
+    1. [Link Type](#link-type-m)
+    1. [Links](#links)
 - [Markdown Content](#markdown-based-data)
-
+    1. [Title](#title-m)
 ## YAML
 
 The YAML section of a exercises is contained between two breaks (`---`) at the top of the document. Once it enters the system, the YAML section will be parsed as key-value pairs, in a JSON object. Headers including an `[M]` are **Mandatory** and must be included in an exercise.
@@ -107,7 +111,7 @@ The following options are available for `resource-type`
 
 ## `Markdown`-based data
 
-### **Title**
+### **Title [M]**
 Titles are Mandatory.
 
 The title should indicate to the user what the **Article** and **Questions* cover.
