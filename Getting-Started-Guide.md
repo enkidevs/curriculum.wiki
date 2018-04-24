@@ -4,7 +4,9 @@ Hello! Welcome to Enki's open-source developer learning materials. These materia
 
 ## How the Curriculum is Organized
 
-The curriculum is organized under Topics, which are the top-level folder in the repository. Under each of these Topics, you can find Subtopics or Courses (same thing). Each Course has [Standards](https://github.com/sagelabs/standards) (defined in a separate repository), and Workouts. Under each workout is some number of Insights and Games, usually around 5 of them.
+First, take a look at the [[List of Topics]].
+
+Each Topic has a top-level folder in the repository. Under each of these Topics, you can find Subtopics or Courses (same thing). Each Course has [Standards](https://github.com/sagelabs/standards) (what's tracked, how we'd assess performance), and Workouts. Under each workout is some number of [[Insights|Insight Documentation]], [[Exercises||Exercise Documentation]], and Games. Each workout ideally has around 5 Insights, 5 Exercises, and 1 Game.
 
 Standards are the skills you learn in each course or subtopic. [[Workouts|Workout Documentation]] are the individual batches of curriculum you do in a day.
 
