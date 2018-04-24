@@ -2,12 +2,12 @@
 
 An exercises is an assessment of standards previously covered by [Insights](https://github.com/enkidevs/curriculum/wiki/Insight-Documentation). Exercises are broken down into two sections: 
 
-1. [YAML Metadata](#YAML)
+- [YAML Metadata](#YAML)
     1. [Author](#author-m)
     1. [Type](#type-m)
     1. [Standards](#standards-m)
         1. [Points](#points-m)
-2. [Markdown Content](#markdown-based-data)
+- [Markdown Content](#markdown-based-data)
 
 ## YAML
 
