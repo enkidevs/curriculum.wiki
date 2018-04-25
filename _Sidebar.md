@@ -9,7 +9,7 @@
 
 
 Topic pages:
-- [[Comp. Sci. Topic]]
+- [[Comp. Sci.-Topic]]
 - [[Git-Topic]]
 - [[Java-Topic]]
 - [[JavaScript-Topic]]
