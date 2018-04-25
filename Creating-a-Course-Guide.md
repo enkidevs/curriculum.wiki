@@ -2,6 +2,12 @@ This guide really covers the idea of lesson planning in general, and how we do i
 
 Professional teachers who create great materials all swear by a process called Backwards Design. You're probably familiar with this process as an engineer, we'd call it Writing a Specification Sheet. The idea is the same- start with a vision of what you want the end product to look like. 
 
+The process goes like this:  
+1. Decide what the end goal is, write Standards (main goals) and Objectives (goals to meet on the way to meeting the main goal)
+2. Write questions that assess whether someone has met the standards and objectives
+3. Write or find exercises that demonstrate those standards and objectives
+4. Write content to support those exercises and questions
+
 When you're creating software, you specify user actions as **features**. In education, we specify learner skills as **Standards**. Standards are a description of an action that you want someone to be able to do after they consume your learning materials. Just like features, it helps to use very specific language to describe these actions. Standards should thus feature an **Understanding Verb** which helps us know what level of understanding someone needs in order to have met the Standard. Standards should also have a direct object, because context is key when evaluating someone's ability to do something.
 
 Here are some examples of standards:
