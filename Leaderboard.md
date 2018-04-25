@@ -6,5 +6,6 @@
 
 The formula we use to count the total score for each contributor is the following:
 ```
-totalScore = (mergedPullRequests * 5) + totalPullRequests + (linesAdded * 2) + linesDeleted
+totalScore = (mergedPullRequests * 5) + totalPullRequests +
+   (linesAdded * 2) + linesDeleted
 ```
