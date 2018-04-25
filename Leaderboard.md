@@ -9,3 +9,5 @@ The formula we use to count the total score for each contributor is the followin
 totalScore = (mergedPullRequests * 5) + totalPullRequests +
    (linesAdded * 2) + linesDeleted
 ```
+
+Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch.
