@@ -57,7 +57,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [printing-to-the-console](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/printing-to-the-console.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/arithmetic-operators.md) | :white_check_mark: | :x: | native-types-operations.2: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/arithmetic-operators.md) | :white_check_mark: | :x: | native-types-operations.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [more-complex-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/more-complex-arithmetic-operators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [execution-order-of-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/execution-order-of-arithmetic-operators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [simple-way-of-swapping-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/simple-way-of-swapping-variables.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -79,10 +79,10 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [if-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/if-statements.md) | :white_check_mark: | :x: | identify-python-syntax.0: 10<br />native-types-operations.0: 10<br />control-structures.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [boolean-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/boolean-operators.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/chain-comparison-operators.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-in-operator.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/chain-comparison-operators.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-in-operator.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-is-operator.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 6 | [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-not-operator.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 6 | [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-not-operator.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -106,7 +106,7 @@
 | 2 | [lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/lists.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-fundamental-tuples](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/the-fundamental-tuples.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [working-with-set-s](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/working-with-set-s.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [dictionary-standard-mapping-type](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/dictionary-standard-mapping-type.md) | :white_check_mark: | :x: | native-types-operations.6: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [dictionary-standard-mapping-type](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/dictionary-standard-mapping-type.md) | :white_check_mark: | :x: | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -128,8 +128,8 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [built-in-list-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/built-in-list-methods.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :x: | :x: | :x: |
-| 2 | [del-statement-for-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/del-statement-for-lists.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 1 | [built-in-list-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/built-in-list-methods.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [del-statement-for-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/del-statement-for-lists.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [review-of-sets](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/review-of-sets.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [review-of-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/review-of-dictionaries.md) | :white_check_mark: | :x: | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [build-in-dictionary-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/build-in-dictionary-methods.md) | :white_check_mark: | :x: | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -149,10 +149,10 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [for-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/for-loops.md) | :white_check_mark: | :x: | control-structures.2: 10<br />identify-python-syntax.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [while-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/while-loops.md) | :white_check_mark: | :x: | control-structures.3: 10<br />identify-python-syntax.0: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [while-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/while-loops.md) | :white_check_mark: | :x: | control-structures.3: 10<br />identify-python-syntax.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [break-and-continue-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/break-and-continue-statements.md) | :white_check_mark: | :x: | control-structures.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [using-else-in-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/using-else-in-loops.md) | :white_check_mark: | :x: | control-structures.0: 10 | :x: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [nested-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/nested-loops.md) | :white_check_mark: | :x: | control-structures.0: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [using-else-in-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/using-else-in-loops.md) | :white_check_mark: | :x: | control-structures.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [nested-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/nested-loops.md) | :white_check_mark: | :x: | control-structures.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 6 | [looping-techniques](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/looping-techniques.md) | :white_check_mark: | :x: | native-types-operations.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -175,9 +175,9 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [defining-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/defining-functions.md) | :white_check_mark: | :x: | functions.0: 10<br />identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [calling-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/calling-functions.md) | :white_check_mark: | :x: | functions.1: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [calling-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/calling-functions.md) | :white_check_mark: | :x: | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [py-function-arguments](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-function-arguments.md) | :white_check_mark: | :x: | functions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-return-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/the-return-statement.md) | :white_check_mark: | :x: | control-structures.4: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [the-return-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/the-return-statement.md) | :white_check_mark: | :x: | control-structures.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [nested-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/nested-functions.md) | :white_check_mark: | :x: | functions.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -247,7 +247,7 @@
 | 1 | [playing-with-time](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/playing-with-time.md) | :white_check_mark: | :x: | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [datetime-module](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-module.md) | :white_check_mark: | :x: | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [time-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/time-object.md) | :white_check_mark: | :x: | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [datetime-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-object.md) | :white_check_mark: | :x: | native-types-operations.8: 10 | :x: | :x: | :x: | :x: |
+| 4 | [datetime-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-object.md) | :white_check_mark: | :x: | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [timedelta-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/timedelta-object.md) | :white_check_mark: | :x: | native-types-operations.8: 10<br />standard-library-data.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -268,7 +268,7 @@
 | 2 | [string-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-operations.md) | :white_check_mark: | :x: | standard-library-data.5: 10<br />standard-library-data.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [three-ways-to-substitute-a-substring-of-a-string](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/three-ways-to-substitute-a-substring-of-a-string.md) | :white_check_mark: | :x: | standard-library-data.6: 10<br />data-structures-uses.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [pythonic-substring-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/pythonic-substring-testing.md) | :white_check_mark: | :x: | standard-library-data.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [efficient-concatenation-with-join](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/efficient-concatenation-with-join.md) | :white_check_mark: | :x: | standard-library-data.3: 10 | :x: | :x: | :x: | :x: |
+| 5 | [efficient-concatenation-with-join](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/efficient-concatenation-with-join.md) | :white_check_mark: | :x: | standard-library-data.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -285,8 +285,8 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [creating-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/creating-classes.md) | :white_check_mark: | :x: | identify-python-syntax.2: 10<br />object-oriented.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [class-keywords](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/class-keywords.md) | :white_check_mark: | :x: | object-oriented.0: 10 | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [using-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/using-classes.md) | :white_check_mark: | :x: | object-oriented.6: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [class-keywords](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/class-keywords.md) | :white_check_mark: | :x: | object-oriented.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [using-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/using-classes.md) | :white_check_mark: | :x: | object-oriented.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [python-inheritance](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/python-inheritance.md) | :white_check_mark: | :x: | object-oriented.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [method-overriding](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/method-overriding.md) | :white_check_mark: | :x: | object-oriented.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
@@ -306,7 +306,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [class-vs-instance-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/class-vs-instance-variables.md) | :white_check_mark: | :x: | object-oriented.2: 10<br />object-oriented.3: 10 | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [instance-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/instance-objects.md) | :white_check_mark: | :x: | object-oriented.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [method-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/method-objects.md) | :white_check_mark: | :x: | object-oriented.3: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [method-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/method-objects.md) | :white_check_mark: | :x: | object-oriented.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [private-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/private-variables.md) | :white_check_mark: | :x: | object-oriented.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -410,7 +410,7 @@
 | 1 | [regular-expressions](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/regular-expressions.md) | :white_check_mark: | :x: | data-structures-uses.5: 10<br />native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [recipe-to-normalize-text](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/recipe-to-normalize-text.md) | :white_check_mark: | :x: | data-structures-uses.5: 10<br />native-types-operations.4: 10<br />store-manipulate-data.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [format-text-paragraphs-with-textwrap](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/format-text-paragraphs-with-textwrap.md) | :white_check_mark: | :x: | data-structures-uses.5: 10<br />native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [stringprep-module](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/stringprep-module.md) | :white_check_mark: | :x: | data-structures-uses.5: 10<br />native-types-operations.4: 10<br />store-manipulate-data.3: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [stringprep-module](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/stringprep-module.md) | :white_check_mark: | :x: | data-structures-uses.5: 10<br />native-types-operations.4: 10<br />store-manipulate-data.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [unicode-character-database-at-your-hands](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/unicode-character-database-at-your-hands.md) | :white_check_mark: | :x: | data-structures-uses.5: 10<br />native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -428,7 +428,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [using-lists-as-queues](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-lists-as-queues.md) | :white_check_mark: | :x: | implement-linear-collection-data-structures.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [using-a-list-as-a-stack](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-a-list-as-a-stack.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [using-a-list-as-a-stack](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-a-list-as-a-stack.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [lists-vs-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/lists-vs-dictionaries.md) | :white_check_mark: | :x: | analyze-complexity-search-sort-algorithms.0: 10<br />analyze-complexity-data-structure-access-operations.1: 10<br />analyze-complexity-data-structure-access-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -446,8 +446,8 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/set-operations.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [complex-set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/complex-set-operations.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [immutable-sets-with-frozenset](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/immutable-sets-with-frozenset.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [complex-set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/complex-set-operations.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [immutable-sets-with-frozenset](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/immutable-sets-with-frozenset.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [mixing-sets-and-frozensets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/mixing-sets-and-frozensets.md) | :white_check_mark: | :x: | native-types-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -485,7 +485,7 @@
 | 1 | [keep-large-lists-sorted-with-bisect](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/keep-large-lists-sorted-with-bisect.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture.md) | :white_check_mark: | :x: | standard-library-data.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [parallel-sorting-of-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/parallel-sorting-of-lists.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [combining-multiple-lists-item-by-item](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/combining-multiple-lists-item-by-item.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [combining-multiple-lists-item-by-item](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/combining-multiple-lists-item-by-item.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -560,7 +560,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [metaclasses](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/metaclasses.md) | :white_check_mark: | :x: | object-oriented.5: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [metaclasses](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/metaclasses.md) | :white_check_mark: | :x: | object-oriented.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [special-attributes-of-objects-and-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/special-attributes-of-objects-and-classes.md) | :white_check_mark: | :x: | object-oriented.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [custom-exceptions-as-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/custom-exceptions-as-classes.md) | :white_check_mark: | :x: | object-oriented.1: 10<br />object-oriented.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [dynamically-create-types](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/dynamically-create-types.md) | :white_check_mark: | :x: | object-oriented.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -1207,5 +1207,5 @@
 40. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
 
 
-> :robot: Last generated at Wed, 25 Apr 2018 10:01:26 GMT
+> :robot: Last generated at Thu, 26 Apr 2018 10:01:20 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
