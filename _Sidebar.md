@@ -4,11 +4,9 @@
 [[Workout Documentation]]  
 [[Exercise Documentation]]  
 [[List of Topics]]  
-[[Proposed Topics]]
-[[List of Stubs]]
-
-[[Leaderboard]]
-
+[[Proposed Topics]]            
+[[List of Stubs]]  
+[[Leaderboard]]  
 
 Topic pages:
 - [[Comp. Sci.-Topic]]
