@@ -196,8 +196,7 @@ The title is specified after the YAML field, preceded with an `#`
 
 Content should be short and SEXI. 
 
-Short means that they should cover the smallest possibl
-Exercises can contain different properties on a situational basis, but **all** Exercises must have different properties.e idea in a non-exhaustive way. Typically less than 500 words, plus an image or code example. Brevity is key, because these aren't meant to be a wall of text. **An insight is meant to cover only enough for the user to correctly answer the questions attached**.
+Short means that they should cover the smallest possible idea in a non-exhaustive way. Typically less than 500 words, plus an image or code example. Brevity is key, because these aren't meant to be a wall of text. **An insight is meant to cover only enough for the user to correctly answer the questions attached**.
 
 SEXI is an acroynm for how explainations should be structured. This is a general guideline, not a rule.
 - **S** State: State or define the concept. "Functions are a way to encapsulate and reuse code."
