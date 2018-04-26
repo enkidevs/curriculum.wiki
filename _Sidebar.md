@@ -5,8 +5,10 @@
 [[Exercise Documentation]]  
 [[List of Topics]]  
 [[Proposed Topics]]
-[[Leaderboard]]
 [[List of Stubs]]
+
+[[Leaderboard]]
+
 
 Topic pages:
 - [[Comp. Sci.-Topic]]
