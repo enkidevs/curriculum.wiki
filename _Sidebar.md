@@ -6,7 +6,6 @@
 [[List of Topics]]  
 [[Proposed Topics]]  
 [[List of Stubs]]
-
 [[Leaderboard]]
 
 Topic pages:
