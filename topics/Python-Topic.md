@@ -79,7 +79,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [if-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/if-statements.md) | :white_check_mark: | :x: | identify-python-syntax.0: 10<br />native-types-operations.0: 10<br />control-structures.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [boolean-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/boolean-operators.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/chain-comparison-operators.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/chain-comparison-operators.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-in-operator.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-is-operator.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 6 | [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-not-operator.md) | :white_check_mark: | :x: | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -178,7 +178,7 @@
 | 2 | [calling-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/calling-functions.md) | :white_check_mark: | :x: | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [py-function-arguments](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-function-arguments.md) | :white_check_mark: | :x: | functions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [the-return-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/the-return-statement.md) | :white_check_mark: | :x: | control-structures.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [nested-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/nested-functions.md) | :white_check_mark: | :x: | functions.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [nested-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/nested-functions.md) | :white_check_mark: | :x: | functions.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -287,7 +287,7 @@
 | 1 | [creating-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/creating-classes.md) | :white_check_mark: | :x: | identify-python-syntax.2: 10<br />object-oriented.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [class-keywords](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/class-keywords.md) | :white_check_mark: | :x: | object-oriented.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [using-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/using-classes.md) | :white_check_mark: | :x: | object-oriented.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [python-inheritance](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/python-inheritance.md) | :white_check_mark: | :x: | object-oriented.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [python-inheritance](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/python-inheritance.md) | :white_check_mark: | :x: | object-oriented.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [method-overriding](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/method-overriding.md) | :white_check_mark: | :x: | object-oriented.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -307,7 +307,7 @@
 | 1 | [class-vs-instance-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/class-vs-instance-variables.md) | :white_check_mark: | :x: | object-oriented.2: 10<br />object-oriented.3: 10 | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [instance-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/instance-objects.md) | :white_check_mark: | :x: | object-oriented.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [method-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/method-objects.md) | :white_check_mark: | :x: | object-oriented.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [private-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/private-variables.md) | :white_check_mark: | :x: | object-oriented.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [private-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/private-variables.md) | :white_check_mark: | :x: | object-oriented.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -343,7 +343,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [errors-and-execeptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/errors-and-execeptions.md) | :white_check_mark: | :x: | native-types-operations.10: 10<br />identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [exception-handling](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/exception-handling.md) | :white_check_mark: | :x: | native-types-operations.10: 10<br />identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [exception-handling](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/exception-handling.md) | :white_check_mark: | :x: | native-types-operations.10: 10<br />identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [built-in-exceptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/built-in-exceptions.md) | :white_check_mark: | :x: | native-types-operations.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [debugging-with-print](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/debugging-with-print.md) | :white_check_mark: | :x: | identify-python-syntax.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [python-debugger](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/python-debugger.md) | :white_check_mark: | :x: | native-types-operations.10: 10<br />identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -541,10 +541,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [exiting-the-interpreter](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/exiting-the-interpreter.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [dynamic-typing](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/dynamic-typing.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [following-pep-8-styling-guideline](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/following-pep-8-styling-guideline.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [pretty-print-data-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/pretty-print-data-structures.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [exiting-the-interpreter](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/exiting-the-interpreter.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [dynamic-typing](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/dynamic-typing.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [following-pep-8-styling-guideline](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/following-pep-8-styling-guideline.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [pretty-print-data-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/pretty-print-data-structures.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -602,8 +602,8 @@
 | 1 | [pointers-and-references-python](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/pointers-and-references-python.md) | :white_check_mark: | :x: | store-manipulate-data.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [memory-management-of-mutable-types](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/memory-management-of-mutable-types.md) | :white_check_mark: | :x: | store-manipulate-data.0: 10<br />store-manipulate-data.1: 10<br />store-manipulate-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [copy-vs-deepcopy](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/copy-vs-deepcopy.md) | :white_check_mark: | :x: | store-manipulate-data.0: 10<br />store-manipulate-data.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [python-garbage-collector](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/python-garbage-collector.md) | :white_check_mark: | :x: | store-manipulate-data.6: 10 | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [memory-leaks](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/memory-leaks.md) | :white_check_mark: | :x: | store-manipulate-data.5: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [python-garbage-collector](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/python-garbage-collector.md) | :white_check_mark: | :x: | store-manipulate-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [memory-leaks](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/memory-leaks.md) | :white_check_mark: | :x: | store-manipulate-data.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -702,11 +702,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :x: | :x: | :x: |
 | 4 | [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [speed-up-your-for-loop-using-map-or-list-comprehensions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/speed-up-your-for-loop-using-map-or-list-comprehensions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 5 | [speed-up-your-for-loop-using-map-or-list-comprehensions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/speed-up-your-for-loop-using-map-or-list-comprehensions.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -1207,5 +1207,5 @@
 40. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
 
 
-> :robot: Last generated at Thu, 26 Apr 2018 10:01:20 GMT
+> :robot: Last generated at Fri, 27 Apr 2018 10:01:17 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
