@@ -38,10 +38,10 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [why-learn-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/why-learn-javascript.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [javascript-history](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-history.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [javascript-or-ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-or-ecmascript.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [using-javascript-on-a-web-page](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/using-javascript-on-a-web-page.md) | :white_check_mark: | :x: | javascript-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [console-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/console-in-javascript.md) | :white_check_mark: | :x: | javascript-syntax.1: 10<br />standard-library.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [javascript-history](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-history.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [javascript-or-ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-or-ecmascript.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [using-javascript-on-a-web-page](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/using-javascript-on-a-web-page.md) | :white_check_mark: | :baby: introduction | javascript-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [console-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/console-in-javascript.md) | :white_check_mark: | :baby: introduction | javascript-syntax.1: 10<br />standard-library.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -57,8 +57,8 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [javascript-basics-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/javascript-basics-part-1.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | javascript-syntax.1: 10<br />javascript-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [javascript-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/javascript-basics-part-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [javascript-basics-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/javascript-basics-part-1.md) | :white_check_mark: | :baby: introduction | javascript-syntax.1: 10<br />javascript-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 2 | [javascript-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/javascript-basics-part-2.md) | :white_check_mark: | :baby: introduction | functions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [double-and-single-quotes](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/double-and-single-quotes.md) | :white_check_mark: | :crystal_ball: obscura<br />:baby: introduction | javascript-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [infix-operators-are-left-associative](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/infix-operators-are-left-associative.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | javascript-syntax.2: 10<br />write-expressions.0: 10<br />evaluate-expressions.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/syntax/strict-mode.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | javascript-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -77,11 +77,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [types-introduction](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-introduction.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.0: 10<br />evaluate-expressions.2: 10<br />evaluate-expressions.4: 10<br />standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [types-string](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-string.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.10: 10<br />evaluate-expressions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [be-careful-when-using-typeof](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/be-careful-when-using-typeof.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [types-introduction](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-introduction.md) | :white_check_mark: | :baby: introduction | evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md) | :white_check_mark: | :baby: introduction | evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md) | :white_check_mark: | :baby: introduction | evaluate-expressions.0: 10<br />evaluate-expressions.2: 10<br />evaluate-expressions.4: 10<br />standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [types-string](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-string.md) | :white_check_mark: | :baby: introduction | evaluate-expressions.10: 10<br />evaluate-expressions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [be-careful-when-using-typeof](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/be-careful-when-using-typeof.md) | :white_check_mark: | :baby: introduction | evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -103,10 +103,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [if-statement](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/if-statement.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | control-flow.0: 10<br />control-flow.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [loops-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-1.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | control-flow.0: 10<br />control-flow.3: 10<br />control-flow.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [loops-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | control-flow.0: 10<br />control-flow.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [data-type-comparison-in-switch-statements](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/data-type-comparison-in-switch-statements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | control-flow.2: 10<br />data-types-structures.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [if-statement](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/if-statement.md) | :white_check_mark: | :baby: introduction | control-flow.0: 10<br />control-flow.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [loops-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-1.md) | :white_check_mark: | :baby: introduction | control-flow.0: 10<br />control-flow.3: 10<br />control-flow.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [loops-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-2.md) | :white_check_mark: | :baby: introduction | control-flow.0: 10<br />control-flow.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [data-type-comparison-in-switch-statements](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/data-type-comparison-in-switch-statements.md) | :white_check_mark: | :baby: introduction | control-flow.2: 10<br />data-types-structures.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -127,11 +127,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [declaring-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/declaring-functions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.0: 10<br />functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [function-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-arguments.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [access-a-function-s-arguments-as-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/access-a-function-s-arguments-as-an-array.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [functions-can-be-declared-after-use](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/functions-can-be-declared-after-use.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [function-constructor-vs-function-expression](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-constructor-vs-function-expression.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.0: 10<br />functions.1: 10<br />functions.3: 10<br />functions.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [declaring-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/declaring-functions.md) | :white_check_mark: | :baby: introduction | functions.0: 10<br />functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [function-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-arguments.md) | :white_check_mark: | :baby: introduction | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [access-a-function-s-arguments-as-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/access-a-function-s-arguments-as-an-array.md) | :white_check_mark: | :baby: introduction | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [functions-can-be-declared-after-use](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/functions-can-be-declared-after-use.md) | :white_check_mark: | :baby: introduction | functions.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [function-constructor-vs-function-expression](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-constructor-vs-function-expression.md) | :white_check_mark: | :baby: introduction | functions.0: 10<br />functions.1: 10<br />functions.3: 10<br />functions.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -156,10 +156,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | data-types-structures.2: 10<br />evaluate-expressions.6: 10<br />data-types-structures.3: 10<br />data-types-structures.5: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [setting-the-length-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/setting-the-length-of-an-array.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | data-types-structures.3: 10<br />data-types-structures.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/splice.md) | :white_check_mark: | :x: | evaluate-expressions.6: 1000<br />evaluate-expressions.7: 1000<br />data-types-structures.3: 1000<br />standard-library.4: 1000 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [arrays-can-be-used-as-stack](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays-can-be-used-as-stack.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | data-types-structures.2: 10<br />evaluate-expressions.6: 10<br />data-types-structures.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays.md) | :white_check_mark: | :baby: introduction | data-types-structures.2: 10<br />evaluate-expressions.6: 10<br />data-types-structures.3: 10<br />data-types-structures.5: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 2 | [setting-the-length-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/setting-the-length-of-an-array.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | data-types-structures.3: 10<br />data-types-structures.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/splice.md) | :white_check_mark: | :baby: introduction | evaluate-expressions.6: 1000<br />evaluate-expressions.7: 1000<br />data-types-structures.3: 1000<br />standard-library.4: 1000 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [arrays-can-be-used-as-stack](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays-can-be-used-as-stack.md) | :white_check_mark: | :baby: introduction | data-types-structures.2: 10<br />evaluate-expressions.6: 10<br />data-types-structures.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -182,11 +182,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [object-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-1.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [object-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [deleting-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/deleting-properties.md) | :white_check_mark: | :x: | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [keywords-in-hash-keys](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/keywords-in-hash-keys.md) | :white_check_mark: | :x: | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [hasownproperty-method](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/hasownproperty-method.md) | :white_check_mark: | :x: | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [object-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-1.md) | :white_check_mark: | :baby: introduction | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [object-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-2.md) | :white_check_mark: | :baby: introduction | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [deleting-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/deleting-properties.md) | :white_check_mark: | :baby: introduction | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [keywords-in-hash-keys](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/keywords-in-hash-keys.md) | :white_check_mark: | :baby: introduction | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [hasownproperty-method](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/hasownproperty-method.md) | :white_check_mark: | :baby: introduction | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -204,10 +204,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/weak-vs-strict-equality-operator.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.5: 10<br />evaluate-expressions.4: 10<br />identify-syntax.2: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [truthy-falsy](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | identify-syntax.2: 10<br />evaluate-expressions.5: 10<br />evaluate-expressions.4: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [truthy-falsy-gotchas](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy-gotchas.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | identify-syntax.2: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10<br />evaluate-expressions.5: 10<br />evaluate-expressions.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [the-difference-between-null-undefined-and-nan](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/the-difference-between-null-undefined-and-nan.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | identify-syntax.2: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/weak-vs-strict-equality-operator.md) | :white_check_mark: | :baby: introduction | evaluate-expressions.5: 10<br />evaluate-expressions.4: 10<br />identify-syntax.2: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 2 | [truthy-falsy](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy.md) | :white_check_mark: | :baby: introduction | identify-syntax.2: 10<br />evaluate-expressions.5: 10<br />evaluate-expressions.4: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [truthy-falsy-gotchas](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy-gotchas.md) | :white_check_mark: | :baby: introduction | identify-syntax.2: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10<br />evaluate-expressions.5: 10<br />evaluate-expressions.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [the-difference-between-null-undefined-and-nan](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/the-difference-between-null-undefined-and-nan.md) | :white_check_mark: | :baby: introduction | identify-syntax.2: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -1235,7 +1235,7 @@
 | 2 | [why-use-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/why-use-npm.md) | :white_check_mark: | :baby: introduction | npm-tasks-and-modules-manager.0: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [setting-up-npm](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/setting-up-npm.md) | :white_check_mark: | :baby: introduction | npm-tasks-and-modules-manager.0: 10<br />node-developer-environment.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [package-json](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/package-json.md) | :white_check_mark: | :baby: introduction | npm-tasks-and-modules-manager.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [semantic-versioning](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/semantic-versioning.md) | :white_check_mark: | :baby: introduction | npm-tasks-and-modules-manager.3: 10<br />use-open-source-javascript-packages.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [semantic-versioning](https://github.com/enkidevs/curriculum/tree/master/javascript/npm/intro-npm/semantic-versioning.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | npm-publish.3: 10<br />use-open-source-javascript-packages.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -1844,5 +1844,5 @@
  #### :hammer_and_wrench:  Write robust React applications using Default Props and Prop Types 
 
 
-> :robot: Last generated at Mon, 30 Apr 2018 10:01:25 GMT
+> :robot: Last generated at Tue, 01 May 2018 10:01:13 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
