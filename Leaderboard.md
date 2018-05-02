@@ -393,9 +393,7 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
    (linesAdded * 2) + linesDeleted
 ```
 
-Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch.
+Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-
-
-> :robot: Last generated at Wed, 02 May 2018 12:14:24 GMT
+> :robot: Last generated at Wed, 02 May 2018 15:21:29 GMT
