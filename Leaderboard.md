@@ -56,27 +56,27 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>262</td>
-<td>52</td>
-<td>152</td>
-<td>1</td>
-<td>1</td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
+<td>2375</td>
+<td>1144</td>
+<td>27</td>
+<td>10</td>
+<td>10</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>24</td>
+<tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
+<td>272</td>
+<td>55</td>
+<td>155</td>
 <td>2</td>
-<td>2</td>
-<td>8</td>
-<td>2</td>
+<td>1</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
-<td>3</td>
+<td>8</td>
 <td>0</td>
 <td>0</td>
-<td>3</td>
+<td>8</td>
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
@@ -275,18 +275,18 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1052536</td>
-<td>357287</td>
-<td>336892</td>
-<td>210</td>
-<td>172</td>
+<td>1054887</td>
+<td>358429</td>
+<td>336917</td>
+<td>212</td>
+<td>180</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>86149</td>
-<td>32894</td>
-<td>20144</td>
-<td>42</td>
+<td>86159</td>
+<td>32897</td>
+<td>20147</td>
+<td>43</td>
 <td>35</td>
 <td>:building_construction:</td>
 </tr>
@@ -299,10 +299,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
-<td>31620</td>
+<td>31625</td>
 <td>13570</td>
 <td>4153</td>
-<td>87</td>
+<td>92</td>
 <td>48</td>
 <td>:building_construction:</td>
 </tr>
@@ -455,4 +455,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 14 May 2018 10:01:01 GMT
+> :robot: Last generated at Tue, 15 May 2018 10:00:57 GMT
