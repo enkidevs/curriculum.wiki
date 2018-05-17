@@ -204,10 +204,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/weak-vs-strict-equality-operator.md) | :white_check_mark: | :baby: introduction | evaluate-expressions.5: 10<br />evaluate-expressions.4: 10<br />identify-syntax.2: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [truthy-falsy](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy.md) | :white_check_mark: | :baby: introduction | identify-syntax.2: 10<br />evaluate-expressions.5: 10<br />evaluate-expressions.4: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [truthy-falsy-gotchas](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy-gotchas.md) | :white_check_mark: | :baby: introduction | identify-syntax.2: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10<br />evaluate-expressions.5: 10<br />evaluate-expressions.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [the-difference-between-null-undefined-and-nan](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/the-difference-between-null-undefined-and-nan.md) | :white_check_mark: | :baby: introduction | identify-syntax.2: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/weak-vs-strict-equality-operator.md) | :white_check_mark: | :baby: introduction | evaluate-expressions.5: 10<br />evaluate-expressions.4: 10<br />javascript-syntax.2: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 2 | [truthy-falsy](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy.md) | :white_check_mark: | :baby: introduction | javascript-syntax.2: 10<br />evaluate-expressions.5: 10<br />evaluate-expressions.4: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [truthy-falsy-gotchas](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy-gotchas.md) | :white_check_mark: | :baby: introduction | javascript-syntax.2: 10<br />evaluate-expressions.3: 10<br />evaluate-expressions.10: 10<br />evaluate-expressions.5: 10<br />evaluate-expressions.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [the-difference-between-null-undefined-and-nan](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/the-difference-between-null-undefined-and-nan.md) | :white_check_mark: | :baby: introduction | javascript-syntax.2: 10<br />evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -217,7 +217,7 @@
 
 | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|
-| [you-can-t-handle-the-truth](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/you-can-t-handle-the-truth.md) | tetris | :baby: introduction<br />:muscle: workout | identify-syntax.2: 1000<br />evaluate-expressions.3: 1000<br />evaluate-expressions.5: 1000<br />evaluate-expressions.4: 1000<br />evaluate-expressions.10: 1000 | :white_check_mark: |
+| [you-can-t-handle-the-truth](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/you-can-t-handle-the-truth.md) | tetris | :baby: introduction<br />:muscle: workout | javascript-syntax.2: 1000<br />evaluate-expressions.3: 1000<br />evaluate-expressions.5: 1000<br />evaluate-expressions.4: 1000<br />evaluate-expressions.10: 1000 | :white_check_mark: |
 
 #### 9. [strings](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings/README.md)
 
@@ -305,8 +305,8 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [functions-return-undefined-by-default](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-return-undefined-by-default.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [check-if-a-function-exists](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/check-if-a-function-exists.md) | :white_check_mark: | :x: | write-expressions.9: 10<br />functions.8: 10<br />control-flow.5: 10<br />control-flow.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/setting-default-values-with-short-circuiting.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | write-expressions.5: 10<br />functions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [check-if-a-function-exists](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/check-if-a-function-exists.md) | :white_check_mark: | :x: | evaluate-expressions.9: 10<br />functions.8: 10<br />control-flow.5: 10<br />control-flow.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/setting-default-values-with-short-circuiting.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.5: 10<br />functions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [anonymous-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/anonymous-functions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.4: 10<br />functions.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [iife-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/iife-pattern.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.4: 10<br />functions.5: 10<br />functions.6: 10<br />functions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 6 | [functions-are-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-are-objects.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | functions.4: 10<br />functions.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -653,7 +653,7 @@
 | 2 | [js-practice-class-inheritance-i](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/js-practice-class-inheritance-i.md) | codewars | :x: | prototype-inherit.0: 1000<br />prototype-inherit.1: 1000 | :x: |
 | 3 | [js-practice-getters](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/js-practice-getters.md) | codewars | :x: | prototype-class.0: 1000<br />prototype-class.1: 1000<br />prototype-class.2: 1000 | :x: |
 | 4 | [js-practice-setters](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/js-practice-setters.md) | codewars | :x: | prototype-class.0: 1000<br />prototype-class.1: 1000<br />prototype-class.2: 1000 | :x: |
-| 5 | [js-practice-class-inheritance-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/js-practice-class-inheritance-ii.md) | codewars | :x: | prototype-class.0: 1000<br />prototype-class.1: 1000<br />prototype-class.2: 1000<br />prototype-prototype.0: 1000 | :x: |
+| 5 | [js-practice-class-inheritance-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/js-practice-class-inheritance-ii.md) | codewars | :x: | prototype-class.0: 1000<br />prototype-class.1: 1000<br />prototype-class.2: 1000<br />prototype-inherit.0: 1000 | :x: |
 | 6 | [js-practice-classes-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/js-practice-classes-ii.md) | codewars | :x: | prototype-class.0: 1000<br />prototype-class.1: 1000<br />prototype-class.2: 1000 | :x: |
 
 **Game**:
@@ -1172,8 +1172,8 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [automatic-compilation-for-node-with-nodemon](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/automatic-compilation-for-node-with-nodemon.md) | :white_check_mark: | :x: | node-developer-environment.5: 20<br />use-modules.2: 20 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | node-developer-environment.6: 20<br />use-modules.2: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | node-developer-environment.6: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | node-developer-environment.5: 20<br />use-modules.2: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | node-developer-environment.5: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [bulk-write-in-node-with-cork](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/bulk-write-in-node-with-cork.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | node-standard-library-os.0: 20<br />read-and-write-streams.1: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
@@ -1192,7 +1192,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura<br />:squid: deep | node-standard-library-os.5: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [avoid-command-injection](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/avoid-command-injection.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | node-standard-library-os.5: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [node-os-module](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-os-module.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | node-standard-library-os.7: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [node-os-module](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-os-module.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | node-standard-library-os.6: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -1606,81 +1606,81 @@
   3. :x:  Create events handlers for events relating to Document elements 
 ### core
  #### :x:  Evaluate JavaScript Expressions
-  0. :white_check_mark:  Accurately predict the return value of simple numeric JavaScript expressions
-  1. :white_check_mark:  Accurately predict the return value of complex numeric JavaScript expressions
-  2. :white_check_mark:  Accurately predict the return value of simple string JavaScript expressions
-  3. :white_check_mark:  Accurately predict the return value of complex string JavaScript expressions
-  4. :white_check_mark:  Accurately predict the return value of simple boolean JavaScript expressions
-  5. :white_check_mark:  Accurately predict the return value of complex boolean JavaScript expressions
-  6. :white_check_mark:  Accurately predict the result of simple JavaScript expressions operating on a data structure
-  7. :white_check_mark:  Accurately predict the result of complex JavaScript expressions operating on a data structure
+  0. :x:  Accurately predict the return value of simple numeric JavaScript expressions
+  1. :x:  Accurately predict the return value of complex numeric JavaScript expressions
+  2. :x:  Accurately predict the return value of simple string JavaScript expressions
+  3. :x:  Accurately predict the return value of complex string JavaScript expressions
+  4. :x:  Accurately predict the return value of simple boolean JavaScript expressions
+  5. :x:  Accurately predict the return value of complex boolean JavaScript expressions
+  6. :x:  Accurately predict the result of simple JavaScript expressions operating on a data structure
+  7. :x:  Accurately predict the result of complex JavaScript expressions operating on a data structure
   8. :x:  Accurately predict the result of complex data structure access operations
   9. :x:  Accurately predict the return value of function or constructor
-  10. :white_check_mark:  Accurately predict the type of a given expression 
- #### :white_check_mark:  Identify and handle exceptions in JavaScript
-  0. :white_check_mark:  Distinguish JavaScript error types
-  1. :white_check_mark:  Identify the type of exception thrown from a JavaScript stack trace
-  2. :white_check_mark:  Use a try..catch block to handle an exception
-  3. :white_check_mark:  Create and throw a custom error type
-  4. :white_check_mark:  Use the debugger statement with a JavaScript debugger 
- #### :white_check_mark:  Identify and use JavaScript's data types and structures and their respective operations
-  0. :white_check_mark:  Identify primitive types in JavaScript
-  1. :white_check_mark:  Use primitive operators to operate on primitive types
-  2. :white_check_mark:  Identify data structures in JavaScript
-  3. :white_check_mark:  Use built-in data structures in JavaScript
-  4. :white_check_mark:  Perform primitive operations on data structures in JavaScript
-  5. :white_check_mark:  Access deeply nested data structures
-  6. :white_check_mark:  Functionally iterate over a data structure 
- #### :white_check_mark:  Identify JavaScript Syntax
-  0. :white_check_mark:  Identify JavaScript control structures
-  1. :white_check_mark:  Identify JavaScript statements
-  2. :white_check_mark:  Evaluate the validity of JavaScript syntax 
- #### :white_check_mark:  Perform and manage asynchronous operations in JavaScript
-  0. :white_check_mark:  Use callbacks to asynchronously execute code
-  1. :white_check_mark:  Explain the event loop in JavaScript
-  2. :white_check_mark:  Use Promises to perform sequential asynchronous operations
-  3. :white_check_mark:  Use `async` and `await` to create asynchronously resolving generator functions 
- #### :white_check_mark:  Use and manipulate the execution context of a function in JavaScript
-  0. :white_check_mark:  Use `bind` to produce a bound function
-  1. :white_check_mark:  Use `call` and `apply` to call a function with an explicit `this` value
-  2. :white_check_mark:  Use `this` to store properties on an execution context
-  3. :white_check_mark:  Use `this` to modify an instance's properties
-  4. :white_check_mark:  Identify what the value of `this` is given a line in a code snippet 
- #### :white_check_mark:  Use control flow structures to control the flow of a program in JavaScript
-  0. :white_check_mark:  Make a decision about which control flow structure to use in order to execute statements in the correct logical sequence
-  1. :white_check_mark:  Demonstrate the use of if statements
-  2. :white_check_mark:  Demonstrate the use of switch statements
-  3. :white_check_mark:  Demonstrate the use of for, for of, for in loops
-  4. :white_check_mark:  Demonstrate the use of while loops
-  5. :white_check_mark:  Demonstrate the use of creating and calling functions
-  6. :white_check_mark:  Demonstrate the use of using a try..catch block to handle exceptions programmatically 
- #### :white_check_mark:  Use functions in JavaScript
-  0. :white_check_mark:  Write a function
-  1. :white_check_mark:  Write a parameterized function
-  2. :white_check_mark:  Write a parameterized function with defaults
-  3. :white_check_mark:  Write a named function
-  4. :white_check_mark:  Write an anonymous function
-  5. :white_check_mark:  Recognize the rules of variable scope with respect to functions
-  6. :white_check_mark:  Use variable scope to effectively encapsulate code by function
-  7. :white_check_mark:  Use variable scope to effectively constrain the memory use of a parameterized function
-  8. :white_check_mark:  Distinguish between function expressions and named functions 
+  10. :x:  Accurately predict the type of a given expression 
+ #### :x:  Identify and handle exceptions in JavaScript
+  0. :x:  Distinguish JavaScript error types
+  1. :x:  Identify the type of exception thrown from a JavaScript stack trace
+  2. :x:  Use a try..catch block to handle an exception
+  3. :x:  Create and throw a custom error type
+  4. :x:  Use the debugger statement with a JavaScript debugger 
+ #### :x:  Identify and use JavaScript's data types and structures and their respective operations
+  0. :x:  Identify primitive types in JavaScript
+  1. :x:  Use primitive operators to operate on primitive types
+  2. :x:  Identify data structures in JavaScript
+  3. :x:  Use built-in data structures in JavaScript
+  4. :x:  Perform primitive operations on data structures in JavaScript
+  5. :x:  Access deeply nested data structures
+  6. :x:  Functionally iterate over a data structure 
+ #### :x:  Identify JavaScript Syntax
+  0. :x:  Identify JavaScript control structures
+  1. :x:  Identify JavaScript statements
+  2. :x:  Evaluate the validity of JavaScript syntax 
+ #### :x:  Perform and manage asynchronous operations in JavaScript
+  0. :x:  Use callbacks to asynchronously execute code
+  1. :x:  Explain the event loop in JavaScript
+  2. :x:  Use Promises to perform sequential asynchronous operations
+  3. :x:  Use `async` and `await` to create asynchronously resolving generator functions 
+ #### :x:  Use and manipulate the execution context of a function in JavaScript
+  0. :x:  Use `bind` to produce a bound function
+  1. :x:  Use `call` and `apply` to call a function with an explicit `this` value
+  2. :x:  Use `this` to store properties on an execution context
+  3. :x:  Use `this` to modify an instance's properties
+  4. :x:  Identify what the value of `this` is given a line in a code snippet 
+ #### :x:  Use control flow structures to control the flow of a program in JavaScript
+  0. :x:  Make a decision about which control flow structure to use in order to execute statements in the correct logical sequence
+  1. :x:  Demonstrate the use of if statements
+  2. :x:  Demonstrate the use of switch statements
+  3. :x:  Demonstrate the use of for, for of, for in loops
+  4. :x:  Demonstrate the use of while loops
+  5. :x:  Demonstrate the use of creating and calling functions
+  6. :x:  Demonstrate the use of using a try..catch block to handle exceptions programmatically 
+ #### :x:  Use functions in JavaScript
+  0. :x:  Write a function
+  1. :x:  Write a parameterized function
+  2. :x:  Write a parameterized function with defaults
+  3. :x:  Write a named function
+  4. :x:  Write an anonymous function
+  5. :x:  Recognize the rules of variable scope with respect to functions
+  6. :x:  Use variable scope to effectively encapsulate code by function
+  7. :x:  Use variable scope to effectively constrain the memory use of a parameterized function
+  8. :x:  Distinguish between function expressions and named functions 
  #### :x:  Use prototypes to create class-like objects in JavaScript
   0. :x:  Use a constructor function and the execution context of that function to produce an instance with particular properties
   1. :x:  Use the prototype of the constructor function to set methods on instances produced by the constructor function
   2. :x:  Modify the instance using a prototype method 
  #### :x:  Use prototypes to create class-like objects in JavaScript
-  0. :white_check_mark:  Set the prototype of the constructor function to inherit methods on instances produced by the constructor function
+  0. :x:  Set the prototype of the constructor function to inherit methods on instances produced by the constructor function
   1. :x:  Modify the instance using an inherited prototype's method 
- #### :white_check_mark:  Use the standard library to perform common operations on data with JavaScript
-  0. :white_check_mark:  Perform common string manipulation tasks
-  1. :white_check_mark:  Perform math operations, use the `Math` built-in library
-  2. :white_check_mark:  Accurately perform type-casting operations
-  3. :white_check_mark:  Use Console methods to output data
-  4. :white_check_mark:  Perform collection manipulation with Array methods (`map`, `filter`, `reduce`, etc)
-  5. :white_check_mark:  Perform Date manipulation operations, use the `Date` built-in library 
+ #### :x:  Use the standard library to perform common operations on data with JavaScript
+  0. :x:  Perform common string manipulation tasks
+  1. :x:  Perform math operations, use the `Math` built-in library
+  2. :x:  Accurately perform type-casting operations
+  3. :x:  Use Console methods to output data
+  4. :x:  Perform collection manipulation with Array methods (`map`, `filter`, `reduce`, etc)
+  5. :x:  Perform Date manipulation operations, use the `Date` built-in library 
  #### :x:  Write Javascript Expressions
-  0. :white_check_mark:  Write simple expressions in JavaScript using each data type
-  1. :white_check_mark:  Compose simple expressions into complex expressions
+  0. :x:  Write simple expressions in JavaScript using each data type
+  1. :x:  Compose simple expressions into complex expressions
   2. :x:  Decompose complex expressions into simple expressions 
 ### ecmascript-2015
  #### :x:  Use async await to manage asynchronous operations
@@ -1735,92 +1735,92 @@
   2. :x:  Use Reflect to use the internal default behavior of proxy methods 
  #### :x:  Use updates to functions to create more expressive functions
   0. :x:  Use Arrow Functions
-  1. :white_check_mark:  Use Generator Functions
+  1. :x:  Use Generator Functions
   2. :x:  Use parameter defaults
   3. :x:  Use the rest operator `...` to capture additional parameters 
 ### nodejs
- #### :white_check_mark:  Identify and use common design patterns
-  0. :white_check_mark:  Identify and use the factory module design pattern
-  1. :white_check_mark:  Identify and use the middleware pipeline design pattern
-  2. :white_check_mark:  Use conventional property names for common objects
-  3. :white_check_mark:  Use industry conventions to handle synchronous exceptions
-  4. :white_check_mark:  Use industry conventions to handle type errors
-  5. :white_check_mark:  Use industry conventions to catch asynchronous errors
-  6. :white_check_mark:  Identify and use the revealing module pattern
-  7. :white_check_mark:  Use a linter with JavaScript
-  8. :white_check_mark:  Distinguish between operational and programmer error 
+ #### :x:  Identify and use common design patterns
+  0. :x:  Identify and use the factory module design pattern
+  1. :x:  Identify and use the middleware pipeline design pattern
+  2. :x:  Use conventional property names for common objects
+  3. :x:  Use industry conventions to handle synchronous exceptions
+  4. :x:  Use industry conventions to handle type errors
+  5. :x:  Use industry conventions to catch asynchronous errors
+  6. :x:  Identify and use the revealing module pattern
+  7. :x:  Use a linter with JavaScript
+  8. :x:  Distinguish between operational and programmer error 
  #### :x:  Read and write Streams
-  0. :white_check_mark:  Use `pipe` to read from a streaming interface
-  1. :white_check_mark:  Use `write` to write to a stream
+  0. :x:  Use `pipe` to read from a streaming interface
+  1. :x:  Use `write` to write to a stream
   2. :x:  Use `pause` and `resume` effectively to pause and resume streams
   3. :x:  Use stream events to robustly handle a stream's states 
  #### :x:  Set up and use a Node developer environment
-  0. :white_check_mark:  Install Node.js on your system
+  0. :x:  Install Node.js on your system
   1. :x:  Manage versions of Node.js with a version manager
-  2. :white_check_mark:  Install a package manager for Node.js
+  2. :x:  Install a package manager for Node.js
   3. :x:  Install a debugger for Node.js
   4. :x:  Install build tools for Node.js
-  5. :white_check_mark:  Use the `node` interpreter to execute JavaScript 
+  5. :x:  Use the `node` interpreter to execute JavaScript 
  #### :x:  Use events to manage asynchronous operations
-  0. :white_check_mark:  Create an `EventEmitter`
-  1. :white_check_mark:  Listen for events on an `EventEmitter`
-  2. :white_check_mark:  Emit events on an `EventEmitter`
+  0. :x:  Create an `EventEmitter`
+  1. :x:  Listen for events on an `EventEmitter`
+  2. :x:  Emit events on an `EventEmitter`
   3. :x:  Emit events in response to input to the process 
  #### :x:  Use express to create a web server
-  0. :white_check_mark:  Create an express app, bound to a port
-  1. :white_check_mark:  Use an express app to respond to HTTP requests
-  2. :white_check_mark:  Use the express Router to organize route handlers
+  0. :x:  Create an express app, bound to a port
+  1. :x:  Use an express app to respond to HTTP requests
+  2. :x:  Use the express Router to organize route handlers
   3. :x:  Use the express Router & Request object to receive parameters from the URL
-  4. :white_check_mark:  Use middleware with express to parse requests or preprocess responses
+  4. :x:  Use middleware with express to parse requests or preprocess responses
   5. :x:  Use parameters from the Request in a route handler
   6. :x:  Use middleware to log incoming requests and outgoing responses
-  7. :white_check_mark:  Use the Response object API to send a properly formatted HTTP response (status code, headers, etc)
-  8. :white_check_mark:  Use a server-side rendering package to render HTML containing data from the server
-  9. :white_check_mark:  Catch server and request errors and properly respond to the request with information about the error 
- #### :white_check_mark:  Use modules to add functionality to your code
-  0. :white_check_mark:  Create a module from a single file with exported functions to reuse code
-  1. :white_check_mark:  Import a module into another file from somewhere else in your project
-  2. :white_check_mark:  Import a module from the npm registry
-  3. :white_check_mark:  Import a module from git 
+  7. :x:  Use the Response object API to send a properly formatted HTTP response (status code, headers, etc)
+  8. :x:  Use a server-side rendering package to render HTML containing data from the server
+  9. :x:  Catch server and request errors and properly respond to the request with information about the error 
+ #### :x:  Use modules to add functionality to your code
+  0. :x:  Create a module from a single file with exported functions to reuse code
+  1. :x:  Import a module into another file from somewhere else in your project
+  2. :x:  Import a module from the npm registry
+  3. :x:  Import a module from git 
  #### :x:  Use the standard library to interact with your operating system
-  0. :white_check_mark:  Use the standard library to interact with the file system
+  0. :x:  Use the standard library to interact with the file system
   1. :x:  Use the standard library to issue network requests and listen for responses
-  2. :white_check_mark:  Use the standard library to listen for network requests and issue responses
+  2. :x:  Use the standard library to listen for network requests and issue responses
   3. :x:  Use the standard library to interact with device ports
   4. :x:  Use the standard library to encrypt and decrypt data
-  5. :white_check_mark:  Use the standard library to manage child processes
-  6. :white_check_mark:  Use the standard library to monitor the running process 
+  5. :x:  Use the standard library to manage child processes
+  6. :x:  Use the standard library to monitor the running process 
 ### npm
  #### :x:  Integrate `npm` as your default tasks and modules manager
-  0. :white_check_mark:  Use `package.json` to manage dependencies
-  1. :white_check_mark:  Use `package.json` to manage build scripts
+  0. :x:  Use `package.json` to manage dependencies
+  1. :x:  Use `package.json` to manage build scripts
   2. :x:  Use `package.json` to manage testing
-  3. :white_check_mark:  Use `package.json` to manage a script toolchain 
+  3. :x:  Use `package.json` to manage a script toolchain 
  #### :x:  Use open source JavaScript packages
-  0. :white_check_mark:  Search the NPM repository for open-source code to solve a problem
-  1. :white_check_mark:  Distinguish between badly and well maintained packages as a benefit or cost factor
-  2. :white_check_mark:  Assess security vulnerabilities in an open-source JavaScript package as a benefit or cost factor
-  3. :white_check_mark:  Distinguish the effectiveness of documentation in an open-source JavaScript package as a benefit or cost factor
+  0. :x:  Search the NPM repository for open-source code to solve a problem
+  1. :x:  Distinguish between badly and well maintained packages as a benefit or cost factor
+  2. :x:  Assess security vulnerabilities in an open-source JavaScript package as a benefit or cost factor
+  3. :x:  Distinguish the effectiveness of documentation in an open-source JavaScript package as a benefit or cost factor
   4. :x:  Distinguish the test coverage of a package as a benefit or cost factor
-  5. :white_check_mark:  Distinguish a package for performance optimization as a benefit or cost factor
-  6. :white_check_mark:  Evaluate a package for it's ability to improve expressiveness as a benefit factor
+  5. :x:  Distinguish a package for performance optimization as a benefit or cost factor
+  6. :x:  Evaluate a package for it's ability to improve expressiveness as a benefit factor
   7. :x:  Evaluate a package's install size as a cost factor
   8. :x:  Evaluate the licensing of a package as a cost factor
-  9. :white_check_mark:  Evaluate the opinion of the community as a benefit factor
+  9. :x:  Evaluate the opinion of the community as a benefit factor
   10. :x:  Evaluate the opinion of the community as a cost factor
   11. :x:  Effectively weigh benefit and cost factors to choose open source packages
-  12. :white_check_mark:  Create a dependency maintenance task to monitor package updates 
+  12. :x:  Create a dependency maintenance task to monitor package updates 
  #### :x:  Use the npm online repository to publish a module
-  0. :white_check_mark:  Publish a module to the public NPM registry
-  1. :white_check_mark:  Publish a module to a private NPM registry
-  2. :white_check_mark:  Update a module on an NPM registry
-  3. :white_check_mark:  Use SemVer to version your package
+  0. :x:  Publish a module to the public NPM registry
+  1. :x:  Publish a module to a private NPM registry
+  2. :x:  Update a module on an NPM registry
+  3. :x:  Use SemVer to version your package
   4. :x:  Use a generated documentation package to document your API
   5. :x:  Write a simple code example for your documentation
-  6. :white_check_mark:  Create a quickstart for your documentation
-  7. :white_check_mark:  Create unit tests for your API
-  8. :white_check_mark:  Create integration tests for your module
-  9. :white_check_mark:  Configure authorship and communication references in your `package.json` to provide support for your package
+  6. :x:  Create a quickstart for your documentation
+  7. :x:  Create unit tests for your API
+  8. :x:  Create integration tests for your module
+  9. :x:  Configure authorship and communication references in your `package.json` to provide support for your package
   10. :x:  Choose a license for your package 
 ### react
  #### :x:  Create and Alter State across the Component Hierarchy
@@ -1844,5 +1844,5 @@
  #### :hammer_and_wrench:  Write robust React applications using Default Props and Prop Types 
 
 
-> :robot: Last generated at Wed, 16 May 2018 10:11:42 GMT
+> :robot: Last generated at Thu, 17 May 2018 10:11:37 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

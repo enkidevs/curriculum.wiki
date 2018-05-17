@@ -56,9 +56,9 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [printing-to-the-console](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/printing-to-the-console.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [printing-to-the-console](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/printing-to-the-console.md) | :white_check_mark: | :x: | identify-python-syntax.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/arithmetic-operators.md) | :white_check_mark: | :x: | native-types-operations.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [more-complex-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/more-complex-arithmetic-operators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [more-complex-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/more-complex-arithmetic-operators.md) | :white_check_mark: | :x: | native-types-operations.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [execution-order-of-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/execution-order-of-arithmetic-operators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [simple-way-of-swapping-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/simple-way-of-swapping-variables.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 6 | [indentation-and-commenting](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/indentation-and-commenting.md) | :white_check_mark: | :x: | identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -828,38 +828,38 @@
  #### :x:  Accurately describe a wide range of data structures and relevant uses
   0. :x:  Use Python's Iterator types to solve a problem requiring representation of a linear sequence
   1. :x:  Use Python's Mapping types to solve a problem requiring representation of a non-sequenced set or O(1) data structure access
-  2. :white_check_mark:  Use Python's Set types to solve a problem requiring unique sets of data
-  3. :white_check_mark:  Use a binary structure to hold binary data
+  2. :x:  Use Python's Set types to solve a problem requiring unique sets of data
+  3. :x:  Use a binary structure to hold binary data
   4. :x:  Use the standard library's functions for heapq to solve a problem requiring a priority queue
-  5. :white_check_mark:  Use Python's string type to solve a problem requiring the reformatting of data 
+  5. :x:  Use Python's string type to solve a problem requiring the reformatting of data 
  #### :x:  Effectively store and manipulate data using Python standard data structures
-  0. :white_check_mark:  Access deeply nested data structures
-  1. :white_check_mark:  Store data in deeply nested data structures
+  0. :x:  Access deeply nested data structures
+  1. :x:  Store data in deeply nested data structures
   2. :x:  Transform arbitrarily formatted data into another format
-  3. :white_check_mark:  Format data for transport across a network
-  4. :white_check_mark:  Encode data in a standard data carrying format (json, xml, csv, etc)
-  5. :white_check_mark:  Load data into a data structure to support an algorithm's efficient execution
-  6. :white_check_mark:  Recognize the rules respective to references in data structures, and their effects on garbage collection 
+  3. :x:  Format data for transport across a network
+  4. :x:  Encode data in a standard data carrying format (json, xml, csv, etc)
+  5. :x:  Load data into a data structure to support an algorithm's efficient execution
+  6. :x:  Recognize the rules respective to references in data structures, and their effects on garbage collection 
  #### :x:  Identify and use native Types in Python and their respective primitive operations
-  0. :white_check_mark:  Recognize and use boolean values and boolean operations
+  0. :x:  Recognize and use boolean values and boolean operations
   1. :x:  Recognize and predict the result of a comparison operation between all built-in types
-  2. :white_check_mark:  Recognize and effectively use the numeric types and their respective operations
-  3. :white_check_mark:  Recognize and use built-in iterator types
-  4. :white_check_mark:  Recognize and use built-in sequence types and their respective operations
-  5. :white_check_mark:  Recognize and use set types and their respective operations
-  6. :white_check_mark:  Recognize and use mapping types and their respective operations
-  7. :white_check_mark:  Recognize and use context management types and their respective operations
-  8. :white_check_mark:  Recognize and use date types and their respective operations
-  9. :white_check_mark:  Recognize and use enumerators and their respective operations
-  10. :white_check_mark:  Recognize and use error types and their respective causes
-  11. :white_check_mark:  Recognize and use binary types and their respective operations 
- #### :white_check_mark:  Identify Python Syntax
-  0. :white_check_mark:  Identify Python control structures
-  1. :white_check_mark:  Identify Python statements
-  2. :white_check_mark:  Evaluate the validity of Python syntax 
+  2. :x:  Recognize and effectively use the numeric types and their respective operations
+  3. :x:  Recognize and use built-in iterator types
+  4. :x:  Recognize and use built-in sequence types and their respective operations
+  5. :x:  Recognize and use set types and their respective operations
+  6. :x:  Recognize and use mapping types and their respective operations
+  7. :x:  Recognize and use context management types and their respective operations
+  8. :x:  Recognize and use date types and their respective operations
+  9. :x:  Recognize and use enumerators and their respective operations
+  10. :x:  Recognize and use error types and their respective causes
+  11. :x:  Recognize and use binary types and their respective operations 
+ #### :x:  Identify Python Syntax
+  0. :x:  Identify Python control structures
+  1. :x:  Identify Python statements
+  2. :x:  Evaluate the validity of Python syntax 
  #### :x:  Set up a Python Developer Environment
-  0. :white_check_mark:  Install and run Python 2
-  1. :white_check_mark:  Install and run Python 3
+  0. :x:  Install and run Python 2
+  1. :x:  Install and run Python 3
   2. :x:  Install and run a Python Notebook locally
   3. :x:  Install pip
   4. :x:  Install other python package managers
@@ -873,63 +873,63 @@
   2. :x:  Distinguish iterators from sequences
   3. :x:  Identify Python's native iterables
   4. :x:  Use the `iter` and `next` functions to create an iterable 
- #### :white_check_mark:  Use control structures to control the flow of a program in Python
-  0. :white_check_mark:  Make a decision about which control flow structure to use in order to execute statements in the correct logical sequence
-  1. :white_check_mark:  Demonstrate the use of if statements
-  2. :white_check_mark:  Demonstrate the use of for loops
-  3. :white_check_mark:  Demonstrate the use of while loops
-  4. :white_check_mark:  Demonstrate the use of creating and calling functions
-  5. :white_check_mark:  Demonstrate the use of deferred execution of a code block 
+ #### :x:  Use control structures to control the flow of a program in Python
+  0. :x:  Make a decision about which control flow structure to use in order to execute statements in the correct logical sequence
+  1. :x:  Demonstrate the use of if statements
+  2. :x:  Demonstrate the use of for loops
+  3. :x:  Demonstrate the use of while loops
+  4. :x:  Demonstrate the use of creating and calling functions
+  5. :x:  Demonstrate the use of deferred execution of a code block 
  #### :x:  Use functions in Python
-  0. :white_check_mark:  Write a function
-  1. :white_check_mark:  Write a parameterized function
-  2. :white_check_mark:  Write a parameterized function with defaults
-  3. :white_check_mark:  Recognize the rules of variable scope with respect to functions
+  0. :x:  Write a function
+  1. :x:  Write a parameterized function
+  2. :x:  Write a parameterized function with defaults
+  3. :x:  Recognize the rules of variable scope with respect to functions
   4. :x:  Use variable scope to effectively encapsulate code by function
   5. :x:  Use variable scope to effectively constrain the memory use of a parameterized function 
  #### :x:  Use Modules to structure your code
-  0. :white_check_mark:  Import a module
-  1. :white_check_mark:  Import namespaced modules
-  2. :white_check_mark:  Import code from other files
+  0. :x:  Import a module
+  1. :x:  Import namespaced modules
+  2. :x:  Import code from other files
   3. :x:  Import code from a folder
   4. :x:  Import data
   5. :x:  Import standard library modules
-  6. :white_check_mark:  Import modules installed with a package manager
+  6. :x:  Import modules installed with a package manager
   7. :x:  Write import statements given the folder structure of a module
   8. :x:  Create a module
   9. :x:  Create a module with namespaced modules 
  #### :x:  Use Python’s standard library to interact with the operating system
-  0. :white_check_mark:  Use the standard library to read and write to the file system
+  0. :x:  Use the standard library to read and write to the file system
   1. :x:  Use the standard library to format data into different file formats
   2. :x:  Use the standard library to perform network requests
   3. :x:  Use the standard library to receive network requests
   4. :x:  Use the standard library to persist data to disk
-  5. :white_check_mark:  Use the standard library to interact with input and output streams 
+  5. :x:  Use the standard library to interact with input and output streams 
  #### :x:  Use Python’s standard library to perform common operations on data
-  0. :white_check_mark:  Use the standard library to generate random numbers
-  1. :white_check_mark:  Use the standard library to do complex mathematical calculations
-  2. :white_check_mark:  Use the standard library to do date math
-  3. :white_check_mark:  Use the standard library to do common operations on strings
+  0. :x:  Use the standard library to generate random numbers
+  1. :x:  Use the standard library to do complex mathematical calculations
+  2. :x:  Use the standard library to do date math
+  3. :x:  Use the standard library to do common operations on strings
   4. :x:  Use the standard library to interact with binary data
-  5. :white_check_mark:  Use the standard library to parse formatted strings into data
-  6. :white_check_mark:  Use the standard library to format strings
+  5. :x:  Use the standard library to parse formatted strings into data
+  6. :x:  Use the standard library to format strings
   7. :x:  Use the standard library to encrypt or decrypt data
   8. :x:  Use regular expressions to match or find complex regularized string expressions 
- #### :white_check_mark:  Use the object-oriented features of Python
-  0. :white_check_mark:  Create a class
-  1. :white_check_mark:  Subclass an existing class
-  2. :white_check_mark:  Define an instance method on a class
-  3. :white_check_mark:  Define a class method on a class
-  4. :white_check_mark:  Identify the special methods on the object type
-  5. :white_check_mark:  Emulate a type by implementing it's methods
-  6. :white_check_mark:  Distinguish classes from instances 
+ #### :x:  Use the object-oriented features of Python
+  0. :x:  Create a class
+  1. :x:  Subclass an existing class
+  2. :x:  Define an instance method on a class
+  3. :x:  Define a class method on a class
+  4. :x:  Identify the special methods on the object type
+  5. :x:  Emulate a type by implementing it's methods
+  6. :x:  Distinguish classes from instances 
  #### :x:  Write Tests in Python
   0. :x:  Write an assertion
-  1. :white_check_mark:  Create a unit test
+  1. :x:  Create a unit test
   2. :x:  Create an integration test
-  3. :white_check_mark:  Use standard library python testing tools
-  4. :white_check_mark:  Use open-source python testing tools
-  5. :white_check_mark:  Create a mock to isolate unit tests
+  3. :x:  Use standard library python testing tools
+  4. :x:  Use open-source python testing tools
+  5. :x:  Create a mock to isolate unit tests
   6. :x:  Create a spy to verify the behavior of a function 
 ### functional-programming
  #### :x:  Contrast Functional Programming with Imperative Programming
@@ -1207,5 +1207,5 @@
 40. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
 
 
-> :robot: Last generated at Wed, 16 May 2018 10:11:42 GMT
+> :robot: Last generated at Thu, 17 May 2018 10:11:37 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
