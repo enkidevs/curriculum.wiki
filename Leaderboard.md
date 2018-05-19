@@ -41,6 +41,14 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
+<tr><th scope="row">3</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
 </tbody>
 </table>
 
@@ -73,10 +81,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
-<td>8</td>
+<td>9</td>
 <td>0</td>
 <td>0</td>
-<td>8</td>
+<td>9</td>
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
@@ -242,7 +250,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">18</th><td><a href="https://github.com/lklint">lklint</a></td>
+<tr><th scope="row">18</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -251,6 +259,14 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">19</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">20</th><td><a href="https://github.com/lklint">lklint</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -299,10 +315,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
-<td>31625</td>
+<td>31626</td>
 <td>13570</td>
 <td>4153</td>
-<td>92</td>
+<td>93</td>
 <td>48</td>
 <td>:building_construction:</td>
 </tr>
@@ -455,4 +471,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 18 May 2018 10:01:02 GMT
+> :robot: Last generated at Sat, 19 May 2018 10:00:56 GMT
