@@ -10,8 +10,7 @@
    - [ Course I: Data Structures and Algorithms](#course-i-data-structures-and-algorithms)
    - [ Course II: networking](#course-ii-networking)
 - [ Standards](#standards)
-   - [ data-structures-and-algorithms](#data-structures-and-algorithms)
-   - [ design-patterns](#design-patterns)
+   - [ Data Structures and Algorithms](#data-structures-and-algorithms)
    - [ networking](#networking)
 - [ Aspects](#aspects)
    - [ :baby: Introduction](#baby-introduction)
@@ -368,129 +367,119 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
-### data-structures-and-algorithms
- #### :x:  Analyze the complexity of common data structure access operations
-  0. :x:  Accurately describe the complexity of Array access, search, insertion, and deletion
-  1. :x:  Accurately describe the complexity of Stack access, search, insertion, and deletion
-  2. :x:  Accurately describe the complexity of Queue access, search, insertion, and deletion
-  3. :x:  Accurately describe the complexity of Doubly and Singly Linked List access, search, insertion, and deletion, and contrast the differences
-  4. :x:  Accurately describe the complexity of Hash Table access, search, insertion, and deletion
-  5. :x:  Accurately describe the complexity of Skip List access, search, insertion, and deletion
-  6. :x:  Accurately describe the complexity of Binary Search Tree access, search, insertion, and deletion
-  7. :x:  Accurately describe the complexity of Cartesian Tree access, search, insertion, and deletion
-  8. :x:  Accurately describe the complexity of B-Tree access, search, insertion, and deletion
-  9. :x:  Accurately describe the complexity of Red-Black Tree access, search, insertion, and deletion
-  10. :x:  Accurately describe the complexity of Splay Tree access, search, insertion, and deletion
-  11. :x:  Accurately describe the complexity of AVL Tree access, search, insertion, and deletion
-  12. :x:  Accurately describe the complexity of KD Tree access, search, insertion, and deletion 
- #### :x:  Analyze the complexity of common pathfinding algorithms
-  0. :x:  Accurately describe the complexity of Djkistra's
-  1. :x:  Accurately describe the complexity of A*
-  2. :x:  Accurately describe the complexity of Breadth-First-Search
-  3. :x:  Accurately describe the complexity of Depth-First-Search in an arboreal graph 
- #### :x:  Analyze the complexity of common search and sort algorithms
-  0. :x:  Analyze and accurately predict the complexity of linear searches
-  1. :x:  Analyze and accurately predict the complexity of other searching algorithms
-  2. :x:  Analyze and accurately predict the complexity of sorting algorithms 
- #### :x:  Identify graph data structures and their usage
-  0. :x:  Identify a linked list
-  1. :x:  Identify an arboreal graph
-  2. :x:  Identify a binary tree
-  3. :x:  Identify a red-black tree
-  4. :x:  Identify a graph
-  5. :x:  Define directionality, cyclical, connected, complete, and weighted in reference to properties of graphs
-  6. :x:  Classify diagrams of graphs as having directionality or not, being cyclic or acyclic, connected or not, complete or incomplete, weighted or not 
- #### :x:  Identify linear collection data structures and their usage
-  0. :x:  Identify Linked Lists
-  1. :x:  Identify a Stack
-  2. :x:  Identify a Queue
-  3. :x:  Identify Indexable Ordered Sets (arrays, lists)
-  4. :x:  Identify a use case for a Linked List
-  5. :x:  Identify a use case for a Stack
-  6. :x:  Identify a use case for a Queue
-  7. :x:  Identify a use case for a Indexable Ordered Set 
- #### :x:  Identify unordered collection data structures and their usage
-  0. :x:  Identify a Hash Map
-  1. :x:  Identify a Set
-  2. :x:  Identify a use case for a Hash Map
-  3. :x:  Identify a use case for a Set 
- #### :x:  Implement and use graph data structures
-  0. :x:  Implement a Tree
-  1. :x:  Use a tree appropriately to solve a problem
-  2. :x:  Implement a binary tree
-  3. :x:  Use a binary tree appropriately to solve a problem
-  4. :x:  Implement a red-black tree
-  5. :x:  Use a red-black tree appropriately to solve a problem
-  6. :x:  Implement a graph data structure
-  7. :x:  Write an algorithm to identify if a graph is cyclic
-  8. :x:  Write an algorithm to identify if a graph is complete
-  9. :x:  Implement and Use a directed graph appropriately to solve a problem
-  10. :x:  Implement and Use an undirected graph appropriately to solve a problem
-  11. :x:  Implement and Use a weighted graph appropriately to solve a problem 
- #### :x:  Implement and use linear collection data structures
-  0. :x:  Implement a Linked List and use it to solve a problem
-  1. :x:  Implement a Stack and use it to solve a problem
-  2. :x:  Implement a Queue and use it to solve a problem
-  3. :x:  Implement a Indexable Ordered Sets (arrays, skip lists, etc) to solve a problem 
- #### :x:  Implement and use unordered collection data structures
-  0. :x:  Implement a Hash Map and use it to solve a problem
-  1. :x:  Implement a Set and use it to solve a problem 
-### design-patterns
- #### :x:  Identify, describe, and implement Behavioral Design Patterns
-  0. :x:  Implement and describe the Observer Pattern
-  1. :x:  Implement and describe the State Pattern
-  2. :x:  Implement and describe the Strategy Pattern
-  3. :x:  Implement and describe the Template Method
-  4. :x:  Implement and describe the Visitor Pattern 
- #### :hammer_and_wrench:  Identify, describe, and implement Creational Design Patterns 
- #### :x:  Identify, describe, and implement Structural Design Patterns
-  0. :x:  Implement and describe the Proxy Pattern 
+### Data Structures and Algorithms
+#### :x: Identify linear collection data structures and their usage
+ 0. :x: Identify Linked Lists
+ 1. :x: Identify a Stack
+ 2. :x: Identify a Queue
+ 3. :x: Identify Indexable Ordered Sets (arrays, lists)
+ 4. :x: Identify a use case for a Linked List
+ 5. :x: Identify a use case for a Stack
+ 6. :x: Identify a use case for a Queue
+ 7. :x: Identify a use case for a Indexable Ordered Set
+#### :x: Identify unordered collection data structures and their usage
+ 0. :x: Identify a Hash Map
+ 1. :x: Identify a Set
+ 2. :x: Identify a use case for a Hash Map
+ 3. :x: Identify a use case for a Set
+#### :x: Identify graph data structures and their usage
+ 0. :x: Identify a linked list
+ 1. :x: Identify an arboreal graph
+ 2. :x: Identify a binary tree
+ 3. :x: Identify a red-black tree
+ 4. :x: Identify a graph
+ 5. :x: Define directionality, cyclical, connected, complete, and weighted in reference to properties of graphs
+ 6. :x: Classify diagrams of graphs as having directionality or not, being cyclic or acyclic, connected or not, complete or incomplete, weighted or not
+#### :x: Implement and use linear collection data structures
+ 0. :x: Implement a Linked List and use it to solve a problem
+ 1. :x: Implement a Stack and use it to solve a problem
+ 2. :x: Implement a Queue and use it to solve a problem
+ 3. :x: Implement a Indexable Ordered Sets (arrays, skip lists, etc) to solve a problem
+#### :x: Implement and use unordered collection data structures
+ 0. :x: Implement a Hash Map and use it to solve a problem
+ 1. :x: Implement a Set and use it to solve a problem
+#### :x: Implement and use graph data structures
+ 0. :x: Implement a Tree
+ 1. :x: Use a tree appropriately to solve a problem
+ 2. :x: Implement a binary tree
+ 3. :x: Use a binary tree appropriately to solve a problem
+ 4. :x: Implement a red-black tree
+ 5. :x: Use a red-black tree appropriately to solve a problem
+ 6. :x: Implement a graph data structure
+ 7. :x: Write an algorithm to identify if a graph is cyclic
+ 8. :x: Write an algorithm to identify if a graph is complete
+ 9. :x: Implement and Use a directed graph appropriately to solve a problem
+ 10. :x: Implement and Use an undirected graph appropriately to solve a problem
+ 11. :x: Implement and Use a weighted graph appropriately to solve a problem
+#### :x: Analyze the complexity of common data structure access operations
+ 0. :x: Accurately describe the complexity of Array access, search, insertion, and deletion
+ 1. :x: Accurately describe the complexity of Stack access, search, insertion, and deletion
+ 2. :x: Accurately describe the complexity of Queue access, search, insertion, and deletion
+ 3. :x: Accurately describe the complexity of Doubly and Singly Linked List access, search, insertion, and deletion, and contrast the differences
+ 4. :x: Accurately describe the complexity of Hash Table access, search, insertion, and deletion
+ 5. :x: Accurately describe the complexity of Skip List access, search, insertion, and deletion
+ 6. :x: Accurately describe the complexity of Binary Search Tree access, search, insertion, and deletion
+ 7. :x: Accurately describe the complexity of Cartesian Tree access, search, insertion, and deletion
+ 8. :x: Accurately describe the complexity of B-Tree access, search, insertion, and deletion
+ 9. :x: Accurately describe the complexity of Red-Black Tree access, search, insertion, and deletion
+ 10. :x: Accurately describe the complexity of Splay Tree access, search, insertion, and deletion
+ 11. :x: Accurately describe the complexity of AVL Tree access, search, insertion, and deletion
+ 12. :x: Accurately describe the complexity of KD Tree access, search, insertion, and deletion
+#### :x: Analyze the complexity of common search and sort algorithms
+ 0. :x: Analyze and accurately predict the complexity of linear searches
+ 1. :x: Analyze and accurately predict the complexity of other searching algorithms
+ 2. :x: Analyze and accurately predict the complexity of sorting algorithms
+#### :x: Analyze the complexity of common pathfinding algorithms
+ 0. :x: Accurately describe the complexity of Djkistra's
+ 1. :x: Accurately describe the complexity of A*
+ 2. :x: Accurately describe the complexity of Breadth-First-Search
+ 3. :x: Accurately describe the complexity of Depth-First-Search in an arboreal graph
 ### networking
- #### :x:  Analyze and Interpret network metrics
-  0. :x:  Use a tool like `netstat` to monitor a LAN's traffic
-  1. :x:  Use a tool to monitor a VPC's traffic
-  2. :x:  Monitor and graph the HTTP traffic coming into a web server
-  3. :x:  Use an agent to monitor incoming and outgoing traffic on network nodes, eg `collectd`
-  4. :x:  Interpret metrics from a network analyzer, eg Wireshark
-  5. :x:  Collect and analyze incoming and outgoing traffic for anomalies 
- #### :x:  Use the HTTP Protocol to assemble an HTTP request and response
-  0. :x:  Identify the components of an HTTP Request
-  1. :x:  Identify the components of an HTTP Response
-  2. :x:  Attach headers to an HTTP Request
-  3. :x:  Attach a body to an HTTP Request using POST, PUT, and PATCH methods
-  4. :x:  Make an assembled HTTP Request to a given URI
-  5. :x:  Receive an incoming HTTP request and use it to serve an HTTP Response
-  6. :x:  Attach headers to an HTTP Response
-  7. :x:  Attach a body to an HTTP Response
-  8. :x:  Use common HTTP Status Codes to communicate about the status of the response
-  9. :x:  Identify common request and header pairs, such as `Accept` and `Content-Type`, and their respective contracts
-  10. :x:  Identify common request headers and use them to modify the response before it is sent
-  11. :x:  Identify common response headers and use them to make decisions about the response after it is received
-  12. :x:  Use HTTP Cookies to persist data across requests between a server and a client 
- #### :x:  Identify a network’s components and describe their role
-  0. :x:  Identify the abstract network components according to the OSI model
-  1. :x:  Identify and describe concrete components of a network given a real network diagram according to the OSI model
-  2. :x:  Describe the role of each component in the OSI model
-  3. :x:  Describe the role of each component in a real network diagram 
- #### :x:  Identify and Analyze network protocols
-  0. :x:  Distinguish between network protocols
-  1. :x:  Distinguish network protocols by layer of the OSI Model
-  2. :x:  Distinguish between open network protocols and their secure counterparts
-  3. :x:  Analyze the contents of a TCP Packet
-  4. :x:  Distinguish TCP and UDP handshake protocols
-  5. :x:  Identify an HTTP Request
-  6. :x:  Analyze the contents of an HTTP Request
-  7. :x:  Identify an HTTP Response
-  8. :x:  Analyze the contents of an HTTP Response
-  9. :x:  Identify a URI
-  10. :x:  Analyze the contents of a URI
-  11. :x:  Identify an SMTP command
-  12. :x:  Analyze the contents of an SMTP command
-  13. :x:  Distinguish the WebSocket protocol from the HTTP Protocol and describe the differences 
- #### :x:  Identify and Analyze network protocols
-  0. :x:  Distinguish between open network protocols and their secure counterparts
-  1. :x:  Distinguish secure traffic from insecure traffic using a packet sniffing tool, eg wireshark
-  2. :x:  Distinguish TCP and UDP handshake protocols from TLS handshake protocols 
+#### :x: Analyze and Interpret network metrics
+ 0. :x: Use a tool like netstat to monitor a LAN's traffic
+ 1. :x: Use a tool to monitor a VPC's traffic
+ 2. :x: Monitor and graph the HTTP traffic coming into a web server
+ 3. :x: Use an agent to monitor incoming and outgoing traffic on network nodes, eg collectd
+ 4. :x: Interpret metrics from a network analyzer, eg Wireshark
+ 5. :x: Collect and analyze incoming and outgoing traffic for anomalies
+#### :x: Identify a network’s components and describe their role
+ 0. :x: Identify the abstract network components according to the OSI model
+ 1. :x: Identify and describe concrete components of a network given a real network diagram according to the OSI model
+ 2. :x: Describe the role of each component in the OSI model
+ 3. :x: Describe the role of each component in a real network diagram
+#### :x: Use the HTTP Protocol to assemble an HTTP request and response
+ 0. :x: Identify the components of an HTTP Request
+ 1. :x: Identify the components of an HTTP Response
+ 2. :x: Attach headers to an HTTP Request
+ 3. :x: Attach a body to an HTTP Request using POST, PUT, and PATCH methods
+ 4. :x: Make an assembled HTTP Request to a given URI
+ 5. :x: Receive an incoming HTTP request and use it to serve an HTTP Response
+ 6. :x: Attach headers to an HTTP Response
+ 7. :x: Attach a body to an HTTP Response
+ 8. :x: Use common HTTP Status Codes to communicate about the status of the response
+ 9. :x: Identify common request and header pairs, such as Accept and Content-Type, and their respective contracts
+ 10. :x: Identify common request headers and use them to modify the response before it is sent
+ 11. :x: Identify common response headers and use them to make decisions about the response after it is received
+ 12. :x: Use HTTP Cookies to persist data across requests between a server and a client
+#### :x: Identify and Analyze network protocols
+ 0. :x: Distinguish between network protocols
+ 1. :x: Distinguish network protocols by layer of the OSI Model
+ 2. :x: Distinguish between open network protocols and their secure counterparts
+ 3. :x: Analyze the contents of a TCP Packet
+ 4. :x: Distinguish TCP and UDP handshake protocols
+ 5. :x: Identify an HTTP Request
+ 6. :x: Analyze the contents of an HTTP Request
+ 7. :x: Identify an HTTP Response
+ 8. :x: Analyze the contents of an HTTP Response
+ 9. :x: Identify a URI
+ 10. :x: Analyze the contents of a URI
+ 11. :x: Identify an SMTP command
+ 12. :x: Analyze the contents of an SMTP command
+ 13. :x: Distinguish the WebSocket protocol from the HTTP Protocol and describe the differences
+#### :x: Identify and Analyze secure network protocols
+ 0. :x: Distinguish between open network protocols and their secure counterparts
+ 1. :x: Distinguish secure traffic from insecure traffic using a packet sniffing tool, eg wireshark
+ 2. :x: Distinguish TCP and UDP handshake protocols from TLS handshake protocols
 ## Aspects
   > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
   >
@@ -609,5 +598,5 @@
 36. [server-error-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/server-error-status-codes.md)
 
 
-> :robot: Last generated at Thu, 24 May 2018 10:11:43 GMT
+> :robot: Last generated at Thu, 24 May 2018 12:41:07 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

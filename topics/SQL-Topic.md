@@ -10,8 +10,8 @@
    - [ Course I: DQL](#course-i-dql)
    - [ Course II: DDL](#course-ii-ddl)
 - [ Standards](#standards)
-   - [ core](#core)
-   - [ sql-data-definition-language](#sql-data-definition-language)
+   - [ DQL](#dql)
+   - [ DDL](#ddl)
 - [ Aspects](#aspects)
    - [ :baby: Introduction](#baby-introduction)
    - [ :muscle: Workout](#muscle-workout)
@@ -335,71 +335,71 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
-### core
- #### :white_check_mark:  Connect a database client to a database server
-  0. :white_check_mark:  Connect any database client to a database server on a local host
-  1. :white_check_mark:  Connect any database client to a database server on a remote host
-  2. :white_check_mark:  Break down connection URIs into their component elements (protocol, hostname, credentials, port, database name, etc)
-  3. :white_check_mark:  Assemble connection URIs from component elements 
- #### :x:  Write queries to aggregate data from a single table
-  0. :white_check_mark:  Use the `COUNT`, `SUM`, `AVG` functions to reduce a set to a single value
-  1. :white_check_mark:  Use the `MAX`, `MIN` functions to search for the boundaries of set of data
-  2. :x:  Combine multiple columns' values in the aggregation of a set of data
-  3. :white_check_mark:  Use `GROUP BY` to aggregate data in subsets of data 
- #### :x:  Write queries to aggregate data from multiple related tables
-  0. :x:  Aggregate data using the GROUP BY statement and the `COUNT`, `SUM`, and `AVG` to collate information across related tables
-  1. :x:  Use `MAX` and `MIN` to look at the boundaries of a subset of data that is distributed across multiple tables
-  2. :x:  Use columns from related tables to aggregate a compound value 
- #### :x:  Write queries to insert, update or delete data in a single table
-  0. :white_check_mark:  Insert a single row of data using the `INSERT` command
-  1. :x:  Insert multiple rows of data using the `INSERT` command
-  2. :x:  Populate a table with the `INSERT INTO` command
-  3. :white_check_mark:  Update 1 or more columns of data with the `UPDATE` command
-  4. :x:  Use a `WHERE` clause with the `UPDATE` command to conditionally update rows of data
-  5. :white_check_mark:  Delete data with the `DELETE` command
-  6. :x:  Use a `WHERE` clause with the `DELETE` command to conditionally delete rows of data 
- #### :x:  Write queries to read data from multiple related tables
-  0. :white_check_mark:  Use `INNER`, `LEFT`, `RIGHT`, `OUTER`, and `JOIN` to relate data across multiple tables
-  1. :white_check_mark:  Write a query to relate two tables using a join table
-  2. :x:  Write a query to relate a table to itself using a join table 
- #### :white_check_mark:  Write queries to read data from single tables
-  0. :white_check_mark:  Use the `SELECT` command to get data from a table
-  1. :white_check_mark:  Use the `WHERE` clause to filter rows of data from a table
-  2. :white_check_mark:  Filter the columns returned by a `SELECT` command
-  3. :white_check_mark:  Use the `ORDER BY` command to sort a resultset by the value of a column, or multiple columns 
-### sql-data-definition-language
- #### :white_check_mark:  Choose the correct SQL datatype to store a type of data
-  0. :white_check_mark:  Distinguish and choose between numeric types based on the desired behavior of the column
-  1. :white_check_mark:  Distinguish and choose between string types based on the desired behavior of the column
-  2. :white_check_mark:  Distinguish and choose between large content types based on the desired behavior of the column 
- #### :x:  Create a database
-  0. :white_check_mark:  Create a database
-  1. :x:  Create database users
-  2. :x:  Provision roles for database users 
- #### :x:  Write statements to create or modify columns
-  0. :white_check_mark:  Create columns in a table
-  1. :x:  Modify the name or data type of columns in a table
-  2. :white_check_mark:  Modify other properties of a column in a table 
- #### :x:  Write statements to create or modify indices
-  0. :white_check_mark:  Create an index on a database table
-  1. :x:  Modify the properties of an index on a database table
-  2. :white_check_mark:  Create a clustered index on a database table
-  3. :white_check_mark:  Distinguish between effective indicies that improve the performance of table lookups and ineffective indicies that hinder performance 
- #### :x:  Write statements to create or modify relationships
-  0. :white_check_mark:  Create a one-to-many relationship by creating a reference to a foreign key
-  1. :x:  Create a many-to-many relationship with two foreign key references
-  2. :x:  Create a one-to-one relationship by creating a reference to a foreign key and setting a constraint
-  3. :x:  Join a table to itself with self-referencing foreign keys 
- #### :x:  Write statements to create or modify sequences or default values
-  0. :x:  Write column definitions to create auto-incrementing IDs
-  1. :x:  Write column definitions with default values that are static
-  2. :x:  Write column definitions with default values that are computed 
- #### :x:  Write statements to create tables
-  0. :white_check_mark:  Create a new table
-  1. :white_check_mark:  Set the data type or name of columns in a new table
-  2. :white_check_mark:  Write statements to add a Trigger to a table
-  3. :white_check_mark:  Write statements to add a Rule to a table 
-  4. :x:  Write statements to add Primary or Foreign Keys to a new table 
+### DQL
+#### :white_check_mark: Connect a database client to a database server
+ 0. :white_check_mark: Connect any database client to a database server on a local host
+ 1. :white_check_mark: Connect any database client to a database server on a remote host
+ 2. :white_check_mark: Break down connection URIs into their component elements (protocol, hostname, credentials, port, database name, etc)
+ 3. :white_check_mark: Assemble connection URIs from component elements
+#### :white_check_mark: Write queries to read data from single tables
+ 0. :white_check_mark: Use the SELECT command to get data from a table
+ 1. :white_check_mark: Use the WHERE clause to filter rows of data from a table
+ 2. :white_check_mark: Filter the columns returned by a SELECT command
+ 3. :white_check_mark: Use the ORDER BY command to sort a result set by the value of a column, or multiple columns
+#### :x: Write queries to read data from multiple related tables
+ 0. :white_check_mark: Use INNER, LEFT, RIGHT, OUTER, and JOIN to relate data across multiple tables
+ 1. :white_check_mark: Write a query to relate two tables using a join table
+ 2. :x: Write a query to relate a table to itself using a join table
+#### :x: Write queries to aggregate data from a single table
+ 0. :white_check_mark: Use the COUNT, SUM, AVG functions to reduce a set to a single value
+ 1. :white_check_mark: Use the MAX, MIN functions to search for the boundaries of set of data
+ 2. :x: Combine multiple columns' values in the aggregation of a set of data
+ 3. :white_check_mark: Use GROUP BY to aggregate data in subsets of data
+#### :x: Write queries to aggregate data from multiple related tables
+ 0. :x: Aggregate data using the GROUP BY statement and the COUNT, SUM, and AVG to collate information across related tables
+ 1. :x: Use MAX and MIN to look at the boundaries of a subset of data that is distributed across multiple tables
+ 2. :x: Use columns from related tables to aggregate a compound value
+#### :x: Write queries to insert, update or delete data in a single table
+ 0. :white_check_mark: Insert a single row of data using the INSERT command
+ 1. :x: Insert multiple rows of data using the INSERT command
+ 2. :x: Populate a table with the INSERT INTO command
+ 3. :white_check_mark: Update 1 or more columns of data with the UPDATE command
+ 4. :x: Use a WHERE clause with the UPDATE command to conditionally update rows of data
+ 5. :white_check_mark: Delete data with the DELETE command
+ 6. :x: Use a WHERE clause with the DELETE command to conditionally delete rows of data
+### DDL
+#### :x: Create a database
+ 0. :white_check_mark: Create a database
+ 1. :x: Create database users
+ 2. :x: Provision roles for database users
+#### :x: Write statements to create tables
+ 0. :white_check_mark: Create a new table
+ 1. :white_check_mark: Set the data type or name of columns in a new table
+ 2. :white_check_mark: Write statements to add a Trigger to a table
+ 3. :white_check_mark: Write statements to add a Rule to a table
+ 4. :x: Write statements to add Primary or Foreign Keys to a new table
+#### :x: Write statements to create or modify columns
+ 0. :white_check_mark: Create columns in a table
+ 1. :x: Modify the name or data type of columns in a table
+ 2. :white_check_mark: Modify other properties of a column in a table
+#### :x: Write statements to create or modify relationships
+ 0. :white_check_mark: Create a one-to-many relationship by creating a reference to a foreign key
+ 1. :x: Create a many-to-many relationship with two foreign key references
+ 2. :x: Create a one-to-one relationship by creating a reference to a foreign key and setting a constraint
+ 3. :x: Join a table to itself with self-referencing foreign keys
+#### :x: Write statements to create or modify indices
+ 0. :white_check_mark: Create an index on a database table
+ 1. :x: Modify the properties of an index on a database table
+ 2. :white_check_mark: Create a clustered index on a database table
+ 3. :white_check_mark: Distinguish between effective indicies that improve the performance of table lookups and ineffective indicies that hinder performance
+#### :x: Write statements to create or modify sequences or default values
+ 0. :x: Write column definitions to create auto-incrementing IDs
+ 1. :x: Write column definitions with default values that are static
+ 2. :x: Write column definitions with default values that are computed
+#### :white_check_mark: Choose the correct SQL datatype to store a type of data
+ 0. :white_check_mark: Distinguish and choose between numeric types based on the desired behavior of the column
+ 1. :white_check_mark: Distinguish and choose between string types based on the desired behavior of the column
+ 2. :white_check_mark: Distinguish and choose between large content types based on the desired behavior of the column
 ## Aspects
   > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
   >
@@ -664,5 +664,5 @@
 :white_check_mark: All content has been tagged with aspects.
 
 
-> :robot: Last generated at Thu, 24 May 2018 10:11:43 GMT
+> :robot: Last generated at Thu, 24 May 2018 12:41:07 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

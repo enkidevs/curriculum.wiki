@@ -10,9 +10,7 @@
    - [ Course I: HTML](#course-i-html)
    - [ Course II: Styling](#course-ii-styling)
 - [ Standards](#standards)
-   - [ css](#css)
-   - [ css-architecture](#css-architecture)
-   - [ html](#html)
+   - [ HTML](#html)
 - [ Aspects](#aspects)
    - [ :baby: Introduction](#baby-introduction)
    - [ :muscle: Workout](#muscle-workout)
@@ -571,30 +569,52 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
-### css
- #### :hammer_and_wrench:  Connect CSS Stylesheets to HTML pages 
- #### :hammer_and_wrench:  Identify and Evaluate the structure and syntax of CSS 
- #### :hammer_and_wrench:  Use CSS for positioning and displaying elements 
- #### :hammer_and_wrench:  Use CSS Selectors to target HTML Elements 
- #### :hammer_and_wrench:  Use CSS to define Typography 
-### css-architecture
- #### :hammer_and_wrench:  Distinguish structural rules from skin rules 
- #### :hammer_and_wrench:  Distinguish tightly coupled CSS from composable CSS 
- #### :hammer_and_wrench:  Identify contextual dependency in CSS rules 
- #### :hammer_and_wrench:  Identify CSS rulesets that separate concerns 
- #### :hammer_and_wrench:  Reduce the specificity of CSS selectors 
- #### :hammer_and_wrench:  Use `bem` naming conventions to normalize CSS names 
- #### :hammer_and_wrench:  Use StyleLint to enforce style rules 
-### html
- #### :hammer_and_wrench:  Add metadata to HTML Documents 
- #### :hammer_and_wrench:  Collect input data with HTML Forms 
- #### :hammer_and_wrench:  Compose an HTML document with valid structure 
- #### :hammer_and_wrench:  Embed media with HTML elements 
- #### :hammer_and_wrench:  Identify and Evaluate the syntax of HTML 
- #### :hammer_and_wrench:  Layout text and other elements with HTML 
- #### :hammer_and_wrench:  Markup Text with HTML 
- #### :hammer_and_wrench:  Use HTML5 form field attributes 
- #### :hammer_and_wrench:  Use Semantic HTML to communicate about the structure of a document 
+### HTML
+#### :x: Identify and evaluate the syntax of HTML
+ 0. :x: Identify an HTML element
+ 1. :x: Identify HTML attributes
+ 2. :x: Distinguish opening and closing HTML elements
+ 3. :x: Distinguish valid HTML from invalid HTML
+ 4. :x: Identify the structure of a valid HTML document
+ 5. :x: Distinguish valid from invalid HTML documents based on their structure
+#### :x: Markup Text with HTML
+ 0. :x: Use HTML to add emphasis, bold, or other decoration to text
+ 1. :x: Use HTML to add indentation or spacing to text
+ 2. :x: Use HTML to create headings or other special text elements
+#### :x: Lay out text and other elements with HTML
+ 0. :x: Use sectioning elements to arrange elements vertically
+ 1. :x: Use tables to arrange text fields and other elements vertically and horizontally
+ 2. :x: Use semantic elements to arrange and visually distinguish elements
+ 3. :x: Use inline elements to affect the presentation of text
+ 4. :x: Use block elements to affect the presentation of text
+#### :x: Embed media with HTML elements
+ 0. :x: Embed images into an HTML document
+ 1. :x: Embed video into an HTML document
+ 2. :x: Embed audio into an HTML document
+ 3. :x: Embed arbitrary external content
+ 4. :x: Use attributes to configure embedded media
+#### :x: Use HTML forms to collect user input
+ 0. :x: Use input tags to collect text input from the user
+ 1. :x: Use form tags to direct the output of a form
+ 2. :x: Use button elements to create actions for the user
+ 3. :x: Use label elements and placeholder attributes to label input fields
+ 4. :x: Use checkboxes and checkbox groups to collect input from the user
+ 5. :x: Use radio buttons and radio button groups to collect input from the user
+ 6. :x: Use select and option elements to create dropdown controls and multi-select elements
+ 7. :x: Use input element types to collect dates, numbers, or other formatted-text inputs from the user
+ 8. :x: Use input patterns to validate user input
+ 9. :x: Use autocomplete to improve the user experience
+#### :x: Add metadata to HTML Documents
+ 0. :x: Add metadata to the relevant area of an HTML document
+ 1. :x: Add metadata that improves the user interface
+ 2. :x: Add metadata about the authorship of the document
+ 3. :x: Add metadata about the content of the document
+ 4. :x: Add metadata about the encoding and version of the document
+#### :x: Use Semantic HTML to communicate about the structure of a document
+ 0. :x: Recognize semantic HTML tags
+ 1. :x: Choose the correct HTML tag to communicate about the content of text
+ 2. :x: Choose the correct HTML tag to communicate about the content of embedded media
+ 3. :x: Structure an HTML document using the most relevant semantic HTML tags
 ## Aspects
   > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
   >
@@ -766,5 +786,5 @@
 62. [animations-in-webkit-browsers](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/animations-in-webkit-browsers.md)
 
 
-> :robot: Last generated at Thu, 24 May 2018 10:11:43 GMT
+> :robot: Last generated at Thu, 24 May 2018 12:41:07 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

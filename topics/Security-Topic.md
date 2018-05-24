@@ -9,8 +9,7 @@
 - [ Content ](#content)
    - [ Course I: Securing Unix, the OSI model](#course-i-securing-unix-the-osi-model)
 - [ Standards](#standards)
-   - [ application-security](#application-security)
-   - [ osi-networking-model](#osi-networking-model)
+   - [ Securing Unix, the OSI model](#securing-unix-the-osi-model)
 - [ Aspects](#aspects)
    - [ :baby: Introduction](#baby-introduction)
    - [ :muscle: Workout](#muscle-workout)
@@ -172,49 +171,26 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
-### application-security
- #### :x:  Analyze project dependencies to find identified vulnerabilities
-  0. :x:  Analyze a JavaScript project's dependencies for security vulnerabilities
-  1. :x:  Analyze a Python project's dependencies for security vulnerabilities
-  2. :x:  Analyze a Java project's dependencies for security vulnerabilities
-  3. :x:  Analyze a Ruby project's dependencies for security vulnerabilities
-  4. :x:  Mitigate security vulnerabilities by upgrading vulnerable packages uncovered with an analysis tool 
- #### :x:  Identify vulnerability to and mitigate SQL Injection Attacks
-  0. :x:  Identify SQL injection risks
-  1. :x:  Mitigate SQL injection risks using parameters
-  2. :x:  Mitigate injection risks using whitelists
-  3. :x:  Distinguish between the limitations of SQL Injection mitigation strategies
-  4. :x:  Demonstrate a SQL injection attack using parameter manipulation
-  5. :x:  Recognize SQL injection vulnerabilities in ORMs & other frameworks 
- #### :x:  Identify vulnerability to and mitigate XSS attacks
-  0. :x:  Identify reflection based XSS vectors
-  1. :x:  Identify DOM based XSS vectors
-  2. :x:  Identify stored XSS vectors
-  3. :x:  Mitigate XSS using encoding & escaping un trusted input
-  4. :x:  Mitigate XSS using sanitization techniques
-  5. :x:  Test for XSS attacks
-  6. :x:  Mitigate XSS attacks using CSP
-  7. :x:  Identify common XSS filter circumvention techniques 
-### osi-networking-model
- #### :x:  Apply the Appropriate Controls to Minimize Vulnerability in Each Layer
-  0. :x:  Recognize vulnerabilities to the Physical Layer and Apply controls
-  1. :x:  Recognize vulnerabilities to the Data Link Layer and Apply controls
-  2. :x:  Recognize vulnerabilities to the Network Layer and Apply controls
-  3. :x:  Recognize vulnerabilities to the Transport Layer and Apply controls
-  4. :x:  Recognize vulnerabilities to the Session Layer and Apply controls
-  5. :x:  Recognize vulnerabilities to the Presentation Layer and Apply controls
-  6. :x:  Recognize vulnerabilities to the Application Layer and Apply controls 
- #### :x:  Describe the 7 Layers of the OSI Network Model
-  0. :x:  Arrange the 7 OSI Layers by level of Abstraction
-  1. :x:  Describe the purpose of the OSI model 
- #### :x:  Identify Each Layer of the OSI Network Model
-  0. :x:  Identify and Explain the function of the Physical Layer
-  1. :x:  Identify and Explain the function of the Data Link Layer
-  2. :x:  Identify and Explain the function of the Network Layer
-  3. :x:  Identify and Explain the function of the Transport Layer
-  4. :x:  Identify and Explain the function of the Session Layer
-  5. :x:  Identify and Explain the function of the Presentation Layer
-  6. :x:  Identify and Explain the function of the Application Layer 
+### Securing Unix, the OSI model
+#### :x: Describe the 7 Layers of the OSI Network Model
+ 0. :x: Arrange the 7 OSI Layers by level of Abstraction
+ 1. :x: Describe the purpose of the OSI model
+#### :x: Identify Each Layer of the OSI Network Model
+ 0. :x: Identify and Explain the function of the Physical Layer
+ 1. :x: Identify and Explain the function of the Data Link Layer
+ 2. :x: Identify and Explain the function of the Network Layer
+ 3. :x: Identify and Explain the function of the Transport Layer
+ 4. :x: Identify and Explain the function of the Session Layer
+ 5. :x: Identify and Explain the function of the Presentation Layer
+ 6. :x: Identify and Explain the function of the Application Layer
+#### :x: Apply the Appropriate Controls to Minimize Vulnerability in Each Layer
+ 0. :x: Recognize vulnerabilities to the Physical Layer and Apply controls
+ 1. :x: Recognize vulnerabilities to the Data Link Layer and Apply controls
+ 2. :x: Recognize vulnerabilities to the Network Layer and Apply controls
+ 3. :x: Recognize vulnerabilities to the Transport Layer and Apply controls
+ 4. :x: Recognize vulnerabilities to the Session Layer and Apply controls
+ 5. :x: Recognize vulnerabilities to the Presentation Layer and Apply controls
+ 6. :x: Recognize vulnerabilities to the Application Layer and Apply controls
 ## Aspects
   > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
   >
@@ -264,5 +240,5 @@
 15. [securing-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/securing-the-application-layer.md)
 
 
-> :robot: Last generated at Thu, 24 May 2018 10:11:43 GMT
+> :robot: Last generated at Thu, 24 May 2018 12:41:07 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->

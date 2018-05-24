@@ -12,10 +12,10 @@
    - [ Course III: System and Package management](#course-iii-system-and-package-management)
    - [ Course IV: Networking and Security](#course-iv-networking-and-security)
 - [ Standards](#standards)
-   - [ core](#core)
-   - [ jobs-and-processes](#jobs-and-processes)
-   - [ networking-and-security](#networking-and-security)
-   - [ system-and-package-management](#system-and-package-management)
+   - [ User and File management](#user-and-file-management)
+   - [ Jobs and Processes, Data Manipulation](#jobs-and-processes-data-manipulation)
+   - [ System and Package management](#system-and-package-management)
+   - [ Networking and Security](#networking-and-security)
 - [ Aspects](#aspects)
    - [ :baby: Introduction](#baby-introduction)
    - [ :muscle: Workout](#muscle-workout)
@@ -855,119 +855,119 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
-### core
- #### :x:  Configure your shell
-  0. :x:  Change the colors of your terminal
-  1. :x:  Add data to your terminal's line
-  2. :x:  Change your display name
-  3. :x:  Change your shell 
- #### :x:  Direct program input and output using stdin, stdout, pipes and redirection
-  0. :x:  Distinguish the purpose and output of the standard streams
-  1. :x:  Redirect `stdout` to a file
-  2. :x:  Use the `stdout` of one program as the `stdin` for another program with a pipe
-  3. :x:  Direct `stdout` and `stderr` to different places
-  4. :x:  Tail a `stderr` and `stdout` log in two terminal windows
-  5. :x:  Use pipes to direct data through multiple programs 
- #### :x:  Manage files and their permissions
-  0. :x:  Evaluate the read, write and execution permissions of a file using POSIX-compliant permissions
-  1. :x:  Grant or restrict read, write, and execute permissions to users and groups
-  2. :x:  Determine the appropriate permissions for a file
-  3. :x:  Manage the ownership of a file 
- #### :x:  Manage users and their permissions
-  0. :x:  Create and remove users
-  1. :x:  Identify the system artifacts of a user account
-  2. :x:  Manage the passwords of users
-  3. :x:  Grant and revoke system privileges to users
-  4. :x:  Create and remove groups
-  5. :x:  Add or remove users from groups
-  6. :x:  Grant and revoke system privileges to groups
-  7. :x:  Use system administration tools like `w` to monitor user activity 
- #### :x:  Set and use environment variables
-  0. :x:  Inspect environment variables in your shell
-  1. :x:  Set environment variables manually
-  2. :x:  Set environment variables with a shell script, like `.bash_rc`
-  3. :x:  Use environment variables in a shell command
-  4. :x:  Use environment variables in a shell script 
- #### :x:  Write shell expressions
-  0. :x:  Use simple unix programs such as expr to operate on numerical values
-  1. :x:  Use simple unix programs such as cat and grep to operate on string values
-  2. :x:  Compose simple unix programs to produce strings or numerical values 
-### jobs-and-processes
- #### :x:  Accurately analyze and predict the result of complex sed statements
-  0. :x:  Identify sed flags
-  1. :x:  Identify sed regular expression syntax
-  2. :x:  Evaluate the validity of given sed commands 
- #### :x:  Aggregate data in text files with awk
-  0. :x:  Use increment and decrement operators to aggregate counts of lines in an awk search
-  1. :x:  Use variables to aggregate data about awk searches
-  2. :x:  Use expressions to make complex aggregations with awk searches 
- #### :x:  Modify data in text files with awk
-  0. :x:  Use awk statements to add or remove characters from a data field
-  1. :x:  Use compound awk statements to reformat a data file
-  2. :x:  Use regular expressions and awk statements to consume and filter a data file
-  3. :x:  Use regular expressions and awk statements to consume and filter multiple data files
-  4. :x:  Use regular expressions and awk statements to consume and filter multiple data files into another format 
- #### :x:  Modify text streams with sed statements
-  0. :x:  Use sed to replace text in a text stream
-  1. :x:  Use sed to reformat a text stream
-  2. :x:  Use regular expressions with sed to modify a text stream
-  3. :x:  Modify data using sed with filtering parameters such as ranges or regular expression pattern matches 
- #### :x:  Search files with awk
-  0. :x:  Use awk to print lines
-  1. :x:  Use conditional expressions to filter lines for matches
-  2. :x:  Use regular expressions to filter lines for matches
-  3. :x:  Use compound expressions to filter lines for matches
-  4. :x:  Use compound expressions to refer to and manipulate individual data fields
-  5. :x:  Use awk internal variables to output information about match metadata, such as file, record, or field location
-  6. :x:  Use awk begin and end blocks to format, label, or summarize information 
- #### :x:  Search files with grep
-  0. :x:  Use grep to search files for exact string matches
-  1. :x:  Use file and directory selection flags to search multiple or filter files and directories
-  2. :x:  Modify the search parameters of grep using matching control flags
-  3. :x:  Use grep to search files using regular expressions
-  4. :x:  Use grep to search for a list of fixed strings
-  5. :x:  Modify the output of grep using flags or environment variables 
- #### :x:  Use scheduling utilities to automate processes
-  0. :x:  Accurately analyze `crontab` scheduling sequences and predict the schedule of their execution
-  1. :x:  Use `crontab` to schedule recurring commands  
- #### :x:  Use system administration tools to manage processes in Linux
-  0. :x:  Use built-in tools like `top` and `ps` to view processes in linux
-  1. :x:  Use built-in tools like `kill` to end processes
-  2. :x:  Use `lsof` to determine open streams (files and network streams) by process
-  3. :x:  Use built-in tools like `vmstat`, `iostat`, `mpstat`, `iotop` to monitor the resource requirements by process 
-### networking-and-security
- #### :x:  Communicate securely across a wide area network
-  0. :x:  Distinguish secure from insecure network protocols
-  1. :x:  Monitor the suitability of cryptographic algorithms for encrypting communications against being intercepted and unencrypted
-  2. :x:  Generate and store cryptographic keys for cryptographic handshake protocols
-  3. :x:  Monitor the suitability of cryptographic algorithms for encrypting communications to sign or verify their authenticity
-  4. :x:  Monitor the suitability of certificate issuing authorities for verification of identity
-  5. :x:  Sign communications using a certificate from a certificate issuing authority to verify the authenticity of the source of the communications (SSL) 
- #### :x:  Use network monitoring utilities
-  0. :x:  Use `netstat` to monitor traffic by network protocol
-  1. :x:  Use `ss` to monitor and manage sockets
-  2. :x:  Use `tcpdump` to monitor all TCP traffic 
- #### :x:  Use secure shell
-  0. :x:  Use SFTP to securely transfer files over an insecure network
-  1. :x:  Recognize the steps of the SSH Handshake Protocol
-  2. :x:  Generate cryptographic keys for the SSH Handshake using algorithms not yet reported as compromised
-  3. :x:  Use the `ssh` software to securely connect a shell to another unix system over an insecure network 
-### system-and-package-management
- #### :x:  Analyze the performance of your machine
-  0. :x:  Use `ps` to monitor the resource usage of processes
-  1. :x:  Use `iostat` to monitor the performance of storage devices
-  2. :x:  Use `memstat` to monitor the resource usage of processes
-  3. :x:  Determine the source of anomalous memory usage with `ps`
-  4. :x:  Determine the source of anomalous cpu usage `ps`
-  5. :x:  Determine the source of anomalous device usage with `iostat` 
- #### :x:  Identify your system’s hardware and properties
-  0. :x:  Use `ioreg` or `/proc/device-tree` to discover devices available to your system
-  1. :x:  Use `lshw`, `lsusb`, `lspci`, and `lscpu` to investigate hardware and devices 
- #### :x:  Use external packages to add capabilities to your machine
-  0. :x:  Use built-in package managers to check the packages on your system
-  1. :x:  Use built-in package managers to install new packages on your system
-  2. :x:  Use alternative package managers to install new packages on your system
-  3. :x:  Evaluate the risks of installing a package from an alternative package manager 
+### User and File management
+#### :x: Configure your shell
+ 0. :x: Change the colors of your terminal
+ 1. :x: Add data to your terminal's line
+ 2. :x: Change your display name
+ 3. :x: Change your shell
+#### :x: Set and use environment variables
+ 0. :x: Inspect environment variables in your shell
+ 1. :x: Set environment variables manually
+ 2. :x: Set environment variables with a shell script, like .bash_rc
+ 3. :x: Use environment variables in a shell command
+ 4. :x: Use environment variables in a shell script
+#### :x: Direct program input and output using stdin, stdout, pipes and redirection
+ 0. :x: Distinguish the purpose and output of the standard streams
+ 1. :x: Redirect stdout to a file
+ 2. :x: Use the stdout of one program as the stdin for another program with a pipe
+ 3. :x: Direct stdout and stderr to different places
+ 4. :x: Tail a stderr and stdout log in two terminal windows
+ 5. :x: Use pipes to direct data through multiple programs
+#### :x: Manage users and their permissions
+ 0. :x: Create and remove users
+ 1. :x: Identify the system artifacts of a user account
+ 2. :x: Manage the passwords of users
+ 3. :x: Grant and revoke system privileges to users
+ 4. :x: Create and remove groups
+ 5. :x: Add or remove users from groups
+ 6. :x: Grant and revoke system privileges to groups
+ 7. :x: Use system administration tools like w to monitor user activity
+#### :x: Manage files and their permissions
+ 0. :x: Evaluate the read, write and execution permissions of a file using POSIX-compliant permissions
+ 1. :x: Grant or restrict read, write, and execute permissions to users and groups
+ 2. :x: Determine the appropriate permissions for a file
+ 3. :x: Manage the ownership of a file
+#### :x: Write shell expressions
+ 0. :x: Use simple unix programs such as expr to operate on numerical values
+ 1. :x: Use simple unix programs such as cat and grep to operate on string values
+ 2. :x: Compose simple unix programs to produce strings or numerical values
+### Jobs and Processes, Data Manipulation
+#### :x: Use system administration tools to manage processes in Linux
+ 0. :x: Use built-in tools like top and ps to view processes in linux
+ 1. :x: Use built-in tools like kill to end processes
+ 2. :x: Use lsof to determine open streams (files and network streams) by process
+ 3. :x: Use built-in tools like vmstat, iostat, mpstat, iotop to monitor the resource requirements by process
+#### :x: Use scheduling utilities to automate processes
+ 0. :x: Accurately analyze crontab scheduling sequences and predict the schedule of their execution
+ 1. :x: Use crontab to schedule recurring commands
+#### :x: Modify text streams with sed statements
+ 0. :x: Use sed to replace text in a text stream
+ 1. :x: Use sed to reformat a text stream
+ 2. :x: Use regular expressions with sed to modify a text stream
+ 3. :x: Modify data using sed with filtering parameters such as ranges or regular expression pattern matches
+#### :x: Accurately analyze and predict the result of complex sed statements
+ 0. :x: Identify sed flags
+ 1. :x: Identify sed regular expression syntax
+ 2. :x: Evaluate the validity of given sed commands
+#### :x: Search files with awk
+ 0. :x: Use awk to print lines
+ 1. :x: Use conditional expressions to filter lines for matches
+ 2. :x: Use regular expressions to filter lines for matches
+ 3. :x: Use compound expressions to filter lines for matches
+ 4. :x: Use compound expressions to refer to and manipulate individual data fields
+ 5. :x: Use awk internal variables to output information about match metadata, such as file, record, or field location
+ 6. :x: Use awk begin and end blocks to format, label, or summarize information
+#### :x: Aggregate data in text files with awk
+ 0. :x: Use increment and decrement operators to aggregate counts of lines in an awk search
+ 1. :x: Use variables to aggregate data about awk searches
+ 2. :x: Use expressions to make complex aggregations with awk searches
+#### :x: Modify data in text files with awk
+ 0. :x: Use awk statements to add or remove characters from a data field
+ 1. :x: Use compound awk statements to reformat a data file
+ 2. :x: Use regular expressions and awk statements to consume and filter a data file
+ 3. :x: Use regular expressions and awk statements to consume and filter multiple data files
+ 4. :x: Use regular expressions and awk statements to consume and filter multiple data files into another format
+#### :x: Search files with grep
+ 0. :x: Use grep to search files for exact string matches
+ 1. :x: Use file and directory selection flags to search multiple or filter files and directories
+ 2. :x: Modify the search parameters of grep using matching control flags
+ 3. :x: Use grep to search files using regular expressions
+ 4. :x: Use grep to search for a list of fixed strings
+ 5. :x: Modify the output of grep using flags or environment variables
+### System and Package management
+#### :x: Use external packages to add capabilities to your system
+ 0. :x: Use built-in package managers to check the packages on your system
+ 1. :x: Use built-in package managers to install new packages on your system
+ 2. :x: Use alternative package managers to install new packages on your system
+ 3. :x: Evaluate the risks of installing a package from an alternative package manager
+#### :x: Identify your system’s hardware and properties
+ 0. :x: Use ioreg or /proc/device-tree to discover devices available to your system
+ 1. :x: Use lshw, lsusb, lspci, and lscpu to investigate hardware and devices
+#### :x: Analyze the performance of your machine
+ 0. :x: Use ps to monitor the resource usage of processes
+ 1. :x: Use iostat to monitor the performance of storage devices
+ 2. :x: Use memstat to monitor the resource usage of processes
+ 3. :x: Determine the source of anomalous memory usage with ps
+ 4. :x: Determine the source of anomalous cpu usage ps
+ 5. :x: Determine the source of anomalous device usage with iostat
+### Networking and Security
+#### :x: Use network monitoring utilities
+ 0. :x: Use netstat to monitor traffic by network protocol
+ 1. :x: Use ss to monitor and manage sockets
+ 2. :x: Use tcpdump to monitor all TCP traffic
+#### :x: Use secure shell
+ 0. :x: Use SFTP to securely transfer files over an insecure network
+ 1. :x: Recognize the steps of the SSH Handshake Protocol
+ 2. :x: Generate cryptographic keys for the SSH Handshake using algorithms not yet reported as compromised
+ 3. :x: Use the ssh software to securely connect a shell to another unix system over an insecure network
+#### :x: Communicate securely across a wide area network
+ 0. :x: Distinguish secure from insecure network protocols
+ 1. :x: Monitor the suitability of cryptographic algorithms for encrypting communications against being intercepted and unencrypted
+ 2. :x: Generate and store cryptographic keys for cryptographic handshake protocols
+ 3. :x: Monitor the suitability of cryptographic algorithms for encrypting communications to sign or verify their authenticity
+ 4. :x: Monitor the suitability of certificate issuing authorities for verification of identity
+ 5. :x: Sign communications using a certificate from a certificate issuing authority to verify the authenticity of the source of the communications (SSL)
 ## Aspects
   > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
   >
@@ -1267,5 +1267,5 @@
 46. [security-news-delivered-via-dns](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/security-news-delivered-via-dns.md)
 
 
-> :robot: Last generated at Thu, 24 May 2018 10:11:43 GMT
+> :robot: Last generated at Thu, 24 May 2018 12:41:07 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
