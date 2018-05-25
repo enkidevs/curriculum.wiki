@@ -10,3 +10,4 @@ Proposed Topics
 | Security      | [[Security Topic]] |                        |
 | Machine Learning      | [[Machine Learning Topic]] |                        |
 | Blockchain      | [[Blockchain Topic]] |                 |
+| Devops | [[Devops Topic]] | ✅ |
