@@ -325,7 +325,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [check-available-python-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/check-available-python-modules.md) | :white_check_mark: | :x: | modules.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [how-to-count](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/how-to-count.md) | :white_check_mark: | :x: | store-manipulate-data.5: 10<br />modules.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [schedule-events-with-sched](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/schedule-events-with-sched.md) | :white_check_mark: | :x: | control-structures.5: 10<br />modules.0: 10 | :x: | :x: | :x: | :x: |
+| 3 | [schedule-events-with-sched](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/schedule-events-with-sched.md) | :white_check_mark: | :x: | control-structures.5: 10<br />modules.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [your-own-python-calendar](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/your-own-python-calendar.md) | :white_check_mark: | :x: | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -366,7 +366,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [unit-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/unit-testing.md) | :white_check_mark: | :x: | testing.1: 10<br />testing.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [doctests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/doctests.md) | :white_check_mark: | :x: | testing.1: 10<br />testing.4: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [doctests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/doctests.md) | :white_check_mark: | :x: | testing.1: 10<br />testing.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [pytest](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/pytest.md) | :white_check_mark: | :x: | testing.1: 10<br />testing.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [mocking-tests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/mocking-tests.md) | :white_check_mark: | :x: | testing.1: 10<br />testing.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [nose-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/nose-testing.md) | :white_check_mark: | :x: | testing.1: 10<br />testing.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -523,9 +523,9 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [a-thread-safe-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/a-thread-safe-queue.md) | :white_check_mark: | :x: | identify-linear-collection-data-structures-usage.2: 10<br />implement-linear-collection-data-structures.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [queue-s-and-threads](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/queue-s-and-threads.md) | :white_check_mark: | :x: | control-structures.5: 10<br />implement-linear-collection-data-structures.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [prioritize-your-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/prioritize-your-queue.md) | :white_check_mark: | :x: | identify-linear-collection-data-structures-usage.2: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [prioritize-your-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/prioritize-your-queue.md) | :white_check_mark: | :x: | identify-linear-collection-data-structures-usage.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [special-queue-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/special-queue-methods.md) | :white_check_mark: | :x: | implement-linear-collection-data-structures.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [heap-priority-queue-in-python](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/heap-priority-queue-in-python.md) | :white_check_mark: | :x: | data-structures-uses.2: 10 | :x: | :x: | :x: | :x: |
+| 5 | [heap-priority-queue-in-python](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/heap-priority-queue-in-python.md) | :white_check_mark: | :x: | data-structures-uses.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -1207,5 +1207,5 @@
 40. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
 
 
-> :robot: Last generated at Thu, 24 May 2018 12:41:07 GMT
+> :robot: Last generated at Fri, 25 May 2018 10:11:35 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
