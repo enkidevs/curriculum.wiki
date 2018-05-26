@@ -64,20 +64,20 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>26370</td>
-<td>9222</td>
-<td>7782</td>
-<td>24</td>
-<td>24</td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
+<td>128646</td>
+<td>49878</td>
+<td>28832</td>
+<td>13</td>
+<td>9</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>283</td>
-<td>57</td>
-<td>156</td>
-<td>3</td>
-<td>2</td>
+<tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
+<td>32625</td>
+<td>9241</td>
+<td>13999</td>
+<td>24</td>
+<td>24</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -291,19 +291,19 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1078882</td>
-<td>366507</td>
-<td>344672</td>
+<td>1085137</td>
+<td>366526</td>
+<td>350889</td>
 <td>226</td>
 <td>194</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>86182</td>
-<td>32903</td>
-<td>20152</td>
-<td>44</td>
-<td>36</td>
+<td>214564</td>
+<td>82731</td>
+<td>48833</td>
+<td>54</td>
+<td>43</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -435,11 +435,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">19</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>2</td>
+<td>7</td>
 <td>0</td>
 <td>0</td>
 <td>2</td>
-<td>0</td>
+<td>1</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">20</th><td><a href="https://github.com/lukem512">lukem512</a></td>
@@ -471,4 +471,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 25 May 2018 10:01:04 GMT
+> :robot: Last generated at Sat, 26 May 2018 10:00:58 GMT
