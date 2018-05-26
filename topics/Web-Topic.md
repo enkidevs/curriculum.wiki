@@ -29,17 +29,17 @@
   > - each course has its order of workouts designated by the **sections** field in the same aforementioned manifest
 ### Course I: [HTML](https://github.com/enkidevs/curriculum/tree/master/web/html/README.md)
 
-#### 1. [box-model](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/README.md)
+#### 1. [html-basics](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-box-model](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/the-box-model.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [borders](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/borders.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [margin-and-padding](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/margin-and-padding.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-box-sizing-property](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/the-box-sizing-property.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [the-display-property](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/the-display-property.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [hypertext-markup-language](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hypertext-markup-language.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />syntax-html.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [headings-and-paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/headings-and-paragraphs.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />markup-text.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hyperlinks.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />markup-text.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [images](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/images.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />syntax-html.1: 10<br />embed-media.0: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [divisions-and-spans](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/divisions-and-spans.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />layout-html.0: 10 | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -49,39 +49,17 @@
 
 :warning: There is no game in this workout.
 
-#### 2. [css-basics](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/README.md)
+#### 2. [html-structure](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [applying-css](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/applying-css.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [internal-css](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/internal-css.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [css-specificity](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/css-specificity.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [common-css-properties-values](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/common-css-properties-values.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [relative-css-properties](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/relative-css-properties.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-
-**Exercises**:
-
-:warning: There are no insights in this workout.
-
-**Game**:
-
-| name | type | aspects | standards | done |
-|:--:|:--:|:--:|:--:|:--:|
-| [will-this-work-on-ie8](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/will-this-work-on-ie8.md) | tetris | :x: | :x: | :x: |
-
-#### 3. [html-basics](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/README.md)
-
-**Insights**:
-
-| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [hypertext-markup-language](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hypertext-markup-language.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [headings-and-paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/headings-and-paragraphs.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hyperlinks.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [images](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/images.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [divisions-and-spans](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/divisions-and-spans.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [html-structure-define](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/html-structure-define.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />syntax-html.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [elements](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/elements.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />syntax-html.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [html-tags](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/html-tags.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />syntax-html.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [attributes](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/attributes.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />syntax-html.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [comments](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/comments.md) | :white_check_mark: | :x: | syntax-html.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -91,17 +69,16 @@
 
 :warning: There is no game in this workout.
 
-#### 4. [intro-css](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/README.md)
+#### 3. [core-html-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-css](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/what-is-css.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [css-declaration](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/css-declaration.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [what-is-cascading](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/what-is-cascading.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [basic-selectors](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/basic-selectors.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [class-and-id-selectors](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/class-and-id-selectors.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/paragraphs.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [headings-h1-h6](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/headings-h1-h6.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />markup-text.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [update-images](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/update-images.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />syntax-html.1: 10<br />embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [update-hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/update-hyperlinks.md) | :white_check_mark: | :x: | syntax-html.0: 10<br />markup-text.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -111,17 +88,16 @@
 
 :warning: There is no game in this workout.
 
-#### 5. [positioning](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/README.md)
+#### 4. [web-page-structure](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/block-elements-characteristics.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [inline-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/inline-elements-characteristics.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [inline-block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/inline-block-elements-characteristics.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [positioning-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/positioning-elements.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [floating-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/floating-elements.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [doctype](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/doctype.md) | :white_check_mark: | :x: | syntax-html.3: 10<br />syntax-html.4: 10<br />syntax-html.5: 10<br />metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [html-element](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/html-element.md) | :white_check_mark: | :x: | syntax-html.3: 10<br />syntax-html.4: 10<br />syntax-html.5: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [head-element](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/head-element.md) | :white_check_mark: | :x: | syntax-html.3: 10<br />syntax-html.4: 10<br />syntax-html.5: 10<br />metadata.0: 10<br />metadata.1: 10<br />metadata.2: 10<br />metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [optional-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/optional-elements.md) | :white_check_mark: | :x: | syntax-html.3: 10<br />syntax-html.4: 10<br />syntax-html.5: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -131,17 +107,18 @@
 
 :warning: There is no game in this workout.
 
-#### 6. [dimensioning-and-box-sizing](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/README.md)
+#### 5. [images](https://github.com/enkidevs/curriculum/tree/master/web/html/images/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [vh-and-vw-vmin-and-vmax](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/vh-and-vw-vmin-and-vmax.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [use-em-instead-of-px-for-sizes](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/use-em-instead-of-px-for-sizes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [vertical-percentages-are-relative-to-container-width-not-height](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/vertical-percentages-are-relative-to-container-width-not-height.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [use-box-sizing-to-define-an-element-s-width-and-height-properties](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/use-box-sizing-to-define-an-element-s-width-and-height-properties.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [inherit-box-sizing](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/inherit-box-sizing.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [image-types](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-types.md) | :white_check_mark: | :x: | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [image-alt](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-alt.md) | :white_check_mark: | :x: | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [image-title](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-title.md) | :white_check_mark: | :x: | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [image-height-width](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-height-width.md) | :white_check_mark: | :x: | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [image-map](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-map.md) | :white_check_mark: | :x: | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [image-base](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-base.md) | :white_check_mark: | :x: | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -151,17 +128,15 @@
 
 :warning: There is no game in this workout.
 
-#### 7. [features](https://github.com/enkidevs/curriculum/tree/master/web/html/features/README.md)
+#### 6. [media](https://github.com/enkidevs/curriculum/tree/master/web/html/media/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [use-z-index-to-specify-the-stack-order-of-elements-that-overlap](https://github.com/enkidevs/curriculum/tree/master/web/html/features/use-z-index-to-specify-the-stack-order-of-elements-that-overlap.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [calc-for-simpler-maths](https://github.com/enkidevs/curriculum/tree/master/web/html/features/calc-for-simpler-maths.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [at-rules](https://github.com/enkidevs/curriculum/tree/master/web/html/features/at-rules.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [combining-selectors](https://github.com/enkidevs/curriculum/tree/master/web/html/features/combining-selectors.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [use-svg-for-icons](https://github.com/enkidevs/curriculum/tree/master/web/html/features/use-svg-for-icons.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [video](https://github.com/enkidevs/curriculum/tree/master/web/html/media/video.md) | :white_check_mark: | :x: | embed-media.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [audio](https://github.com/enkidevs/curriculum/tree/master/web/html/media/audio.md) | :white_check_mark: | :x: | embed-media.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [embed](https://github.com/enkidevs/curriculum/tree/master/web/html/media/embed.md) | :white_check_mark: | :x: | embed-media.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -171,39 +146,17 @@
 
 :warning: There is no game in this workout.
 
-#### 8. [practical-css](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/README.md)
+#### 7. [forms](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [debug-with-the-selector](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/debug-with-the-selector.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [add-line-height-to-body](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/add-line-height-to-body.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [difference-between-initial-and-inherit](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/difference-between-initial-and-inherit.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [the-difference-between-display-none-and-visibility-hidden](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/the-difference-between-display-none-and-visibility-hidden.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [page-breaks-for-printing](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/page-breaks-for-printing.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-
-**Exercises**:
-
-:warning: There are no insights in this workout.
-
-**Game**:
-
-| name | type | aspects | standards | done |
-|:--:|:--:|:--:|:--:|:--:|
-| [c-s-splat](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/c-s-splat.md) | bugSpot | :x: | :x: | :x: |
-
-#### 9. [pseudo-classes-i](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/README.md)
-
-**Insights**:
-
-| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [use-pseudo-classes-to-describe-a-special-state-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/use-pseudo-classes-to-describe-a-special-state-of-an-element.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [the-hover-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/the-hover-pseudo-class.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [use-not-to-apply-unapply-styles](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/use-not-to-apply-unapply-styles.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-nth-child-property](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/the-nth-child-property.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [required-and-optional-pseudo-classes](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/required-and-optional-pseudo-classes.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [intro-form](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/intro-form.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [input-element](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/input-element.md) | :white_check_mark: | :x: | html-forms.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [text-field](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-field.md) | :white_check_mark: | :x: | html-forms.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [text-area](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-area.md) | :white_check_mark: | :x: | html-forms.0: 10<br />layout-html.2: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 5 | [submit-and-reset](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/submit-and-reset.md) | :white_check_mark: | :x: | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -213,17 +166,17 @@
 
 :warning: There is no game in this workout.
 
-#### 10. [pseudo-classes-ii](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/README.md)
+#### 8. [forms-ii](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [drag-and-drop-pseudo-class-drop](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/drag-and-drop-pseudo-class-drop.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [matches-any-pseudo-class-matches](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/matches-any-pseudo-class-matches.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [highlight-input-forms-using-focus-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/highlight-input-forms-using-focus-pseudo-class.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [empty-and-blank](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/empty-and-blank.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [in-range-and-out-of-range](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/in-range-and-out-of-range.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [check-boxes](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/check-boxes.md) | :white_check_mark: | :x: | html-forms.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [checkbox-groups](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/checkbox-groups.md) | :white_check_mark: | :x: | html-forms.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [radio-buttons](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/radio-buttons.md) | :white_check_mark: | :x: | html-forms.5: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [html-select](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/html-select.md) | :white_check_mark: | :x: | html-forms.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [dropdown-list](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/dropdown-list.md) | :white_check_mark: | :x: | html-forms.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -233,17 +186,19 @@
 
 :warning: There is no game in this workout.
 
-#### 11. [pseudo-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/README.md)
+#### 9. [meta-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [use-pseudo-elements-to-style-specific-parts-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/use-pseudo-elements-to-style-specific-parts-of-an-element.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [styling-elements-using-before-and-after](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/styling-elements-using-before-and-after.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [drop-caps-with-first-letter](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/drop-caps-with-first-letter.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [use-attribute-selectors-with-empty-links](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/use-attribute-selectors-with-empty-links.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [change-selected-area-color](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/change-selected-area-color.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [meta-intro](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/meta-intro.md) | :white_check_mark: | :x: | metadata.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [charset](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/charset.md) | :white_check_mark: | :x: | metadata.0: 10<br />metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [description](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/description.md) | :white_check_mark: | :x: | metadata.0: 10<br />metadata.1: 10<br />metadata.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [keywords](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/keywords.md) | :white_check_mark: | :x: | metadata.0: 10<br />metadata.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [author](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/author.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | metadata.0: 10<br />metadata.2: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 6 | [http-equiv](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/http-equiv.md) | :white_check_mark: | :x: | metadata.0: 10<br />metadata.1: 10<br />metadata.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 7 | [robots](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/robots.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | metadata.0: 10<br />metadata.3: 10<br />metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 **Exercises**:
 
@@ -253,39 +208,17 @@
 
 :warning: There is no game in this workout.
 
-#### 12. [typography](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/README.md)
+#### 10. [sectioning-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [a-great-font-resource-google-font-api](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/a-great-font-resource-google-font-api.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [letter-spacing-property](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/letter-spacing-property.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [change-the-color-of-the-decoration-with-text-decoration-color](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/change-the-color-of-the-decoration-with-text-decoration-color.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [change-the-style-of-the-decoration-with-text-decoration-style](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/change-the-style-of-the-decoration-with-text-decoration-style.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [using-the-font-variant-property-to-transform-text-to-small-caps](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/using-the-font-variant-property-to-transform-text-to-small-caps.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-
-**Exercises**:
-
-:warning: There are no insights in this workout.
-
-**Game**:
-
-| name | type | aspects | standards | done |
-|:--:|:--:|:--:|:--:|:--:|
-| [existential-crisis](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/existential-crisis.md) | tetris | :x: | :x: | :x: |
-
-#### 13. [animations](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/README.md)
-
-**Insights**:
-
-| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [animation-basics-in-css](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/animation-basics-in-css.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [chaining-animations](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/chaining-animations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [using-animation-delay-in-debugging](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/using-animation-delay-in-debugging.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [shorthand-transitions](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/shorthand-transitions.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [prepare-for-will-change](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/prepare-for-will-change.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [div](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/div.md) | :white_check_mark: | :x: | layout-html.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [header](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/header.md) | :white_check_mark: | :x: | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [main](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/main.md) | :white_check_mark: | :x: | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [nav](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/nav.md) | :white_check_mark: | :x: | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [footer](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/footer.md) | :white_check_mark: | :x: | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -295,18 +228,178 @@
 
 :warning: There is no game in this workout.
 
-#### 14. [flexbox](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/README.md)
+#### 11. [forms-iii](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [flexbox-flex-wrap](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/flexbox-flex-wrap.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [flexbox-justify-content](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/flexbox-justify-content.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [flexbox-order](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/flexbox-order.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [using-flex-grow](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/using-flex-grow.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [using-flex-shrink](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/using-flex-shrink.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 6 | [avoid-margin-hacks-with-flexbox](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/avoid-margin-hacks-with-flexbox.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [placeholder](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/placeholder.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [range](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/range.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 3 | [intro-step](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/intro-step.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [min-and-max](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/min-and-max.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [type-password](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/type-password.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [pattern-regexp](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/pattern-regexp.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.8: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 12. [forms-iv](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [image-button](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/image-button.md) | :white_check_mark: | :x: | html-forms.2: 10<br />embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [height-and-width](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/height-and-width.md) | :white_check_mark: | :x: | html-forms.2: 10<br />embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [formaction](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formaction.md) | :white_check_mark: | :x: | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [formenctype](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formenctype.md) | :white_check_mark: | :x: | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [formmethod](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formmethod.md) | :white_check_mark: | :x: | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [formnovalidate-and-novalidate](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formnovalidate-and-novalidate.md) | :white_check_mark: | :x: | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 7 | [formtarget](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formtarget.md) | :white_check_mark: | :x: | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 13. [forms-v](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [autocomplete](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/autocomplete.md) | :white_check_mark: | :x: | html-forms.9: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [autofocus](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/autofocus.md) | :white_check_mark: | :x: | html-forms.9: 10<br />dom.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [multiple](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/multiple.md) | :white_check_mark: | :x: | html-forms.7: 10<br />html-forms.8: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [oninput](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/oninput.md) | :white_check_mark: | :x: | dom.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [output](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/output.md) | :white_check_mark: | :x: | dom.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 14. [semantic-sections](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [semantic-containers](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/semantic-containers.md) | :white_check_mark: | :x: | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [section](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/section.md) | :white_check_mark: | :x: | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [article](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/article.md) | :white_check_mark: | :x: | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [aside](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/aside.md) | :white_check_mark: | :x: | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [figure-and-figcaption](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/figure-and-figcaption.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 15. [citation-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [intro-cite](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-cite.md) | :white_check_mark: | :x: | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [intro-q](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-q.md) | :white_check_mark: | :x: | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [blockquotes](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/blockquotes.md) | :white_check_mark: | :x: | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [address](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/address.md) | :white_check_mark: | :x: | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [intro-bdo](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-bdo.md) | :white_check_mark: | :x: | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [intro-bdi](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-bdi.md) | :white_check_mark: | :x: | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 16. [computer-code](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [intro-code](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-code.md) | :white_check_mark: | :x: | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [intro-kbd](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-kbd.md) | :white_check_mark: | :x: | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [intro-samp](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-samp.md) | :white_check_mark: | :x: | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [intro-pre](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-pre.md) | :white_check_mark: | :x: | markup-text.2: 10<br />layout-html.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [intro-var](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-var.md) | :white_check_mark: | :x: | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 17. [best-practices](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [doctype-always-first](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/doctype-always-first.md) | :white_check_mark: | :x: | syntax-html.5: 10<br />syntax-html.3: 10<br />metadata.0: 10<br />syntax-html.6: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [html-vs-htm](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/html-vs-htm.md) | :white_check_mark: | :x: | syntax-html.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [lowercase-element-names](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/lowercase-element-names.md) | :white_check_mark: | :x: | syntax-html.6: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [close-all-html-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/close-all-html-elements.md) | :white_check_mark: | :x: | syntax-html.2: 10<br />syntax-html.4: 10<br />syntax-html.5: 10<br />syntax-html.6: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 5 | [quote-attribute-values](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/quote-attribute-values.md) | :white_check_mark: | :x: | syntax-html.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [alt-with-images](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/alt-with-images.md) | :white_check_mark: | :x: | embed-media.4: 10<br />syntax-html.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 7 | [conditional-comments-ie9](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/conditional-comments-ie9.md) | :white_check_mark: | :x: | syntax-html.2: 10<br />syntax-html.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 18. [html-entities](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [non-breaking-space](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/non-breaking-space.md) | :white_check_mark: | :x: | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [greater-and-less-than](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/greater-and-less-than.md) | :white_check_mark: | :x: | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [copyright](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/copyright.md) | :white_check_mark: | :x: | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [ampersand](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/ampersand.md) | :white_check_mark: | :x: | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 19. [html-versions](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [html4-xhtml-and-html5](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5.md) | :white_check_mark: | :x: | metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -319,7 +412,153 @@
 
 ### Course II: [Styling](https://github.com/enkidevs/curriculum/tree/master/web/styling/README.md)
 
-#### 1. [centring-recipes](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/README.md)
+#### 1. [intro-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [what-is-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/what-is-css.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [css-declaration](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/css-declaration.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [what-is-cascading](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/what-is-cascading.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [basic-selectors](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/basic-selectors.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [class-and-id-selectors](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/class-and-id-selectors.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 2. [css-basics](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [applying-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/applying-css.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [internal-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/internal-css.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [css-specificity](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/css-specificity.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [common-css-properties-values](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/common-css-properties-values.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [relative-css-properties](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/relative-css-properties.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+| name | type | aspects | standards | done |
+|:--:|:--:|:--:|:--:|:--:|
+| [will-this-work-on-ie8](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/will-this-work-on-ie8.md) | tetris | :x: | :x: | :x: |
+
+#### 3. [box-model](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [the-box-model](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/the-box-model.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [borders](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/borders.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [margin-and-padding](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/margin-and-padding.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-box-sizing-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/the-box-sizing-property.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [the-display-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/the-display-property.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 4. [positioning](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/block-elements-characteristics.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [inline-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/inline-elements-characteristics.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [inline-block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/inline-block-elements-characteristics.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [positioning-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/positioning-elements.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [floating-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/floating-elements.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 5. [dimensioning-and-box-sizing](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [vh-and-vw-vmin-and-vmax](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/vh-and-vw-vmin-and-vmax.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 2 | [use-em-instead-of-px-for-sizes](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/use-em-instead-of-px-for-sizes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [vertical-percentages-are-relative-to-container-width-not-height](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/vertical-percentages-are-relative-to-container-width-not-height.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [use-box-sizing-to-define-an-element-s-width-and-height-properties](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/use-box-sizing-to-define-an-element-s-width-and-height-properties.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [inherit-box-sizing](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/inherit-box-sizing.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 6. [practical-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [debug-with-the-selector](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/debug-with-the-selector.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [add-line-height-to-body](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/add-line-height-to-body.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [difference-between-initial-and-inherit](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/difference-between-initial-and-inherit.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [the-difference-between-display-none-and-visibility-hidden](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/the-difference-between-display-none-and-visibility-hidden.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [page-breaks-for-printing](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/page-breaks-for-printing.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+| name | type | aspects | standards | done |
+|:--:|:--:|:--:|:--:|:--:|
+| [c-s-splat](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/c-s-splat.md) | bugSpot | :x: | :x: | :x: |
+
+#### 7. [typography](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [a-great-font-resource-google-font-api](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/a-great-font-resource-google-font-api.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [letter-spacing-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/letter-spacing-property.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [change-the-color-of-the-decoration-with-text-decoration-color](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/change-the-color-of-the-decoration-with-text-decoration-color.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [change-the-style-of-the-decoration-with-text-decoration-style](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/change-the-style-of-the-decoration-with-text-decoration-style.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [using-the-font-variant-property-to-transform-text-to-small-caps](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/using-the-font-variant-property-to-transform-text-to-small-caps.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+| name | type | aspects | standards | done |
+|:--:|:--:|:--:|:--:|:--:|
+| [existential-crisis](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/existential-crisis.md) | tetris | :x: | :x: | :x: |
+
+#### 8. [centring-recipes](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/README.md)
 
 **Insights**:
 
@@ -340,7 +579,7 @@
 
 :warning: There is no game in this workout.
 
-#### 2. [colors-tips](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/README.md)
+#### 9. [colors-tips](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/README.md)
 
 **Insights**:
 
@@ -360,7 +599,7 @@
 
 :warning: There is no game in this workout.
 
-#### 3. [positioning-tips](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/README.md)
+#### 10. [positioning-tips](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/README.md)
 
 **Insights**:
 
@@ -380,7 +619,7 @@
 
 :warning: There is no game in this workout.
 
-#### 4. [styling-i](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/README.md)
+#### 11. [styling-i](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/README.md)
 
 **Insights**:
 
@@ -400,7 +639,7 @@
 
 :warning: There is no game in this workout.
 
-#### 5. [styling-ii](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/README.md)
+#### 12. [styling-ii](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/README.md)
 
 **Insights**:
 
@@ -420,7 +659,7 @@
 
 :warning: There is no game in this workout.
 
-#### 6. [styling-iii](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/README.md)
+#### 13. [styling-iii](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/README.md)
 
 **Insights**:
 
@@ -440,7 +679,108 @@
 
 :warning: There is no game in this workout.
 
-#### 7. [recipes](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/README.md)
+#### 14. [pseudo-classes-i](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [use-pseudo-classes-to-describe-a-special-state-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/use-pseudo-classes-to-describe-a-special-state-of-an-element.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [the-hover-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/the-hover-pseudo-class.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [use-not-to-apply-unapply-styles](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/use-not-to-apply-unapply-styles.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-nth-child-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/the-nth-child-property.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [required-and-optional-pseudo-classes](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/required-and-optional-pseudo-classes.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 15. [pseudo-classes-ii](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [drag-and-drop-pseudo-class-drop](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/drag-and-drop-pseudo-class-drop.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [matches-any-pseudo-class-matches](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/matches-any-pseudo-class-matches.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [highlight-input-forms-using-focus-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/highlight-input-forms-using-focus-pseudo-class.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [empty-and-blank](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/empty-and-blank.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [in-range-and-out-of-range](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/in-range-and-out-of-range.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 16. [pseudo-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [use-pseudo-elements-to-style-specific-parts-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/use-pseudo-elements-to-style-specific-parts-of-an-element.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [styling-elements-using-before-and-after](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/styling-elements-using-before-and-after.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [drop-caps-with-first-letter](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/drop-caps-with-first-letter.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [use-attribute-selectors-with-empty-links](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/use-attribute-selectors-with-empty-links.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [change-selected-area-color](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/change-selected-area-color.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 17. [flexbox](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [flexbox-flex-wrap](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/flexbox-flex-wrap.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [flexbox-justify-content](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/flexbox-justify-content.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [flexbox-order](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/flexbox-order.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [using-flex-grow](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/using-flex-grow.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [using-flex-shrink](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/using-flex-shrink.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 6 | [avoid-margin-hacks-with-flexbox](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/avoid-margin-hacks-with-flexbox.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 18. [features](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [use-z-index-to-specify-the-stack-order-of-elements-that-overlap](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/use-z-index-to-specify-the-stack-order-of-elements-that-overlap.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [calc-for-simpler-maths](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/calc-for-simpler-maths.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [at-rules](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/at-rules.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [combining-selectors](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/combining-selectors.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [use-svg-for-icons](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/use-svg-for-icons.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 19. [recipes](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/README.md)
 
 **Insights**:
 
@@ -460,7 +800,7 @@
 
 :warning: There is no game in this workout.
 
-#### 8. [responsive-design-tips](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/README.md)
+#### 20. [responsive-design-tips](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/README.md)
 
 **Insights**:
 
@@ -480,7 +820,7 @@
 
 :warning: There is no game in this workout.
 
-#### 9. [sass-i](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/README.md)
+#### 21. [sass-i](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/README.md)
 
 **Insights**:
 
@@ -500,7 +840,7 @@
 
 :warning: There is no game in this workout.
 
-#### 10. [sass-ii](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/README.md)
+#### 22. [sass-ii](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/README.md)
 
 **Insights**:
 
@@ -520,7 +860,7 @@
 
 :warning: There is no game in this workout.
 
-#### 11. [sass-iii](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/README.md)
+#### 23. [sass-iii](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/README.md)
 
 **Insights**:
 
@@ -540,7 +880,27 @@
 
 :warning: There is no game in this workout.
 
-#### 12. [css-animation](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/README.md)
+#### 24. [animations](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [animation-basics-in-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/animation-basics-in-css.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [chaining-animations](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/chaining-animations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [using-animation-delay-in-debugging](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/using-animation-delay-in-debugging.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [shorthand-transitions](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/shorthand-transitions.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [prepare-for-will-change](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/prepare-for-will-change.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 25. [css-animation](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/README.md)
 
 **Insights**:
 
@@ -570,52 +930,52 @@
 :hammer_and_wrench: - This standard has no objectives yet
 
 ### HTML
-#### :x: Identify and evaluate the syntax of HTML
- 0. :x: Identify an HTML element
- 1. :x: Identify HTML attributes
- 2. :x: Distinguish opening and closing HTML elements
- 3. :x: Distinguish valid HTML from invalid HTML
- 4. :x: Identify the structure of a valid HTML document
- 5. :x: Distinguish valid from invalid HTML documents based on their structure
- 6. :x: Identify and use commonly-held industry best practices
+#### :white_check_mark: Identify and evaluate the syntax of HTML
+ 0. :white_check_mark: Identify an HTML element
+ 1. :white_check_mark: Identify HTML attributes
+ 2. :white_check_mark: Distinguish opening and closing HTML elements
+ 3. :white_check_mark: Distinguish valid HTML from invalid HTML
+ 4. :white_check_mark: Identify the structure of a valid HTML document
+ 5. :white_check_mark: Distinguish valid from invalid HTML documents based on their structure
+ 6. :white_check_mark: Identify and use commonly-held industry best practices
 #### :x: Markup Text with HTML
- 0. :x: Use HTML to add emphasis, bold, or other decoration to text
+ 0. :white_check_mark: Use HTML to add emphasis, bold, or other decoration to text
  1. :x: Use HTML to add indentation or spacing to text
- 2. :x: Use HTML to create headings or other special text elements
+ 2. :white_check_mark: Use HTML to create headings or other special text elements
 #### :x: Lay out text and other elements with HTML
- 0. :x: Use sectioning elements to arrange elements vertically
+ 0. :white_check_mark: Use sectioning elements to arrange elements vertically
  1. :x: Use tables to arrange text fields and other elements vertically and horizontally
- 2. :x: Use semantic elements to arrange and visually distinguish elements
- 3. :x: Use inline elements to affect the presentation of text
- 4. :x: Use block elements to affect the presentation of text
-#### :x: Embed media with HTML elements
- 0. :x: Embed images into an HTML document
- 1. :x: Embed video into an HTML document
- 2. :x: Embed audio into an HTML document
- 3. :x: Embed arbitrary external content
- 4. :x: Use attributes to configure embedded media
-#### :x: Use HTML forms to collect user input
- 0. :x: Use input tags to collect text input from the user
- 1. :x: Use form tags to direct the output of a form
- 2. :x: Use button elements to create actions for the user
- 3. :x: Use label elements and placeholder attributes to label input fields
- 4. :x: Use checkboxes and checkbox groups to collect input from the user
- 5. :x: Use radio buttons and radio button groups to collect input from the user
- 6. :x: Use select and option elements to create dropdown controls and multi-select elements
- 7. :x: Use input element types to collect dates, numbers, or other formatted-text inputs from the user
- 8. :x: Use input patterns to validate user input
- 9. :x: Use autocomplete to improve the user experience
-#### :x: Add metadata to HTML Documents
- 0. :x: Add metadata to the relevant area of an HTML document
- 1. :x: Add metadata that improves the user interface
- 2. :x: Add metadata about the authorship of the document
- 3. :x: Add metadata about the content of the document
- 4. :x: Add metadata about the encoding and version of the document
+ 2. :white_check_mark: Use semantic elements to arrange and visually distinguish elements
+ 3. :white_check_mark: Use inline elements to affect the presentation of text
+ 4. :white_check_mark: Use block elements to affect the presentation of text
+#### :white_check_mark: Embed media with HTML elements
+ 0. :white_check_mark: Embed images into an HTML document
+ 1. :white_check_mark: Embed video into an HTML document
+ 2. :white_check_mark: Embed audio into an HTML document
+ 3. :white_check_mark: Embed arbitrary external content
+ 4. :white_check_mark: Use attributes to configure embedded media
+#### :white_check_mark: Use HTML forms to collect user input
+ 0. :white_check_mark: Use input tags to collect text input from the user
+ 1. :white_check_mark: Use form tags to direct the output of a form
+ 2. :white_check_mark: Use button elements to create actions for the user
+ 3. :white_check_mark: Use label elements and placeholder attributes to label input fields
+ 4. :white_check_mark: Use checkboxes and checkbox groups to collect input from the user
+ 5. :white_check_mark: Use radio buttons and radio button groups to collect input from the user
+ 6. :white_check_mark: Use select and option elements to create dropdown controls and multi-select elements
+ 7. :white_check_mark: Use input element types to collect dates, numbers, or other formatted-text inputs from the user
+ 8. :white_check_mark: Use input patterns to validate user input
+ 9. :white_check_mark: Use autocomplete to improve the user experience
+#### :white_check_mark: Add metadata to HTML Documents
+ 0. :white_check_mark: Add metadata to the relevant area of an HTML document
+ 1. :white_check_mark: Add metadata that improves the user interface
+ 2. :white_check_mark: Add metadata about the authorship of the document
+ 3. :white_check_mark: Add metadata about the content of the document
+ 4. :white_check_mark: Add metadata about the encoding and version of the document
 #### :x: Use Semantic HTML to communicate about the structure of a document
- 0. :x: Recognize semantic HTML tags
- 1. :x: Choose the correct HTML tag to communicate about the content of text
+ 0. :white_check_mark: Recognize semantic HTML tags
+ 1. :white_check_mark: Choose the correct HTML tag to communicate about the content of text
  2. :x: Choose the correct HTML tag to communicate about the content of embedded media
- 3. :x: Structure an HTML document using the most relevant semantic HTML tags
+ 3. :white_check_mark: Structure an HTML document using the most relevant semantic HTML tags
 ## Aspects
   > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
   >
@@ -627,15 +987,47 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:x: There are no insights / exercises / games in topic Web tagged with this aspect.
+#### [HTML](https://github.com/enkidevs/curriculum/tree/master/web/html/README.md)
+**Insights**:
+1. [author](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/author.md)
+
+
+**Exercises**:
+:warning: There are no exercises tagged with this aspect in html.
+
+
+**Games**:
+:warning: There are no games tagged with this aspect in html.
 ### :muscle: Workout
 > Theory put into practice/that’s how you achieve X points
 
-:x: There are no insights / exercises / games in topic Web tagged with this aspect.
+#### [HTML](https://github.com/enkidevs/curriculum/tree/master/web/html/README.md)
+**Insights**:
+1. [author](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/author.md)
+2. [robots](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/robots.md)
+
+
+**Exercises**:
+:warning: There are no exercises tagged with this aspect in html.
+
+
+**Games**:
+:warning: There are no games tagged with this aspect in html.
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
-:x: There are no insights / exercises / games in topic Web tagged with this aspect.
+#### [HTML](https://github.com/enkidevs/curriculum/tree/master/web/html/README.md)
+**Insights**:
+1. [robots](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/robots.md)
+2. [figure-and-figcaption](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/figure-and-figcaption.md)
+
+
+**Exercises**:
+:warning: There are no exercises tagged with this aspect in html.
+
+
+**Games**:
+:warning: There are no games tagged with this aspect in html.
 ### :sparkles: New
 > Recently added/gained traction feature
 
@@ -648,144 +1040,231 @@
 
 ### Content without aspects
 #### HTML
-1. [the-box-model](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/the-box-model.md)
-2. [borders](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/borders.md)
-3. [margin-and-padding](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/margin-and-padding.md)
-4. [the-box-sizing-property](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/the-box-sizing-property.md)
-5. [the-display-property](https://github.com/enkidevs/curriculum/tree/master/web/html/box-model/the-display-property.md)
-6. [applying-css](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/applying-css.md)
-7. [internal-css](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/internal-css.md)
-8. [css-specificity](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/css-specificity.md)
-9. [common-css-properties-values](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/common-css-properties-values.md)
-10. [relative-css-properties](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/relative-css-properties.md)
-11. [will-this-work-on-ie8](https://github.com/enkidevs/curriculum/tree/master/web/html/css-basics/will-this-work-on-ie8.md)
-12. [hypertext-markup-language](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hypertext-markup-language.md)
-13. [headings-and-paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/headings-and-paragraphs.md)
-14. [hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hyperlinks.md)
-15. [images](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/images.md)
-16. [divisions-and-spans](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/divisions-and-spans.md)
-17. [what-is-css](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/what-is-css.md)
-18. [css-declaration](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/css-declaration.md)
-19. [what-is-cascading](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/what-is-cascading.md)
-20. [basic-selectors](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/basic-selectors.md)
-21. [class-and-id-selectors](https://github.com/enkidevs/curriculum/tree/master/web/html/intro-css/class-and-id-selectors.md)
-22. [block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/block-elements-characteristics.md)
-23. [inline-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/inline-elements-characteristics.md)
-24. [inline-block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/inline-block-elements-characteristics.md)
-25. [positioning-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/positioning-elements.md)
-26. [floating-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/positioning/floating-elements.md)
-27. [vh-and-vw-vmin-and-vmax](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/vh-and-vw-vmin-and-vmax.md)
-28. [use-em-instead-of-px-for-sizes](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/use-em-instead-of-px-for-sizes.md)
-29. [vertical-percentages-are-relative-to-container-width-not-height](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/vertical-percentages-are-relative-to-container-width-not-height.md)
-30. [use-box-sizing-to-define-an-element-s-width-and-height-properties](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/use-box-sizing-to-define-an-element-s-width-and-height-properties.md)
-31. [inherit-box-sizing](https://github.com/enkidevs/curriculum/tree/master/web/html/dimensioning-and-box-sizing/inherit-box-sizing.md)
-32. [use-z-index-to-specify-the-stack-order-of-elements-that-overlap](https://github.com/enkidevs/curriculum/tree/master/web/html/features/use-z-index-to-specify-the-stack-order-of-elements-that-overlap.md)
-33. [calc-for-simpler-maths](https://github.com/enkidevs/curriculum/tree/master/web/html/features/calc-for-simpler-maths.md)
-34. [at-rules](https://github.com/enkidevs/curriculum/tree/master/web/html/features/at-rules.md)
-35. [combining-selectors](https://github.com/enkidevs/curriculum/tree/master/web/html/features/combining-selectors.md)
-36. [use-svg-for-icons](https://github.com/enkidevs/curriculum/tree/master/web/html/features/use-svg-for-icons.md)
-37. [debug-with-the-selector](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/debug-with-the-selector.md)
-38. [add-line-height-to-body](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/add-line-height-to-body.md)
-39. [difference-between-initial-and-inherit](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/difference-between-initial-and-inherit.md)
-40. [the-difference-between-display-none-and-visibility-hidden](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/the-difference-between-display-none-and-visibility-hidden.md)
-41. [page-breaks-for-printing](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/page-breaks-for-printing.md)
-42. [c-s-splat](https://github.com/enkidevs/curriculum/tree/master/web/html/practical-css/c-s-splat.md)
-43. [use-pseudo-classes-to-describe-a-special-state-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/use-pseudo-classes-to-describe-a-special-state-of-an-element.md)
-44. [the-hover-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/the-hover-pseudo-class.md)
-45. [use-not-to-apply-unapply-styles](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/use-not-to-apply-unapply-styles.md)
-46. [the-nth-child-property](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/the-nth-child-property.md)
-47. [required-and-optional-pseudo-classes](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-i/required-and-optional-pseudo-classes.md)
-48. [drag-and-drop-pseudo-class-drop](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/drag-and-drop-pseudo-class-drop.md)
-49. [matches-any-pseudo-class-matches](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/matches-any-pseudo-class-matches.md)
-50. [highlight-input-forms-using-focus-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/highlight-input-forms-using-focus-pseudo-class.md)
-51. [empty-and-blank](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/empty-and-blank.md)
-52. [in-range-and-out-of-range](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-classes-ii/in-range-and-out-of-range.md)
-53. [use-pseudo-elements-to-style-specific-parts-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/use-pseudo-elements-to-style-specific-parts-of-an-element.md)
-54. [styling-elements-using-before-and-after](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/styling-elements-using-before-and-after.md)
-55. [drop-caps-with-first-letter](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/drop-caps-with-first-letter.md)
-56. [use-attribute-selectors-with-empty-links](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/use-attribute-selectors-with-empty-links.md)
-57. [change-selected-area-color](https://github.com/enkidevs/curriculum/tree/master/web/html/pseudo-elements/change-selected-area-color.md)
-58. [a-great-font-resource-google-font-api](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/a-great-font-resource-google-font-api.md)
-59. [letter-spacing-property](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/letter-spacing-property.md)
-60. [change-the-color-of-the-decoration-with-text-decoration-color](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/change-the-color-of-the-decoration-with-text-decoration-color.md)
-61. [change-the-style-of-the-decoration-with-text-decoration-style](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/change-the-style-of-the-decoration-with-text-decoration-style.md)
-62. [using-the-font-variant-property-to-transform-text-to-small-caps](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/using-the-font-variant-property-to-transform-text-to-small-caps.md)
-63. [existential-crisis](https://github.com/enkidevs/curriculum/tree/master/web/html/typography/existential-crisis.md)
-64. [animation-basics-in-css](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/animation-basics-in-css.md)
-65. [chaining-animations](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/chaining-animations.md)
-66. [using-animation-delay-in-debugging](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/using-animation-delay-in-debugging.md)
-67. [shorthand-transitions](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/shorthand-transitions.md)
-68. [prepare-for-will-change](https://github.com/enkidevs/curriculum/tree/master/web/html/animations/prepare-for-will-change.md)
-69. [flexbox-flex-wrap](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/flexbox-flex-wrap.md)
-70. [flexbox-justify-content](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/flexbox-justify-content.md)
-71. [flexbox-order](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/flexbox-order.md)
-72. [using-flex-grow](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/using-flex-grow.md)
-73. [using-flex-shrink](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/using-flex-shrink.md)
-74. [avoid-margin-hacks-with-flexbox](https://github.com/enkidevs/curriculum/tree/master/web/html/flexbox/avoid-margin-hacks-with-flexbox.md)
+1. [hypertext-markup-language](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hypertext-markup-language.md)
+2. [headings-and-paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/headings-and-paragraphs.md)
+3. [hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hyperlinks.md)
+4. [images](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/images.md)
+5. [divisions-and-spans](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/divisions-and-spans.md)
+6. [html-structure-define](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/html-structure-define.md)
+7. [elements](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/elements.md)
+8. [html-tags](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/html-tags.md)
+9. [attributes](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/attributes.md)
+10. [comments](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/comments.md)
+11. [paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/paragraphs.md)
+12. [headings-h1-h6](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/headings-h1-h6.md)
+13. [update-images](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/update-images.md)
+14. [update-hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/update-hyperlinks.md)
+15. [doctype](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/doctype.md)
+16. [html-element](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/html-element.md)
+17. [head-element](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/head-element.md)
+18. [optional-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/optional-elements.md)
+19. [image-types](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-types.md)
+20. [image-alt](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-alt.md)
+21. [image-title](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-title.md)
+22. [image-height-width](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-height-width.md)
+23. [image-map](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-map.md)
+24. [image-base](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-base.md)
+25. [video](https://github.com/enkidevs/curriculum/tree/master/web/html/media/video.md)
+26. [audio](https://github.com/enkidevs/curriculum/tree/master/web/html/media/audio.md)
+27. [embed](https://github.com/enkidevs/curriculum/tree/master/web/html/media/embed.md)
+28. [intro-form](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/intro-form.md)
+29. [input-element](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/input-element.md)
+30. [text-field](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-field.md)
+31. [text-area](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-area.md)
+32. [submit-and-reset](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/submit-and-reset.md)
+33. [check-boxes](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/check-boxes.md)
+34. [checkbox-groups](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/checkbox-groups.md)
+35. [radio-buttons](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/radio-buttons.md)
+36. [html-select](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/html-select.md)
+37. [dropdown-list](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/dropdown-list.md)
+38. [meta-intro](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/meta-intro.md)
+39. [charset](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/charset.md)
+40. [description](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/description.md)
+41. [keywords](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/keywords.md)
+42. [http-equiv](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/http-equiv.md)
+43. [div](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/div.md)
+44. [header](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/header.md)
+45. [main](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/main.md)
+46. [nav](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/nav.md)
+47. [footer](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/footer.md)
+48. [placeholder](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/placeholder.md)
+49. [range](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/range.md)
+50. [intro-step](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/intro-step.md)
+51. [min-and-max](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/min-and-max.md)
+52. [type-password](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/type-password.md)
+53. [pattern-regexp](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/pattern-regexp.md)
+54. [image-button](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/image-button.md)
+55. [height-and-width](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/height-and-width.md)
+56. [formaction](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formaction.md)
+57. [formenctype](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formenctype.md)
+58. [formmethod](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formmethod.md)
+59. [formnovalidate-and-novalidate](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formnovalidate-and-novalidate.md)
+60. [formtarget](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formtarget.md)
+61. [autocomplete](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/autocomplete.md)
+62. [autofocus](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/autofocus.md)
+63. [multiple](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/multiple.md)
+64. [oninput](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/oninput.md)
+65. [output](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/output.md)
+66. [semantic-containers](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/semantic-containers.md)
+67. [section](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/section.md)
+68. [article](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/article.md)
+69. [aside](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/aside.md)
+70. [intro-cite](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-cite.md)
+71. [intro-q](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-q.md)
+72. [blockquotes](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/blockquotes.md)
+73. [address](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/address.md)
+74. [intro-bdo](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-bdo.md)
+75. [intro-bdi](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-bdi.md)
+76. [intro-code](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-code.md)
+77. [intro-kbd](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-kbd.md)
+78. [intro-samp](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-samp.md)
+79. [intro-pre](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-pre.md)
+80. [intro-var](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-var.md)
+81. [doctype-always-first](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/doctype-always-first.md)
+82. [html-vs-htm](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/html-vs-htm.md)
+83. [lowercase-element-names](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/lowercase-element-names.md)
+84. [close-all-html-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/close-all-html-elements.md)
+85. [quote-attribute-values](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/quote-attribute-values.md)
+86. [alt-with-images](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/alt-with-images.md)
+87. [conditional-comments-ie9](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/conditional-comments-ie9.md)
+88. [non-breaking-space](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/non-breaking-space.md)
+89. [greater-and-less-than](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/greater-and-less-than.md)
+90. [copyright](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/copyright.md)
+91. [ampersand](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/ampersand.md)
+92. [html4-xhtml-and-html5](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5.md)
 #### Styling
-1. [horizontal-centering-fluid-blocks](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/horizontal-centering-fluid-blocks.md)
-2. [horizontal-centering-with-margin-0-auto](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/horizontal-centering-with-margin-0-auto.md)
-3. [vertical-centering-fluid-blocks](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertical-centering-fluid-blocks.md)
-4. [vertical-centering-with-margin-top](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertical-centering-with-margin-top.md)
-5. [vertically-center-text](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertically-center-text.md)
-6. [vertically-center-anything](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertically-center-anything.md)
-7. [hexadecimal-color-system](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/hexadecimal-color-system.md)
-8. [determine-the-opacity-of-background-colors-using-the-rgba-declaration](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/determine-the-opacity-of-background-colors-using-the-rgba-declaration.md)
-9. [currentcolor-improves-code-reusability](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/currentcolor-improves-code-reusability.md)
-10. [matching-images-to-a-website-s-color-scheme](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/matching-images-to-a-website-s-color-scheme.md)
-11. [default-to-a-transparent-border-color-before-adding-a-border-to-on-hover-state-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/default-to-a-transparent-border-color-before-adding-a-border-to-on-hover-state-elements.md)
-12. [clearfix-for-layouts](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/clearfix-for-layouts.md)
-13. [position-elements-with-position-sticky](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/position-elements-with-position-sticky.md)
-14. [controlling-cellpadding-and-cellspacing-in-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/controlling-cellpadding-and-cellspacing-in-css.md)
-15. [direction-column-reverse](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/direction-column-reverse.md)
-16. [equal-width-table-cells](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/equal-width-table-cells.md)
-17. [change-the-style-of-borders-using-border-style](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/change-the-style-of-borders-using-border-style.md)
-18. [use-border-radius-to-style-rounded-corners-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/use-border-radius-to-style-rounded-corners-of-an-element.md)
-19. [use-list-style-type-to-change-the-marker-type-in-lists](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/use-list-style-type-to-change-the-marker-type-in-lists.md)
-20. [removing-the-bullets-from-the-ul](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/removing-the-bullets-from-the-ul.md)
-21. [comma-separated-lists](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/comma-separated-lists.md)
-22. [underline-feature-on-html-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/underline-feature-on-html-elements.md)
-23. [make-text-unselectable](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/make-text-unselectable.md)
-24. [disable-resizable-property-of-textarea](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/disable-resizable-property-of-textarea.md)
-25. [use-background-repeat-to-repeat-a-background-image-horizontally-or-vertically](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/use-background-repeat-to-repeat-a-background-image-horizontally-or-vertically.md)
-26. [how-to-flip-an-image](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/how-to-flip-an-image.md)
-27. [border-radius-circle](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-circle.md)
-28. [border-radius-property-can-use-slash-syntax](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-property-can-use-slash-syntax.md)
-29. [declaring-linear-gradients-using-the-background-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/declaring-linear-gradients-using-the-background-property.md)
-30. [use-the-box-shadow-property-to-create-shadow-effects-on-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/use-the-box-shadow-property-to-create-shadow-effects-on-an-element.md)
-31. [multiple-borders-with-pseudo-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/multiple-borders-with-pseudo-elements.md)
-32. [load-custom-fonts-on-a-web-page-using-font-face](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/load-custom-fonts-on-a-web-page-using-font-face.md)
-33. [disclose-file-format-of-links](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/disclose-file-format-of-links.md)
-34. [fixed-navigation-bar](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/fixed-navigation-bar.md)
-35. [hide-the-scrollbar-in-webkit-browser](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/hide-the-scrollbar-in-webkit-browser.md)
-36. [autohiding-scrollbars-for-ie](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/autohiding-scrollbars-for-ie.md)
-37. [disabling-default-callouts-using-webkit-touch-callout](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/disabling-default-callouts-using-webkit-touch-callout.md)
-38. [prevent-text-enlargement-on-an-iphone](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/prevent-text-enlargement-on-an-iphone.md)
-39. [using-media-rule-to-create-cross-platform-responsiveness](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/using-media-rule-to-create-cross-platform-responsiveness.md)
-40. [responsive-images-in-a-layout](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/responsive-images-in-a-layout.md)
-41. [use-text-transform-to-avoid-screen-reader-pronunciation-errors](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/use-text-transform-to-avoid-screen-reader-pronunciation-errors.md)
-42. [what-is-sass](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/what-is-sass.md)
-43. [rules-and-directives](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/rules-and-directives.md)
-44. [partials](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/partials.md)
-45. [importer](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/importer.md)
-46. [sass-supported-comments](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/sass-supported-comments.md)
-47. [referencing-parent-selectors](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/referencing-parent-selectors.md)
-48. [sass-mixins](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/sass-mixins.md)
-49. [using-sassscripts-interactive-shell](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/using-sassscripts-interactive-shell.md)
-50. [sass-extend-inheritance](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/sass-extend-inheritance.md)
-51. [strings-in-sassscript](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/strings-in-sassscript.md)
-52. [sass-operators](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sass-operators.md)
-53. [sassscript-number-functions](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-number-functions.md)
-54. [sassscript-color-operations](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-color-operations.md)
-55. [sassscript-string-operations](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-string-operations.md)
-56. [sassscript-map-and-list-functions](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-map-and-list-functions.md)
-57. [making-shapes-with-transform](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/making-shapes-with-transform.md)
-58. [pause-and-play-css-animations](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/pause-and-play-css-animations.md)
-59. [manipulating-shapes-using-css-border](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/manipulating-shapes-using-css-border.md)
-60. [manipulating-shapes-using-css-clip-path](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/manipulating-shapes-using-css-clip-path.md)
-61. [manipulating-shapes-using-css-shape-outside](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/manipulating-shapes-using-css-shape-outside.md)
-62. [animations-in-webkit-browsers](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/animations-in-webkit-browsers.md)
+1. [what-is-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/what-is-css.md)
+2. [css-declaration](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/css-declaration.md)
+3. [what-is-cascading](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/what-is-cascading.md)
+4. [basic-selectors](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/basic-selectors.md)
+5. [class-and-id-selectors](https://github.com/enkidevs/curriculum/tree/master/web/styling/intro-css/class-and-id-selectors.md)
+6. [applying-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/applying-css.md)
+7. [internal-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/internal-css.md)
+8. [css-specificity](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/css-specificity.md)
+9. [common-css-properties-values](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/common-css-properties-values.md)
+10. [relative-css-properties](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/relative-css-properties.md)
+11. [will-this-work-on-ie8](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-basics/will-this-work-on-ie8.md)
+12. [the-box-model](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/the-box-model.md)
+13. [borders](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/borders.md)
+14. [margin-and-padding](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/margin-and-padding.md)
+15. [the-box-sizing-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/the-box-sizing-property.md)
+16. [the-display-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/box-model/the-display-property.md)
+17. [block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/block-elements-characteristics.md)
+18. [inline-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/inline-elements-characteristics.md)
+19. [inline-block-elements-characteristics](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/inline-block-elements-characteristics.md)
+20. [positioning-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/positioning-elements.md)
+21. [floating-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning/floating-elements.md)
+22. [vh-and-vw-vmin-and-vmax](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/vh-and-vw-vmin-and-vmax.md)
+23. [use-em-instead-of-px-for-sizes](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/use-em-instead-of-px-for-sizes.md)
+24. [vertical-percentages-are-relative-to-container-width-not-height](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/vertical-percentages-are-relative-to-container-width-not-height.md)
+25. [use-box-sizing-to-define-an-element-s-width-and-height-properties](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/use-box-sizing-to-define-an-element-s-width-and-height-properties.md)
+26. [inherit-box-sizing](https://github.com/enkidevs/curriculum/tree/master/web/styling/dimensioning-and-box-sizing/inherit-box-sizing.md)
+27. [debug-with-the-selector](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/debug-with-the-selector.md)
+28. [add-line-height-to-body](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/add-line-height-to-body.md)
+29. [difference-between-initial-and-inherit](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/difference-between-initial-and-inherit.md)
+30. [the-difference-between-display-none-and-visibility-hidden](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/the-difference-between-display-none-and-visibility-hidden.md)
+31. [page-breaks-for-printing](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/page-breaks-for-printing.md)
+32. [c-s-splat](https://github.com/enkidevs/curriculum/tree/master/web/styling/practical-css/c-s-splat.md)
+33. [a-great-font-resource-google-font-api](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/a-great-font-resource-google-font-api.md)
+34. [letter-spacing-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/letter-spacing-property.md)
+35. [change-the-color-of-the-decoration-with-text-decoration-color](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/change-the-color-of-the-decoration-with-text-decoration-color.md)
+36. [change-the-style-of-the-decoration-with-text-decoration-style](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/change-the-style-of-the-decoration-with-text-decoration-style.md)
+37. [using-the-font-variant-property-to-transform-text-to-small-caps](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/using-the-font-variant-property-to-transform-text-to-small-caps.md)
+38. [existential-crisis](https://github.com/enkidevs/curriculum/tree/master/web/styling/typography/existential-crisis.md)
+39. [horizontal-centering-fluid-blocks](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/horizontal-centering-fluid-blocks.md)
+40. [horizontal-centering-with-margin-0-auto](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/horizontal-centering-with-margin-0-auto.md)
+41. [vertical-centering-fluid-blocks](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertical-centering-fluid-blocks.md)
+42. [vertical-centering-with-margin-top](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertical-centering-with-margin-top.md)
+43. [vertically-center-text](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertically-center-text.md)
+44. [vertically-center-anything](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertically-center-anything.md)
+45. [hexadecimal-color-system](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/hexadecimal-color-system.md)
+46. [determine-the-opacity-of-background-colors-using-the-rgba-declaration](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/determine-the-opacity-of-background-colors-using-the-rgba-declaration.md)
+47. [currentcolor-improves-code-reusability](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/currentcolor-improves-code-reusability.md)
+48. [matching-images-to-a-website-s-color-scheme](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/matching-images-to-a-website-s-color-scheme.md)
+49. [default-to-a-transparent-border-color-before-adding-a-border-to-on-hover-state-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/colors-tips/default-to-a-transparent-border-color-before-adding-a-border-to-on-hover-state-elements.md)
+50. [clearfix-for-layouts](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/clearfix-for-layouts.md)
+51. [position-elements-with-position-sticky](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/position-elements-with-position-sticky.md)
+52. [controlling-cellpadding-and-cellspacing-in-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/controlling-cellpadding-and-cellspacing-in-css.md)
+53. [direction-column-reverse](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/direction-column-reverse.md)
+54. [equal-width-table-cells](https://github.com/enkidevs/curriculum/tree/master/web/styling/positioning-tips/equal-width-table-cells.md)
+55. [change-the-style-of-borders-using-border-style](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/change-the-style-of-borders-using-border-style.md)
+56. [use-border-radius-to-style-rounded-corners-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/use-border-radius-to-style-rounded-corners-of-an-element.md)
+57. [use-list-style-type-to-change-the-marker-type-in-lists](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/use-list-style-type-to-change-the-marker-type-in-lists.md)
+58. [removing-the-bullets-from-the-ul](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/removing-the-bullets-from-the-ul.md)
+59. [comma-separated-lists](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-i/comma-separated-lists.md)
+60. [underline-feature-on-html-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/underline-feature-on-html-elements.md)
+61. [make-text-unselectable](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/make-text-unselectable.md)
+62. [disable-resizable-property-of-textarea](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/disable-resizable-property-of-textarea.md)
+63. [use-background-repeat-to-repeat-a-background-image-horizontally-or-vertically](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/use-background-repeat-to-repeat-a-background-image-horizontally-or-vertically.md)
+64. [how-to-flip-an-image](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-ii/how-to-flip-an-image.md)
+65. [border-radius-circle](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-circle.md)
+66. [border-radius-property-can-use-slash-syntax](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-property-can-use-slash-syntax.md)
+67. [declaring-linear-gradients-using-the-background-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/declaring-linear-gradients-using-the-background-property.md)
+68. [use-the-box-shadow-property-to-create-shadow-effects-on-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/use-the-box-shadow-property-to-create-shadow-effects-on-an-element.md)
+69. [multiple-borders-with-pseudo-elements](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/multiple-borders-with-pseudo-elements.md)
+70. [use-pseudo-classes-to-describe-a-special-state-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/use-pseudo-classes-to-describe-a-special-state-of-an-element.md)
+71. [the-hover-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/the-hover-pseudo-class.md)
+72. [use-not-to-apply-unapply-styles](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/use-not-to-apply-unapply-styles.md)
+73. [the-nth-child-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/the-nth-child-property.md)
+74. [required-and-optional-pseudo-classes](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-i/required-and-optional-pseudo-classes.md)
+75. [drag-and-drop-pseudo-class-drop](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/drag-and-drop-pseudo-class-drop.md)
+76. [matches-any-pseudo-class-matches](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/matches-any-pseudo-class-matches.md)
+77. [highlight-input-forms-using-focus-pseudo-class](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/highlight-input-forms-using-focus-pseudo-class.md)
+78. [empty-and-blank](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/empty-and-blank.md)
+79. [in-range-and-out-of-range](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-classes-ii/in-range-and-out-of-range.md)
+80. [use-pseudo-elements-to-style-specific-parts-of-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/use-pseudo-elements-to-style-specific-parts-of-an-element.md)
+81. [styling-elements-using-before-and-after](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/styling-elements-using-before-and-after.md)
+82. [drop-caps-with-first-letter](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/drop-caps-with-first-letter.md)
+83. [use-attribute-selectors-with-empty-links](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/use-attribute-selectors-with-empty-links.md)
+84. [change-selected-area-color](https://github.com/enkidevs/curriculum/tree/master/web/styling/pseudo-elements/change-selected-area-color.md)
+85. [flexbox-flex-wrap](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/flexbox-flex-wrap.md)
+86. [flexbox-justify-content](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/flexbox-justify-content.md)
+87. [flexbox-order](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/flexbox-order.md)
+88. [using-flex-grow](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/using-flex-grow.md)
+89. [using-flex-shrink](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/using-flex-shrink.md)
+90. [avoid-margin-hacks-with-flexbox](https://github.com/enkidevs/curriculum/tree/master/web/styling/flexbox/avoid-margin-hacks-with-flexbox.md)
+91. [use-z-index-to-specify-the-stack-order-of-elements-that-overlap](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/use-z-index-to-specify-the-stack-order-of-elements-that-overlap.md)
+92. [calc-for-simpler-maths](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/calc-for-simpler-maths.md)
+93. [at-rules](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/at-rules.md)
+94. [combining-selectors](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/combining-selectors.md)
+95. [use-svg-for-icons](https://github.com/enkidevs/curriculum/tree/master/web/styling/features/use-svg-for-icons.md)
+96. [load-custom-fonts-on-a-web-page-using-font-face](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/load-custom-fonts-on-a-web-page-using-font-face.md)
+97. [disclose-file-format-of-links](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/disclose-file-format-of-links.md)
+98. [fixed-navigation-bar](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/fixed-navigation-bar.md)
+99. [hide-the-scrollbar-in-webkit-browser](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/hide-the-scrollbar-in-webkit-browser.md)
+100. [autohiding-scrollbars-for-ie](https://github.com/enkidevs/curriculum/tree/master/web/styling/recipes/autohiding-scrollbars-for-ie.md)
+101. [disabling-default-callouts-using-webkit-touch-callout](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/disabling-default-callouts-using-webkit-touch-callout.md)
+102. [prevent-text-enlargement-on-an-iphone](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/prevent-text-enlargement-on-an-iphone.md)
+103. [using-media-rule-to-create-cross-platform-responsiveness](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/using-media-rule-to-create-cross-platform-responsiveness.md)
+104. [responsive-images-in-a-layout](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/responsive-images-in-a-layout.md)
+105. [use-text-transform-to-avoid-screen-reader-pronunciation-errors](https://github.com/enkidevs/curriculum/tree/master/web/styling/responsive-design-tips/use-text-transform-to-avoid-screen-reader-pronunciation-errors.md)
+106. [what-is-sass](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/what-is-sass.md)
+107. [rules-and-directives](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/rules-and-directives.md)
+108. [partials](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/partials.md)
+109. [importer](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/importer.md)
+110. [sass-supported-comments](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-i/sass-supported-comments.md)
+111. [referencing-parent-selectors](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/referencing-parent-selectors.md)
+112. [sass-mixins](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/sass-mixins.md)
+113. [using-sassscripts-interactive-shell](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/using-sassscripts-interactive-shell.md)
+114. [sass-extend-inheritance](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/sass-extend-inheritance.md)
+115. [strings-in-sassscript](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-ii/strings-in-sassscript.md)
+116. [sass-operators](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sass-operators.md)
+117. [sassscript-number-functions](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-number-functions.md)
+118. [sassscript-color-operations](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-color-operations.md)
+119. [sassscript-string-operations](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-string-operations.md)
+120. [sassscript-map-and-list-functions](https://github.com/enkidevs/curriculum/tree/master/web/styling/sass-iii/sassscript-map-and-list-functions.md)
+121. [animation-basics-in-css](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/animation-basics-in-css.md)
+122. [chaining-animations](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/chaining-animations.md)
+123. [using-animation-delay-in-debugging](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/using-animation-delay-in-debugging.md)
+124. [shorthand-transitions](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/shorthand-transitions.md)
+125. [prepare-for-will-change](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/prepare-for-will-change.md)
+126. [making-shapes-with-transform](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/making-shapes-with-transform.md)
+127. [pause-and-play-css-animations](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/pause-and-play-css-animations.md)
+128. [manipulating-shapes-using-css-border](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/manipulating-shapes-using-css-border.md)
+129. [manipulating-shapes-using-css-clip-path](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/manipulating-shapes-using-css-clip-path.md)
+130. [manipulating-shapes-using-css-shape-outside](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/manipulating-shapes-using-css-shape-outside.md)
+131. [animations-in-webkit-browsers](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/animations-in-webkit-browsers.md)
 
 
-> :robot: Last generated at Fri, 25 May 2018 10:11:35 GMT
+> :robot: Last generated at Sat, 26 May 2018 16:05:23 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
