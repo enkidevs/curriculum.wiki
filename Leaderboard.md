@@ -49,6 +49,14 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
+<tr><th scope="row">4</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
 </tbody>
 </table>
 
@@ -89,10 +97,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>4</td>
+<td>9</td>
 <td>0</td>
 <td>0</td>
-<td>4</td>
+<td>9</td>
 <td>0</td>
 <td>:nerd_face:</td>
 </tr>
@@ -266,7 +274,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">19</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
+<tr><th scope="row">19</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -274,7 +282,15 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">20</th><td><a href="https://github.com/lklint">lklint</a></td>
+<tr><th scope="row">20</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">21</th><td><a href="https://github.com/lklint">lklint</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -427,10 +443,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">17</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>21</td>
+<td>0</td>
+<td>0</td>
 <td>16</td>
-<td>0</td>
-<td>0</td>
-<td>11</td>
 <td>1</td>
 <td>:nerd_face:</td>
 </tr>
@@ -479,4 +495,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 30 May 2018 10:01:04 GMT
+> :robot: Last generated at Thu, 31 May 2018 10:01:03 GMT
