@@ -1,4 +1,4 @@
-Standards are skills you want people to have at the end of a series of learning experiences, such as reading articles, doing exercises, watching videos, or having discussions.
+Standards are skills you want people to have at the end of a series of learning experiences, such as reading articles, doing exercises, watching videos, or having discussions. They allow Enkibot to show reports about what learners might need help with to their mentor. They also help us provide users with a map of skills to work on.
 
 ## Examples
 Here's an example of standards for Docker, written in Enki Content Format.
