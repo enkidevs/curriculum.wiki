@@ -1,5 +1,10 @@
 This guide really covers the idea of lesson planning in general, and how we do it.
 
+### A tl;dr:
+Decide your goals for the course, first. Write them down. [Use the format from this generator.](https://github.com/enkidevs/generator-enki) Then write a bunch of questions that count as evidence. Then find practice opportunities. Then, split the questions into insights and add the exercises. Then write the content.
+
+## Backwards Design
+
 Professional teachers who create great materials all swear by a process called Backwards Design. You're probably familiar with this process as an engineer, we'd call it Writing a Specification Sheet. The idea is the same- start with a vision of what you want the end product to look like. 
 
 The process goes like this:  
