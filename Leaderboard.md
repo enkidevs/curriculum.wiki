@@ -33,6 +33,14 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/noahbrenner">noahbrenner</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
 </tbody>
 </table>
 
@@ -49,10 +57,10 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>184</td>
+<td>185</td>
 <td>58</td>
 <td>67</td>
-<td>1</td>
+<td>2</td>
 <td>0</td>
 <td>:nerd_face:</td>
 </tr>
@@ -242,7 +250,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">19</th><td><a href="https://github.com/michaelkelner">michaelkelner</a></td>
+<tr><th scope="row">19</th><td><a href="https://github.com/noahbrenner">noahbrenner</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -250,7 +258,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">20</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
+<tr><th scope="row">20</th><td><a href="https://github.com/michaelkelner">michaelkelner</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -275,6 +283,14 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">23</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">24</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -403,10 +419,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">14</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>230</td>
+<td>231</td>
 <td>58</td>
 <td>67</td>
-<td>17</td>
+<td>18</td>
 <td>6</td>
 <td>:nerd_face:</td>
 </tr>
@@ -479,4 +495,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sun, 03 Jun 2018 10:00:59 GMT
+> :robot: Last generated at Mon, 04 Jun 2018 10:01:02 GMT
