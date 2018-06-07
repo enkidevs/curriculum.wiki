@@ -11,3 +11,4 @@ Proposed Topics
 | Machine Learning      | [[Machine Learning Topic]] |                        |
 | Blockchain      | [[Blockchain Topic]] |                 |
 | Devops | [[Devops Topic]] | ✅ |
+| NoSQL | [[NoSQL Topic]] |  |
