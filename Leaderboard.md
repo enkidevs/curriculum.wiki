@@ -41,6 +41,14 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
+<tr><th scope="row">3</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
 </tbody>
 </table>
 
@@ -57,10 +65,10 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>185</td>
+<td>194</td>
 <td>58</td>
 <td>67</td>
-<td>2</td>
+<td>11</td>
 <td>0</td>
 <td>:nerd_face:</td>
 </tr>
@@ -234,7 +242,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">17</th><td><a href="https://github.com/SleepyEntropy">SleepyEntropy</a></td>
+<tr><th scope="row">17</th><td><a href="https://github.com/noahbrenner">noahbrenner</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -242,7 +250,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">18</th><td><a href="https://github.com/SotirisUK">SotirisUK</a></td>
+<tr><th scope="row">18</th><td><a href="https://github.com/michaelkelner">michaelkelner</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -250,7 +258,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">19</th><td><a href="https://github.com/noahbrenner">noahbrenner</a></td>
+<tr><th scope="row">19</th><td><a href="https://github.com/SleepyEntropy">SleepyEntropy</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -258,7 +266,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">20</th><td><a href="https://github.com/michaelkelner">michaelkelner</a></td>
+<tr><th scope="row">20</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -266,7 +274,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">21</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
+<tr><th scope="row">21</th><td><a href="https://github.com/SotirisUK">SotirisUK</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -274,7 +282,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">22</th><td><a href="https://github.com/lklint">lklint</a></td>
+<tr><th scope="row">22</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -282,7 +290,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">23</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
+<tr><th scope="row">23</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -290,7 +298,15 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">24</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
+<tr><th scope="row">24</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">25</th><td><a href="https://github.com/lklint">lklint</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -419,10 +435,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">14</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>231</td>
+<td>240</td>
 <td>58</td>
 <td>67</td>
-<td>18</td>
+<td>27</td>
 <td>6</td>
 <td>:nerd_face:</td>
 </tr>
@@ -495,4 +511,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 06 Jun 2018 10:01:03 GMT
+> :robot: Last generated at Thu, 07 Jun 2018 10:01:01 GMT
