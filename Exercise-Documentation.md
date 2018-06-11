@@ -86,6 +86,15 @@ Example
 linkType: codewars
 ```
 
+Valid LinkTypes include:
+- `codewars` - Code wars links can be automatically checked if users provide their codewars API key. Do not specify an `answer` if Code Wars is used.
+- `sqlfiddle` - SQLFiddle links generate a URL when users modify and run them that we can check is unique
+- `codepen` - Codepen links generate a new URL when users modify and run them, that we can check is unique
+- `glitch` - Glitch links generate a new URL when users fork them, that we can check is unique
+- `circle` - Public Github repositories can include a circle.yml file that will allow us to check whether a test suite has passed remotely.
+- `website` - Catch-all, for exercises that don't have a particular check mechanism. (eg, pgexercises.com)
+
+
 ### **Links**
 
 The Links field is where you can put additional resources. These links should include:
