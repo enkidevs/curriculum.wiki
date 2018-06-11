@@ -1,24 +1,25 @@
-Planned workouts:
+Planned Workouts/Insights
+Add to this branch: https://github.com/enkidevs/curriculum/pull/823
 
-docker
-- What is Docker
-- Docker Platform
-- Docker CLI
-- Dockerfile
+docker: 
+- What is Docker ✅ 
+- Docker Platform ✅
+- Docker CLI ✅
+- Dockerfile ✅
 
 
 containers
-- Containers
-- Container Philosophy
+- Containers ✅
+- Container Philosophy ✅
 
 
 images
-- Images
-- Image registries
-- Image Tags
-- Volumes
-- Bind mounts
+- Images ✅
+- Image registries ✅
+- Image Tags ✅
+- Volumes ✅
+- Bind mounts ✅
 
 networking
-- Networks
-- Docker DNS
+- Networks ✅
+- Docker DNS ✅
