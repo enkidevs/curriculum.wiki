@@ -78,12 +78,12 @@ answer: /(console)?\.log/
 
 ### **Link [M]**
 
-Not to be confused with `links`, an Exercise's link designates where a user should be set to in order to assess their   skills (ex. SQLFiddle, Codewars, Nodeschool). `Link` must always be a hyperlink
+Not to be confused with `links`, an Exercise's link designates where a user should be sent to in order to assess their  skills (ex. SQLFiddle, Codewars, Nodeschool). `Link` must always be a hyperlink.
 
 An exercise's link will look like this:
 
 ```
-link: http://www.enki.com/
+link: https://www.codewars.com/kata/58113a64e10b53ec36000293
 ```
 
 ### **Link Type [M]**
