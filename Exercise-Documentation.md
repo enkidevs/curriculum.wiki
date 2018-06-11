@@ -18,11 +18,13 @@
 
 ## What is an Exercise?
 
-An exercises is an assessment of standards previously covered by [Insights](https://github.com/enkidevs/curriculum/wiki/Insight-Documentation). Exercises are broken down into two sections: [YAML](#yaml) and [Markdown](#markdown-based-data)
+An exercise is an assessment of standards previously covered by [Insights](https://github.com/enkidevs/curriculum/wiki/Insight-Documentation). Exercises often link out to an external resource, such as CodeWars, SQLFiddle, or Glitch. They can link anywhere, and users will turn in evidence that they completed the exercise, with an optional auto-graded "answer" section that can test whether or not users performed the exercise without human intervention.
+
+Exercises are broken down into two sections: [YAML](#yaml) and [Markdown](#markdown-based-data)
 
 ## YAML
 
-The YAML section of a exercises is contained between two breaks (`---`) at the top of the document. Once it enters the system, the YAML section will be parsed as key-value pairs, in a JSON object. 
+The YAML section of an exercise is contained between two breaks (`---`) at the top of the document. This contains the definitions needed for our system to link the user to the exercise and process it.
 
 ### **Author [M]**
 
@@ -36,7 +38,6 @@ The author is specified by the following line:
 ### **Type [M]**
 
 For **exercises**, this field should be set to `exercise`.
-
 
 This field should look like:
 ```
@@ -53,19 +54,26 @@ Standards are defined with the following syntax:
 
 This exercises, [Double and single quotes](https://raw.githubusercontent.com/enkidevs/curriculum/f4beeefe8bfdf191d6498dc35d0815ed57fa12e5/javascript/core/syntax/double-and-single-quotes.md), is associated with the `2nd` objective of the `javascript-syntax` standard in the `js` topic, so it will list `js.javascript-syntax.2` as one of its standards. 
 
+Exercises should generally be given point values in the 1000+ range, as they represent more verifiable evidence that the user is able to perform against the given objective.
+
 #### **Points [M]**
 
 Points are a great way to **weight content within a standard**. 
 
-As a general rule, **Exercises** and other assessment are worth **1000** points.
+As a general rule, **Exercises** and other authentic coding assessments are worth **1000** points.
 
 ### **Answer**
 
-Include an `answer` property if the user is expected to respond to the bot via text. Answers should always be strings.
+Include an `answer` property if the user is expected to validate that they performed the exercise via text. Very useful for checking whether or not the user performed a query, or found an average. Answers should always be strings, and can be JavaScript-flavored RegEx, if enclosed in `/`es.
 
 Example:
 ```
 answer: 42
+```
+
+Regex Example:
+```
+answer: /(console)?\.log/
 ```
 
 ### **Link [M]**
