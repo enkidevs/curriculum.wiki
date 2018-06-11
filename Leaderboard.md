@@ -33,15 +33,15 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
-<td>1</td>
+<tr><th scope="row">2</th><td><a href="https://github.com/noahbrenner">noahbrenner</a></td>
+<td>2</td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
+<td>2</td>
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/noahbrenner">noahbrenner</a></td>
+<tr><th scope="row">3</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -242,15 +242,15 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">17</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
-<td>1</td>
+<tr><th scope="row">17</th><td><a href="https://github.com/noahbrenner">noahbrenner</a></td>
+<td>2</td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
+<td>2</td>
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">18</th><td><a href="https://github.com/noahbrenner">noahbrenner</a></td>
+<tr><th scope="row">18</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -511,4 +511,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sun, 10 Jun 2018 10:00:56 GMT
+> :robot: Last generated at Mon, 11 Jun 2018 10:01:03 GMT
