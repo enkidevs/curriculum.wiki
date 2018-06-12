@@ -155,7 +155,7 @@
 | 1 | [intro-form](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/intro-form.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [input-element](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/input-element.md) | :white_check_mark: | :x: | html-forms.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [text-field](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-field.md) | :white_check_mark: | :x: | html-forms.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [text-area](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-area.md) | :white_check_mark: | :x: | html-forms.0: 10<br />layout-html.2: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [text-area](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-area.md) | :white_check_mark: | :x: | html-forms.0: 10<br />layout-html.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [submit-and-reset](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/submit-and-reset.md) | :white_check_mark: | :x: | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
@@ -196,7 +196,7 @@
 | 2 | [charset](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/charset.md) | :white_check_mark: | :x: | metadata.0: 10<br />metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [description](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/description.md) | :white_check_mark: | :x: | metadata.0: 10<br />metadata.1: 10<br />metadata.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [keywords](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/keywords.md) | :white_check_mark: | :x: | metadata.0: 10<br />metadata.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [author](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/author.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | metadata.0: 10<br />metadata.2: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 5 | [author](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/author.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | metadata.0: 10<br />metadata.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 6 | [http-equiv](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/http-equiv.md) | :white_check_mark: | :x: | metadata.0: 10<br />metadata.1: 10<br />metadata.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 7 | [robots](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/robots.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | metadata.0: 10<br />metadata.3: 10<br />metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
@@ -235,7 +235,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [placeholder](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/placeholder.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [range](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/range.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [range](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/range.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [intro-step](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/intro-step.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [min-and-max](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/min-and-max.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [type-password](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/type-password.md) | :white_check_mark: | :x: | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
@@ -1266,5 +1266,5 @@
 131. [animations-in-webkit-browsers](https://github.com/enkidevs/curriculum/tree/master/web/styling/css-animation/animations-in-webkit-browsers.md)
 
 
-> :robot: Last generated at Mon, 11 Jun 2018 10:11:55 GMT
+> :robot: Last generated at Tue, 12 Jun 2018 10:11:42 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
