@@ -34,10 +34,10 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
-<td>6</td>
+<td>7</td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
+<td>2</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
@@ -242,7 +242,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">16</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
+<tr><th scope="row">16</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
 <td>7</td>
 <td>0</td>
 <td>0</td>
@@ -250,11 +250,11 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">17</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
-<td>6</td>
+<tr><th scope="row">17</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
+<td>7</td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
+<td>2</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
@@ -519,4 +519,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 13 Jun 2018 10:01:05 GMT
+> :robot: Last generated at Thu, 14 Jun 2018 10:01:02 GMT
