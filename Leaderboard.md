@@ -64,29 +64,29 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>601</td>
-<td>174</td>
-<td>184</td>
-<td>14</td>
-<td>11</td>
-<td>:nerd_face:</td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
+<td>957</td>
+<td>415</td>
+<td>97</td>
+<td>5</td>
+<td>5</td>
+<td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>221</td>
-<td>62</td>
-<td>77</td>
-<td>5</td>
-<td>3</td>
+<td>771</td>
+<td>245</td>
+<td>255</td>
+<td>6</td>
+<td>4</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
+<tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>602</td>
+<td>174</td>
+<td>184</td>
+<td>15</td>
+<td>11</td>
+<td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
 <td>5</td>
@@ -339,19 +339,19 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1085153</td>
-<td>366527</td>
-<td>350891</td>
-<td>228</td>
-<td>196</td>
+<td>1086101</td>
+<td>366941</td>
+<td>350987</td>
+<td>232</td>
+<td>200</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>214785</td>
-<td>82793</td>
-<td>48910</td>
-<td>59</td>
-<td>46</td>
+<td>215335</td>
+<td>82976</td>
+<td>49088</td>
+<td>60</td>
+<td>47</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -435,10 +435,10 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">13</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>647</td>
+<td>648</td>
 <td>174</td>
 <td>184</td>
-<td>30</td>
+<td>31</td>
 <td>17</td>
 <td>:nerd_face:</td>
 </tr>
@@ -519,4 +519,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 14 Jun 2018 10:01:02 GMT
+> :robot: Last generated at Fri, 15 Jun 2018 10:01:03 GMT
