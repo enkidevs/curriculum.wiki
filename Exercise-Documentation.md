@@ -8,7 +8,7 @@
     1. [Answer](#answer)
     1. [Link](#link-m) - m
     1. [Link Type](#link-type-m) - m
-    1. [Links](#links)
+    1. [Links](#links) - m
 1. [Markdown Content](#markdown-based-data)
     1. [Title](#title-m) - m
     1. [Instructions](#instructions-m) - m
@@ -105,7 +105,7 @@ Valid LinkTypes include:
 
 ### **Links**
 
-The Links field is where you can put additional resources. These links should include:
+The Links field is where you can put additional resources. **You must include at least one**. These links should include:
 - When possible, link to **canonical documentation**
 - Link to a walkthrough or overview article that goes into depth
 - Link to a **free** course or book that covers the information in the insight
