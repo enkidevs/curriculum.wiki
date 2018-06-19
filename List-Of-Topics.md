@@ -8,7 +8,7 @@
 | [Java](Java-Topic) | 4 | 52 | 255 | 0 | 2 | 0 | 0 | 111 | 158 | 13 |
 | [JavaScript](JavaScript-Topic) | 6 | 73 | 338 | 53 | 13 | 176 | 187 | 336 | 337 | 12 |
 | [Linux](Linux-Topic) | 4 | 40 | 198 | 0 | 3 | 60 | 0 | 98 | 193 | 11 |
-| [Python](Python-Topic) | 2 | 38 | 183 | 23 | 0 | 0 | 136 | 173 | 181 | 13 |
+| [Python](Python-Topic) | 2 | 38 | 183 | 33 | 0 | 0 | 136 | 173 | 181 | 13 |
 | [Security](Security-Topic) | 1 | 8 | 15 | 0 | 0 | 0 | 0 | 15 | 15 | 15 |
 | [SQL](SQL-Topic) | 2 | 13 | 55 | 36 | 0 | 55 | 54 | 53 | 54 | 12 |
 | [Web](Web-Topic) | 2 | 44 | 223 | 0 | 3 | 3 | 94 | 169 | 219 | 83 |
@@ -30,4 +30,4 @@
 
 
 
-> :robot: Last generated at Mon, 18 Jun 2018 10:11:46 GMT
+> :robot: Last generated at Tue, 19 Jun 2018 10:11:45 GMT
