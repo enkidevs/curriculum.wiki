@@ -33,7 +33,15 @@
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
+<tr><th scope="row">2</th><td><a href="https://github.com/pinage404">pinage404</a></td>
+<td>9</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">3</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
 <td>7</td>
 <td>0</td>
 <td>0</td>
@@ -41,15 +49,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/pinage404">pinage404</a></td>
+<tr><th scope="row">4</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -202,20 +202,20 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">10</th><td><a href="https://github.com/pemattio">pemattio</a></td>
+<tr><th scope="row">10</th><td><a href="https://github.com/pinage404">pinage404</a></td>
+<td>27</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">11</th><td><a href="https://github.com/pemattio">pemattio</a></td>
 <td>22</td>
 <td>5</td>
 <td>6</td>
 <td>1</td>
 <td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">11</th><td><a href="https://github.com/pinage404">pinage404</a></td>
-<td>19</td>
-<td>2</td>
-<td>2</td>
-<td>3</td>
-<td>2</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">12</th><td><a href="https://github.com/calren">calren</a></td>
@@ -527,4 +527,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 19 Jun 2018 10:01:05 GMT
+> :robot: Last generated at Wed, 20 Jun 2018 10:01:01 GMT
