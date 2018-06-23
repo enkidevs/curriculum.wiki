@@ -50,10 +50,10 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
-<td>6</td>
+<td>7</td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
+<td>2</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
@@ -81,18 +81,18 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>12787</td>
+<td>12788</td>
 <td>4426</td>
 <td>3890</td>
-<td>10</td>
+<td>11</td>
 <td>7</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>9517</td>
+<td>9518</td>
 <td>4306</td>
 <td>815</td>
-<td>15</td>
+<td>16</td>
 <td>15</td>
 <td>:building_construction:</td>
 </tr>
@@ -234,28 +234,28 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">12</th><td><a href="https://github.com/calren">calren</a></td>
-<td>13</td>
+<tr><th scope="row">12</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
+<td>14</td>
 <td>0</td>
 <td>0</td>
-<td>3</td>
+<td>4</td>
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">13</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
-<td>13</td>
-<td>0</td>
-<td>0</td>
-<td>3</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">14</th><td><a href="https://github.com/Madisonkanna">Madisonkanna</a></td>
+<tr><th scope="row">13</th><td><a href="https://github.com/Madisonkanna">Madisonkanna</a></td>
 <td>13</td>
 <td>2</td>
 <td>2</td>
 <td>2</td>
 <td>1</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">14</th><td><a href="https://github.com/calren">calren</a></td>
+<td>13</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>2</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">15</th><td><a href="https://github.com/EdgarBarrantes">EdgarBarrantes</a></td>
@@ -290,7 +290,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">19</th><td><a href="https://github.com/SleepyEntropy">SleepyEntropy</a></td>
+<tr><th scope="row">19</th><td><a href="https://github.com/lklint">lklint</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -298,7 +298,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">20</th><td><a href="https://github.com/SotirisUK">SotirisUK</a></td>
+<tr><th scope="row">20</th><td><a href="https://github.com/SleepyEntropy">SleepyEntropy</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -306,7 +306,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">21</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
+<tr><th scope="row">21</th><td><a href="https://github.com/SotirisUK">SotirisUK</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -314,7 +314,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">22</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
+<tr><th scope="row">22</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -322,7 +322,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">23</th><td><a href="https://github.com/lklint">lklint</a></td>
+<tr><th scope="row">23</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -363,18 +363,18 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1094661</td>
+<td>1094662</td>
 <td>370832</td>
 <td>351705</td>
-<td>242</td>
+<td>243</td>
 <td>210</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>227351</td>
+<td>227352</td>
 <td>87157</td>
 <td>52723</td>
-<td>64</td>
+<td>65</td>
 <td>50</td>
 <td>:building_construction:</td>
 </tr>
@@ -543,4 +543,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 22 Jun 2018 10:01:03 GMT
+> :robot: Last generated at Sat, 23 Jun 2018 10:01:00 GMT
