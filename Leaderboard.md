@@ -33,7 +33,15 @@
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/pinage404">pinage404</a></td>
+<tr><th scope="row">2</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
+<td>18</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>3</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">3</th><td><a href="https://github.com/pinage404">pinage404</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -41,19 +49,11 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
+<tr><th scope="row">4</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
 <td>8</td>
 <td>0</td>
 <td>0</td>
 <td>3</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
-<td>7</td>
-<td>0</td>
-<td>0</td>
-<td>2</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
@@ -81,11 +81,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>12788</td>
-<td>4426</td>
-<td>3890</td>
-<td>11</td>
-<td>7</td>
+<td>23800</td>
+<td>8342</td>
+<td>7063</td>
+<td>13</td>
+<td>8</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
@@ -234,20 +234,20 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">11</th><td><a href="https://github.com/pemattio">pemattio</a></td>
+<tr><th scope="row">11</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
+<td>25</td>
+<td>0</td>
+<td>0</td>
+<td>5</td>
+<td>4</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">12</th><td><a href="https://github.com/pemattio">pemattio</a></td>
 <td>22</td>
 <td>5</td>
 <td>6</td>
 <td>1</td>
 <td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">12</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
-<td>14</td>
-<td>0</td>
-<td>0</td>
-<td>4</td>
-<td>2</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">13</th><td><a href="https://github.com/Madisonkanna">Madisonkanna</a></td>
@@ -379,11 +379,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>227352</td>
-<td>87157</td>
-<td>52723</td>
-<td>65</td>
-<td>50</td>
+<td>238364</td>
+<td>91073</td>
+<td>55896</td>
+<td>67</td>
+<td>51</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -551,4 +551,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 25 Jun 2018 10:01:07 GMT
+> :robot: Last generated at Tue, 26 Jun 2018 10:01:05 GMT
