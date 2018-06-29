@@ -81,19 +81,19 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>25029</td>
-<td>8831</td>
-<td>7309</td>
-<td>13</td>
-<td>9</td>
+<td>25207</td>
+<td>8884</td>
+<td>7349</td>
+<td>20</td>
+<td>14</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>9853</td>
-<td>4332</td>
-<td>1092</td>
-<td>17</td>
-<td>16</td>
+<td>9906</td>
+<td>4343</td>
+<td>1110</td>
+<td>20</td>
+<td>18</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/claremarie">claremarie</a></td>
@@ -133,6 +133,14 @@
 <td>0</td>
 <td>0</td>
 <td>5</td>
+<td>0</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">8</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
@@ -371,26 +379,26 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1094997</td>
-<td>370858</td>
-<td>351982</td>
-<td>244</td>
-<td>211</td>
+<td>1095050</td>
+<td>370869</td>
+<td>352000</td>
+<td>247</td>
+<td>213</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>239593</td>
-<td>91562</td>
-<td>56142</td>
-<td>67</td>
-<td>52</td>
+<td>239771</td>
+<td>91615</td>
+<td>56182</td>
+<td>74</td>
+<td>57</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>53776</td>
+<td>53777</td>
 <td>21165</td>
 <td>10539</td>
-<td>172</td>
+<td>173</td>
 <td>147</td>
 <td>:building_construction:</td>
 </tr>
@@ -551,4 +559,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 28 Jun 2018 10:01:06 GMT
+> :robot: Last generated at Fri, 29 Jun 2018 10:01:02 GMT
