@@ -1,6 +1,6 @@
 # Contributors Leaderboard
 ## Table of Contents
-- [ June leaderboards](#june-leaderboards)
+- [ July leaderboards](#july-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -11,63 +11,12 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## June leaderboards
+## July leaderboards
 
 ### Open Source Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/noahbrenner">noahbrenner</a></td>
-<td>275</td>
-<td>86</td>
-<td>91</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
-<td>18</td>
-<td>0</td>
-<td>0</td>
-<td>3</td>
-<td>3</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/pinage404">pinage404</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
-<td>8</td>
-<td>0</td>
-<td>0</td>
-<td>3</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
 <table>
 <thead>
@@ -81,66 +30,26 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>25207</td>
-<td>8884</td>
-<td>7349</td>
-<td>20</td>
-<td>14</td>
+<td>12375</td>
+<td>4458</td>
+<td>3459</td>
+<td>0</td>
+<td>0</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>9906</td>
-<td>4343</td>
-<td>1110</td>
-<td>20</td>
-<td>18</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/claremarie">claremarie</a></td>
-<td>8301</td>
-<td>3116</td>
-<td>2063</td>
-<td>1</td>
-<td>1</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>759</td>
-<td>209</td>
-<td>211</td>
-<td>30</td>
-<td>20</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>54</td>
-<td>16</td>
-<td>16</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>10</td>
-<td>1</td>
-<td>1</td>
-<td>2</td>
-<td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">7</th><td><a href="https://github.com/stefanoeb">stefanoeb</a></td>
-<td>8</td>
-<td>1</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">8</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
-<td>5</td>
+<td>369</td>
+<td>37</td>
+<td>295</td>
 <td>0</td>
 <td>0</td>
-<td>5</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
@@ -559,4 +468,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sat, 30 Jun 2018 10:01:02 GMT
+> :robot: Last generated at Sun, 01 Jul 2018 10:01:01 GMT
