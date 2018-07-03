@@ -61,7 +61,7 @@
 | 1 | [printing-to-the-console](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/printing-to-the-console.md) | :white_check_mark: | :x: | identify-python-syntax.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/arithmetic-operators.md) | :white_check_mark: | :x: | native-types-operations.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [more-complex-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/more-complex-arithmetic-operators.md) | :white_check_mark: | :x: | native-types-operations.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [execution-order-of-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/execution-order-of-arithmetic-operators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [execution-order-of-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/execution-order-of-arithmetic-operators.md) | :white_check_mark: | :x: | native-types-operations.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [simple-way-of-swapping-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/simple-way-of-swapping-variables.md) | :white_check_mark: | :x: | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -368,7 +368,6 @@
 | no | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | 1 | [py-practice-control-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/py-practice-control-statement.md) | codewars | :baby: introduction<br />:muscle: workout | identify-python-syntax.0: 1000<br />identify-python-syntax.1: 2000<br />store-manipulate-data.0: 2000<br />data-structures-uses.5: 2000 | :white_check_mark: |
-| 2 | [py-practice-syntax](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/py-practice-syntax.md) | codewars | :baby: introduction<br />:muscle: workout<br />:squid: deep | identify-python-syntax.1: 1000<br />identify-python-syntax.2: 3000<br />store-manipulate-data.0: 2000<br />store-manipulate-data.2: 2000<br />data-structures-uses.5: 2000 | :white_check_mark: |
 
 **Game**:
 
@@ -434,7 +433,8 @@
 | no | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | 1 | [py-practice-strings](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/py-practice-strings.md) | codewars | :x: | data-structures-uses.0: 1000<br />data-structures-uses.5: 5000<br />data-structures-uses.2: 2000<br />data-structures-uses.4: 4000<br />native-types-operations.3: 4000 | :x: |
-| 2 | [py-practice-standard-library](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/py-practice-standard-library.md) | codewars | :x: | standard-library-operating-system.0: 2000<br />standard-library-operating-system.1: 2000 | :x: |
+| 2 | [py-practice-syntax](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/py-practice-syntax.md) | codewars | :baby: introduction<br />:muscle: workout<br />:squid: deep | data-structures-uses.5: 2000 | :white_check_mark: |
+| 3 | [py-practice-standard-library](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/py-practice-standard-library.md) | codewars | :x: | standard-library-operating-system.0: 2000<br />standard-library-operating-system.1: 2000 | :x: |
 
 **Game**:
 
@@ -1044,7 +1044,7 @@
 18. [py-more-practice-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-more-practice-functions.md)
 19. [py-practice-pure-functions3](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-pure-functions3.md)
 20. [py-practice-control-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/py-practice-control-statement.md)
-21. [py-practice-syntax](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/py-practice-syntax.md)
+21. [py-practice-syntax](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/py-practice-syntax.md)
 22. [py-practice-stacks](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/py-practice-stacks.md)
 23. [py-practice-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/py-practice-loops.md)
 24. [py-practice-abstract-class](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/py-practice-abstract-class.md)
@@ -1095,8 +1095,8 @@
 13. [py-practice-ciphers](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-ciphers.md)
 14. [py-more-practice-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-more-practice-functions.md)
 15. [py-practice-control-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/py-practice-control-statement.md)
-16. [py-practice-syntax](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/py-practice-syntax.md)
-17. [py-practice-encryption](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/py-practice-encryption.md)
+16. [py-practice-encryption](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/py-practice-encryption.md)
+17. [py-practice-syntax](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/py-practice-syntax.md)
 18. [py-practice-stacks](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/py-practice-stacks.md)
 19. [py-practice-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/py-practice-loops.md)
 20. [py-practice-abstract-class](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/py-practice-abstract-class.md)
@@ -1135,8 +1135,8 @@
 **Exercises**:
 1. [py-practice-sequence](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-sequence.md)
 2. [py-practice-ciphers](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-ciphers.md)
-3. [py-practice-syntax](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/py-practice-syntax.md)
-4. [py-practice-encryption](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/py-practice-encryption.md)
+3. [py-practice-encryption](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/py-practice-encryption.md)
+4. [py-practice-syntax](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/py-practice-syntax.md)
 5. [py-practice-stacks](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/py-practice-stacks.md)
 6. [py-practice-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/py-practice-loops.md)
 7. [py-practice-abstract-class](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/py-practice-abstract-class.md)
@@ -1371,5 +1371,5 @@
 41. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
 
 
-> :robot: Last generated at Mon, 02 Jul 2018 10:11:49 GMT
+> :robot: Last generated at Tue, 03 Jul 2018 10:11:44 GMT
 <!-- END AUTOGENERATED TOPIC PAGE -->
