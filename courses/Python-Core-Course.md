@@ -111,7 +111,7 @@
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | 1 | [py-practice-control-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-control-structure.md) | codewars | :baby: introduction<br />:muscle: workout | native-types-operations.1: 1000<br />native-types-operations.5: 2000<br />native-types-operations.9: 2000<br />data-structures-uses.0: 1000 | :white_check_mark: |
 | 2 | [py-practice-control-structures2](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-control-structures2.md) | codewars | :baby: introduction<br />:muscle: workout | native-types-operations.6: 1000<br />control-structures.1: 1000 | :white_check_mark: |
-| 3 | [py-practice-mapping](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-mapping.md) | codewars | :baby: introduction<br />:muscle: workout | native-types-operations.1: 1000<br />native-types-operations.2: 1000<br />native-types-operations.3: 2000<br />native-types-operations.4: 4000 | :white_check_mark: |
+| 3 | [py-practice-mapping](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-mapping.md) | codewars | :baby: introduction | use-iteration-protocol.0: 1000<br />native-types-operations.1: 1000<br />native-types-operations.2: 1000<br />native-types-operations.3: 2000<br />native-types-operations.4: 4000 | :white_check_mark: |
 | 4 | [py-practice-sequence](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-sequence.md) | codewars | :baby: introduction<br />:muscle: workout<br />:squid: deep | native-types-operations.2: 2000<br />native-types-operations.3: 2000<br />native-types-operations.6: 4000 | :white_check_mark: |
 
 **Game**:
@@ -846,21 +846,20 @@
 3. [py-practice-flow-control-sudoku](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-flow-control-sudoku.md)
 4. [py-practice-control-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-control-structure.md)
 5. [py-practice-control-structures2](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-control-structures2.md)
-6. [py-practice-mapping](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-mapping.md)
-7. [py-practice-sequence](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-sequence.md)
-8. [py-practice-iterable](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/py-practice-iterable.md)
-9. [py-practice-iterable2](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/py-practice-iterable2.md)
-10. [py-practice-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-functions.md)
-11. [py-practice-functions2](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-functions2.md)
-12. [py-practice-functions-scope](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-functions-scope.md)
-13. [py-practice-ciphers](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-ciphers.md)
-14. [py-more-practice-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-more-practice-functions.md)
-15. [py-practice-control-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/py-practice-control-statement.md)
-16. [py-practice-encryption](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/py-practice-encryption.md)
-17. [py-practice-syntax](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/py-practice-syntax.md)
-18. [py-practice-stacks](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/py-practice-stacks.md)
-19. [py-practice-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/py-practice-loops.md)
-20. [py-practice-abstract-class](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/py-practice-abstract-class.md)
+6. [py-practice-sequence](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-sequence.md)
+7. [py-practice-iterable](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/py-practice-iterable.md)
+8. [py-practice-iterable2](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/py-practice-iterable2.md)
+9. [py-practice-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-functions.md)
+10. [py-practice-functions2](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-functions2.md)
+11. [py-practice-functions-scope](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-functions-scope.md)
+12. [py-practice-ciphers](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-ciphers.md)
+13. [py-more-practice-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-more-practice-functions.md)
+14. [py-practice-control-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/py-practice-control-statement.md)
+15. [py-practice-encryption](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/py-practice-encryption.md)
+16. [py-practice-syntax](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/py-practice-syntax.md)
+17. [py-practice-stacks](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/py-practice-stacks.md)
+18. [py-practice-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/py-practice-loops.md)
+19. [py-practice-abstract-class](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/py-practice-abstract-class.md)
 
 
 :warning: There are no *games* tagged with this aspect in core.

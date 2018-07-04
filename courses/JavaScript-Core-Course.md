@@ -102,7 +102,7 @@
 | 2 | [function-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-arguments.md) | :white_check_mark: | :baby: introduction | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [access-a-function-s-arguments-as-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/access-a-function-s-arguments-as-an-array.md) | :white_check_mark: | :baby: introduction | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [functions-can-be-declared-after-use](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/functions-can-be-declared-after-use.md) | :white_check_mark: | :baby: introduction | functions.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [function-constructor-vs-function-expression](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-constructor-vs-function-expression.md) | :white_check_mark: | :baby: introduction | functions.0: 10<br />functions.1: 10<br />functions.3: 10<br />functions.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/setting-default-values-with-short-circuiting.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.5: 10<br />functions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -296,7 +296,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [functions-return-undefined-by-default](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-return-undefined-by-default.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [check-if-a-function-exists](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/check-if-a-function-exists.md) | :white_check_mark: | :x: | evaluate-expressions.9: 10<br />functions.8: 10<br />control-flow.5: 10<br />control-flow.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/setting-default-values-with-short-circuiting.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.5: 10<br />functions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [function-constructor-vs-function-expression](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/function-constructor-vs-function-expression.md) | :white_check_mark: | :baby: introduction | functions.0: 10<br />functions.1: 10<br />functions.3: 10<br />functions.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [anonymous-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/anonymous-functions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.4: 10<br />functions.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [iife-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/iife-pattern.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.4: 10<br />functions.5: 10<br />functions.6: 10<br />functions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 6 | [functions-are-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-are-objects.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | functions.4: 10<br />functions.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -604,7 +604,7 @@
 15. [function-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-arguments.md)
 16. [access-a-function-s-arguments-as-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/access-a-function-s-arguments-as-an-array.md)
 17. [functions-can-be-declared-after-use](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/functions-can-be-declared-after-use.md)
-18. [function-constructor-vs-function-expression](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-constructor-vs-function-expression.md)
+18. [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/setting-default-values-with-short-circuiting.md)
 19. [javascript-history](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/javascript-history.md)
 20. [javascript-or-ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/javascript-or-ecmascript.md)
 21. [infix-operators-are-left-associative](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/infix-operators-are-left-associative.md)
@@ -630,7 +630,7 @@
 41. [how-to-merge-two-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/how-to-merge-two-arrays.md)
 42. [shuffle-an-array-using-sort-and-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/shuffle-an-array-using-sort-and-random.md)
 43. [functions-return-undefined-by-default](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-return-undefined-by-default.md)
-44. [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/setting-default-values-with-short-circuiting.md)
+44. [function-constructor-vs-function-expression](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/function-constructor-vs-function-expression.md)
 45. [anonymous-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/anonymous-functions.md)
 46. [iife-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/iife-pattern.md)
 47. [functions-are-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-are-objects.md)
@@ -680,17 +680,17 @@
 > Theory put into practice/that’s how you achieve X points
 
 **Insights**:
-1. [arrays-can-be-used-as-stack](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays-can-be-used-as-stack.md)
-2. [string-replace](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/string-replace.md)
-3. [multi-line-string-variables](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/multi-line-string-variables.md)
-4. [most-efficient-way-to-build-html-strings](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/most-efficient-way-to-build-html-strings.md)
-5. [using-test-with-regexp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/using-test-with-regexp.md)
-6. [apply-map-function-to-array-items](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/apply-map-function-to-array-items.md)
-7. [filtering-items-out-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/filtering-items-out-of-an-array.md)
-8. [how-to-merge-two-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/how-to-merge-two-arrays.md)
-9. [shuffle-an-array-using-sort-and-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/shuffle-an-array-using-sort-and-random.md)
-10. [functions-return-undefined-by-default](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-return-undefined-by-default.md)
-11. [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/setting-default-values-with-short-circuiting.md)
+1. [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/setting-default-values-with-short-circuiting.md)
+2. [arrays-can-be-used-as-stack](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays-can-be-used-as-stack.md)
+3. [string-replace](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/string-replace.md)
+4. [multi-line-string-variables](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/multi-line-string-variables.md)
+5. [most-efficient-way-to-build-html-strings](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/most-efficient-way-to-build-html-strings.md)
+6. [using-test-with-regexp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/using-test-with-regexp.md)
+7. [apply-map-function-to-array-items](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/apply-map-function-to-array-items.md)
+8. [filtering-items-out-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/filtering-items-out-of-an-array.md)
+9. [how-to-merge-two-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/how-to-merge-two-arrays.md)
+10. [shuffle-an-array-using-sort-and-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/shuffle-an-array-using-sort-and-random.md)
+11. [functions-return-undefined-by-default](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-return-undefined-by-default.md)
 12. [anonymous-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/anonymous-functions.md)
 13. [iife-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/iife-pattern.md)
 14. [functions-are-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-are-objects.md)
