@@ -64,7 +64,15 @@
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
+<tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>30</td>
+<td>8</td>
+<td>8</td>
+<td>1</td>
+<td>1</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">4</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
 <td>3</td>
 <td>1</td>
 <td>1</td>
@@ -72,7 +80,7 @@
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -443,11 +451,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>61</td>
-<td>16</td>
-<td>16</td>
+<td>91</td>
+<td>24</td>
+<td>24</td>
+<td>4</td>
 <td>3</td>
-<td>2</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">17</th><td><a href="https://github.com/Pedromdrp">Pedromdrp</a></td>
@@ -503,4 +511,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 06 Jul 2018 10:01:06 GMT
+> :robot: Last generated at Sat, 07 Jul 2018 10:00:58 GMT
