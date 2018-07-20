@@ -349,11 +349,25 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
+#### :x: Manage files via the command line
+ 0. :x: Traverse the file system with cd
+ 1. :x: Analyze directories with ls
+ 2. :x: Create files with touch
+ 3. :x: Create directories with mkdir
+ 4. :x: Move or rename files with mv
+ 5. :x: Copy files with cp
+ 6. :x: Delete files with rm
+ 7. :x: Delete directories with rmdir
+ 8. :x: Output a file's contents to stdout with cat
+ 9. :x: Append to a file
+ 10. :x: Watch a file with tail
+ 11. :x: Distinguish relative file paths from absolute file paths
 #### :x: Configure your shell
  0. :x: Change the colors of your terminal
  1. :x: Add data to your terminal's line
  2. :x: Change your display name
  3. :x: Change your shell
+ 4. :x: Add startup scripts and environment variables by modifying shell lifecycle configuration scripts
 #### :x: Set and use environment variables
  0. :x: Inspect environment variables in your shell
  1. :x: Set environment variables manually

@@ -407,7 +407,7 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
-#### :white_check_mark: Identify and evaluate the syntax of HTML
+#### :x: Identify and evaluate the syntax of HTML
  0. :white_check_mark: Identify an HTML element
  1. :white_check_mark: Identify HTML attributes
  2. :white_check_mark: Distinguish opening and closing HTML elements
@@ -415,6 +415,7 @@
  4. :white_check_mark: Identify the structure of a valid HTML document
  5. :white_check_mark: Distinguish valid from invalid HTML documents based on their structure
  6. :white_check_mark: Identify and use commonly-held industry best practices
+ 7. :x: Identify and use valid global attributes
 #### :x: Markup Text with HTML
  0. :white_check_mark: Use HTML to add emphasis, bold, or other decoration to text
  1. :x: Use HTML to add indentation or spacing to text
