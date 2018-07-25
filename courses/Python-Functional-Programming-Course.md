@@ -26,17 +26,17 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-slice-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-slice-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [the-reversed-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-reversed-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [the-zip-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-zip-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-sum-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-sum-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [the-all-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-all-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [the-slice-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-slice-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 2 | [the-reversed-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-reversed-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [the-zip-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-zip-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [the-sum-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-sum-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [the-all-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-all-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
 | no | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [py-practice-functional-features](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/py-practice-functional-features.md) | codewars | :x: | functional-programming-features.0: 3000 | :x: |
+| 1 | [py-practice-functional-features](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/py-practice-functional-features.md) | codewars | :baby: introduction<br />:muscle: workout<br />:squid: deep | functional-programming-features.0: 3000<br />use-iteration-protocol.1: 10 | :white_check_mark: |
 
 **Game**:
 
@@ -48,11 +48,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-map-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-map-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [the-filter-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-filter-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [the-reduce-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-reduce-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-max-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-max-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [the-sorted-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-sorted-built-in-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [the-map-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-map-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | data-structures-uses.0: 10<br />data-structures-uses.1: 10<br />native-types-operations.3: 10<br />use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [the-filter-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-filter-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | data-structures-uses.0: 10<br />data-structures-uses.1: 10<br />native-types-operations.3: 10<br />use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [the-reduce-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-reduce-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | data-structures-uses.0: 10<br />data-structures-uses.1: 10<br />native-types-operations.3: 10<br />use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [the-max-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-max-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | data-structures-uses.0: 10<br />data-structures-uses.1: 10<br />native-types-operations.3: 10<br />use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [the-sorted-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-sorted-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | data-structures-uses.0: 10<br />data-structures-uses.1: 10<br />native-types-operations.3: 10<br />use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -68,20 +68,20 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 4 | [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [speed-up-your-for-loop-using-map-or-list-comprehensions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/speed-up-your-for-loop-using-map-or-list-comprehensions.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10<br />native-types-operations.4: 10<br />use-comprehensions.0: 1000<br />use-comprehensions.2: 3000 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10<br />native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md) | :white_check_mark: | :x: | use-comprehensions.0: 1000<br />use-comprehensions.4: 3000<br />use-comprehensions.5: 3000 | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-comprehensions.0: 1000<br />use-comprehensions.3: 3000 | :x: | :x: | :x: | :x: |
+| 5 | [speed-up-your-for-loop-using-map-or-list-comprehensions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/speed-up-your-for-loop-using-map-or-list-comprehensions.md) | :white_check_mark: | :x: | use-iteration-protocol.1: 10<br />use-comprehensions.0: 10<br />use-comprehensions.4: 10<br />use-comprehensions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
 | no | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [py-practice-list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension.md) | codewars | :baby: introduction<br />:muscle: workout | use-comprehensions.0: 1000<br />use-comprehensions.2: 3000 | :white_check_mark: |
-| 2 | [py-practice-list-comprehension2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension2.md) | codewars | :baby: introduction<br />:muscle: workout | use-comprehensions.0: 1000<br />use-comprehensions.1: 1000<br />use-comprehensions.2: 3000 | :white_check_mark: |
-| 3 | [py-practice-dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-dictionary-comprehension.md) | codewars | :baby: introduction<br />:muscle: workout | use-comprehensions.0: 1000<br />use-comprehensions.3: 3000 | :white_check_mark: |
-| 4 | [py-practice-set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-set-comprehension.md) | codewars | :baby: introduction | use-comprehensions.0: 1000<br />use-comprehensions.4: 3000<br />use-comprehensions.5: 3000 | :white_check_mark: |
+| 1 | [py-practice-list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension.md) | codewars | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-comprehensions.0: 1000<br />use-comprehensions.2: 3000 | :white_check_mark: |
+| 2 | [py-practice-list-comprehension2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension2.md) | codewars | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-comprehensions.0: 1000<br />use-comprehensions.1: 1000<br />use-comprehensions.2: 3000 | :white_check_mark: |
+| 3 | [py-practice-dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-dictionary-comprehension.md) | codewars | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-comprehensions.0: 1000<br />use-comprehensions.3: 3000 | :white_check_mark: |
+| 4 | [py-practice-set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-set-comprehension.md) | codewars | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-comprehensions.0: 1000<br />use-comprehensions.4: 3000<br />use-comprehensions.5: 3000 | :white_check_mark: |
 
 **Game**:
 
@@ -220,12 +220,12 @@
  3. :x: Use decorators to handle errors in a data pipeline
  4. :x: Use generators to generate iterators
 #### :x: Use comprehensions to transform data
- 0. :x: Read python comprehensions and predict the result
+ 0. :white_check_mark: Read python comprehensions and predict the result
  1. :x: Read complex or nested comprehension statements and predict the result
  2. :x: Use list comprehensions to iterate over and transform a list of data
- 3. :x: Use dictionary comprehensions to iterate over and transform a dictionary of data
- 4. :x: Use set comprehensions to iterate over and transform a set of data
- 5. :x: Use nested comprehensions to transform multidimensional data
+ 3. :white_check_mark: Use dictionary comprehensions to iterate over and transform a dictionary of data
+ 4. :white_check_mark: Use set comprehensions to iterate over and transform a set of data
+ 5. :white_check_mark: Use nested comprehensions to transform multidimensional data
 #### :x: Use libraries to provide extended support for functional programming
  0. :x: Recognize functional programming features not native to python
  1. :x: Use a library to provide support for immutable data structures
@@ -241,47 +241,100 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in functional-programming.
+**Insights**:
+1. [the-slice-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-slice-built-in-function.md)
+2. [the-reversed-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-reversed-built-in-function.md)
+3. [the-zip-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-zip-built-in-function.md)
+4. [the-sum-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-sum-built-in-function.md)
+5. [the-all-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-all-built-in-function.md)
+6. [the-map-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-map-built-in-function.md)
+7. [the-filter-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-filter-built-in-function.md)
+8. [the-reduce-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-reduce-built-in-function.md)
+9. [the-max-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-max-built-in-function.md)
+10. [the-sorted-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-sorted-built-in-function.md)
+11. [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md)
+12. [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md)
+13. [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md)
+
+
 **Exercises**:
-1. [py-practice-list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension.md)
-2. [py-practice-list-comprehension2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension2.md)
-3. [py-practice-dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-dictionary-comprehension.md)
-4. [py-practice-set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-set-comprehension.md)
-5. [py-practice-functional-features2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-functional-features2.md)
-6. [py-practice-functional-imperative](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-functional-imperative.md)
-7. [py-practice-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/py-practice-generators.md)
-8. [py-practice-pure-functions2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/py-practice-pure-functions2.md)
-9. [py-practice-functional-libraries](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/py-practice-functional-libraries.md)
+1. [py-practice-functional-features](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/py-practice-functional-features.md)
+2. [py-practice-list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension.md)
+3. [py-practice-list-comprehension2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension2.md)
+4. [py-practice-dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-dictionary-comprehension.md)
+5. [py-practice-set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-set-comprehension.md)
+6. [py-practice-functional-features2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-functional-features2.md)
+7. [py-practice-functional-imperative](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-functional-imperative.md)
+8. [py-practice-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/py-practice-generators.md)
+9. [py-practice-pure-functions2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/py-practice-pure-functions2.md)
+10. [py-practice-functional-libraries](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/py-practice-functional-libraries.md)
 
 
 :warning: There are no *games* tagged with this aspect in functional-programming.
 ### :muscle: Workout
 > Theory put into practice/that’s how you achieve X points
 
-:warning: There are no *insights* tagged with this aspect in functional-programming.
+**Insights**:
+1. [the-slice-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-slice-built-in-function.md)
+2. [the-reversed-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-reversed-built-in-function.md)
+3. [the-zip-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-zip-built-in-function.md)
+4. [the-sum-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-sum-built-in-function.md)
+5. [the-all-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-all-built-in-function.md)
+6. [the-map-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-map-built-in-function.md)
+7. [the-filter-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-filter-built-in-function.md)
+8. [the-reduce-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-reduce-built-in-function.md)
+9. [the-max-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-max-built-in-function.md)
+10. [the-sorted-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-sorted-built-in-function.md)
+11. [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md)
+12. [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md)
+13. [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md)
+
+
 **Exercises**:
-1. [py-practice-list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension.md)
-2. [py-practice-list-comprehension2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension2.md)
-3. [py-practice-dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-dictionary-comprehension.md)
-4. [py-practice-functional-features2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-functional-features2.md)
-5. [py-practice-functional-imperative](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-functional-imperative.md)
-6. [py-practice-pure-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-pure-functions.md)
-7. [py-practice-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/py-practice-generators.md)
-8. [py-practice-pure-functions2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/py-practice-pure-functions2.md)
-9. [py-practice-functional-libraries](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/py-practice-functional-libraries.md)
-10. [py-practice-next-iter](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/py-practice-next-iter.md)
+1. [py-practice-functional-features](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/py-practice-functional-features.md)
+2. [py-practice-list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension.md)
+3. [py-practice-list-comprehension2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension2.md)
+4. [py-practice-dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-dictionary-comprehension.md)
+5. [py-practice-set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-set-comprehension.md)
+6. [py-practice-functional-features2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-functional-features2.md)
+7. [py-practice-functional-imperative](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-functional-imperative.md)
+8. [py-practice-pure-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-pure-functions.md)
+9. [py-practice-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/py-practice-generators.md)
+10. [py-practice-pure-functions2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/py-practice-pure-functions2.md)
+11. [py-practice-functional-libraries](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/py-practice-functional-libraries.md)
+12. [py-practice-next-iter](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/py-practice-next-iter.md)
 
 
 :warning: There are no *games* tagged with this aspect in functional-programming.
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
-:warning: There are no *insights* tagged with this aspect in functional-programming.
+**Insights**:
+1. [the-slice-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-slice-built-in-function.md)
+2. [the-reversed-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-reversed-built-in-function.md)
+3. [the-zip-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-zip-built-in-function.md)
+4. [the-sum-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-sum-built-in-function.md)
+5. [the-all-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-all-built-in-function.md)
+6. [the-map-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-map-built-in-function.md)
+7. [the-filter-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-filter-built-in-function.md)
+8. [the-reduce-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-reduce-built-in-function.md)
+9. [the-max-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-max-built-in-function.md)
+10. [the-sorted-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-sorted-built-in-function.md)
+11. [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md)
+12. [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md)
+13. [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md)
+
+
 **Exercises**:
-1. [py-practice-functional-features2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-functional-features2.md)
-2. [py-practice-pure-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-pure-functions.md)
-3. [py-practice-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/py-practice-generators.md)
-4. [py-practice-next-iter](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/py-practice-next-iter.md)
+1. [py-practice-functional-features](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/py-practice-functional-features.md)
+2. [py-practice-list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension.md)
+3. [py-practice-list-comprehension2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-list-comprehension2.md)
+4. [py-practice-dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-dictionary-comprehension.md)
+5. [py-practice-set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/py-practice-set-comprehension.md)
+6. [py-practice-functional-features2](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-functional-features2.md)
+7. [py-practice-pure-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/py-practice-pure-functions.md)
+8. [py-practice-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/py-practice-generators.md)
+9. [py-practice-next-iter](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/py-practice-next-iter.md)
 
 
 :warning: There are no *games* tagged with this aspect in functional-programming.
@@ -300,44 +353,30 @@
 
 
 ### Content without aspects
-1. [the-slice-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-slice-built-in-function.md)
-2. [the-reversed-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-reversed-built-in-function.md)
-3. [the-zip-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-zip-built-in-function.md)
-4. [the-sum-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-sum-built-in-function.md)
-5. [the-all-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-all-built-in-function.md)
-6. [py-practice-functional-features](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/py-practice-functional-features.md)
-7. [the-map-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-map-built-in-function.md)
-8. [the-filter-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-filter-built-in-function.md)
-9. [the-reduce-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-reduce-built-in-function.md)
-10. [the-max-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-max-built-in-function.md)
-11. [the-sorted-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-sorted-built-in-function.md)
-12. [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md)
-13. [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md)
-14. [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md)
-15. [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md)
-16. [speed-up-your-for-loop-using-map-or-list-comprehensions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/speed-up-your-for-loop-using-map-or-list-comprehensions.md)
-17. [what-is-a-closure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-is-a-closure.md)
-18. [what-are-decorators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-are-decorators.md)
-19. [decorators-syntax](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-syntax.md)
-20. [decorators-methods](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-methods.md)
-21. [functools-wraps](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/functools-wraps.md)
-22. [what-is-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/what-is-functional-programming.md)
-23. [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md)
-24. [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md)
-25. [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md)
-26. [lambda-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/lambda-functions.md)
-27. [what-are-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/what-are-generators.md)
-28. [yield-and-next](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/yield-and-next.md)
-29. [recursive-generator](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/recursive-generator.md)
-30. [generator-of-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/generator-of-generators.md)
-31. [benefits-of-using-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/benefits-of-using-generators.md)
-32. [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md)
-33. [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md)
-34. [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md)
-35. [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md)
-36. [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md)
-37. [what-is-an-iterable](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-is-an-iterable.md)
-38. [what-are-iterators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-are-iterators.md)
-39. [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md)
-40. [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md)
-41. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
+1. [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md)
+2. [speed-up-your-for-loop-using-map-or-list-comprehensions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/speed-up-your-for-loop-using-map-or-list-comprehensions.md)
+3. [what-is-a-closure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-is-a-closure.md)
+4. [what-are-decorators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-are-decorators.md)
+5. [decorators-syntax](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-syntax.md)
+6. [decorators-methods](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-methods.md)
+7. [functools-wraps](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/functools-wraps.md)
+8. [what-is-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/what-is-functional-programming.md)
+9. [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md)
+10. [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md)
+11. [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md)
+12. [lambda-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/lambda-functions.md)
+13. [what-are-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/what-are-generators.md)
+14. [yield-and-next](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/yield-and-next.md)
+15. [recursive-generator](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/recursive-generator.md)
+16. [generator-of-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/generator-of-generators.md)
+17. [benefits-of-using-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/benefits-of-using-generators.md)
+18. [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md)
+19. [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md)
+20. [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md)
+21. [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md)
+22. [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md)
+23. [what-is-an-iterable](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-is-an-iterable.md)
+24. [what-are-iterators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-are-iterators.md)
+25. [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md)
+26. [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md)
+27. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
