@@ -65,19 +65,19 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>15346</td>
-<td>5458</td>
-<td>4346</td>
-<td>14</td>
-<td>14</td>
+<td>15376</td>
+<td>5466</td>
+<td>4354</td>
+<td>15</td>
+<td>15</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1526</td>
-<td>511</td>
-<td>486</td>
-<td>3</td>
-<td>3</td>
+<td>1882</td>
+<td>652</td>
+<td>554</td>
+<td>4</td>
+<td>4</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
@@ -105,10 +105,10 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>3</td>
+<td>4</td>
 <td>1</td>
 <td>1</td>
-<td>0</td>
+<td>1</td>
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
@@ -363,26 +363,26 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1096207</td>
-<td>371343</td>
-<td>352191</td>
-<td>250</td>
-<td>216</td>
+<td>1096563</td>
+<td>371484</td>
+<td>352259</td>
+<td>251</td>
+<td>217</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>242747</td>
-<td>92615</td>
-<td>57069</td>
-<td>88</td>
-<td>72</td>
+<td>242777</td>
+<td>92623</td>
+<td>57077</td>
+<td>89</td>
+<td>73</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>53786</td>
+<td>53787</td>
 <td>21166</td>
 <td>10540</td>
-<td>174</td>
+<td>175</td>
 <td>148</td>
 <td>:building_construction:</td>
 </tr>
@@ -543,4 +543,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 26 Jul 2018 10:01:03 GMT
+> :robot: Last generated at Fri, 27 Jul 2018 10:01:01 GMT
