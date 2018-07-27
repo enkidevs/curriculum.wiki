@@ -566,9 +566,9 @@
  0. :x: Use a constructor function and the execution context of that function to produce an instance with particular properties
  1. :x: Use the prototype of the constructor function to set methods on instances produced by the constructor function
  2. :x: Modify the instance using a prototype method
-#### :x: Use prototypes to create class-like objects in JavaScript
- 0. :white_check_mark: Set the prototype of the constructor function to inherit methods on instances produced by the constructor function
- 1. :x: Modify the instance using an inherited prototype's method
+#### :x: Use prototypes to inherit attributes from another object in JavaScript
+ 0. :white_check_mark: Set the prototype of a constructor function to inherit methods from another object
+ 1. :x: Modify an instance using an inherited prototype's method
 #### :white_check_mark: Identify and handle exceptions in JavaScript
  0. :white_check_mark: Distinguish JavaScript error types
  1. :white_check_mark: Identify the type of exception thrown from a JavaScript stack trace
