@@ -152,13 +152,16 @@
  1. :x: Create complex elements from structured data
  2. :x: Modify the style or state of elements
  3. :x: Create events handlers for events relating to Document elements
+ 4. :x: Find elements in the DOM with Document methods
 #### :x: Use modern Browser APIs to interact with the device
  0. :x: Use modern browser APIs to interact with device performance information, like battery level, memory usage, or storage availability
  1. :x: Use modern browser APIs to interact with device location information, like location or accelerometer data
  2. :x: Use modern browser APIs to interact with device ports, such as serial or usb
+ 3. :x: Use other device APIs to take advantage of device capabilities
 #### :x: Use built-in Browser APIs to control the browser
  0. :x: Use the Geolocation API to determine a browser's physical location
  1. :x: Use browser APIs to manage windows and tabs
+ 2. :x: Use browser APIs to send notifications
 #### :x: Use browser APIs to store and manage data on the client
  0. :x: Use localstorage to store data
  1. :x: Use WebSQL to store data
@@ -166,14 +169,25 @@
  3. :x: Use Session storage to store data
  4. :x: Direct the browser to cache responses
  5. :x: Direct the browser to clear data from persistent stores
+ 6. :x: Interact with stored data on the device
 #### :x: Use built-in Browser APIs to connect to remote hosts
  0. :x: Use the XMLHttpRequest API to send and receive data from a remote host
  1. :x: Use the WebSocket API to maintain a stateful connection between a browser and remote host
  2. :x: Use the WebRTC API to create a real-time communication channel between two browsers
+ 3. :x: Use the Fetch API to request resources from a remote host
 #### :x: Use modern browser tooling and APIs to improve load performance
  0. :x: Use in-browser tooling to measure resource loading times to identify network bottlenecks
  1. :x: Use in-browser tooling to profile memory issues and identify memory leaks
  2. :x: Use in-browser tooling to analyze runtime performance and improve efficiency
+#### :x: Use the 2D and 3D drawing contexts to create images on a canvas
+ 0. :x: Create and use the canvas element
+ 1. :x: Initialize a 2D drawing context from a Canvas element
+ 2. :x: Initialize a 3D drawing context from a Canvas element
+ 3. :x: Create shapes with a drawing context
+ 4. :x: Use images on a Canvas
+ 5. :x: Put text on a Canvas
+ 6. :x: Transform a shape on a Canvas
+ 7. :x: Modify the style of elements on a Canvas
 ## Aspects
 > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
 >
