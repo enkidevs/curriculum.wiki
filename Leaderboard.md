@@ -65,11 +65,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>15376</td>
-<td>5466</td>
-<td>4354</td>
-<td>15</td>
-<td>15</td>
+<td>15434</td>
+<td>5488</td>
+<td>4356</td>
+<td>17</td>
+<td>17</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
@@ -81,11 +81,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>209</td>
+<td>214</td>
 <td>85</td>
 <td>31</td>
 <td>3</td>
-<td>1</td>
+<td>2</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -371,11 +371,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>242777</td>
-<td>92623</td>
-<td>57077</td>
-<td>89</td>
-<td>73</td>
+<td>242835</td>
+<td>92645</td>
+<td>57079</td>
+<td>91</td>
+<td>75</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -459,11 +459,11 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">13</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>1019</td>
+<td>1024</td>
 <td>294</td>
 <td>242</td>
 <td>49</td>
-<td>28</td>
+<td>29</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">14</th><td><a href="https://github.com/jordanfish">jordanfish</a></td>
@@ -543,4 +543,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 27 Jul 2018 10:01:01 GMT
+> :robot: Last generated at Sat, 28 Jul 2018 10:01:01 GMT
