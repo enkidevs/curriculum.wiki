@@ -182,6 +182,7 @@
  1. :x: Identify and describe concrete components of a network given a real network diagram according to the OSI model
  2. :x: Describe the role of each component in the OSI model
  3. :x: Describe the role of each component in a real network diagram
+ 4. :x: Analyze network addresses
 #### :x: Use the HTTP Protocol to assemble an HTTP request and response
  0. :x: Identify the components of an HTTP Request
  1. :x: Identify the components of an HTTP Response
@@ -215,6 +216,14 @@
  0. :x: Distinguish between open network protocols and their secure counterparts
  1. :x: Distinguish secure traffic from insecure traffic using a packet sniffing tool, eg wireshark
  2. :x: Distinguish TCP and UDP handshake protocols from TLS handshake protocols
+#### :x: Accurately configure and distinguish DNS records
+ 0. :x: Describe the purpose of DNS.
+ 1. :x: Identify and distinguish between the components of the DNS hierarchy and their responsibilities
+ 2. :x: Distinguish between DNS record types
+ 3. :x: Use tools to analyze DNS queries
+ 4. :x: Accurately configure DNS records
+ 5. :x: Make DNS queries using `dig`.
+ 6. :x: Identify the sections of a DNS query and resource record.
 ## Aspects
 > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
 >
