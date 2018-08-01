@@ -1,6 +1,6 @@
 # Contributors Leaderboard
 ## Table of Contents
-- [ July leaderboards](#july-leaderboards)
+- [ August leaderboards](#august-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -11,7 +11,7 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## July leaderboards
+## August leaderboards
 
 ### Open Source Contributors
 <table>
@@ -25,36 +25,12 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
-<td>1260</td>
-<td>414</td>
-<td>420</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/enadeau">enadeau</a></td>
-<td>15</td>
-<td>3</td>
-<td>3</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/amgando">amgando</a></td>
-<td>12</td>
-<td>5</td>
-<td>2</td>
-<td>0</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/YvesMuyaBenda">YvesMuyaBenda</a></td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/amgando">amgando</a></td>
+<td>22</td>
 <td>11</td>
-<td>1</td>
-<td>3</td>
-<td>1</td>
-<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>:heart:</td>
 </tr>
 </tbody>
@@ -73,51 +49,27 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>25610</td>
-<td>8969</td>
-<td>7558</td>
-<td>19</td>
-<td>19</td>
+<td>9326</td>
+<td>3242</td>
+<td>2842</td>
+<td>0</td>
+<td>0</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>6557</td>
-<td>2988</td>
-<td>563</td>
-<td>3</td>
-<td>3</td>
+<td>440</td>
+<td>133</td>
+<td>173</td>
+<td>1</td>
+<td>0</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1882</td>
-<td>652</td>
-<td>554</td>
-<td>4</td>
-<td>4</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>30</td>
-<td>8</td>
-<td>8</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/milesflo">milesflo</a></td>
-<td>9</td>
+<td>11</td>
+<td>2</td>
 <td>1</td>
 <td>1</td>
 <td>1</td>
-<td>1</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>4</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -210,7 +162,15 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">10</th><td><a href="https://github.com/tgmiller5">tgmiller5</a></td>
+<tr><th scope="row">10</th><td><a href="https://github.com/amgando">amgando</a></td>
+<td>40</td>
+<td>16</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">11</th><td><a href="https://github.com/tgmiller5">tgmiller5</a></td>
 <td>32</td>
 <td>0</td>
 <td>0</td>
@@ -218,7 +178,7 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">11</th><td><a href="https://github.com/pinage404">pinage404</a></td>
+<tr><th scope="row">12</th><td><a href="https://github.com/pinage404">pinage404</a></td>
 <td>27</td>
 <td>3</td>
 <td>3</td>
@@ -226,7 +186,7 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">12</th><td><a href="https://github.com/pemattio">pemattio</a></td>
+<tr><th scope="row">13</th><td><a href="https://github.com/pemattio">pemattio</a></td>
 <td>22</td>
 <td>5</td>
 <td>6</td>
@@ -234,7 +194,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">13</th><td><a href="https://github.com/enadeau">enadeau</a></td>
+<tr><th scope="row">14</th><td><a href="https://github.com/enadeau">enadeau</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -242,7 +202,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">14</th><td><a href="https://github.com/Madisonkanna">Madisonkanna</a></td>
+<tr><th scope="row">15</th><td><a href="https://github.com/Madisonkanna">Madisonkanna</a></td>
 <td>13</td>
 <td>2</td>
 <td>2</td>
@@ -250,20 +210,12 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">15</th><td><a href="https://github.com/calren">calren</a></td>
+<tr><th scope="row">16</th><td><a href="https://github.com/calren">calren</a></td>
 <td>13</td>
 <td>0</td>
 <td>0</td>
 <td>3</td>
 <td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">16</th><td><a href="https://github.com/amgando">amgando</a></td>
-<td>12</td>
-<td>5</td>
-<td>2</td>
-<td>0</td>
-<td>0</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">17</th><td><a href="https://github.com/YvesMuyaBenda">YvesMuyaBenda</a></td>
@@ -379,11 +331,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1096563</td>
-<td>371484</td>
-<td>352259</td>
-<td>251</td>
-<td>217</td>
+<td>1096574</td>
+<td>371486</td>
+<td>352260</td>
+<td>252</td>
+<td>218</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
@@ -443,11 +395,11 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>8393</td>
-<td>3627</td>
-<td>940</td>
-<td>49</td>
-<td>30</td>
+<td>8851</td>
+<td>3760</td>
+<td>1113</td>
+<td>53</td>
+<td>33</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">10</th><td><a href="https://github.com/stefkn">stefkn</a></td>
@@ -559,4 +511,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 31 Jul 2018 10:01:05 GMT
+> :robot: Last generated at Wed, 01 Aug 2018 10:01:07 GMT
