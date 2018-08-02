@@ -49,11 +49,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>9326</td>
+<td>9333</td>
 <td>3242</td>
-<td>2842</td>
-<td>0</td>
-<td>0</td>
+<td>2843</td>
+<td>1</td>
+<td>1</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
@@ -339,11 +339,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>262983</td>
+<td>262990</td>
 <td>101108</td>
-<td>60284</td>
-<td>93</td>
-<td>78</td>
+<td>60285</td>
+<td>94</td>
+<td>79</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -511,4 +511,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 01 Aug 2018 10:01:07 GMT
+> :robot: Last generated at Thu, 02 Aug 2018 10:01:06 GMT
