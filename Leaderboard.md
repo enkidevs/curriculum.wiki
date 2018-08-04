@@ -65,12 +65,20 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>441</td>
-<td>133</td>
-<td>173</td>
-<td>2</td>
-<td>0</td>
+<td>451</td>
+<td>134</td>
+<td>174</td>
+<td>4</td>
+<td>1</td>
 <td>:nerd_face:</td>
+</tr>
+<tr><th scope="row">4</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:building_construction:</td>
 </tr>
 </tbody>
 </table>
@@ -395,11 +403,11 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>8852</td>
-<td>3760</td>
-<td>1113</td>
-<td>54</td>
-<td>33</td>
+<td>8862</td>
+<td>3761</td>
+<td>1114</td>
+<td>56</td>
+<td>34</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">10</th><td><a href="https://github.com/stefkn">stefkn</a></td>
@@ -475,10 +483,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">19</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>15</td>
+<td>16</td>
 <td>3</td>
 <td>3</td>
-<td>1</td>
+<td>2</td>
 <td>1</td>
 <td>:building_construction:</td>
 </tr>
@@ -511,4 +519,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 03 Aug 2018 10:01:08 GMT
+> :robot: Last generated at Sat, 04 Aug 2018 10:01:01 GMT
