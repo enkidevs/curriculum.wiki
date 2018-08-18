@@ -73,28 +73,28 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>1662</td>
-<td>499</td>
-<td>572</td>
-<td>17</td>
-<td>15</td>
+<td>1698</td>
+<td>510</td>
+<td>580</td>
+<td>18</td>
+<td>16</td>
 <td>:nerd_face:</td>
 </tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/milesflo">milesflo</a></td>
+<tr><th scope="row">4</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
+<td>463</td>
+<td>146</td>
+<td>146</td>
+<td>5</td>
+<td>4</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">5</th><td><a href="https://github.com/milesflo">milesflo</a></td>
 <td>72</td>
 <td>16</td>
 <td>22</td>
 <td>3</td>
 <td>3</td>
 <td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>25</td>
-<td>5</td>
-<td>5</td>
-<td>5</td>
-<td>1</td>
-<td>:building_construction:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
 <td>9</td>
@@ -387,11 +387,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>53812</td>
-<td>21171</td>
-<td>10545</td>
+<td>54250</td>
+<td>21312</td>
+<td>10686</td>
 <td>180</td>
-<td>149</td>
+<td>152</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -435,11 +435,11 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>10073</td>
-<td>4126</td>
-<td>1512</td>
-<td>69</td>
-<td>48</td>
+<td>10109</td>
+<td>4137</td>
+<td>1520</td>
+<td>70</td>
+<td>49</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">10</th><td><a href="https://github.com/stefkn">stefkn</a></td>
@@ -551,4 +551,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 17 Aug 2018 10:01:04 GMT
+> :robot: Last generated at Sat, 18 Aug 2018 10:01:02 GMT
