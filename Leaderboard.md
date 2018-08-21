@@ -73,19 +73,19 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>1698</td>
-<td>510</td>
-<td>580</td>
-<td>18</td>
-<td>16</td>
+<td>1711</td>
+<td>513</td>
+<td>581</td>
+<td>19</td>
+<td>17</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>463</td>
-<td>146</td>
-<td>146</td>
+<td>582</td>
+<td>184</td>
+<td>184</td>
 <td>5</td>
-<td>4</td>
+<td>5</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/milesflo">milesflo</a></td>
@@ -102,6 +102,14 @@
 <td>1</td>
 <td>1</td>
 <td>1</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">7</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -387,11 +395,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>54250</td>
-<td>21312</td>
-<td>10686</td>
+<td>54369</td>
+<td>21350</td>
+<td>10724</td>
 <td>180</td>
-<td>152</td>
+<td>153</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -435,11 +443,11 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>10109</td>
-<td>4137</td>
-<td>1520</td>
-<td>70</td>
-<td>49</td>
+<td>10122</td>
+<td>4140</td>
+<td>1521</td>
+<td>71</td>
+<td>50</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">10</th><td><a href="https://github.com/stefkn">stefkn</a></td>
@@ -491,10 +499,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>91</td>
+<td>92</td>
 <td>24</td>
 <td>24</td>
-<td>4</td>
+<td>5</td>
 <td>3</td>
 <td>:building_construction:</td>
 </tr>
@@ -551,4 +559,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 20 Aug 2018 10:01:10 GMT
+> :robot: Last generated at Tue, 21 Aug 2018 10:01:07 GMT
