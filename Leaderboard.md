@@ -1,6 +1,6 @@
 # Contributors Leaderboard
 ## Table of Contents
-- [ August leaderboards](#august-leaderboards)
+- [ September leaderboards](#september-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -11,39 +11,12 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## August leaderboards
+## September leaderboards
 
 ### Open Source Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/amgando">amgando</a></td>
-<td>22</td>
-<td>11</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/bjlambert">bjlambert</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
 <table>
 <thead>
@@ -56,61 +29,13 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>12477</td>
-<td>3665</td>
-<td>5086</td>
-<td>11</td>
-<td>10</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>6060</td>
-<td>2668</td>
-<td>664</td>
-<td>10</td>
-<td>10</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>1840</td>
-<td>537</td>
-<td>607</td>
-<td>34</td>
-<td>25</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>582</td>
-<td>184</td>
-<td>184</td>
-<td>5</td>
-<td>5</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/milesflo">milesflo</a></td>
-<td>87</td>
-<td>19</td>
-<td>25</td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>14</td>
 <td>4</td>
-<td>4</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
 <td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">7</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>:building_construction:</td>
 </tr>
 </tbody>
 </table>
@@ -559,4 +484,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 31 Aug 2018 10:01:08 GMT
+> :robot: Last generated at Sat, 01 Sep 2018 10:01:04 GMT
