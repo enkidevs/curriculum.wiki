@@ -232,7 +232,7 @@
 | 1 | [intro-form](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/intro-form.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.0: 10<br />html-forms.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [input-element](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/input-element.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [text-field](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-field.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [text-area](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-area.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.0: 10<br />layout-html.2: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [text-area](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-area.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.0: 10<br />layout-html.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 5 | [submit-and-reset](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/submit-and-reset.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 **Exercises**:

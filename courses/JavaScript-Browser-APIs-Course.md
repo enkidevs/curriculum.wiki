@@ -20,17 +20,65 @@
 > - first course is the only **core** one, denoted by its manifest
 > - the next course is denoted by the first item of the **next** array in each course manifest
 > - each course has its order of workouts designated by the **sections** field in the same aforementioned manifest
-#### 1. [navigation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/README.md)
+#### 1. [intro-browser-js](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [form-a-url-from-its-parts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/form-a-url-from-its-parts.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [navigating-the-browser-history](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/navigating-the-browser-history.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [modify-a-website-s-url](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/modify-a-website-s-url.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [warn-user-if-back-button-is-pressed](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/warn-user-if-back-button-is-pressed.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [top-location-href](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/top-location-href.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [using-javascript-on-a-web-page](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/using-javascript-on-a-web-page.md) | :white_check_mark: | :baby: introduction | javascript-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [what-is-the-document-object](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/what-is-the-document-object.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [modifying-the-body](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/modifying-the-body.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [get-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/get-elements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [modify-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/modify-elements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+
+**Exercises**:
+
+| no | name | type | aspects | standards | done |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| 1 | [js-practice-using-javascript-on-a-webpage-inline](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-using-javascript-on-a-webpage-inline.md) | jsfiddle | :baby: introduction<br />:muscle: workout | javascript-syntax.2: 10 | :white_check_mark: |
+| 2 | [js-practice-using-javascript-on-a-webpage](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-using-javascript-on-a-webpage.md) | jsfiddle | :baby: introduction<br />:muscle: workout | javascript-syntax.2: 10 | :white_check_mark: |
+| 3 | [js-practice-modify-body-background-color](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-modify-body-background-color.md) | codepen | :baby: introduction<br />:muscle: workout | dom.2: 10 | :white_check_mark: |
+| 4 | [js-practice-modify-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-modify-element.md) | codepen | :baby: introduction<br />:muscle: workout | dom.2: 10 | :white_check_mark: |
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 2. [dom-manipulation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [creating-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/creating-elements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [overwriting-dom-nodes-contents](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/overwriting-dom-nodes-contents.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.0: 10<br />dom.2: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [write-a-function-to-return-an-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/write-a-function-to-return-an-element.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.0: 10<br />dom.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [write-a-function-to-return-a-complex-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/write-a-function-to-return-a-complex-element.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.0: 10<br />dom.1: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [appending-nodes-to-the-document](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/appending-nodes-to-the-document.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+
+**Exercises**:
+
+| no | name | type | aspects | standards | done |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| 1 | [js-practice-create-a-complex-element-given-an-object](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/js-practice-create-a-complex-element-given-an-object.md) | codepen | :x: | dom.0: 1000<br />dom.1: 1000 | :x: |
+| 2 | [js-practice-create-elements-modify-and-append-to-the-dom](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/js-practice-create-elements-modify-and-append-to-the-dom.md) | codepen | :x: | dom.0: 10<br />dom.2: 10 | :x: |
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 3. [navigation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [form-a-url-from-its-parts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/form-a-url-from-its-parts.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | browser-apis-browser.1: 10<br />identify-network-protocols.9: 10<br />identify-network-protocols.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [navigating-the-browser-history](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/navigating-the-browser-history.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-apis-browser.1: 10<br />identify-network-protocols.9: 10<br />identify-network-protocols.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [modify-a-website-s-url](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/modify-a-website-s-url.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-apis-browser.1: 10<br />identify-network-protocols.9: 10<br />identify-network-protocols.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [warn-user-if-back-button-is-pressed](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/warn-user-if-back-button-is-pressed.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | browser-apis-browser.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [top-location-href](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/top-location-href.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | browser-apis-browser.1: 10<br />identify-network-protocols.9: 10<br />identify-network-protocols.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -40,17 +88,17 @@
 
 :warning: There is no game in this workout.
 
-#### 2. [toolbox-i](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/README.md)
+#### 4. [toolbox-i](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [notifications-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/notifications-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [geolocation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/geolocation.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [vibration-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/vibration-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [battery-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/battery-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [page-visibility-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/page-visibility-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [notifications-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/notifications-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep | browser-apis-device.0: 10<br />browser-apis-browser.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [geolocation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/geolocation.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep | browser-apis-browser.0: 10<br />browser-apis-device.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [vibration-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/vibration-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-apis-device.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [battery-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/battery-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-apis-device.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [page-visibility-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/page-visibility-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-apis-device.0: 10<br />browser-apis-browser.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -60,17 +108,17 @@
 
 :warning: There is no game in this workout.
 
-#### 3. [measuring-performance](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/README.md)
+#### 5. [measuring-performance](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [async-and-defer-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/async-and-defer-scripts.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [high-resolution-time-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/high-resolution-time-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [navigation-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/navigation-timing-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [user-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/user-timing-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [progress-event](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/progress-event.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [async-and-defer-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/async-and-defer-scripts.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-tooling.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [high-resolution-time-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/high-resolution-time-api.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-tooling.0: 10<br />browser-tooling.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [navigation-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/navigation-timing-api.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-tooling.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [user-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/user-timing-api.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-tooling.0: 10<br />browser-tooling.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [progress-event](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/progress-event.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-tooling.0: 10<br />dom.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -80,17 +128,17 @@
 
 :warning: There is no game in this workout.
 
-#### 4. [reading-writing](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/README.md)
+#### 6. [reading-writing](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [blobs](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/blobs.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [filereader-readasdataurl](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasdataurl.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [filereader-readastext](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readastext.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [filereader-readasarraybuffer](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasarraybuffer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [window-localstorage](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/window-localstorage.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [blobs](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/blobs.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | browser-store-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [filereader-readasdataurl](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasdataurl.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | browser-store-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [filereader-readastext](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readastext.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | browser-store-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [filereader-readasarraybuffer](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasarraybuffer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | browser-store-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [window-localstorage](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/window-localstorage.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | browser-store-data.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -100,17 +148,17 @@
 
 :warning: There is no game in this workout.
 
-#### 5. [toolbox-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/README.md)
+#### 7. [toolbox-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [allow-an-element-to-go-fullscreen](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/allow-an-element-to-go-fullscreen.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [drawing-with-html5-canvas-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/drawing-with-html5-canvas-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [fetch-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/fetch-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [permission-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/permission-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [network-information-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/network-information-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [allow-an-element-to-go-fullscreen](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/allow-an-element-to-go-fullscreen.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-apis-browser.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [drawing-with-html5-canvas-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/drawing-with-html5-canvas-api.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | browser-canvas.0: 10<br />browser-canvas.3: 10<br />browser-canvas.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [fetch-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/fetch-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | browser-connect-to-remote-hosts.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [permission-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/permission-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | browser-apis-device.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [network-information-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/network-information-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | browser-apis-device.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -120,16 +168,16 @@
 
 :warning: There is no game in this workout.
 
-#### 6. [user-interaction](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/README.md)
+#### 8. [user-interaction](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [interaction-with-the-user](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/interaction-with-the-user.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [handling-click-events](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/handling-click-events.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [drag-and-drop-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/drag-and-drop-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [mediadevices-getusermedia](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/mediadevices-getusermedia.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [interaction-with-the-user](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/interaction-with-the-user.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | dom.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [handling-click-events](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/handling-click-events.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [drag-and-drop-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/drag-and-drop-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | dom.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [mediadevices-getusermedia](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/mediadevices-getusermedia.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-apis-device.3: 10<br />browser-store-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -147,47 +195,47 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
-#### :x: Use the Document object to programmatically create and alter layouts
- 0. :x: Create and append elements to the Document
- 1. :x: Create complex elements from structured data
- 2. :x: Modify the style or state of elements
- 3. :x: Create events handlers for events relating to Document elements
- 4. :x: Find elements in the DOM with Document methods
-#### :x: Use modern Browser APIs to interact with the device
- 0. :x: Use modern browser APIs to interact with device performance information, like battery level, memory usage, or storage availability
- 1. :x: Use modern browser APIs to interact with device location information, like location or accelerometer data
- 2. :x: Use modern browser APIs to interact with device ports, such as serial or usb
- 3. :x: Use other device APIs to take advantage of device capabilities
-#### :x: Use built-in Browser APIs to control the browser
- 0. :x: Use the Geolocation API to determine a browser's physical location
- 1. :x: Use browser APIs to manage windows and tabs
- 2. :x: Use browser APIs to send notifications
+#### :white_check_mark: Use the Document object to programmatically create and alter layouts
+ 0. :white_check_mark: Create and append elements to the Document
+ 1. :white_check_mark: Create complex elements from structured data
+ 2. :white_check_mark: Modify the style or state of elements
+ 3. :white_check_mark: Create events handlers for events relating to Document elements
+ 4. :white_check_mark: Find elements in the DOM with Document methods
+#### :white_check_mark: Use modern Browser APIs to interact with the device
+ 0. :white_check_mark: Use modern browser APIs to interact with device performance information, like battery level, memory usage, or storage availability
+ 1. :white_check_mark: Use modern browser APIs to interact with device location information, like location or accelerometer data
+ 2. :white_check_mark: Use modern browser APIs to interact with device ports, such as serial or usb
+ 3. :white_check_mark: Use other device APIs to take advantage of device capabilities
+#### :white_check_mark: Use built-in Browser APIs to control the browser
+ 0. :white_check_mark: Use the Geolocation API to determine a browser's physical location
+ 1. :white_check_mark: Use browser APIs to manage windows and tabs
+ 2. :white_check_mark: Use browser APIs to send notifications
 #### :x: Use browser APIs to store and manage data on the client
  0. :x: Use localstorage to store data
- 1. :x: Use WebSQL to store data
+ 1. :white_check_mark: Use WebSQL to store data
  2. :x: Use Cookies to store data
  3. :x: Use Session storage to store data
  4. :x: Direct the browser to cache responses
  5. :x: Direct the browser to clear data from persistent stores
- 6. :x: Interact with stored data on the device
+ 6. :white_check_mark: Interact with stored data on the device
 #### :x: Use built-in Browser APIs to connect to remote hosts
  0. :x: Use the XMLHttpRequest API to send and receive data from a remote host
  1. :x: Use the WebSocket API to maintain a stateful connection between a browser and remote host
  2. :x: Use the WebRTC API to create a real-time communication channel between two browsers
- 3. :x: Use the Fetch API to request resources from a remote host
+ 3. :white_check_mark: Use the Fetch API to request resources from a remote host
 #### :x: Use modern browser tooling and APIs to improve load performance
- 0. :x: Use in-browser tooling to measure resource loading times to identify network bottlenecks
+ 0. :white_check_mark: Use in-browser tooling to measure resource loading times to identify network bottlenecks
  1. :x: Use in-browser tooling to profile memory issues and identify memory leaks
- 2. :x: Use in-browser tooling to analyze runtime performance and improve efficiency
+ 2. :white_check_mark: Use in-browser tooling to analyze runtime performance and improve efficiency
 #### :x: Use the 2D and 3D drawing contexts to create images on a canvas
- 0. :x: Create and use the canvas element
+ 0. :white_check_mark: Create and use the canvas element
  1. :x: Initialize a 2D drawing context from a Canvas element
  2. :x: Initialize a 3D drawing context from a Canvas element
- 3. :x: Create shapes with a drawing context
+ 3. :white_check_mark: Create shapes with a drawing context
  4. :x: Use images on a Canvas
  5. :x: Put text on a Canvas
  6. :x: Transform a shape on a Canvas
- 7. :x: Modify the style of elements on a Canvas
+ 7. :white_check_mark: Modify the style of elements on a Canvas
 ## Aspects
 > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
 >
@@ -199,62 +247,182 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in browser-apis.
-:warning: There are no *exercises* tagged with this aspect in browser-apis.
+**Insights**:
+1. [using-javascript-on-a-web-page](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/using-javascript-on-a-web-page.md)
+2. [what-is-the-document-object](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/what-is-the-document-object.md)
+3. [modifying-the-body](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/modifying-the-body.md)
+4. [get-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/get-elements.md)
+5. [modify-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/modify-elements.md)
+6. [creating-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/creating-elements.md)
+7. [overwriting-dom-nodes-contents](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/overwriting-dom-nodes-contents.md)
+8. [write-a-function-to-return-an-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/write-a-function-to-return-an-element.md)
+9. [write-a-function-to-return-a-complex-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/write-a-function-to-return-a-complex-element.md)
+10. [appending-nodes-to-the-document](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/appending-nodes-to-the-document.md)
+11. [form-a-url-from-its-parts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/form-a-url-from-its-parts.md)
+12. [navigating-the-browser-history](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/navigating-the-browser-history.md)
+13. [modify-a-website-s-url](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/modify-a-website-s-url.md)
+14. [warn-user-if-back-button-is-pressed](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/warn-user-if-back-button-is-pressed.md)
+15. [top-location-href](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/top-location-href.md)
+16. [notifications-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/notifications-api.md)
+17. [geolocation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/geolocation.md)
+18. [vibration-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/vibration-api.md)
+19. [battery-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/battery-api.md)
+20. [page-visibility-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/page-visibility-api.md)
+21. [blobs](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/blobs.md)
+22. [filereader-readasdataurl](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasdataurl.md)
+23. [filereader-readastext](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readastext.md)
+24. [filereader-readasarraybuffer](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasarraybuffer.md)
+25. [window-localstorage](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/window-localstorage.md)
+26. [allow-an-element-to-go-fullscreen](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/allow-an-element-to-go-fullscreen.md)
+27. [fetch-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/fetch-api.md)
+28. [permission-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/permission-api.md)
+29. [network-information-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/network-information-api.md)
+30. [interaction-with-the-user](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/interaction-with-the-user.md)
+31. [handling-click-events](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/handling-click-events.md)
+32. [drag-and-drop-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/drag-and-drop-api.md)
+33. [mediadevices-getusermedia](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/mediadevices-getusermedia.md)
+
+
+**Exercises**:
+1. [js-practice-using-javascript-on-a-webpage-inline](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-using-javascript-on-a-webpage-inline.md)
+2. [js-practice-using-javascript-on-a-webpage](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-using-javascript-on-a-webpage.md)
+3. [js-practice-modify-body-background-color](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-modify-body-background-color.md)
+4. [js-practice-modify-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-modify-element.md)
+
+
 :warning: There are no *games* tagged with this aspect in browser-apis.
 ### :muscle: Workout
 > Theory put into practice/that’s how you achieve X points
 
-:warning: There are no *insights* tagged with this aspect in browser-apis.
-:warning: There are no *exercises* tagged with this aspect in browser-apis.
+**Insights**:
+1. [what-is-the-document-object](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/what-is-the-document-object.md)
+2. [modifying-the-body](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/modifying-the-body.md)
+3. [get-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/get-elements.md)
+4. [modify-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/modify-elements.md)
+5. [creating-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/creating-elements.md)
+6. [overwriting-dom-nodes-contents](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/overwriting-dom-nodes-contents.md)
+7. [write-a-function-to-return-an-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/write-a-function-to-return-an-element.md)
+8. [write-a-function-to-return-a-complex-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/write-a-function-to-return-a-complex-element.md)
+9. [appending-nodes-to-the-document](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/appending-nodes-to-the-document.md)
+10. [form-a-url-from-its-parts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/form-a-url-from-its-parts.md)
+11. [navigating-the-browser-history](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/navigating-the-browser-history.md)
+12. [modify-a-website-s-url](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/modify-a-website-s-url.md)
+13. [warn-user-if-back-button-is-pressed](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/warn-user-if-back-button-is-pressed.md)
+14. [top-location-href](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/top-location-href.md)
+15. [notifications-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/notifications-api.md)
+16. [geolocation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/geolocation.md)
+17. [vibration-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/vibration-api.md)
+18. [battery-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/battery-api.md)
+19. [page-visibility-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/page-visibility-api.md)
+20. [async-and-defer-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/async-and-defer-scripts.md)
+21. [high-resolution-time-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/high-resolution-time-api.md)
+22. [navigation-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/navigation-timing-api.md)
+23. [user-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/user-timing-api.md)
+24. [progress-event](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/progress-event.md)
+25. [blobs](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/blobs.md)
+26. [filereader-readasdataurl](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasdataurl.md)
+27. [filereader-readastext](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readastext.md)
+28. [filereader-readasarraybuffer](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasarraybuffer.md)
+29. [window-localstorage](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/window-localstorage.md)
+30. [allow-an-element-to-go-fullscreen](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/allow-an-element-to-go-fullscreen.md)
+31. [drawing-with-html5-canvas-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/drawing-with-html5-canvas-api.md)
+32. [fetch-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/fetch-api.md)
+33. [permission-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/permission-api.md)
+34. [network-information-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/network-information-api.md)
+35. [interaction-with-the-user](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/interaction-with-the-user.md)
+36. [handling-click-events](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/handling-click-events.md)
+37. [drag-and-drop-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/drag-and-drop-api.md)
+38. [mediadevices-getusermedia](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/mediadevices-getusermedia.md)
+
+
+**Exercises**:
+1. [js-practice-using-javascript-on-a-webpage-inline](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-using-javascript-on-a-webpage-inline.md)
+2. [js-practice-using-javascript-on-a-webpage](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-using-javascript-on-a-webpage.md)
+3. [js-practice-modify-body-background-color](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-modify-body-background-color.md)
+4. [js-practice-modify-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/js-practice-modify-element.md)
+
+
 :warning: There are no *games* tagged with this aspect in browser-apis.
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
-:warning: There are no *insights* tagged with this aspect in browser-apis.
+**Insights**:
+1. [navigating-the-browser-history](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/navigating-the-browser-history.md)
+2. [modify-a-website-s-url](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/modify-a-website-s-url.md)
+3. [notifications-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/notifications-api.md)
+4. [geolocation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/geolocation.md)
+5. [vibration-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/vibration-api.md)
+6. [battery-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/battery-api.md)
+7. [page-visibility-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/page-visibility-api.md)
+8. [async-and-defer-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/async-and-defer-scripts.md)
+9. [high-resolution-time-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/high-resolution-time-api.md)
+10. [navigation-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/navigation-timing-api.md)
+11. [user-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/user-timing-api.md)
+12. [progress-event](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/progress-event.md)
+13. [blobs](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/blobs.md)
+14. [filereader-readasdataurl](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasdataurl.md)
+15. [filereader-readastext](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readastext.md)
+16. [filereader-readasarraybuffer](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasarraybuffer.md)
+17. [window-localstorage](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/window-localstorage.md)
+18. [allow-an-element-to-go-fullscreen](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/allow-an-element-to-go-fullscreen.md)
+19. [drawing-with-html5-canvas-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/drawing-with-html5-canvas-api.md)
+20. [drag-and-drop-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/drag-and-drop-api.md)
+21. [mediadevices-getusermedia](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/mediadevices-getusermedia.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in browser-apis.
 :warning: There are no *games* tagged with this aspect in browser-apis.
 ### :sparkles: New
 > Recently added/gained traction feature
 
-:warning: There are no *insights* tagged with this aspect in browser-apis.
+**Insights**:
+1. [notifications-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/notifications-api.md)
+2. [geolocation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/geolocation.md)
+3. [vibration-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/vibration-api.md)
+4. [battery-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/battery-api.md)
+5. [page-visibility-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/page-visibility-api.md)
+6. [async-and-defer-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/async-and-defer-scripts.md)
+7. [high-resolution-time-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/high-resolution-time-api.md)
+8. [navigation-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/navigation-timing-api.md)
+9. [user-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/user-timing-api.md)
+10. [progress-event](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/progress-event.md)
+11. [allow-an-element-to-go-fullscreen](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/allow-an-element-to-go-fullscreen.md)
+12. [fetch-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/fetch-api.md)
+13. [permission-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/permission-api.md)
+14. [network-information-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/network-information-api.md)
+15. [interaction-with-the-user](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/interaction-with-the-user.md)
+16. [drag-and-drop-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/drag-and-drop-api.md)
+17. [mediadevices-getusermedia](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/mediadevices-getusermedia.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in browser-apis.
 :warning: There are no *games* tagged with this aspect in browser-apis.
 ### :crystal_ball: Obscura
 > Stories, obscure details that don’t specifically relate to a learning objective
 
-:warning: There are no *insights* tagged with this aspect in browser-apis.
-:warning: There are no *exercises* tagged with this aspect in browser-apis.
-:warning: There are no *games* tagged with this aspect in browser-apis.
-
-
-### Content without aspects
+**Insights**:
 1. [form-a-url-from-its-parts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/form-a-url-from-its-parts.md)
 2. [navigating-the-browser-history](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/navigating-the-browser-history.md)
 3. [modify-a-website-s-url](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/modify-a-website-s-url.md)
 4. [warn-user-if-back-button-is-pressed](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/warn-user-if-back-button-is-pressed.md)
 5. [top-location-href](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/navigation/top-location-href.md)
-6. [notifications-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/notifications-api.md)
-7. [geolocation](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/geolocation.md)
-8. [vibration-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/vibration-api.md)
-9. [battery-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/battery-api.md)
-10. [page-visibility-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/page-visibility-api.md)
-11. [async-and-defer-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/async-and-defer-scripts.md)
-12. [high-resolution-time-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/high-resolution-time-api.md)
-13. [navigation-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/navigation-timing-api.md)
-14. [user-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/user-timing-api.md)
-15. [progress-event](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/progress-event.md)
-16. [blobs](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/blobs.md)
-17. [filereader-readasdataurl](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasdataurl.md)
-18. [filereader-readastext](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readastext.md)
-19. [filereader-readasarraybuffer](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasarraybuffer.md)
-20. [window-localstorage](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/window-localstorage.md)
-21. [allow-an-element-to-go-fullscreen](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/allow-an-element-to-go-fullscreen.md)
-22. [drawing-with-html5-canvas-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/drawing-with-html5-canvas-api.md)
-23. [fetch-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/fetch-api.md)
-24. [permission-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/permission-api.md)
-25. [network-information-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/network-information-api.md)
-26. [interaction-with-the-user](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/interaction-with-the-user.md)
-27. [handling-click-events](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/handling-click-events.md)
-28. [drag-and-drop-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/drag-and-drop-api.md)
-29. [mediadevices-getusermedia](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/mediadevices-getusermedia.md)
+6. [vibration-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/vibration-api.md)
+7. [battery-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/battery-api.md)
+8. [page-visibility-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-i/page-visibility-api.md)
+9. [async-and-defer-scripts](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/async-and-defer-scripts.md)
+10. [high-resolution-time-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/high-resolution-time-api.md)
+11. [navigation-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/navigation-timing-api.md)
+12. [user-timing-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/user-timing-api.md)
+13. [progress-event](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/measuring-performance/progress-event.md)
+14. [allow-an-element-to-go-fullscreen](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/allow-an-element-to-go-fullscreen.md)
+15. [drag-and-drop-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/drag-and-drop-api.md)
+16. [mediadevices-getusermedia](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/user-interaction/mediadevices-getusermedia.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in browser-apis.
+:warning: There are no *games* tagged with this aspect in browser-apis.
+
+
+### Content without aspects
+1. [js-practice-create-a-complex-element-given-an-object](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/js-practice-create-a-complex-element-given-an-object.md)
+2. [js-practice-create-elements-modify-and-append-to-the-dom](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/js-practice-create-elements-modify-and-append-to-the-dom.md)
