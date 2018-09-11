@@ -28,7 +28,7 @@
 | 1 | [workflow-long-running-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-long-running-branches.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [workflow-topic-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-topic-branches.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [squashing-commits](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/squashing-commits.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [git-hub](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/git-hub.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [git-hub](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/git-hub.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [general-github-workflow](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/general-github-workflow.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:

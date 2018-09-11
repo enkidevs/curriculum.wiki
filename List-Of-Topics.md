@@ -4,7 +4,7 @@
 | Topic | Courses | Workouts | Insights | Exercises | Games | Insight Aspect | Insight Standards | Insight PQ | Insight RQ | Insight Quiz |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | [Comp. Sci.](Comp.%20Sci.-Topic) | 2 | 16 | 80 | 0 | 3 | 0 | 0 | 61 | 80 | 4 |
-| [Git](Git-Topic) | 2 | 19 | 97 | 0 | 1 | 0 | 0 | 81 | 96 | 3 |
+| [Git](Git-Topic) | 2 | 19 | 97 | 0 | 1 | 0 | 0 | 82 | 96 | 3 |
 | [Java](Java-Topic) | 4 | 52 | 255 | 0 | 2 | 0 | 0 | 111 | 158 | 13 |
 | [JavaScript](JavaScript-Topic) | 6 | 75 | 345 | 66 | 13 | 212 | 223 | 341 | 344 | 12 |
 | [Linux](Linux-Topic) | 4 | 40 | 198 | 0 | 3 | 60 | 0 | 98 | 193 | 11 |
@@ -18,7 +18,7 @@
 | Topic | Overall Completion | Insight Standards | Insight Aspects | Insight Content | Insight PQ | Insight RQ |  Insight Quiz |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | [Comp. Sci.]([[Comp.%20Sci.-Topic]]) | 55.25 % | 0.00 % | 0.00 % | 100.00 % | 76.25 % | 100.00 % | 5.00 % |
-| [Git]([[Git-Topic]]) | 56.49 % | 0.00 % | 0.00 % | 100.00 % | 83.51 % | 98.97 % | 3.09 % |
+| [Git]([[Git-Topic]]) | 56.70 % | 0.00 % | 0.00 % | 100.00 % | 84.54 % | 98.97 % | 3.09 % |
 | [Java]([[Java-Topic]]) | 41.10 % | 0.00 % | 0.00 % | 100.00 % | 43.53 % | 61.96 % | 5.10 % |
 | [JavaScript]([[JavaScript-Topic]]) | 84.93 % | 64.64 % | 61.45 % | 100.00 % | 98.84 % | 99.71 % | 3.48 % |
 | [Linux]([[Linux-Topic]]) | 55.45 % | 0.00 % | 30.30 % | 100.00 % | 49.49 % | 97.47 % | 5.56 % |
@@ -30,4 +30,4 @@
 
 
 
-> :robot: Last generated at Mon, 10 Sep 2018 10:11:49 GMT
+> :robot: Last generated at Tue, 11 Sep 2018 10:11:54 GMT
