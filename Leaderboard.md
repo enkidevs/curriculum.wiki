@@ -37,6 +37,22 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>2</td>
 <td>:nerd_face:</td>
 </tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
+<td>59</td>
+<td>19</td>
+<td>15</td>
+<td>1</td>
+<td>1</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>:building_construction:</td>
+</tr>
 </tbody>
 </table>
 
@@ -304,11 +320,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1102700</td>
-<td>374189</td>
-<td>352926</td>
-<td>261</td>
-<td>227</td>
+<td>1102759</td>
+<td>374208</td>
+<td>352941</td>
+<td>262</td>
+<td>228</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
@@ -320,10 +336,10 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>54369</td>
+<td>54371</td>
 <td>21350</td>
 <td>10724</td>
-<td>180</td>
+<td>182</td>
 <td>153</td>
 <td>:building_construction:</td>
 </tr>
@@ -368,11 +384,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>10307</td>
-<td>4176</td>
-<td>1558</td>
+<td>10318</td>
+<td>4178</td>
+<td>1560</td>
 <td>97</td>
-<td>60</td>
+<td>61</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">10</th><td><a href="https://github.com/stefkn">stefkn</a></td>
@@ -484,4 +500,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 10 Sep 2018 10:01:08 GMT
+> :robot: Last generated at Tue, 11 Sep 2018 10:01:09 GMT
