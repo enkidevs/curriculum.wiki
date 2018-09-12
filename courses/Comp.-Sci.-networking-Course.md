@@ -217,13 +217,13 @@
  1. :x: Distinguish secure traffic from insecure traffic using a packet sniffing tool, eg wireshark
  2. :x: Distinguish TCP and UDP handshake protocols from TLS handshake protocols
 #### :x: Accurately configure and distinguish DNS records
- 0. :x: Describe the purpose of DNS.
- 1. :x: Identify and distinguish between the components of the DNS hierarchy and their responsibilities
- 2. :x: Distinguish between DNS record types
+ 0. :white_check_mark: Describe the purpose of DNS.
+ 1. :white_check_mark: Identify and distinguish between the components of the DNS hierarchy and their responsibilities
+ 2. :white_check_mark: Distinguish between DNS record types
  3. :x: Use tools to analyze DNS queries
  4. :x: Accurately configure DNS records
  5. :x: Make DNS queries using `dig`.
- 6. :x: Identify the sections of a DNS query and resource record.
+ 6. :white_check_mark: Identify the sections of a DNS query and resource record.
 ## Aspects
 > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
 >
