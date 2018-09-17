@@ -38,11 +38,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>59</td>
-<td>19</td>
-<td>15</td>
-<td>1</td>
-<td>1</td>
+<td>72</td>
+<td>20</td>
+<td>20</td>
+<td>2</td>
+<td>2</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/milesflo">milesflo</a></td>
@@ -54,10 +54,10 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>5</td>
+<td>6</td>
 <td>0</td>
 <td>0</td>
-<td>5</td>
+<td>6</td>
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
@@ -336,11 +336,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1102759</td>
-<td>374208</td>
-<td>352941</td>
-<td>262</td>
-<td>228</td>
+<td>1102772</td>
+<td>374209</td>
+<td>352946</td>
+<td>263</td>
+<td>229</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
@@ -352,10 +352,10 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>54374</td>
+<td>54375</td>
 <td>21350</td>
 <td>10724</td>
-<td>185</td>
+<td>186</td>
 <td>153</td>
 <td>:building_construction:</td>
 </tr>
@@ -516,4 +516,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sun, 16 Sep 2018 10:01:04 GMT
+> :robot: Last generated at Mon, 17 Sep 2018 10:01:09 GMT
