@@ -29,21 +29,21 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>329</td>
-<td>88</td>
-<td>81</td>
-<td>12</td>
-<td>12</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>72</td>
-<td>20</td>
-<td>20</td>
-<td>2</td>
-<td>2</td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
+<td>458</td>
+<td>148</td>
+<td>138</td>
+<td>4</td>
+<td>4</td>
 <td>:building_construction:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>435</td>
+<td>119</td>
+<td>113</td>
+<td>14</td>
+<td>14</td>
+<td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/milesflo">milesflo</a></td>
 <td>9</td>
@@ -336,11 +336,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1102772</td>
-<td>374209</td>
-<td>352946</td>
-<td>263</td>
-<td>229</td>
+<td>1103158</td>
+<td>374337</td>
+<td>353064</td>
+<td>265</td>
+<td>231</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
@@ -392,11 +392,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>10612</td>
-<td>4255</td>
-<td>1629</td>
-<td>98</td>
-<td>75</td>
+<td>10718</td>
+<td>4286</td>
+<td>1661</td>
+<td>100</td>
+<td>77</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/claremarie">claremarie</a></td>
@@ -516,4 +516,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 18 Sep 2018 10:01:09 GMT
+> :robot: Last generated at Wed, 19 Sep 2018 10:01:08 GMT
