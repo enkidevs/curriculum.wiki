@@ -1,6 +1,6 @@
 # Contributors Leaderboard
 ## Table of Contents
-- [ September leaderboards](#september-leaderboards)
+- [ October leaderboards](#october-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -11,78 +11,16 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## September leaderboards
+## October leaderboards
 
 ### Open Source Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/slavo7">slavo7</a></td>
-<td>21</td>
-<td>5</td>
-<td>5</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>460</td>
-<td>122</td>
-<td>116</td>
-<td>20</td>
-<td>16</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>458</td>
-<td>148</td>
-<td>138</td>
-<td>4</td>
-<td>4</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>42</td>
-<td>1</td>
-<td>1</td>
-<td>9</td>
-<td>6</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/milesflo">milesflo</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:nerd_face:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ## Overall leaderboards
 
 ### Open Source Contributors
@@ -543,4 +481,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sun, 30 Sep 2018 10:01:06 GMT
+> :robot: Last generated at Mon, 01 Oct 2018 10:01:09 GMT
