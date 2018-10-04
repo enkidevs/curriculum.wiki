@@ -30,11 +30,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>6</td>
-<td>0</td>
-<td>0</td>
-<td>6</td>
-<td>0</td>
+<td>21</td>
+<td>1</td>
+<td>7</td>
+<td>7</td>
+<td>1</td>
 <td>:nerd_face:</td>
 </tr>
 </tbody>
@@ -167,7 +167,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">15</th><td><a href="https://github.com/slavo7">slavo7</a></td>
+<tr><th scope="row">15</th><td><a href="https://github.com/slavo3dev">slavo3dev</a></td>
 <td>21</td>
 <td>5</td>
 <td>5</td>
@@ -376,11 +376,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>10749</td>
-<td>4289</td>
-<td>1664</td>
-<td>112</td>
-<td>79</td>
+<td>10764</td>
+<td>4290</td>
+<td>1671</td>
+<td>113</td>
+<td>80</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/claremarie">claremarie</a></td>
@@ -500,4 +500,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 03 Oct 2018 10:01:08 GMT
+> :robot: Last generated at Thu, 04 Oct 2018 10:01:08 GMT
