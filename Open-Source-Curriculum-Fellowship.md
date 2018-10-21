@@ -43,7 +43,7 @@ You will learn:
 
 ## To Apply
 
-Send an email to liz@enki.com with your cover letter and a link to something like a resume (linkedin counts, just make sure it gives me a good idea of who you are and what you know how to do). 
+Send an email to sherif@enki.com with your cover letter and a link to something like a resume (linkedin counts, just make sure it gives me a good idea of who you are and what you know how to do). 
 
 ## The Application Process
 The first step is to file a Pull Request on an [open issue](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) and have it accepted, which will get you to the first interview. If you file a pull request that fully covers an objective, it will count as your interview project.
