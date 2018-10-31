@@ -25,7 +25,15 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/kospl">kospl</a></td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Therrance">Therrance</a></td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/kospl">kospl</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -266,15 +274,15 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">25</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
-<td>1</td>
+<tr><th scope="row">25</th><td><a href="https://github.com/Therrance">Therrance</a></td>
+<td>3</td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
+<td>3</td>
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">26</th><td><a href="https://github.com/kospl">kospl</a></td>
+<tr><th scope="row">26</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -298,7 +306,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">29</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
+<tr><th scope="row">29</th><td><a href="https://github.com/kospl">kospl</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -306,7 +314,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">30</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
+<tr><th scope="row">30</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -323,6 +331,14 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">32</th><td><a href="https://github.com/lklint">lklint</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">33</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -527,4 +543,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 30 Oct 2018 10:01:12 GMT
+> :robot: Last generated at Wed, 31 Oct 2018 10:01:19 GMT
