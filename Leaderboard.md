@@ -1,6 +1,6 @@
 # Contributors Leaderboard
 ## Table of Contents
-- [ October leaderboards](#october-leaderboards)
+- [ November leaderboards](#november-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -11,7 +11,7 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## October leaderboards
+## November leaderboards
 
 ### Open Source Contributors
 <table>
@@ -26,17 +26,9 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Therrance">Therrance</a></td>
-<td>3</td>
-<td>0</td>
-<td>0</td>
-<td>3</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/kospl">kospl</a></td>
+<td>4</td>
 <td>1</td>
-<td>0</td>
-<td>0</td>
+<td>1</td>
 <td>1</td>
 <td>0</td>
 <td>:heart:</td>
@@ -45,28 +37,9 @@
 </table>
 
 ### Internal Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>74</td>
-<td>8</td>
-<td>15</td>
-<td>18</td>
-<td>5</td>
-<td>:nerd_face:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ## Overall leaderboards
 
 ### Open Source Contributors
@@ -226,7 +199,15 @@
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">19</th><td><a href="https://github.com/YvesMuyaBenda">YvesMuyaBenda</a></td>
+<tr><th scope="row">19</th><td><a href="https://github.com/Therrance">Therrance</a></td>
+<td>12</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">20</th><td><a href="https://github.com/YvesMuyaBenda">YvesMuyaBenda</a></td>
 <td>11</td>
 <td>1</td>
 <td>3</td>
@@ -234,19 +215,11 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">20</th><td><a href="https://github.com/EdgarBarrantes">EdgarBarrantes</a></td>
+<tr><th scope="row">21</th><td><a href="https://github.com/EdgarBarrantes">EdgarBarrantes</a></td>
 <td>10</td>
 <td>1</td>
 <td>1</td>
 <td>2</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">21</th><td><a href="https://github.com/bjlambert">bjlambert</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
@@ -258,7 +231,15 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">23</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
+<tr><th scope="row">23</th><td><a href="https://github.com/bjlambert">bjlambert</a></td>
+<td>9</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">24</th><td><a href="https://github.com/elliehoward">elliehoward</a></td>
 <td>8</td>
 <td>0</td>
 <td>0</td>
@@ -266,7 +247,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">24</th><td><a href="https://github.com/michaelkelner">michaelkelner</a></td>
+<tr><th scope="row">25</th><td><a href="https://github.com/michaelkelner">michaelkelner</a></td>
 <td>6</td>
 <td>0</td>
 <td>0</td>
@@ -274,15 +255,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">25</th><td><a href="https://github.com/Therrance">Therrance</a></td>
-<td>3</td>
-<td>0</td>
-<td>0</td>
-<td>3</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">26</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
+<tr><th scope="row">26</th><td><a href="https://github.com/lklint">lklint</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -290,7 +263,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">27</th><td><a href="https://github.com/SleepyEntropy">SleepyEntropy</a></td>
+<tr><th scope="row">27</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -298,7 +271,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">28</th><td><a href="https://github.com/SotirisUK">SotirisUK</a></td>
+<tr><th scope="row">28</th><td><a href="https://github.com/SleepyEntropy">SleepyEntropy</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -306,7 +279,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">29</th><td><a href="https://github.com/kospl">kospl</a></td>
+<tr><th scope="row">29</th><td><a href="https://github.com/SotirisUK">SotirisUK</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -314,7 +287,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">30</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
+<tr><th scope="row">30</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -322,7 +295,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">31</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
+<tr><th scope="row">31</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -330,7 +303,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">32</th><td><a href="https://github.com/lklint">lklint</a></td>
+<tr><th scope="row">32</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -338,7 +311,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">33</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
+<tr><th scope="row">33</th><td><a href="https://github.com/kospl">kospl</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -543,4 +516,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 31 Oct 2018 10:01:19 GMT
+> :robot: Last generated at Thu, 01 Nov 2018 10:01:17 GMT
