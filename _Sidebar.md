@@ -18,6 +18,7 @@ Curriculum pages:
 
 
 Topic pages:
+- [[Blockchain-Topic]]
 - [[Comp. Sci.-Topic]]
 - [[Git-Topic]]
 - [[Java-Topic]]
