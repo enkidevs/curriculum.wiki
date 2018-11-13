@@ -64,6 +64,14 @@
 <td>10</td>
 <td>:nerd_face:</td>
 </tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
+<td>5</td>
+<td>1</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>:building_construction:</td>
+</tr>
 </tbody>
 </table>
 
@@ -371,19 +379,19 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>278483</td>
-<td>105763</td>
-<td>66403</td>
+<td>278515</td>
+<td>105774</td>
+<td>66413</td>
 <td>104</td>
 <td>90</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>54419</td>
-<td>21352</td>
-<td>10726</td>
+<td>74100</td>
+<td>29264</td>
+<td>14578</td>
 <td>189</td>
-<td>160</td>
+<td>161</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -543,4 +551,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 12 Nov 2018 10:01:15 GMT
+> :robot: Last generated at Tue, 13 Nov 2018 10:01:15 GMT
