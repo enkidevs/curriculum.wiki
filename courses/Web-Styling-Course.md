@@ -272,7 +272,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [border-radius-circle](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-circle.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [border-radius-circle](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-circle.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [border-radius-property-can-use-slash-syntax](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/border-radius-property-can-use-slash-syntax.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [declaring-linear-gradients-using-the-background-property](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/declaring-linear-gradients-using-the-background-property.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [use-the-box-shadow-property-to-create-shadow-effects-on-an-element](https://github.com/enkidevs/curriculum/tree/master/web/styling/styling-iii/use-the-box-shadow-property-to-create-shadow-effects-on-an-element.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
