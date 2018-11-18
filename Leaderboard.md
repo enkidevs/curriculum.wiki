@@ -65,10 +65,10 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>599</td>
+<td>600</td>
 <td>11</td>
 <td>565</td>
-<td>2</td>
+<td>3</td>
 <td>2</td>
 <td>:building_construction:</td>
 </tr>
@@ -379,10 +379,10 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1103757</td>
+<td>1103758</td>
 <td>374348</td>
 <td>353629</td>
-<td>267</td>
+<td>268</td>
 <td>233</td>
 <td>:building_construction:</td>
 </tr>
@@ -559,4 +559,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sat, 17 Nov 2018 10:01:04 GMT
+> :robot: Last generated at Sun, 18 Nov 2018 10:01:10 GMT
