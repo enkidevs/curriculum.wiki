@@ -73,11 +73,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>5</td>
+<td>53</td>
+<td>16</td>
+<td>15</td>
 <td>1</td>
-<td>3</td>
-<td>0</td>
-<td>0</td>
+<td>1</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -395,11 +395,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>74100</td>
-<td>29264</td>
-<td>14578</td>
-<td>189</td>
-<td>161</td>
+<td>74148</td>
+<td>29279</td>
+<td>14590</td>
+<td>190</td>
+<td>162</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -559,4 +559,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sun, 25 Nov 2018 10:01:08 GMT
+> :robot: Last generated at Mon, 26 Nov 2018 10:01:16 GMT
