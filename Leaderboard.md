@@ -1,6 +1,6 @@
 # Contributors Leaderboard
 ## Table of Contents
-- [ December leaderboards](#december-leaderboards)
+- [ January leaderboards](#january-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -11,43 +11,16 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## December leaderboards
+## January leaderboards
 
 ### Open Source Contributors
 :exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
 Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>347</td>
-<td>62</td>
-<td>104</td>
-<td>24</td>
-<td>19</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>42</td>
-<td>15</td>
-<td>12</td>
-<td>0</td>
-<td>0</td>
-<td>:building_construction:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ## Overall leaderboards
 
 ### Open Source Contributors
@@ -524,4 +497,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 31 Dec 2018 10:01:12 GMT
+> :robot: Last generated at Tue, 01 Jan 2019 10:01:11 GMT
