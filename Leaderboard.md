@@ -18,9 +18,28 @@
 
 Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
-:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
+<table>
+<thead>
+<th scope="col">#</th>
+<th scope="col">Username</th>
+<th scope="col">Total Score</th>
+<th scope="col">Lines Added</th>
+<th scope="col">Lines Removed</th>
+<th scope="col">Total PRs</th>
+<th scope="col">Merged PRs</th>
+<th scope="col">Type</th>
+</thead>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:nerd_face:</td>
+</tr>
+</tbody>
+</table>
 
-Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ## Overall leaderboards
 
 ### Open Source Contributors
@@ -373,10 +392,10 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>13790</td>
+<td>13791</td>
 <td>5497</td>
 <td>1938</td>
-<td>173</td>
+<td>174</td>
 <td>137</td>
 <td>:nerd_face:</td>
 </tr>
@@ -497,4 +516,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 03 Jan 2019 10:01:18 GMT
+> :robot: Last generated at Fri, 04 Jan 2019 10:01:16 GMT
