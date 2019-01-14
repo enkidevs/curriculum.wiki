@@ -39,10 +39,10 @@ The **levels** field indicates the target audience of an insight, experience-wis
 
 The levels currently available for an insight are:
 
-    - `beginner`
-    - `basic`
-    - `medium`
-    - `advanced`
+    - beginner
+    - basic
+    - medium
+    - advanced
 
 This allows different recipes of level combinations such as:
 
