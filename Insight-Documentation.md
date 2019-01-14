@@ -94,10 +94,10 @@ It is used to indicate the user the type of information they are presented with.
 
 The possible categories are:
 
-- `fundamental`
+- `must-know`
   - the goal is to teach a core feature or fact of the **topic** or **subtopic** (e.g a core feature of `JavaScript` )
-  - a feature or fact should only be considered `fundamental` if it's an important characteristic of the topic/language (in other words: *it makes it special*)
-  - basic facts and features (expected and commonly found in other languages) should not be considered `fundamental`
+  - a feature or fact should only be considered `must-know` if it's an important characteristic of the topic/language (in other words: *it makes it special*)
+  - basic facts and features (expected and commonly found in other languages) should not be considered `must-know`
 
 - `feature`
   - the goal is to teach that something exists (a function, a method, etc..)
