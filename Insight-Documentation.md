@@ -27,7 +27,7 @@ The metadata at the top of every insight file is parsed using YAML. It's a human
 
 ### **Author [M]**
 
-This field should specify the username of the user creating the insight.
+This field should specify the Enki username of the user creating the insight.
 
 The author is specified by the following line:
 
