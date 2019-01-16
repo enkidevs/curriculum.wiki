@@ -284,7 +284,7 @@ Quiz Questions are _trivia_ or _gotcha_ questions, requiring either encyclopedic
 The **headline** is presented out of context of the question, and should be designed to ["nerd-snipe"](https://imgs.xkcd.com/comics/nerd_sniping.png) the reader. The headline is intended to feel like a challenge.
 The question is the actual question to be presented to the reader once the reader "accepts the challenge" of the headline.
 
-Answers are always multiple-choice, as these questions are often presented in interaction mediums that can only accept a single input (like the bot, or through email).
+Answers are always multiple-choice, as these questions are often presented in interaction mediums that can only accept a single input (like the bot, or through email). **You must have a minimum of four potential answers.**
 
 ```
 ---
