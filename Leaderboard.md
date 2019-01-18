@@ -80,20 +80,20 @@
 <td>3</td>
 <td>:nerd_face:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
+<tr><th scope="row">2</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
+<td>48</td>
+<td>12</td>
+<td>12</td>
+<td>2</td>
+<td>2</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">3</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
 <td>18</td>
 <td>4</td>
 <td>4</td>
 <td>1</td>
 <td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>2</td>
-<td>0</td>
-<td>0</td>
-<td>2</td>
-<td>0</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -546,20 +546,20 @@
 <td>3</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">16</th><td><a href="https://github.com/Pedromdrp">Pedromdrp</a></td>
+<tr><th scope="row">16</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
+<td>72</td>
+<td>16</td>
+<td>16</td>
+<td>4</td>
+<td>4</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">17</th><td><a href="https://github.com/Pedromdrp">Pedromdrp</a></td>
 <td>36</td>
 <td>12</td>
 <td>12</td>
 <td>0</td>
 <td>0</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">17</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>26</td>
-<td>4</td>
-<td>4</td>
-<td>4</td>
-<td>2</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">18</th><td><a href="https://github.com/tammyclee">tammyclee</a></td>
@@ -599,4 +599,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 17 Jan 2019 10:01:24 GMT
+> :robot: Last generated at Fri, 18 Jan 2019 10:01:24 GMT
