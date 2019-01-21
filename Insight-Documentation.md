@@ -130,26 +130,47 @@ The **category** field should look like:
     category: good practice
 ```
 
+### Aspects
+
+Aspects are used for filtering, analyzing, and quantifying learning.
+
+Aspects specify what **aspect** of a course an Insight contains. Insight metadata can contain one or more of the following to the `aspects`:
+
+- `introduction`: Contains parts of the course that you would show to someone if they were learning about it for the first time.
+- `new`: Updates to the topic or subtopic, recent features or changes to an API.
+- `workout`: A chance to practice and simply improve your overall understanding of the entire topic.
+- `deep`: An insight requiring the mastery of at least two former workouts. Insights that requires you to synthesize a lot of things in order to understand. 
+- `obscura`: Details, stories, history, trivia
+
+For example:
+
+```yaml
+aspects:
+  - deep
+  - obscura
+```
+
 ### Tags
-Tags are for filtering and analysis, and quantifying learning.
 
-Tags specify what **Aspect** of a course an insight contains. Add one or more of the following to the Tags section:
-- Introduction: Contains parts of the course that you would show to someone if they were learning about it for the first time.
-- New: Updates to the topic or subtopic, recent features or changes to an API.
-- Workout: A chance to practice and simply improve your overall understanding of the entire topic.
-- Deep: An insight requiring the mastery of at least two former workouts. Insights that requires you to synthesize a lot of things in order to understand. 
-- Obscura: Details, stories, history, trivia
+Tags specify what general area of content the insight belongs in, smaller than the course level. `functions` is a good example, `regex` is another.
 
-Tags also specify what general area of content the insight belongs in, smaller than the course level. `functions` is a good example, `regex` is another. 
+For example:
+
+```yaml
+tags:
+  strings
+```
 
 ### **Notes**
 
 The notes field is the place where internal observations can be made on an insight.
-These are not shown to the user
+These are not shown to the user.
 
 Simply add:
 
-    notes: 'here is my note'
+```yaml
+notes: 'here is my note'
+```
 
 ### **Links**
 
@@ -160,17 +181,17 @@ The Links field is where you can put additional resources. When a user bookmarks
 
 
 To attach **links**, the following format must be used:
+
+```yaml
+links:
+  - '[facebook.github.io](https://facebook.github.io/react/tips/false-in-jsx.html){website}'
+
+#  - >-
+#   [short-name](full-url){resource-type}
 ```
-    links:
-
-      - '[facebook.github.io](https://facebook.github.io/react/tips/false-in-jsx.html){website}'
-
-    //  - >-
-    //   [short-name](full-url){resource-type}
-```
 
 
-The following options are available for `resource-type`
+The following options are available for `resource-type`:
 
 |key|resource-type|emoji|
 |:-:|:-----------:|:---:|
@@ -183,6 +204,7 @@ The following options are available for `resource-type`
 ## `Markdown`-based data
 
 ## **Title**
+
 Titles are Mandatory.
 
 The title should indicate to the user what the **Article** and **Questions* cover.
