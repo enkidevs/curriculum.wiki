@@ -42,10 +42,10 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/ryanwarsaw">ryanwarsaw</a></td>
-<td>18</td>
+<td>19</td>
 <td>4</td>
 <td>4</td>
-<td>1</td>
+<td>2</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
@@ -72,7 +72,15 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>796</td>
+<td>336</td>
+<td>108</td>
+<td>6</td>
+<td>2</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
 <td>486</td>
 <td>180</td>
 <td>105</td>
@@ -80,7 +88,7 @@
 <td>3</td>
 <td>:nerd_face:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
+<tr><th scope="row">3</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
 <td>48</td>
 <td>12</td>
 <td>12</td>
@@ -88,20 +96,12 @@
 <td>2</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
+<tr><th scope="row">4</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
 <td>18</td>
 <td>4</td>
 <td>4</td>
 <td>1</td>
 <td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -275,10 +275,10 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">20</th><td><a href="https://github.com/ryanwarsaw">ryanwarsaw</a></td>
-<td>18</td>
+<td>19</td>
 <td>4</td>
 <td>4</td>
-<td>1</td>
+<td>2</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
@@ -530,7 +530,15 @@
 <td>1</td>
 <td>:nerd_face:</td>
 </tr>
-<tr><th scope="row">13</th><td><a href="https://github.com/jordanfish">jordanfish</a></td>
+<tr><th scope="row">13</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>888</td>
+<td>360</td>
+<td>132</td>
+<td>11</td>
+<td>5</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">14</th><td><a href="https://github.com/jordanfish">jordanfish</a></td>
 <td>268</td>
 <td>121</td>
 <td>20</td>
@@ -538,19 +546,11 @@
 <td>1</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">14</th><td><a href="https://github.com/stefanoeb">stefanoeb</a></td>
+<tr><th scope="row">15</th><td><a href="https://github.com/stefanoeb">stefanoeb</a></td>
 <td>102</td>
 <td>28</td>
 <td>27</td>
 <td>4</td>
-<td>3</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">15</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>93</td>
-<td>24</td>
-<td>24</td>
-<td>6</td>
 <td>3</td>
 <td>:building_construction:</td>
 </tr>
@@ -607,4 +607,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 21 Jan 2019 10:01:29 GMT
+> :robot: Last generated at Tue, 22 Jan 2019 10:01:31 GMT
