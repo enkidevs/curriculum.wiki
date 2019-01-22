@@ -10,7 +10,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -26,11 +25,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-a-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/what-is-a-data-structure.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [the-array-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-array-data-structure.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [the-linked-list-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-linked-list-data-structure.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-stack-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-stack-data-structure.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [the-queue-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-queue-data-structure.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-a-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/what-is-a-data-structure.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [the-array-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-array-data-structure.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [the-linked-list-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-linked-list-data-structure.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-stack-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-stack-data-structure.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [the-queue-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-queue-data-structure.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -46,11 +45,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-graph-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-graph-data-structure.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [the-components-of-a-graph](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-components-of-a-graph.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [graph-adt](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/graph-adt.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-tree-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-tree-data-structure.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [node-height-and-depth](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/node-height-and-depth.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [the-graph-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-graph-data-structure.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [the-components-of-a-graph](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-components-of-a-graph.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [graph-adt](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/graph-adt.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-tree-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-tree-data-structure.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [node-height-and-depth](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/node-height-and-depth.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -60,7 +59,7 @@
 
 | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|
-| [what-should-it-be-stored-in](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/what-should-it-be-stored-in.md) | fillTheGap | :x: | :x: | :x: |
+| [what-should-it-be-stored-in](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/what-should-it-be-stored-in.md) | fillTheGap | :baby: introduction<br />:muscle: workout | :x: | :x: |
 
 #### 3. [algorithms-i](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/README.md)
 
@@ -68,11 +67,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [approximating-memory-and-time-required-by-data-types](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximating-memory-and-time-required-by-data-types.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [approximation-methods](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximation-methods.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [binary-search](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/binary-search.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [sieve-of-eratosthenes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/sieve-of-eratosthenes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [primality-test](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/primality-test.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [approximating-memory-and-time-required-by-data-types](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximating-memory-and-time-required-by-data-types.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [approximation-methods](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximation-methods.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [binary-search](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/binary-search.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [sieve-of-eratosthenes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/sieve-of-eratosthenes.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [primality-test](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/primality-test.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -88,11 +87,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-binary-search-tree-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/the-binary-search-tree-data-structure.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [verifying-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/verifying-a-binary-search-tree.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [inserting-data-into-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/inserting-data-into-a-binary-search-tree.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [removing-keys-from-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/removing-keys-from-a-binary-search-tree.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [balanced-vs-unbalanced-binary-trees](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/balanced-vs-unbalanced-binary-trees.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [the-binary-search-tree-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/the-binary-search-tree-data-structure.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [verifying-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/verifying-a-binary-search-tree.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [inserting-data-into-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/inserting-data-into-a-binary-search-tree.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [removing-keys-from-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/removing-keys-from-a-binary-search-tree.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [balanced-vs-unbalanced-binary-trees](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/balanced-vs-unbalanced-binary-trees.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -102,7 +101,7 @@
 
 | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|
-| [oh-that-was-the-answer](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/oh-that-was-the-answer.md) | tetris | :x: | :x: | :x: |
+| [oh-that-was-the-answer](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/oh-that-was-the-answer.md) | tetris | :squid: deep<br />:muscle: workout | :x: | :x: |
 
 #### 5. [heap-and-trie](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/README.md)
 
@@ -110,11 +109,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-heap-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/the-heap-data-structure.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [inserting-data-into-a-heap-with-the-upheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/inserting-data-into-a-heap-with-the-upheap-operation.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [removing-data-from-a-heap-with-the-downheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/removing-data-from-a-heap-with-the-downheap-operation.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [o-logn-operations-for-heaps](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/o-logn-operations-for-heaps.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [trie-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/trie-data-structure.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [the-heap-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/the-heap-data-structure.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [inserting-data-into-a-heap-with-the-upheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/inserting-data-into-a-heap-with-the-upheap-operation.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [removing-data-from-a-heap-with-the-downheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/removing-data-from-a-heap-with-the-downheap-operation.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [o-logn-operations-for-heaps](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/o-logn-operations-for-heaps.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [trie-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/trie-data-structure.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -130,11 +129,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [tree-traversals](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/tree-traversals.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [depth-first-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/depth-first-traversal.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [pre-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/pre-order-traversal.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [in-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/in-order-traversal.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [post-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/post-order-traversal.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [tree-traversals](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/tree-traversals.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [depth-first-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/depth-first-traversal.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [pre-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/pre-order-traversal.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [in-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/in-order-traversal.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [post-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/post-order-traversal.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -150,11 +149,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/reverse-polish-notation.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [parsing-reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/parsing-reverse-polish-notation.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [binary-expression-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/binary-expression-tree.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [exponentiation-by-squaring](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/exponentiation-by-squaring.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [levenshtein-distance](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/levenshtein-distance.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/reverse-polish-notation.md) | :white_check_mark: | :squid: deep<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [parsing-reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/parsing-reverse-polish-notation.md) | :white_check_mark: | :squid: deep<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [binary-expression-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/binary-expression-tree.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [exponentiation-by-squaring](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/exponentiation-by-squaring.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [levenshtein-distance](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/levenshtein-distance.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -170,11 +169,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [dijkstras-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-algorithm.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [dijkstras-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-iteration.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [bellman-ford-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/bellman-ford-algorithm.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [bellman-ford-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/bellman-ford-iteration.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [traveling-salesman-problem](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/traveling-salesman-problem.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [dijkstras-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-algorithm.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [dijkstras-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-iteration.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [bellman-ford-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/bellman-ford-algorithm.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [bellman-ford-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/bellman-ford-iteration.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [traveling-salesman-problem](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/traveling-salesman-problem.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -190,11 +189,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [kruskals-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-algorithm.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [kruskals-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-iteration.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [prims-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-algorithm.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [prims-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-iteration.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [0-1-knapsack-problem](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/0-1-knapsack-problem.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [kruskals-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-algorithm.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [kruskals-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-iteration.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [prims-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-algorithm.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:muscle: workout | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [prims-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-iteration.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [0-1-knapsack-problem](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/0-1-knapsack-problem.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -289,36 +288,7 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in data-structures-and-algorithms.
-:warning: There are no *exercises* tagged with this aspect in data-structures-and-algorithms.
-:warning: There are no *games* tagged with this aspect in data-structures-and-algorithms.
-### :muscle: Workout
-> Theory put into practice/that’s how you achieve X points
-
-:warning: There are no *insights* tagged with this aspect in data-structures-and-algorithms.
-:warning: There are no *exercises* tagged with this aspect in data-structures-and-algorithms.
-:warning: There are no *games* tagged with this aspect in data-structures-and-algorithms.
-### :squid: Deep
-> Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
-
-:warning: There are no *insights* tagged with this aspect in data-structures-and-algorithms.
-:warning: There are no *exercises* tagged with this aspect in data-structures-and-algorithms.
-:warning: There are no *games* tagged with this aspect in data-structures-and-algorithms.
-### :sparkles: New
-> Recently added/gained traction feature
-
-:warning: There are no *insights* tagged with this aspect in data-structures-and-algorithms.
-:warning: There are no *exercises* tagged with this aspect in data-structures-and-algorithms.
-:warning: There are no *games* tagged with this aspect in data-structures-and-algorithms.
-### :crystal_ball: Obscura
-> Stories, obscure details that don’t specifically relate to a learning objective
-
-:warning: There are no *insights* tagged with this aspect in data-structures-and-algorithms.
-:warning: There are no *exercises* tagged with this aspect in data-structures-and-algorithms.
-:warning: There are no *games* tagged with this aspect in data-structures-and-algorithms.
-
-
-### Content without aspects
+**Insights**:
 1. [what-is-a-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/what-is-a-data-structure.md)
 2. [the-array-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-array-data-structure.md)
 3. [the-linked-list-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-data-structures/the-linked-list-data-structure.md)
@@ -329,40 +299,131 @@
 8. [graph-adt](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/graph-adt.md)
 9. [the-tree-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-tree-data-structure.md)
 10. [node-height-and-depth](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/node-height-and-depth.md)
-11. [what-should-it-be-stored-in](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/what-should-it-be-stored-in.md)
-12. [approximating-memory-and-time-required-by-data-types](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximating-memory-and-time-required-by-data-types.md)
-13. [approximation-methods](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximation-methods.md)
-14. [binary-search](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/binary-search.md)
-15. [sieve-of-eratosthenes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/sieve-of-eratosthenes.md)
-16. [primality-test](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/primality-test.md)
-17. [the-binary-search-tree-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/the-binary-search-tree-data-structure.md)
-18. [verifying-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/verifying-a-binary-search-tree.md)
-19. [inserting-data-into-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/inserting-data-into-a-binary-search-tree.md)
-20. [removing-keys-from-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/removing-keys-from-a-binary-search-tree.md)
-21. [balanced-vs-unbalanced-binary-trees](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/balanced-vs-unbalanced-binary-trees.md)
-22. [oh-that-was-the-answer](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/oh-that-was-the-answer.md)
-23. [the-heap-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/the-heap-data-structure.md)
-24. [inserting-data-into-a-heap-with-the-upheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/inserting-data-into-a-heap-with-the-upheap-operation.md)
-25. [removing-data-from-a-heap-with-the-downheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/removing-data-from-a-heap-with-the-downheap-operation.md)
-26. [o-logn-operations-for-heaps](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/o-logn-operations-for-heaps.md)
-27. [trie-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/trie-data-structure.md)
-28. [tree-traversals](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/tree-traversals.md)
-29. [depth-first-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/depth-first-traversal.md)
-30. [pre-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/pre-order-traversal.md)
-31. [in-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/in-order-traversal.md)
-32. [post-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/post-order-traversal.md)
-33. [reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/reverse-polish-notation.md)
-34. [parsing-reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/parsing-reverse-polish-notation.md)
-35. [binary-expression-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/binary-expression-tree.md)
-36. [exponentiation-by-squaring](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/exponentiation-by-squaring.md)
-37. [levenshtein-distance](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/levenshtein-distance.md)
-38. [dijkstras-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-algorithm.md)
-39. [dijkstras-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-iteration.md)
-40. [bellman-ford-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/bellman-ford-algorithm.md)
-41. [bellman-ford-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/bellman-ford-iteration.md)
-42. [traveling-salesman-problem](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/traveling-salesman-problem.md)
-43. [kruskals-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-algorithm.md)
-44. [kruskals-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-iteration.md)
-45. [prims-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-algorithm.md)
-46. [prims-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-iteration.md)
-47. [0-1-knapsack-problem](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/0-1-knapsack-problem.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in data-structures-and-algorithms.
+**Games**:
+1. [what-should-it-be-stored-in](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/what-should-it-be-stored-in.md)
+
+
+### :muscle: Workout
+> Theory put into practice/that’s how you achieve X points
+
+**Insights**:
+1. [the-graph-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-graph-data-structure.md)
+2. [the-components-of-a-graph](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-components-of-a-graph.md)
+3. [graph-adt](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/graph-adt.md)
+4. [the-tree-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/the-tree-data-structure.md)
+5. [node-height-and-depth](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/node-height-and-depth.md)
+6. [approximating-memory-and-time-required-by-data-types](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximating-memory-and-time-required-by-data-types.md)
+7. [approximation-methods](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximation-methods.md)
+8. [binary-search](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/binary-search.md)
+9. [primality-test](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/primality-test.md)
+10. [the-binary-search-tree-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/the-binary-search-tree-data-structure.md)
+11. [verifying-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/verifying-a-binary-search-tree.md)
+12. [inserting-data-into-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/inserting-data-into-a-binary-search-tree.md)
+13. [removing-keys-from-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/removing-keys-from-a-binary-search-tree.md)
+14. [balanced-vs-unbalanced-binary-trees](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/balanced-vs-unbalanced-binary-trees.md)
+15. [the-heap-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/the-heap-data-structure.md)
+16. [inserting-data-into-a-heap-with-the-upheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/inserting-data-into-a-heap-with-the-upheap-operation.md)
+17. [removing-data-from-a-heap-with-the-downheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/removing-data-from-a-heap-with-the-downheap-operation.md)
+18. [o-logn-operations-for-heaps](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/o-logn-operations-for-heaps.md)
+19. [trie-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/trie-data-structure.md)
+20. [tree-traversals](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/tree-traversals.md)
+21. [depth-first-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/depth-first-traversal.md)
+22. [pre-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/pre-order-traversal.md)
+23. [in-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/in-order-traversal.md)
+24. [post-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/post-order-traversal.md)
+25. [reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/reverse-polish-notation.md)
+26. [parsing-reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/parsing-reverse-polish-notation.md)
+27. [dijkstras-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-algorithm.md)
+28. [dijkstras-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-iteration.md)
+29. [bellman-ford-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/bellman-ford-algorithm.md)
+30. [bellman-ford-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/bellman-ford-iteration.md)
+31. [kruskals-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-algorithm.md)
+32. [kruskals-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-iteration.md)
+33. [prims-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-algorithm.md)
+34. [prims-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-iteration.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in data-structures-and-algorithms.
+**Games**:
+1. [what-should-it-be-stored-in](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/intro-graphs/what-should-it-be-stored-in.md)
+2. [oh-that-was-the-answer](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/oh-that-was-the-answer.md)
+
+
+### :squid: Deep
+> Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
+
+**Insights**:
+1. [approximating-memory-and-time-required-by-data-types](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximating-memory-and-time-required-by-data-types.md)
+2. [approximation-methods](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/approximation-methods.md)
+3. [binary-search](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/binary-search.md)
+4. [sieve-of-eratosthenes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/sieve-of-eratosthenes.md)
+5. [primality-test](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/primality-test.md)
+6. [the-binary-search-tree-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/the-binary-search-tree-data-structure.md)
+7. [verifying-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/verifying-a-binary-search-tree.md)
+8. [inserting-data-into-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/inserting-data-into-a-binary-search-tree.md)
+9. [removing-keys-from-a-binary-search-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/removing-keys-from-a-binary-search-tree.md)
+10. [balanced-vs-unbalanced-binary-trees](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/balanced-vs-unbalanced-binary-trees.md)
+11. [the-heap-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/the-heap-data-structure.md)
+12. [inserting-data-into-a-heap-with-the-upheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/inserting-data-into-a-heap-with-the-upheap-operation.md)
+13. [removing-data-from-a-heap-with-the-downheap-operation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/removing-data-from-a-heap-with-the-downheap-operation.md)
+14. [o-logn-operations-for-heaps](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/o-logn-operations-for-heaps.md)
+15. [trie-data-structure](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/heap-and-trie/trie-data-structure.md)
+16. [tree-traversals](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/tree-traversals.md)
+17. [depth-first-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/depth-first-traversal.md)
+18. [pre-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/pre-order-traversal.md)
+19. [in-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/in-order-traversal.md)
+20. [post-order-traversal](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/tree-traversals/post-order-traversal.md)
+21. [reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/reverse-polish-notation.md)
+22. [parsing-reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/parsing-reverse-polish-notation.md)
+23. [binary-expression-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/binary-expression-tree.md)
+24. [exponentiation-by-squaring](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/exponentiation-by-squaring.md)
+25. [levenshtein-distance](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/levenshtein-distance.md)
+26. [dijkstras-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-algorithm.md)
+27. [dijkstras-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/dijkstras-iteration.md)
+28. [bellman-ford-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/bellman-ford-algorithm.md)
+29. [bellman-ford-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/bellman-ford-iteration.md)
+30. [traveling-salesman-problem](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/traveling-salesman-problem.md)
+31. [kruskals-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-algorithm.md)
+32. [kruskals-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-iteration.md)
+33. [prims-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-algorithm.md)
+34. [prims-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-iteration.md)
+35. [0-1-knapsack-problem](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/0-1-knapsack-problem.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in data-structures-and-algorithms.
+**Games**:
+1. [oh-that-was-the-answer](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/binary-search-tree/oh-that-was-the-answer.md)
+
+
+### :sparkles: New
+> Recently added/gained traction feature
+
+:warning: There are no *insights* tagged with this aspect in data-structures-and-algorithms.
+:warning: There are no *exercises* tagged with this aspect in data-structures-and-algorithms.
+:warning: There are no *games* tagged with this aspect in data-structures-and-algorithms.
+### :crystal_ball: Obscura
+> Stories, obscure details that don’t specifically relate to a learning objective
+
+**Insights**:
+1. [sieve-of-eratosthenes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-i/sieve-of-eratosthenes.md)
+2. [reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/reverse-polish-notation.md)
+3. [parsing-reverse-polish-notation](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/parsing-reverse-polish-notation.md)
+4. [binary-expression-tree](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/binary-expression-tree.md)
+5. [exponentiation-by-squaring](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/exponentiation-by-squaring.md)
+6. [levenshtein-distance](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/algorithms-ii/levenshtein-distance.md)
+7. [traveling-salesman-problem](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/graph-algorithms/traveling-salesman-problem.md)
+8. [kruskals-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-algorithm.md)
+9. [kruskals-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/kruskals-iteration.md)
+10. [prims-algorithm](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-algorithm.md)
+11. [prims-iteration](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/prims-iteration.md)
+12. [0-1-knapsack-problem](https://github.com/enkidevs/curriculum/tree/master/comp-sci/data-structures-and-algorithms/mst-algorithms/0-1-knapsack-problem.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in data-structures-and-algorithms.
+:warning: There are no *games* tagged with this aspect in data-structures-and-algorithms.
+
+
+:white_check_mark: All content has been tagged with aspects.
