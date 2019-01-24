@@ -10,7 +10,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -26,11 +25,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [listing-processes-using-ps](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/listing-processes-using-ps.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [the-process-tree](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/the-process-tree.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [the-basics-of-process-ownership](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/the-basics-of-process-ownership.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [what-is-an-init-system](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/what-is-an-init-system.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [stopping-processes-with-kill-and-killall](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/stopping-processes-with-kill-and-killall.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [listing-processes-using-ps](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/listing-processes-using-ps.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [the-process-tree](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/the-process-tree.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [the-basics-of-process-ownership](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/the-basics-of-process-ownership.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [what-is-an-init-system](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/what-is-an-init-system.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [stopping-processes-with-kill-and-killall](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/stopping-processes-with-kill-and-killall.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -46,11 +45,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-head-and-tail-commands](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/the-head-and-tail-commands.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [paging-through-long-output-using-less](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/paging-through-long-output-using-less.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [selecting-portions-of-a-line-using-cut](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/selecting-portions-of-a-line-using-cut.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [transforming-text-with-sed](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/transforming-text-with-sed.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [the-awk-programming-language-and-awk-command](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/the-awk-programming-language-and-awk-command.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [the-head-and-tail-commands](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/the-head-and-tail-commands.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [paging-through-long-output-using-less](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/paging-through-long-output-using-less.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [selecting-portions-of-a-line-using-cut](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/selecting-portions-of-a-line-using-cut.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [transforming-text-with-sed](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/transforming-text-with-sed.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [the-awk-programming-language-and-awk-command](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/the-awk-programming-language-and-awk-command.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -66,11 +65,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [short-intro-to-grep](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/short-intro-to-grep.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [viewing-resource-usage-with-top](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/viewing-resource-usage-with-top.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [backgrounding-tasks](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/backgrounding-tasks.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [how-to-pause-a-process-and-run-others-in-the-background](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/how-to-pause-a-process-and-run-others-in-the-background.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [set-a-process-priority](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/set-a-process-priority.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [short-intro-to-grep](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/short-intro-to-grep.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [viewing-resource-usage-with-top](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/viewing-resource-usage-with-top.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [backgrounding-tasks](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/backgrounding-tasks.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [how-to-pause-a-process-and-run-others-in-the-background](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/how-to-pause-a-process-and-run-others-in-the-background.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [set-a-process-priority](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/set-a-process-priority.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -86,11 +85,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [repeating-commands-with-watch](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/repeating-commands-with-watch.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [get-disk-space-usage-with-df](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/get-disk-space-usage-with-df.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [image-manipulation-using-convert](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/image-manipulation-using-convert.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [delete-commands-aliases](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/delete-commands-aliases.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [practical-du-command](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/practical-du-command.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [repeating-commands-with-watch](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/repeating-commands-with-watch.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [get-disk-space-usage-with-df](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/get-disk-space-usage-with-df.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [image-manipulation-using-convert](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/image-manipulation-using-convert.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [delete-commands-aliases](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/delete-commands-aliases.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [practical-du-command](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/practical-du-command.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -106,11 +105,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [sort-lines-in-a-text-file](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/sort-lines-in-a-text-file.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [get-rid-of-duplicate-lines](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/get-rid-of-duplicate-lines.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [count-non-empty-lines-with-nl-utility](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/count-non-empty-lines-with-nl-utility.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [converting-between-unix-and-windows-text-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/converting-between-unix-and-windows-text-files.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [extracting-tar-files-to-a-specific-directory](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/extracting-tar-files-to-a-specific-directory.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [sort-lines-in-a-text-file](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/sort-lines-in-a-text-file.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [get-rid-of-duplicate-lines](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/get-rid-of-duplicate-lines.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [count-non-empty-lines-with-nl-utility](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/count-non-empty-lines-with-nl-utility.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [converting-between-unix-and-windows-text-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/converting-between-unix-and-windows-text-files.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [extracting-tar-files-to-a-specific-directory](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/extracting-tar-files-to-a-specific-directory.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -126,11 +125,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [clean-configuration-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/clean-configuration-files.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [cleaning-up-comments-on-config-files-with-grep](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/cleaning-up-comments-on-config-files-with-grep.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [how-to-analyse-a-server-s-log-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/how-to-analyse-a-server-s-log-files.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [math-in-the-terminal-with-bc](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/math-in-the-terminal-with-bc.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [using-lynx-to-convert-html-to-text](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/using-lynx-to-convert-html-to-text.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [clean-configuration-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/clean-configuration-files.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [cleaning-up-comments-on-config-files-with-grep](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/cleaning-up-comments-on-config-files-with-grep.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [how-to-analyse-a-server-s-log-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/how-to-analyse-a-server-s-log-files.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [math-in-the-terminal-with-bc](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/math-in-the-terminal-with-bc.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [using-lynx-to-convert-html-to-text](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/using-lynx-to-convert-html-to-text.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -146,11 +145,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [practical-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/practical-cron.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [fixing-the-shell-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/fixing-the-shell-in-cron.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [common-issue-with-scripts-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/common-issue-with-scripts-in-cron.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [cron-dot-in-filename-issues-when-using-run-parts](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/cron-dot-in-filename-issues-when-using-run-parts.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [crontab-newline-issue](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/crontab-newline-issue.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [practical-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/practical-cron.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [fixing-the-shell-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/fixing-the-shell-in-cron.md) | :white_check_mark: | :squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [common-issue-with-scripts-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/common-issue-with-scripts-in-cron.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [cron-dot-in-filename-issues-when-using-run-parts](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/cron-dot-in-filename-issues-when-using-run-parts.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [crontab-newline-issue](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/crontab-newline-issue.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -221,36 +220,7 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in jobs-and-processes-data-manipulation.
-:warning: There are no *exercises* tagged with this aspect in jobs-and-processes-data-manipulation.
-:warning: There are no *games* tagged with this aspect in jobs-and-processes-data-manipulation.
-### :muscle: Workout
-> Theory put into practice/that’s how you achieve X points
-
-:warning: There are no *insights* tagged with this aspect in jobs-and-processes-data-manipulation.
-:warning: There are no *exercises* tagged with this aspect in jobs-and-processes-data-manipulation.
-:warning: There are no *games* tagged with this aspect in jobs-and-processes-data-manipulation.
-### :squid: Deep
-> Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
-
-:warning: There are no *insights* tagged with this aspect in jobs-and-processes-data-manipulation.
-:warning: There are no *exercises* tagged with this aspect in jobs-and-processes-data-manipulation.
-:warning: There are no *games* tagged with this aspect in jobs-and-processes-data-manipulation.
-### :sparkles: New
-> Recently added/gained traction feature
-
-:warning: There are no *insights* tagged with this aspect in jobs-and-processes-data-manipulation.
-:warning: There are no *exercises* tagged with this aspect in jobs-and-processes-data-manipulation.
-:warning: There are no *games* tagged with this aspect in jobs-and-processes-data-manipulation.
-### :crystal_ball: Obscura
-> Stories, obscure details that don’t specifically relate to a learning objective
-
-:warning: There are no *insights* tagged with this aspect in jobs-and-processes-data-manipulation.
-:warning: There are no *exercises* tagged with this aspect in jobs-and-processes-data-manipulation.
-:warning: There are no *games* tagged with this aspect in jobs-and-processes-data-manipulation.
-
-
-### Content without aspects
+**Insights**:
 1. [listing-processes-using-ps](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/listing-processes-using-ps.md)
 2. [the-process-tree](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/the-process-tree.md)
 3. [the-basics-of-process-ownership](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/the-basics-of-process-ownership.md)
@@ -267,22 +237,87 @@
 14. [how-to-pause-a-process-and-run-others-in-the-background](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/how-to-pause-a-process-and-run-others-in-the-background.md)
 15. [set-a-process-priority](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/set-a-process-priority.md)
 16. [repeating-commands-with-watch](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/repeating-commands-with-watch.md)
-17. [get-disk-space-usage-with-df](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/get-disk-space-usage-with-df.md)
-18. [image-manipulation-using-convert](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/image-manipulation-using-convert.md)
-19. [delete-commands-aliases](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/delete-commands-aliases.md)
-20. [practical-du-command](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/practical-du-command.md)
-21. [sort-lines-in-a-text-file](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/sort-lines-in-a-text-file.md)
-22. [get-rid-of-duplicate-lines](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/get-rid-of-duplicate-lines.md)
-23. [count-non-empty-lines-with-nl-utility](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/count-non-empty-lines-with-nl-utility.md)
-24. [converting-between-unix-and-windows-text-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/converting-between-unix-and-windows-text-files.md)
-25. [extracting-tar-files-to-a-specific-directory](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/extracting-tar-files-to-a-specific-directory.md)
-26. [clean-configuration-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/clean-configuration-files.md)
-27. [cleaning-up-comments-on-config-files-with-grep](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/cleaning-up-comments-on-config-files-with-grep.md)
-28. [how-to-analyse-a-server-s-log-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/how-to-analyse-a-server-s-log-files.md)
-29. [math-in-the-terminal-with-bc](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/math-in-the-terminal-with-bc.md)
-30. [using-lynx-to-convert-html-to-text](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/using-lynx-to-convert-html-to-text.md)
-31. [practical-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/practical-cron.md)
-32. [fixing-the-shell-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/fixing-the-shell-in-cron.md)
-33. [common-issue-with-scripts-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/common-issue-with-scripts-in-cron.md)
-34. [cron-dot-in-filename-issues-when-using-run-parts](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/cron-dot-in-filename-issues-when-using-run-parts.md)
-35. [crontab-newline-issue](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/crontab-newline-issue.md)
+17. [practical-du-command](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/practical-du-command.md)
+18. [sort-lines-in-a-text-file](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/sort-lines-in-a-text-file.md)
+19. [converting-between-unix-and-windows-text-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/converting-between-unix-and-windows-text-files.md)
+20. [math-in-the-terminal-with-bc](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/math-in-the-terminal-with-bc.md)
+21. [using-lynx-to-convert-html-to-text](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/using-lynx-to-convert-html-to-text.md)
+22. [practical-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/practical-cron.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in jobs-and-processes-data-manipulation.
+:warning: There are no *games* tagged with this aspect in jobs-and-processes-data-manipulation.
+### :muscle: Workout
+> Theory put into practice/that’s how you achieve X points
+
+**Insights**:
+1. [listing-processes-using-ps](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/listing-processes-using-ps.md)
+2. [the-process-tree](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/the-process-tree.md)
+3. [what-is-an-init-system](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/what-is-an-init-system.md)
+4. [stopping-processes-with-kill-and-killall](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/basics-process-management/stopping-processes-with-kill-and-killall.md)
+5. [the-head-and-tail-commands](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/the-head-and-tail-commands.md)
+6. [paging-through-long-output-using-less](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/paging-through-long-output-using-less.md)
+7. [selecting-portions-of-a-line-using-cut](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/selecting-portions-of-a-line-using-cut.md)
+8. [transforming-text-with-sed](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/transforming-text-with-sed.md)
+9. [the-awk-programming-language-and-awk-command](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/file-streams/the-awk-programming-language-and-awk-command.md)
+10. [short-intro-to-grep](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/short-intro-to-grep.md)
+11. [viewing-resource-usage-with-top](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/viewing-resource-usage-with-top.md)
+12. [backgrounding-tasks](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/backgrounding-tasks.md)
+13. [how-to-pause-a-process-and-run-others-in-the-background](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/how-to-pause-a-process-and-run-others-in-the-background.md)
+14. [set-a-process-priority](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/set-a-process-priority.md)
+15. [delete-commands-aliases](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/delete-commands-aliases.md)
+16. [practical-du-command](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/practical-du-command.md)
+17. [sort-lines-in-a-text-file](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/sort-lines-in-a-text-file.md)
+18. [get-rid-of-duplicate-lines](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/get-rid-of-duplicate-lines.md)
+19. [count-non-empty-lines-with-nl-utility](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/count-non-empty-lines-with-nl-utility.md)
+20. [converting-between-unix-and-windows-text-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/converting-between-unix-and-windows-text-files.md)
+21. [clean-configuration-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/clean-configuration-files.md)
+22. [cleaning-up-comments-on-config-files-with-grep](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/cleaning-up-comments-on-config-files-with-grep.md)
+23. [how-to-analyse-a-server-s-log-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/how-to-analyse-a-server-s-log-files.md)
+24. [practical-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/practical-cron.md)
+25. [common-issue-with-scripts-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/common-issue-with-scripts-in-cron.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in jobs-and-processes-data-manipulation.
+:warning: There are no *games* tagged with this aspect in jobs-and-processes-data-manipulation.
+### :squid: Deep
+> Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
+
+**Insights**:
+1. [set-a-process-priority](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/grep-and-background-tasks/set-a-process-priority.md)
+2. [fixing-the-shell-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/fixing-the-shell-in-cron.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in jobs-and-processes-data-manipulation.
+:warning: There are no *games* tagged with this aspect in jobs-and-processes-data-manipulation.
+### :sparkles: New
+> Recently added/gained traction feature
+
+:warning: There are no *insights* tagged with this aspect in jobs-and-processes-data-manipulation.
+:warning: There are no *exercises* tagged with this aspect in jobs-and-processes-data-manipulation.
+:warning: There are no *games* tagged with this aspect in jobs-and-processes-data-manipulation.
+### :crystal_ball: Obscura
+> Stories, obscure details that don’t specifically relate to a learning objective
+
+**Insights**:
+1. [repeating-commands-with-watch](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/repeating-commands-with-watch.md)
+2. [get-disk-space-usage-with-df](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/get-disk-space-usage-with-df.md)
+3. [image-manipulation-using-convert](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/image-manipulation-using-convert.md)
+4. [delete-commands-aliases](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/utilities/delete-commands-aliases.md)
+5. [get-rid-of-duplicate-lines](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/get-rid-of-duplicate-lines.md)
+6. [extracting-tar-files-to-a-specific-directory](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/working-with-files/extracting-tar-files-to-a-specific-directory.md)
+7. [clean-configuration-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/clean-configuration-files.md)
+8. [cleaning-up-comments-on-config-files-with-grep](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/cleaning-up-comments-on-config-files-with-grep.md)
+9. [how-to-analyse-a-server-s-log-files](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/how-to-analyse-a-server-s-log-files.md)
+10. [math-in-the-terminal-with-bc](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/math-in-the-terminal-with-bc.md)
+11. [using-lynx-to-convert-html-to-text](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/data-manipulation-recipes/using-lynx-to-convert-html-to-text.md)
+12. [common-issue-with-scripts-in-cron](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/common-issue-with-scripts-in-cron.md)
+13. [cron-dot-in-filename-issues-when-using-run-parts](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/cron-dot-in-filename-issues-when-using-run-parts.md)
+14. [crontab-newline-issue](https://github.com/enkidevs/curriculum/tree/master/linux/jobs-and-processes-data-manipulation/crontab/crontab-newline-issue.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in jobs-and-processes-data-manipulation.
+:warning: There are no *games* tagged with this aspect in jobs-and-processes-data-manipulation.
+
+
+:white_check_mark: All content has been tagged with aspects.
