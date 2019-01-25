@@ -10,7 +10,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -26,11 +25,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-a-network-interface](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/what-is-a-network-interface.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [the-loopback-network-interface-lo](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/the-loopback-network-interface-lo.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [using-curl-to-make-http-requests](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-curl-to-make-http-requests.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [using-ping-to-measure-network-latency](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-ping-to-measure-network-latency.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [diagnosing-network-problems-with-traceroute](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/diagnosing-network-problems-with-traceroute.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-a-network-interface](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/what-is-a-network-interface.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [the-loopback-network-interface-lo](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/the-loopback-network-interface-lo.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [using-curl-to-make-http-requests](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-curl-to-make-http-requests.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [using-ping-to-measure-network-latency](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-ping-to-measure-network-latency.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [diagnosing-network-problems-with-traceroute](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/diagnosing-network-problems-with-traceroute.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -46,11 +45,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-ssh](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/what-is-ssh.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [aliasing-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/aliasing-ssh-connections.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [staying-connected-remotely-via-ssh-without-an-interactive-shell](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/staying-connected-remotely-via-ssh-without-an-interactive-shell.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [ssh-tunneling-made-easy](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/ssh-tunneling-made-easy.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [breaking-out-of-a-terminal-when-ssh-locks](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/breaking-out-of-a-terminal-when-ssh-locks.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-ssh](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/what-is-ssh.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [aliasing-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/aliasing-ssh-connections.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [staying-connected-remotely-via-ssh-without-an-interactive-shell](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/staying-connected-remotely-via-ssh-without-an-interactive-shell.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [ssh-tunneling-made-easy](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/ssh-tunneling-made-easy.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [breaking-out-of-a-terminal-when-ssh-locks](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/breaking-out-of-a-terminal-when-ssh-locks.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -66,11 +65,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [setting-up-password-free-authentication](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/setting-up-password-free-authentication.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [extracting-the-public-key-from-the-private-key](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/extracting-the-public-key-from-the-private-key.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [track-ssh-log-in-attempts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/track-ssh-log-in-attempts.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [ssh-pipes](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/ssh-pipes.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [debugging-ssh-client-issues](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/debugging-ssh-client-issues.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [setting-up-password-free-authentication](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/setting-up-password-free-authentication.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [extracting-the-public-key-from-the-private-key](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/extracting-the-public-key-from-the-private-key.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [track-ssh-log-in-attempts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/track-ssh-log-in-attempts.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [ssh-pipes](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/ssh-pipes.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [debugging-ssh-client-issues](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/debugging-ssh-client-issues.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -86,11 +85,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [bandwidth-monitoring-tools](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/bandwidth-monitoring-tools.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [get-real-network-statistics-with-slurm](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/get-real-network-statistics-with-slurm.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [make-use-of-ss](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/make-use-of-ss.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [nettop-and-jnettop](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/nettop-and-jnettop.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [use-tcpdump-to-listen-to-network-interface-traffic](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/use-tcpdump-to-listen-to-network-interface-traffic.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [bandwidth-monitoring-tools](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/bandwidth-monitoring-tools.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [get-real-network-statistics-with-slurm](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/get-real-network-statistics-with-slurm.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [make-use-of-ss](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/make-use-of-ss.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [nettop-and-jnettop](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/nettop-and-jnettop.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [use-tcpdump-to-listen-to-network-interface-traffic](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/use-tcpdump-to-listen-to-network-interface-traffic.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -106,11 +105,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [intro-to-iptables](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/intro-to-iptables.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [check-iptables-firewall-status](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/check-iptables-firewall-status.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [how-to-clear-iptables-rules](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/how-to-clear-iptables-rules.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [logging-dropped-firewall-packets](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/logging-dropped-firewall-packets.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [firewall-as-a-service](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/firewall-as-a-service.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [intro-to-iptables](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/intro-to-iptables.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [check-iptables-firewall-status](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/check-iptables-firewall-status.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [how-to-clear-iptables-rules](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/how-to-clear-iptables-rules.md) | :white_check_mark: | :crystal_ball: obscura<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [logging-dropped-firewall-packets](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/logging-dropped-firewall-packets.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [firewall-as-a-service](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/firewall-as-a-service.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -126,11 +125,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [run-local-scripts-remotely](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/run-local-scripts-remotely.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [find-services-running-on-your-host](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/find-services-running-on-your-host.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [proxifying-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/proxifying-ssh-connections.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [play-sounds-remotely](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/play-sounds-remotely.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [block-ips-using-fail2ban](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/block-ips-using-fail2ban.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [run-local-scripts-remotely](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/run-local-scripts-remotely.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [find-services-running-on-your-host](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/find-services-running-on-your-host.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [proxifying-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/proxifying-ssh-connections.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [play-sounds-remotely](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/play-sounds-remotely.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [block-ips-using-fail2ban](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/block-ips-using-fail2ban.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -146,11 +145,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [short-introduction-to-wget](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/short-introduction-to-wget.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [limit-the-wget-download-rate](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/limit-the-wget-download-rate.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [getting-the-connection-speed-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/getting-the-connection-speed-from-the-terminal.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [intro-to-sed](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/intro-to-sed.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [monitor-the-progress-of-data-through-a-pipe-with-pv](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/monitor-the-progress-of-data-through-a-pipe-with-pv.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [short-introduction-to-wget](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/short-introduction-to-wget.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [limit-the-wget-download-rate](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/limit-the-wget-download-rate.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [getting-the-connection-speed-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/getting-the-connection-speed-from-the-terminal.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [intro-to-sed](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/intro-to-sed.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [monitor-the-progress-of-data-through-a-pipe-with-pv](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/monitor-the-progress-of-data-through-a-pipe-with-pv.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -166,12 +165,12 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [multiple-ip-address-with-aliasing](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/multiple-ip-address-with-aliasing.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [quick-port-test-with-netcat](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/quick-port-test-with-netcat.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [sending-emails-from-terminal-scripts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/sending-emails-from-terminal-scripts.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [stress-testing-with-ab](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/stress-testing-with-ab.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [useful-ssh-client-optimizations](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/useful-ssh-client-optimizations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 6 | [list-your-ipv6-configuration](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/list-your-ipv6-configuration.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [multiple-ip-address-with-aliasing](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/multiple-ip-address-with-aliasing.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [quick-port-test-with-netcat](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/quick-port-test-with-netcat.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [sending-emails-from-terminal-scripts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/sending-emails-from-terminal-scripts.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 4 | [stress-testing-with-ab](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/stress-testing-with-ab.md) | :white_check_mark: | :squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [useful-ssh-client-optimizations](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/useful-ssh-client-optimizations.md) | :white_check_mark: | :crystal_ball: obscura<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 6 | [list-your-ipv6-configuration](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/list-your-ipv6-configuration.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -187,11 +186,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [selinux-modes](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/selinux-modes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [lockdown-cronjobs](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/lockdown-cronjobs.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [private-key-encryption-with-openssl](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/private-key-encryption-with-openssl.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [disabling-usb-storage-devices](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/disabling-usb-storage-devices.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [security-news-delivered-via-dns](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/security-news-delivered-via-dns.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [selinux-modes](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/selinux-modes.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [lockdown-cronjobs](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/lockdown-cronjobs.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [private-key-encryption-with-openssl](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/private-key-encryption-with-openssl.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [disabling-usb-storage-devices](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/disabling-usb-storage-devices.md) | :white_check_mark: | :crystal_ball: obscura<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [security-news-delivered-via-dns](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/security-news-delivered-via-dns.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -236,19 +235,71 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in networking-and-security.
+**Insights**:
+1. [what-is-a-network-interface](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/what-is-a-network-interface.md)
+2. [the-loopback-network-interface-lo](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/the-loopback-network-interface-lo.md)
+3. [using-curl-to-make-http-requests](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-curl-to-make-http-requests.md)
+4. [using-ping-to-measure-network-latency](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-ping-to-measure-network-latency.md)
+5. [diagnosing-network-problems-with-traceroute](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/diagnosing-network-problems-with-traceroute.md)
+6. [what-is-ssh](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/what-is-ssh.md)
+7. [staying-connected-remotely-via-ssh-without-an-interactive-shell](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/staying-connected-remotely-via-ssh-without-an-interactive-shell.md)
+8. [ssh-tunneling-made-easy](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/ssh-tunneling-made-easy.md)
+9. [short-introduction-to-wget](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/short-introduction-to-wget.md)
+10. [intro-to-sed](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/intro-to-sed.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in networking-and-security.
 :warning: There are no *games* tagged with this aspect in networking-and-security.
 ### :muscle: Workout
 > Theory put into practice/that’s how you achieve X points
 
-:warning: There are no *insights* tagged with this aspect in networking-and-security.
+**Insights**:
+1. [what-is-a-network-interface](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/what-is-a-network-interface.md)
+2. [the-loopback-network-interface-lo](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/the-loopback-network-interface-lo.md)
+3. [using-curl-to-make-http-requests](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-curl-to-make-http-requests.md)
+4. [using-ping-to-measure-network-latency](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-ping-to-measure-network-latency.md)
+5. [diagnosing-network-problems-with-traceroute](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/diagnosing-network-problems-with-traceroute.md)
+6. [aliasing-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/aliasing-ssh-connections.md)
+7. [ssh-tunneling-made-easy](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/ssh-tunneling-made-easy.md)
+8. [breaking-out-of-a-terminal-when-ssh-locks](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/breaking-out-of-a-terminal-when-ssh-locks.md)
+9. [setting-up-password-free-authentication](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/setting-up-password-free-authentication.md)
+10. [extracting-the-public-key-from-the-private-key](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/extracting-the-public-key-from-the-private-key.md)
+11. [ssh-pipes](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/ssh-pipes.md)
+12. [debugging-ssh-client-issues](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/debugging-ssh-client-issues.md)
+13. [bandwidth-monitoring-tools](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/bandwidth-monitoring-tools.md)
+14. [get-real-network-statistics-with-slurm](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/get-real-network-statistics-with-slurm.md)
+15. [make-use-of-ss](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/make-use-of-ss.md)
+16. [nettop-and-jnettop](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/nettop-and-jnettop.md)
+17. [use-tcpdump-to-listen-to-network-interface-traffic](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/use-tcpdump-to-listen-to-network-interface-traffic.md)
+18. [run-local-scripts-remotely](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/run-local-scripts-remotely.md)
+19. [find-services-running-on-your-host](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/find-services-running-on-your-host.md)
+20. [proxifying-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/proxifying-ssh-connections.md)
+21. [limit-the-wget-download-rate](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/limit-the-wget-download-rate.md)
+22. [monitor-the-progress-of-data-through-a-pipe-with-pv](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/monitor-the-progress-of-data-through-a-pipe-with-pv.md)
+23. [security-news-delivered-via-dns](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/security-news-delivered-via-dns.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in networking-and-security.
 :warning: There are no *games* tagged with this aspect in networking-and-security.
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
-:warning: There are no *insights* tagged with this aspect in networking-and-security.
+**Insights**:
+1. [track-ssh-log-in-attempts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/track-ssh-log-in-attempts.md)
+2. [use-tcpdump-to-listen-to-network-interface-traffic](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/use-tcpdump-to-listen-to-network-interface-traffic.md)
+3. [intro-to-iptables](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/intro-to-iptables.md)
+4. [check-iptables-firewall-status](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/check-iptables-firewall-status.md)
+5. [how-to-clear-iptables-rules](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/how-to-clear-iptables-rules.md)
+6. [firewall-as-a-service](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/firewall-as-a-service.md)
+7. [block-ips-using-fail2ban](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/block-ips-using-fail2ban.md)
+8. [stress-testing-with-ab](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/stress-testing-with-ab.md)
+9. [useful-ssh-client-optimizations](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/useful-ssh-client-optimizations.md)
+10. [selinux-modes](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/selinux-modes.md)
+11. [lockdown-cronjobs](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/lockdown-cronjobs.md)
+12. [private-key-encryption-with-openssl](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/private-key-encryption-with-openssl.md)
+13. [disabling-usb-storage-devices](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/disabling-usb-storage-devices.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in networking-and-security.
 :warning: There are no *games* tagged with this aspect in networking-and-security.
 ### :sparkles: New
@@ -260,55 +311,28 @@
 ### :crystal_ball: Obscura
 > Stories, obscure details that don’t specifically relate to a learning objective
 
-:warning: There are no *insights* tagged with this aspect in networking-and-security.
+**Insights**:
+1. [aliasing-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/aliasing-ssh-connections.md)
+2. [staying-connected-remotely-via-ssh-without-an-interactive-shell](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/staying-connected-remotely-via-ssh-without-an-interactive-shell.md)
+3. [breaking-out-of-a-terminal-when-ssh-locks](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/breaking-out-of-a-terminal-when-ssh-locks.md)
+4. [extracting-the-public-key-from-the-private-key](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/extracting-the-public-key-from-the-private-key.md)
+5. [track-ssh-log-in-attempts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/track-ssh-log-in-attempts.md)
+6. [how-to-clear-iptables-rules](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/how-to-clear-iptables-rules.md)
+7. [logging-dropped-firewall-packets](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/logging-dropped-firewall-packets.md)
+8. [proxifying-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/proxifying-ssh-connections.md)
+9. [play-sounds-remotely](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/play-sounds-remotely.md)
+10. [block-ips-using-fail2ban](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/block-ips-using-fail2ban.md)
+11. [getting-the-connection-speed-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/getting-the-connection-speed-from-the-terminal.md)
+12. [multiple-ip-address-with-aliasing](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/multiple-ip-address-with-aliasing.md)
+13. [quick-port-test-with-netcat](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/quick-port-test-with-netcat.md)
+14. [sending-emails-from-terminal-scripts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/sending-emails-from-terminal-scripts.md)
+15. [useful-ssh-client-optimizations](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/useful-ssh-client-optimizations.md)
+16. [list-your-ipv6-configuration](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/list-your-ipv6-configuration.md)
+17. [disabling-usb-storage-devices](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/disabling-usb-storage-devices.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in networking-and-security.
 :warning: There are no *games* tagged with this aspect in networking-and-security.
 
 
-### Content without aspects
-1. [what-is-a-network-interface](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/what-is-a-network-interface.md)
-2. [the-loopback-network-interface-lo](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/the-loopback-network-interface-lo.md)
-3. [using-curl-to-make-http-requests](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-curl-to-make-http-requests.md)
-4. [using-ping-to-measure-network-latency](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/using-ping-to-measure-network-latency.md)
-5. [diagnosing-network-problems-with-traceroute](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/basics-networking/diagnosing-network-problems-with-traceroute.md)
-6. [what-is-ssh](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/what-is-ssh.md)
-7. [aliasing-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/aliasing-ssh-connections.md)
-8. [staying-connected-remotely-via-ssh-without-an-interactive-shell](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/staying-connected-remotely-via-ssh-without-an-interactive-shell.md)
-9. [ssh-tunneling-made-easy](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/ssh-tunneling-made-easy.md)
-10. [breaking-out-of-a-terminal-when-ssh-locks](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-connections/breaking-out-of-a-terminal-when-ssh-locks.md)
-11. [setting-up-password-free-authentication](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/setting-up-password-free-authentication.md)
-12. [extracting-the-public-key-from-the-private-key](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/extracting-the-public-key-from-the-private-key.md)
-13. [track-ssh-log-in-attempts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/track-ssh-log-in-attempts.md)
-14. [ssh-pipes](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/ssh-pipes.md)
-15. [debugging-ssh-client-issues](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-maintain/debugging-ssh-client-issues.md)
-16. [bandwidth-monitoring-tools](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/bandwidth-monitoring-tools.md)
-17. [get-real-network-statistics-with-slurm](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/get-real-network-statistics-with-slurm.md)
-18. [make-use-of-ss](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/make-use-of-ss.md)
-19. [nettop-and-jnettop](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/nettop-and-jnettop.md)
-20. [use-tcpdump-to-listen-to-network-interface-traffic](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/bandwidth-monitoring-tools/use-tcpdump-to-listen-to-network-interface-traffic.md)
-21. [intro-to-iptables](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/intro-to-iptables.md)
-22. [check-iptables-firewall-status](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/check-iptables-firewall-status.md)
-23. [how-to-clear-iptables-rules](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/how-to-clear-iptables-rules.md)
-24. [logging-dropped-firewall-packets](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/logging-dropped-firewall-packets.md)
-25. [firewall-as-a-service](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/firewall-configuration-maintenance/firewall-as-a-service.md)
-26. [run-local-scripts-remotely](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/run-local-scripts-remotely.md)
-27. [find-services-running-on-your-host](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/find-services-running-on-your-host.md)
-28. [proxifying-ssh-connections](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/proxifying-ssh-connections.md)
-29. [play-sounds-remotely](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/play-sounds-remotely.md)
-30. [block-ips-using-fail2ban](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/ssh-remote/block-ips-using-fail2ban.md)
-31. [short-introduction-to-wget](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/short-introduction-to-wget.md)
-32. [limit-the-wget-download-rate](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/limit-the-wget-download-rate.md)
-33. [getting-the-connection-speed-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/getting-the-connection-speed-from-the-terminal.md)
-34. [intro-to-sed](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/intro-to-sed.md)
-35. [monitor-the-progress-of-data-through-a-pipe-with-pv](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/webscraping/monitor-the-progress-of-data-through-a-pipe-with-pv.md)
-36. [multiple-ip-address-with-aliasing](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/multiple-ip-address-with-aliasing.md)
-37. [quick-port-test-with-netcat](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/quick-port-test-with-netcat.md)
-38. [sending-emails-from-terminal-scripts](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/sending-emails-from-terminal-scripts.md)
-39. [stress-testing-with-ab](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/stress-testing-with-ab.md)
-40. [useful-ssh-client-optimizations](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/useful-ssh-client-optimizations.md)
-41. [list-your-ipv6-configuration](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/networking-tips/list-your-ipv6-configuration.md)
-42. [selinux-modes](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/selinux-modes.md)
-43. [lockdown-cronjobs](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/lockdown-cronjobs.md)
-44. [private-key-encryption-with-openssl](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/private-key-encryption-with-openssl.md)
-45. [disabling-usb-storage-devices](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/disabling-usb-storage-devices.md)
-46. [security-news-delivered-via-dns](https://github.com/enkidevs/curriculum/tree/master/linux/networking-and-security/security/security-news-delivered-via-dns.md)
+:white_check_mark: All content has been tagged with aspects.

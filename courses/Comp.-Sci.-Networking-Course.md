@@ -10,7 +10,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -26,11 +25,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-a-computer-network](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-a-computer-network.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [what-is-a-packet](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-a-packet.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [what-is-protocol](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-protocol.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [types-of-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/types-of-networks.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [network-models](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/network-models.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-a-computer-network](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-a-computer-network.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [what-is-a-packet](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-a-packet.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [what-is-protocol](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-protocol.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [types-of-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/types-of-networks.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [network-models](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/network-models.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -46,11 +45,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-an-ip-address](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-is-an-ip-address.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [what-is-a-port](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-is-a-port.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [what-are-tcp-and-udp](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-are-tcp-and-udp.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [application-layer](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/application-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [extended-terminologies](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/extended-terminologies.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-an-ip-address](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-is-an-ip-address.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [what-is-a-port](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-is-a-port.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [what-are-tcp-and-udp](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-are-tcp-and-udp.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [application-layer](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/application-layer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [extended-terminologies](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/extended-terminologies.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -66,11 +65,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [important-networking-metrics](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/important-networking-metrics.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [what-are-latency-and-ping](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-are-latency-and-ping.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [what-is-packet-loss](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-is-packet-loss.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [what-is-jitter](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-is-jitter.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [differences-between-bandwidth-and-throughput](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/differences-between-bandwidth-and-throughput.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [important-networking-metrics](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/important-networking-metrics.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [what-are-latency-and-ping](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-are-latency-and-ping.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [what-is-packet-loss](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-is-packet-loss.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [what-is-jitter](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-is-jitter.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [differences-between-bandwidth-and-throughput](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/differences-between-bandwidth-and-throughput.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -86,11 +85,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [tools-to-interact-with-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/tools-to-interact-with-networks.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [network-statistics-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-statistics-tools.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [dns-lookup](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/dns-lookup.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [network-interfaces-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-interfaces-tools.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [test-connectivity](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/test-connectivity.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [tools-to-interact-with-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/tools-to-interact-with-networks.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [network-statistics-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-statistics-tools.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [dns-lookup](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/dns-lookup.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [network-interfaces-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-interfaces-tools.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [test-connectivity](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/test-connectivity.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -100,7 +99,7 @@
 
 | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|
-| [networking-quiz](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/networking-quiz.md) | fillTheGap | :x: | :x: | :x: |
+| [networking-quiz](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/networking-quiz.md) | fillTheGap | :squid: deep<br />:muscle: workout | :x: | :x: |
 
 #### 5. [intro-to-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/README.md)
 
@@ -108,11 +107,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-http.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [what-is-an-url](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-an-url.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [what-are-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-are-status-codes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [verbs-in-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/verbs-in-http.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [https](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/https.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-http.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [what-is-an-url](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-an-url.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [what-are-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-are-status-codes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [verbs-in-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/verbs-in-http.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [https](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/https.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -128,11 +127,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [http-request](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-request.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [a-request-example](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/a-request-example.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [http-response](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-response.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [a-response-example](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/a-response-example.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [http-pipelining](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-pipelining.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [http-request](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-request.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [a-request-example](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/a-request-example.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [http-response](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-response.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [a-response-example](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/a-response-example.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [http-pipelining](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-pipelining.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -148,11 +147,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [informational-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/informational-status-codes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [successful-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/successful-status-codes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [redirection-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/redirection-status-codes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [client-error-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/client-error-status-codes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [server-error-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/server-error-status-codes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [informational-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/informational-status-codes.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [successful-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/successful-status-codes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [redirection-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/redirection-status-codes.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [client-error-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/client-error-status-codes.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [server-error-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/server-error-status-codes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -235,21 +234,88 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in networking.
+**Insights**:
+1. [what-is-a-computer-network](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-a-computer-network.md)
+2. [what-is-a-packet](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-a-packet.md)
+3. [what-is-protocol](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-protocol.md)
+4. [types-of-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/types-of-networks.md)
+5. [what-is-an-ip-address](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-is-an-ip-address.md)
+6. [what-is-a-port](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-is-a-port.md)
+7. [application-layer](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/application-layer.md)
+8. [extended-terminologies](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/extended-terminologies.md)
+9. [important-networking-metrics](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/important-networking-metrics.md)
+10. [what-are-latency-and-ping](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-are-latency-and-ping.md)
+11. [what-is-packet-loss](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-is-packet-loss.md)
+12. [what-is-jitter](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-is-jitter.md)
+13. [differences-between-bandwidth-and-throughput](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/differences-between-bandwidth-and-throughput.md)
+14. [tools-to-interact-with-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/tools-to-interact-with-networks.md)
+15. [what-is-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-http.md)
+16. [what-is-an-url](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-an-url.md)
+17. [what-are-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-are-status-codes.md)
+18. [verbs-in-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/verbs-in-http.md)
+19. [http-request](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-request.md)
+20. [http-response](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-response.md)
+21. [informational-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/informational-status-codes.md)
+22. [successful-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/successful-status-codes.md)
+23. [redirection-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/redirection-status-codes.md)
+24. [client-error-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/client-error-status-codes.md)
+25. [server-error-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/server-error-status-codes.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in networking.
 :warning: There are no *games* tagged with this aspect in networking.
 ### :muscle: Workout
 > Theory put into practice/that’s how you achieve X points
 
-:warning: There are no *insights* tagged with this aspect in networking.
+**Insights**:
+1. [types-of-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/types-of-networks.md)
+2. [network-models](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/network-models.md)
+3. [what-are-tcp-and-udp](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-are-tcp-and-udp.md)
+4. [application-layer](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/application-layer.md)
+5. [extended-terminologies](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/extended-terminologies.md)
+6. [what-are-latency-and-ping](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-are-latency-and-ping.md)
+7. [what-is-packet-loss](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-is-packet-loss.md)
+8. [what-is-jitter](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-is-jitter.md)
+9. [differences-between-bandwidth-and-throughput](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/differences-between-bandwidth-and-throughput.md)
+10. [tools-to-interact-with-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/tools-to-interact-with-networks.md)
+11. [network-statistics-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-statistics-tools.md)
+12. [dns-lookup](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/dns-lookup.md)
+13. [network-interfaces-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-interfaces-tools.md)
+14. [test-connectivity](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/test-connectivity.md)
+15. [what-is-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-http.md)
+16. [what-are-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-are-status-codes.md)
+17. [verbs-in-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/verbs-in-http.md)
+18. [https](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/https.md)
+19. [successful-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/successful-status-codes.md)
+20. [server-error-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/server-error-status-codes.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in networking.
-:warning: There are no *games* tagged with this aspect in networking.
+**Games**:
+1. [networking-quiz](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/networking-quiz.md)
+
+
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
-:warning: There are no *insights* tagged with this aspect in networking.
+**Insights**:
+1. [network-models](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/network-models.md)
+2. [what-are-tcp-and-udp](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-are-tcp-and-udp.md)
+3. [network-statistics-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-statistics-tools.md)
+4. [dns-lookup](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/dns-lookup.md)
+5. [network-interfaces-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-interfaces-tools.md)
+6. [test-connectivity](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/test-connectivity.md)
+7. [https](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/https.md)
+8. [a-request-example](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/a-request-example.md)
+9. [a-response-example](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/a-response-example.md)
+10. [http-pipelining](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-pipelining.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in networking.
-:warning: There are no *games* tagged with this aspect in networking.
+**Games**:
+1. [networking-quiz](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/networking-quiz.md)
+
+
 ### :sparkles: New
 > Recently added/gained traction feature
 
@@ -264,40 +330,4 @@
 :warning: There are no *games* tagged with this aspect in networking.
 
 
-### Content without aspects
-1. [what-is-a-computer-network](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-a-computer-network.md)
-2. [what-is-a-packet](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-a-packet.md)
-3. [what-is-protocol](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/what-is-protocol.md)
-4. [types-of-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/types-of-networks.md)
-5. [network-models](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-i/network-models.md)
-6. [what-is-an-ip-address](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-is-an-ip-address.md)
-7. [what-is-a-port](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-is-a-port.md)
-8. [what-are-tcp-and-udp](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/what-are-tcp-and-udp.md)
-9. [application-layer](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/application-layer.md)
-10. [extended-terminologies](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/fundamentals-ii/extended-terminologies.md)
-11. [important-networking-metrics](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/important-networking-metrics.md)
-12. [what-are-latency-and-ping](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-are-latency-and-ping.md)
-13. [what-is-packet-loss](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-is-packet-loss.md)
-14. [what-is-jitter](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/what-is-jitter.md)
-15. [differences-between-bandwidth-and-throughput](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/metrics/differences-between-bandwidth-and-throughput.md)
-16. [tools-to-interact-with-networks](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/tools-to-interact-with-networks.md)
-17. [network-statistics-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-statistics-tools.md)
-18. [dns-lookup](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/dns-lookup.md)
-19. [network-interfaces-tools](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/network-interfaces-tools.md)
-20. [test-connectivity](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/test-connectivity.md)
-21. [networking-quiz](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/tools/networking-quiz.md)
-22. [what-is-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-http.md)
-23. [what-is-an-url](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-is-an-url.md)
-24. [what-are-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/what-are-status-codes.md)
-25. [verbs-in-http](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/verbs-in-http.md)
-26. [https](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/intro-to-http/https.md)
-27. [http-request](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-request.md)
-28. [a-request-example](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/a-request-example.md)
-29. [http-response](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-response.md)
-30. [a-response-example](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/a-response-example.md)
-31. [http-pipelining](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/requests-responses/http-pipelining.md)
-32. [informational-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/informational-status-codes.md)
-33. [successful-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/successful-status-codes.md)
-34. [redirection-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/redirection-status-codes.md)
-35. [client-error-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/client-error-status-codes.md)
-36. [server-error-status-codes](https://github.com/enkidevs/curriculum/tree/master/comp-sci/networking/http-status-codes/server-error-status-codes.md)
+:white_check_mark: All content has been tagged with aspects.

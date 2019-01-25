@@ -4,32 +4,32 @@
 | Topic | Courses | Workouts | Insights | Exercises | Games | Insight Aspect | Insight Standards | Insight PQ | Insight RQ | Insight Quiz |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | [Blockchain](Blockchain-Topic) | 1 | 14 | 47 | 0 | 0 | 47 | 47 | 47 | 47 | 3 |
-| [Comp. Sci.](Comp.%20Sci.-Topic) | 2 | 16 | 80 | 0 | 3 | 45 | 0 | 61 | 80 | 4 |
-| [Git](Git-Topic) | 2 | 19 | 97 | 0 | 1 | 0 | 0 | 82 | 96 | 3 |
+| [Comp. Sci.](Comp.%20Sci.-Topic) | 2 | 16 | 80 | 0 | 3 | 80 | 0 | 61 | 80 | 4 |
+| [Git](Git-Topic) | 2 | 19 | 97 | 0 | 1 | 25 | 0 | 82 | 96 | 3 |
 | [Java](Java-Topic) | 4 | 52 | 255 | 0 | 2 | 0 | 0 | 111 | 158 | 13 |
 | [JavaScript](JavaScript-Topic) | 6 | 75 | 346 | 66 | 13 | 212 | 223 | 344 | 345 | 13 |
-| [Linux](Linux-Topic) | 4 | 40 | 198 | 0 | 3 | 95 | 0 | 98 | 193 | 11 |
-| [Python](Python-Topic) | 2 | 38 | 183 | 55 | 0 | 156 | 152 | 180 | 181 | 13 |
+| [Linux](Linux-Topic) | 4 | 40 | 198 | 0 | 3 | 141 | 0 | 98 | 193 | 11 |
+| [Python](Python-Topic) | 2 | 38 | 183 | 55 | 0 | 183 | 152 | 180 | 181 | 13 |
 | [Security](Security-Topic) | 1 | 8 | 15 | 0 | 0 | 0 | 0 | 15 | 15 | 15 |
 | [SQL](SQL-Topic) | 2 | 13 | 55 | 36 | 0 | 55 | 54 | 53 | 54 | 12 |
-| [Web](Web-Topic) | 2 | 50 | 266 | 49 | 4 | 108 | 119 | 213 | 262 | 122 |
+| [Web](Web-Topic) | 2 | 50 | 266 | 49 | 4 | 138 | 119 | 213 | 262 | 122 |
 
 
 ## Progress ratio
 | Topic | Overall Completion | Insight Standards | Insight Aspects | Insight Content | Insight PQ | Insight RQ |  Insight Quiz |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | [Blockchain]([[Blockchain-Topic]]) | 100.00 % | 100.00 % | 100.00 % | 100.00 % | 100.00 % | 100.00 % | 6.38 % |
-| [Comp. Sci.]([[Comp.%20Sci.-Topic]]) | 66.50 % | 0.00 % | 56.25 % | 100.00 % | 76.25 % | 100.00 % | 5.00 % |
-| [Git]([[Git-Topic]]) | 56.70 % | 0.00 % | 0.00 % | 100.00 % | 84.54 % | 98.97 % | 3.09 % |
+| [Comp. Sci.]([[Comp.%20Sci.-Topic]]) | 75.25 % | 0.00 % | 100.00 % | 100.00 % | 76.25 % | 100.00 % | 5.00 % |
+| [Git]([[Git-Topic]]) | 61.86 % | 0.00 % | 25.77 % | 100.00 % | 84.54 % | 98.97 % | 3.09 % |
 | [Java]([[Java-Topic]]) | 41.10 % | 0.00 % | 0.00 % | 100.00 % | 43.53 % | 61.96 % | 5.10 % |
 | [JavaScript]([[JavaScript-Topic]]) | 84.97 % | 64.45 % | 61.27 % | 100.00 % | 99.42 % | 99.71 % | 3.76 % |
-| [Linux]([[Linux-Topic]]) | 58.99 % | 0.00 % | 47.98 % | 100.00 % | 49.49 % | 97.47 % | 5.56 % |
-| [Python]([[Python-Topic]]) | 93.11 % | 83.06 % | 85.25 % | 100.00 % | 98.36 % | 98.91 % | 7.10 % |
+| [Linux]([[Linux-Topic]]) | 63.64 % | 0.00 % | 71.21 % | 100.00 % | 49.49 % | 97.47 % | 5.56 % |
+| [Python]([[Python-Topic]]) | 96.07 % | 83.06 % | 100.00 % | 100.00 % | 98.36 % | 98.91 % | 7.10 % |
 | [Security]([[Security-Topic]]) | 60.00 % | 0.00 % | 0.00 % | 100.00 % | 100.00 % | 100.00 % | 100.00 % |
 | [SQL]([[SQL-Topic]]) | 98.55 % | 98.18 % | 100.00 % | 100.00 % | 96.36 % | 98.18 % | 21.82 % |
-| [Web]([[Web-Topic]]) | 72.78 % | 44.74 % | 40.60 % | 100.00 % | 80.08 % | 98.50 % | 45.86 % |
+| [Web]([[Web-Topic]]) | 75.04 % | 44.74 % | 51.88 % | 100.00 % | 80.08 % | 98.50 % | 45.86 % |
 
 
 
 
-> :robot: Last generated at Thu, 24 Jan 2019 10:12:00 GMT
+> :robot: Last generated at Fri, 25 Jan 2019 10:12:01 GMT

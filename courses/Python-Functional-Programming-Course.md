@@ -10,7 +10,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -70,9 +69,9 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10<br />native-types-operations.4: 10<br />use-comprehensions.0: 1000<br />use-comprehensions.2: 3000 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10<br />native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md) | :white_check_mark: | :x: | use-comprehensions.0: 1000<br />use-comprehensions.4: 3000<br />use-comprehensions.5: 3000 | :white_check_mark: | :x: | :x: | :x: |
+| 3 | [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md) | :white_check_mark: | :baby: introduction | use-comprehensions.0: 1000<br />use-comprehensions.4: 3000<br />use-comprehensions.5: 3000 | :white_check_mark: | :x: | :x: | :x: |
 | 4 | [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-comprehensions.0: 1000<br />use-comprehensions.3: 3000 | :x: | :x: | :x: | :x: |
-| 5 | [speed-up-your-for-loop-using-map-or-list-comprehensions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/speed-up-your-for-loop-using-map-or-list-comprehensions.md) | :white_check_mark: | :x: | use-iteration-protocol.1: 10<br />use-comprehensions.0: 10<br />use-comprehensions.4: 10<br />use-comprehensions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [speed-up-your-for-loop-using-map-or-list-comprehensions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/speed-up-your-for-loop-using-map-or-list-comprehensions.md) | :white_check_mark: | :muscle: workout | use-iteration-protocol.1: 10<br />use-comprehensions.0: 10<br />use-comprehensions.4: 10<br />use-comprehensions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -93,11 +92,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-a-closure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-is-a-closure.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [what-are-decorators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-are-decorators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [decorators-syntax](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-syntax.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [decorators-methods](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-methods.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [functools-wraps](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/functools-wraps.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-a-closure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-is-a-closure.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [what-are-decorators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-are-decorators.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [decorators-syntax](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-syntax.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [decorators-methods](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-methods.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [functools-wraps](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/functools-wraps.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -113,11 +112,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/what-is-functional-programming.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [lambda-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/lambda-functions.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/what-is-functional-programming.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [lambda-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/lambda-functions.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -137,11 +136,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-are-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/what-are-generators.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [yield-and-next](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/yield-and-next.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [recursive-generator](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/recursive-generator.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [generator-of-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/generator-of-generators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [benefits-of-using-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/benefits-of-using-generators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-are-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/what-are-generators.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [yield-and-next](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/yield-and-next.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [recursive-generator](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/recursive-generator.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [generator-of-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/generator-of-generators.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [benefits-of-using-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/benefits-of-using-generators.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -160,11 +159,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -180,11 +179,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-an-iterable](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-is-an-iterable.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [what-are-iterators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-are-iterators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-an-iterable](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-is-an-iterable.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [what-are-iterators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-are-iterators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -254,7 +253,25 @@
 10. [the-sorted-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-ii/the-sorted-built-in-function.md)
 11. [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md)
 12. [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md)
-13. [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md)
+13. [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md)
+14. [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md)
+15. [what-is-a-closure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-is-a-closure.md)
+16. [what-are-decorators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-are-decorators.md)
+17. [decorators-syntax](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-syntax.md)
+18. [decorators-methods](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-methods.md)
+19. [what-is-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/what-is-functional-programming.md)
+20. [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md)
+21. [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md)
+22. [lambda-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/lambda-functions.md)
+23. [what-are-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/what-are-generators.md)
+24. [yield-and-next](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/yield-and-next.md)
+25. [generator-of-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/generator-of-generators.md)
+26. [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md)
+27. [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md)
+28. [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md)
+29. [what-is-an-iterable](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-is-an-iterable.md)
+30. [what-are-iterators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-are-iterators.md)
+31. [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md)
 
 
 **Exercises**:
@@ -288,6 +305,19 @@
 11. [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md)
 12. [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md)
 13. [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md)
+14. [speed-up-your-for-loop-using-map-or-list-comprehensions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/speed-up-your-for-loop-using-map-or-list-comprehensions.md)
+15. [what-is-a-closure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-is-a-closure.md)
+16. [what-are-decorators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-are-decorators.md)
+17. [decorators-syntax](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-syntax.md)
+18. [decorators-methods](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-methods.md)
+19. [functools-wraps](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/functools-wraps.md)
+20. [recursive-generator](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/recursive-generator.md)
+21. [generator-of-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/generator-of-generators.md)
+22. [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md)
+23. [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md)
+24. [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md)
+25. [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md)
+26. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
 
 
 **Exercises**:
@@ -323,6 +353,7 @@
 11. [list-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/list-comprehension.md)
 12. [nested-lists-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/nested-lists-comprehension.md)
 13. [dictionary-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/dictionary-comprehension.md)
+14. [functools-wraps](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/functools-wraps.md)
 
 
 **Exercises**:
@@ -347,36 +378,19 @@
 ### :crystal_ball: Obscura
 > Stories, obscure details that don’t specifically relate to a learning objective
 
-:warning: There are no *insights* tagged with this aspect in functional-programming.
+**Insights**:
+1. [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md)
+2. [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md)
+3. [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md)
+4. [benefits-of-using-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/benefits-of-using-generators.md)
+5. [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md)
+6. [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md)
+7. [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md)
+8. [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in functional-programming.
 :warning: There are no *games* tagged with this aspect in functional-programming.
 
 
-### Content without aspects
-1. [set-comprehension](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/set-comprehension.md)
-2. [speed-up-your-for-loop-using-map-or-list-comprehensions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/comprehension/speed-up-your-for-loop-using-map-or-list-comprehensions.md)
-3. [what-is-a-closure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-is-a-closure.md)
-4. [what-are-decorators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/what-are-decorators.md)
-5. [decorators-syntax](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-syntax.md)
-6. [decorators-methods](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-methods.md)
-7. [functools-wraps](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/functools-wraps.md)
-8. [what-is-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/what-is-functional-programming.md)
-9. [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md)
-10. [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md)
-11. [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md)
-12. [lambda-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/lambda-functions.md)
-13. [what-are-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/what-are-generators.md)
-14. [yield-and-next](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/yield-and-next.md)
-15. [recursive-generator](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/recursive-generator.md)
-16. [generator-of-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/generator-of-generators.md)
-17. [benefits-of-using-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/benefits-of-using-generators.md)
-18. [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md)
-19. [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md)
-20. [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md)
-21. [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md)
-22. [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md)
-23. [what-is-an-iterable](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-is-an-iterable.md)
-24. [what-are-iterators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-are-iterators.md)
-25. [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md)
-26. [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md)
-27. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
+:white_check_mark: All content has been tagged with aspects.
