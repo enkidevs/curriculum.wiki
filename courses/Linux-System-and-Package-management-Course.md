@@ -10,7 +10,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -26,11 +25,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [list-installed-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/list-installed-packages.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [check-the-version-of-a-package-on-a-debian-based-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/check-the-version-of-a-package-on-a-debian-based-system.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [installing-a-deb-package-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/installing-a-deb-package-from-the-terminal.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [install-specific-version-of-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/install-specific-version-of-packages.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [broadcast-messages-across-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/broadcast-messages-across-the-system.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [list-installed-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/list-installed-packages.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [check-the-version-of-a-package-on-a-debian-based-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/check-the-version-of-a-package-on-a-debian-based-system.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [installing-a-deb-package-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/installing-a-deb-package-from-the-terminal.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [install-specific-version-of-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/install-specific-version-of-packages.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [broadcast-messages-across-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/broadcast-messages-across-the-system.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -46,11 +45,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [test-disk-speed](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/test-disk-speed.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [using-dd-to-create-disk-images](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/using-dd-to-create-disk-images.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [incorrect-time-on-dual-boot-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/incorrect-time-on-dual-boot-systems.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [changing-the-timezone-on-deb-based-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/changing-the-timezone-on-deb-based-systems.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [force-a-time-update-with-ntp](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/force-a-time-update-with-ntp.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [test-disk-speed](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/test-disk-speed.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [using-dd-to-create-disk-images](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/using-dd-to-create-disk-images.md) | :white_check_mark: | :squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [incorrect-time-on-dual-boot-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/incorrect-time-on-dual-boot-systems.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [changing-the-timezone-on-deb-based-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/changing-the-timezone-on-deb-based-systems.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [force-a-time-update-with-ntp](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/force-a-time-update-with-ntp.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -66,11 +65,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [detect-your-linux-distribution](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/detect-your-linux-distribution.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [find-out-if-the-system-s-architecture-is-32-or-64-bit](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/find-out-if-the-system-s-architecture-is-32-or-64-bit.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [system-uptime](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/system-uptime.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [commands-to-shutdown-or-restart-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/commands-to-shutdown-or-restart-the-system.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [cancel-a-system-shutdown](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/cancel-a-system-shutdown.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [detect-your-linux-distribution](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/detect-your-linux-distribution.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [find-out-if-the-system-s-architecture-is-32-or-64-bit](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/find-out-if-the-system-s-architecture-is-32-or-64-bit.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [system-uptime](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/system-uptime.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [commands-to-shutdown-or-restart-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/commands-to-shutdown-or-restart-the-system.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [cancel-a-system-shutdown](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/cancel-a-system-shutdown.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -86,11 +85,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [get-hardware-stack-details-with-lspci](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/get-hardware-stack-details-with-lspci.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [check-the-hdd-with-badblocks](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/check-the-hdd-with-badblocks.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [list-currently-logged-in-users](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/list-currently-logged-in-users.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [finding-open-files-with-lsof](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/finding-open-files-with-lsof.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [monitor-system-memory-using-vmstat](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/monitor-system-memory-using-vmstat.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [get-hardware-stack-details-with-lspci](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/get-hardware-stack-details-with-lspci.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [check-the-hdd-with-badblocks](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/check-the-hdd-with-badblocks.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [list-currently-logged-in-users](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/list-currently-logged-in-users.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [finding-open-files-with-lsof](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/finding-open-files-with-lsof.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [monitor-system-memory-using-vmstat](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/monitor-system-memory-using-vmstat.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -100,7 +99,7 @@
 
 | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|
-| [gotta-know-them-all](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/gotta-know-them-all.md) | fillTheGap | :x: | :x: | :x: |
+| [gotta-know-them-all](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/gotta-know-them-all.md) | fillTheGap | :muscle: workout | :x: | :x: |
 
 #### 5. [system-monitoring-iii](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/README.md)
 
@@ -108,11 +107,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [basic-service-management-with-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/basic-service-management-with-systemd.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [preventing-a-user-from-logging-into-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/preventing-a-user-from-logging-into-the-system.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [get-apt-to-use-a-mirror-faster-mirror](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/get-apt-to-use-a-mirror-faster-mirror.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [keeping-repos-updated-with-cron](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/keeping-repos-updated-with-cron.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [common-log-files](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/common-log-files.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [basic-service-management-with-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/basic-service-management-with-systemd.md) | :white_check_mark: | :squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [preventing-a-user-from-logging-into-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/preventing-a-user-from-logging-into-the-system.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [get-apt-to-use-a-mirror-faster-mirror](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/get-apt-to-use-a-mirror-faster-mirror.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [keeping-repos-updated-with-cron](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/keeping-repos-updated-with-cron.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 5 | [common-log-files](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/common-log-files.md) | :white_check_mark: | :squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -128,11 +127,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-ppa](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/what-is-ppa.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [using-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/using-ppas.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [removing-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/removing-ppas.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [prevent-updating-a-specific-package-in-debian-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/prevent-updating-a-specific-package-in-debian-systems.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [downgrade-a-package-via-apt-get](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/downgrade-a-package-via-apt-get.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-ppa](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/what-is-ppa.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [using-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/using-ppas.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [removing-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/removing-ppas.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [prevent-updating-a-specific-package-in-debian-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/prevent-updating-a-specific-package-in-debian-systems.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [downgrade-a-package-via-apt-get](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/downgrade-a-package-via-apt-get.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -148,11 +147,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [using-tasksel-for-software-installation](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/using-tasksel-for-software-installation.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [removing-old-kernels-in-debian-based-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/removing-old-kernels-in-debian-based-systems.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [fixing-locale-issues-in-debian-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/fixing-locale-issues-in-debian-systems.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [backporting-on-debian](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/backporting-on-debian.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [solving-badsig-gpg-errors](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/solving-badsig-gpg-errors.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [using-tasksel-for-software-installation](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/using-tasksel-for-software-installation.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [removing-old-kernels-in-debian-based-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/removing-old-kernels-in-debian-based-systems.md) | :white_check_mark: | :crystal_ball: obscura<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [fixing-locale-issues-in-debian-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/fixing-locale-issues-in-debian-systems.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [backporting-on-debian](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/backporting-on-debian.md) | :white_check_mark: | :crystal_ball: obscura<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [solving-badsig-gpg-errors](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/solving-badsig-gpg-errors.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -168,11 +167,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [change-your-hostname-on-systems-using-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/change-your-hostname-on-systems-using-systemd.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [executing-scripts-on-system-boot-using-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/executing-scripts-on-system-boot-using-systemd.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [changing-the-tmp-cleanup-frequency](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/changing-the-tmp-cleanup-frequency.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [revision-control-of-configuration-files-with-git](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/revision-control-of-configuration-files-with-git.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [cpu-benchmark-with-dd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/cpu-benchmark-with-dd.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [change-your-hostname-on-systems-using-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/change-your-hostname-on-systems-using-systemd.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [executing-scripts-on-system-boot-using-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/executing-scripts-on-system-boot-using-systemd.md) | :white_check_mark: | :squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [changing-the-tmp-cleanup-frequency](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/changing-the-tmp-cleanup-frequency.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [revision-control-of-configuration-files-with-git](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/revision-control-of-configuration-files-with-git.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [cpu-benchmark-with-dd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/cpu-benchmark-with-dd.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -216,19 +215,75 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in system-and-package-management.
+**Insights**:
+1. [list-installed-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/list-installed-packages.md)
+2. [check-the-version-of-a-package-on-a-debian-based-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/check-the-version-of-a-package-on-a-debian-based-system.md)
+3. [installing-a-deb-package-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/installing-a-deb-package-from-the-terminal.md)
+4. [install-specific-version-of-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/install-specific-version-of-packages.md)
+5. [detect-your-linux-distribution](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/detect-your-linux-distribution.md)
+6. [find-out-if-the-system-s-architecture-is-32-or-64-bit](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/find-out-if-the-system-s-architecture-is-32-or-64-bit.md)
+7. [system-uptime](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/system-uptime.md)
+8. [commands-to-shutdown-or-restart-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/commands-to-shutdown-or-restart-the-system.md)
+9. [cancel-a-system-shutdown](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/cancel-a-system-shutdown.md)
+10. [what-is-ppa](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/what-is-ppa.md)
+11. [using-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/using-ppas.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in system-and-package-management.
 :warning: There are no *games* tagged with this aspect in system-and-package-management.
 ### :muscle: Workout
 > Theory put into practice/that’s how you achieve X points
 
-:warning: There are no *insights* tagged with this aspect in system-and-package-management.
+**Insights**:
+1. [list-installed-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/list-installed-packages.md)
+2. [check-the-version-of-a-package-on-a-debian-based-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/check-the-version-of-a-package-on-a-debian-based-system.md)
+3. [installing-a-deb-package-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/installing-a-deb-package-from-the-terminal.md)
+4. [install-specific-version-of-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/install-specific-version-of-packages.md)
+5. [broadcast-messages-across-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/broadcast-messages-across-the-system.md)
+6. [test-disk-speed](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/test-disk-speed.md)
+7. [incorrect-time-on-dual-boot-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/incorrect-time-on-dual-boot-systems.md)
+8. [changing-the-timezone-on-deb-based-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/changing-the-timezone-on-deb-based-systems.md)
+9. [force-a-time-update-with-ntp](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/force-a-time-update-with-ntp.md)
+10. [detect-your-linux-distribution](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/detect-your-linux-distribution.md)
+11. [find-out-if-the-system-s-architecture-is-32-or-64-bit](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/find-out-if-the-system-s-architecture-is-32-or-64-bit.md)
+12. [system-uptime](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/system-uptime.md)
+13. [commands-to-shutdown-or-restart-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/commands-to-shutdown-or-restart-the-system.md)
+14. [cancel-a-system-shutdown](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/cancel-a-system-shutdown.md)
+15. [get-hardware-stack-details-with-lspci](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/get-hardware-stack-details-with-lspci.md)
+16. [check-the-hdd-with-badblocks](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/check-the-hdd-with-badblocks.md)
+17. [list-currently-logged-in-users](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/list-currently-logged-in-users.md)
+18. [finding-open-files-with-lsof](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/finding-open-files-with-lsof.md)
+19. [monitor-system-memory-using-vmstat](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/monitor-system-memory-using-vmstat.md)
+20. [prevent-updating-a-specific-package-in-debian-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/prevent-updating-a-specific-package-in-debian-systems.md)
+21. [downgrade-a-package-via-apt-get](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/downgrade-a-package-via-apt-get.md)
+22. [revision-control-of-configuration-files-with-git](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/revision-control-of-configuration-files-with-git.md)
+23. [cpu-benchmark-with-dd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/cpu-benchmark-with-dd.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in system-and-package-management.
-:warning: There are no *games* tagged with this aspect in system-and-package-management.
+**Games**:
+1. [gotta-know-them-all](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/gotta-know-them-all.md)
+
+
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
-:warning: There are no *insights* tagged with this aspect in system-and-package-management.
+**Insights**:
+1. [using-dd-to-create-disk-images](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/using-dd-to-create-disk-images.md)
+2. [basic-service-management-with-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/basic-service-management-with-systemd.md)
+3. [preventing-a-user-from-logging-into-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/preventing-a-user-from-logging-into-the-system.md)
+4. [common-log-files](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/common-log-files.md)
+5. [using-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/using-ppas.md)
+6. [removing-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/removing-ppas.md)
+7. [removing-old-kernels-in-debian-based-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/removing-old-kernels-in-debian-based-systems.md)
+8. [backporting-on-debian](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/backporting-on-debian.md)
+9. [change-your-hostname-on-systems-using-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/change-your-hostname-on-systems-using-systemd.md)
+10. [executing-scripts-on-system-boot-using-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/executing-scripts-on-system-boot-using-systemd.md)
+11. [changing-the-tmp-cleanup-frequency](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/changing-the-tmp-cleanup-frequency.md)
+12. [revision-control-of-configuration-files-with-git](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/revision-control-of-configuration-files-with-git.md)
+13. [cpu-benchmark-with-dd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/cpu-benchmark-with-dd.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in system-and-package-management.
 :warning: There are no *games* tagged with this aspect in system-and-package-management.
 ### :sparkles: New
@@ -240,50 +295,18 @@
 ### :crystal_ball: Obscura
 > Stories, obscure details that don’t specifically relate to a learning objective
 
-:warning: There are no *insights* tagged with this aspect in system-and-package-management.
+**Insights**:
+1. [get-apt-to-use-a-mirror-faster-mirror](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/get-apt-to-use-a-mirror-faster-mirror.md)
+2. [keeping-repos-updated-with-cron](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/keeping-repos-updated-with-cron.md)
+3. [using-tasksel-for-software-installation](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/using-tasksel-for-software-installation.md)
+4. [removing-old-kernels-in-debian-based-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/removing-old-kernels-in-debian-based-systems.md)
+5. [fixing-locale-issues-in-debian-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/fixing-locale-issues-in-debian-systems.md)
+6. [backporting-on-debian](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/backporting-on-debian.md)
+7. [solving-badsig-gpg-errors](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/solving-badsig-gpg-errors.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in system-and-package-management.
 :warning: There are no *games* tagged with this aspect in system-and-package-management.
 
 
-### Content without aspects
-1. [list-installed-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/list-installed-packages.md)
-2. [check-the-version-of-a-package-on-a-debian-based-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/check-the-version-of-a-package-on-a-debian-based-system.md)
-3. [installing-a-deb-package-from-the-terminal](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/installing-a-deb-package-from-the-terminal.md)
-4. [install-specific-version-of-packages](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/install-specific-version-of-packages.md)
-5. [broadcast-messages-across-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/basic-package-management/broadcast-messages-across-the-system.md)
-6. [test-disk-speed](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/test-disk-speed.md)
-7. [using-dd-to-create-disk-images](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/using-dd-to-create-disk-images.md)
-8. [incorrect-time-on-dual-boot-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/incorrect-time-on-dual-boot-systems.md)
-9. [changing-the-timezone-on-deb-based-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/changing-the-timezone-on-deb-based-systems.md)
-10. [force-a-time-update-with-ntp](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/disk-time-management/force-a-time-update-with-ntp.md)
-11. [detect-your-linux-distribution](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/detect-your-linux-distribution.md)
-12. [find-out-if-the-system-s-architecture-is-32-or-64-bit](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/find-out-if-the-system-s-architecture-is-32-or-64-bit.md)
-13. [system-uptime](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/system-uptime.md)
-14. [commands-to-shutdown-or-restart-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/commands-to-shutdown-or-restart-the-system.md)
-15. [cancel-a-system-shutdown](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-i/cancel-a-system-shutdown.md)
-16. [get-hardware-stack-details-with-lspci](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/get-hardware-stack-details-with-lspci.md)
-17. [check-the-hdd-with-badblocks](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/check-the-hdd-with-badblocks.md)
-18. [list-currently-logged-in-users](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/list-currently-logged-in-users.md)
-19. [finding-open-files-with-lsof](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/finding-open-files-with-lsof.md)
-20. [monitor-system-memory-using-vmstat](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/monitor-system-memory-using-vmstat.md)
-21. [gotta-know-them-all](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-ii/gotta-know-them-all.md)
-22. [basic-service-management-with-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/basic-service-management-with-systemd.md)
-23. [preventing-a-user-from-logging-into-the-system](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/preventing-a-user-from-logging-into-the-system.md)
-24. [get-apt-to-use-a-mirror-faster-mirror](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/get-apt-to-use-a-mirror-faster-mirror.md)
-25. [keeping-repos-updated-with-cron](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/keeping-repos-updated-with-cron.md)
-26. [common-log-files](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-monitoring-iii/common-log-files.md)
-27. [what-is-ppa](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/what-is-ppa.md)
-28. [using-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/using-ppas.md)
-29. [removing-ppas](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/removing-ppas.md)
-30. [prevent-updating-a-specific-package-in-debian-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/prevent-updating-a-specific-package-in-debian-systems.md)
-31. [downgrade-a-package-via-apt-get](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/utility-management/downgrade-a-package-via-apt-get.md)
-32. [using-tasksel-for-software-installation](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/using-tasksel-for-software-installation.md)
-33. [removing-old-kernels-in-debian-based-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/removing-old-kernels-in-debian-based-systems.md)
-34. [fixing-locale-issues-in-debian-systems](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/fixing-locale-issues-in-debian-systems.md)
-35. [backporting-on-debian](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/backporting-on-debian.md)
-36. [solving-badsig-gpg-errors](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/debian/solving-badsig-gpg-errors.md)
-37. [change-your-hostname-on-systems-using-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/change-your-hostname-on-systems-using-systemd.md)
-38. [executing-scripts-on-system-boot-using-systemd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/executing-scripts-on-system-boot-using-systemd.md)
-39. [changing-the-tmp-cleanup-frequency](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/changing-the-tmp-cleanup-frequency.md)
-40. [revision-control-of-configuration-files-with-git](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/revision-control-of-configuration-files-with-git.md)
-41. [cpu-benchmark-with-dd](https://github.com/enkidevs/curriculum/tree/master/linux/system-and-package-management/system-recipes/cpu-benchmark-with-dd.md)
+:white_check_mark: All content has been tagged with aspects.
