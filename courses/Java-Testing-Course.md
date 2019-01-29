@@ -9,7 +9,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -25,11 +24,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [junit](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [writing-junit-tests-using-assert](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/writing-junit-tests-using-assert.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [junit-prefer-test-over-extends-testcase](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit-prefer-test-over-extends-testcase.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [test-parameters](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/test-parameters.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [preparing-tests-through-annotations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/preparing-tests-through-annotations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [junit](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [writing-junit-tests-using-assert](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/writing-junit-tests-using-assert.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [junit-prefer-test-over-extends-testcase](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit-prefer-test-over-extends-testcase.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [test-parameters](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/test-parameters.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [preparing-tests-through-annotations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/preparing-tests-through-annotations.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -45,11 +44,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [focus-testing-on-key-areas](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/focus-testing-on-key-areas.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [testing-private-methods-and-fields](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/testing-private-methods-and-fields.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [junit-specifying-file-locations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/junit-specifying-file-locations.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [use-ignore-to-disable-junit-tests](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/use-ignore-to-disable-junit-tests.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [the-robot-utility](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/the-robot-utility.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [focus-testing-on-key-areas](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/focus-testing-on-key-areas.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [testing-private-methods-and-fields](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/testing-private-methods-and-fields.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [junit-specifying-file-locations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/junit-specifying-file-locations.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [use-ignore-to-disable-junit-tests](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/use-ignore-to-disable-junit-tests.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :x: | :x: | :x: |
+| 5 | [the-robot-utility](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/the-robot-utility.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -71,19 +70,44 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in testing.
+**Insights**:
+1. [junit](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in testing.
 :warning: There are no *games* tagged with this aspect in testing.
 ### :muscle: Workout
 > Theory put into practice/that’s how you achieve X points
 
-:warning: There are no *insights* tagged with this aspect in testing.
+**Insights**:
+1. [writing-junit-tests-using-assert](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/writing-junit-tests-using-assert.md)
+2. [junit-prefer-test-over-extends-testcase](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit-prefer-test-over-extends-testcase.md)
+3. [test-parameters](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/test-parameters.md)
+4. [preparing-tests-through-annotations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/preparing-tests-through-annotations.md)
+5. [focus-testing-on-key-areas](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/focus-testing-on-key-areas.md)
+6. [testing-private-methods-and-fields](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/testing-private-methods-and-fields.md)
+7. [junit-specifying-file-locations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/junit-specifying-file-locations.md)
+8. [use-ignore-to-disable-junit-tests](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/use-ignore-to-disable-junit-tests.md)
+9. [the-robot-utility](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/the-robot-utility.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in testing.
 :warning: There are no *games* tagged with this aspect in testing.
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
-:warning: There are no *insights* tagged with this aspect in testing.
+**Insights**:
+1. [writing-junit-tests-using-assert](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/writing-junit-tests-using-assert.md)
+2. [junit-prefer-test-over-extends-testcase](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit-prefer-test-over-extends-testcase.md)
+3. [test-parameters](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/test-parameters.md)
+4. [preparing-tests-through-annotations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/preparing-tests-through-annotations.md)
+5. [focus-testing-on-key-areas](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/focus-testing-on-key-areas.md)
+6. [testing-private-methods-and-fields](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/testing-private-methods-and-fields.md)
+7. [junit-specifying-file-locations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/junit-specifying-file-locations.md)
+8. [use-ignore-to-disable-junit-tests](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/use-ignore-to-disable-junit-tests.md)
+9. [the-robot-utility](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/the-robot-utility.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in testing.
 :warning: There are no *games* tagged with this aspect in testing.
 ### :sparkles: New
@@ -100,14 +124,4 @@
 :warning: There are no *games* tagged with this aspect in testing.
 
 
-### Content without aspects
-1. [junit](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit.md)
-2. [writing-junit-tests-using-assert](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/writing-junit-tests-using-assert.md)
-3. [junit-prefer-test-over-extends-testcase](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/junit-prefer-test-over-extends-testcase.md)
-4. [test-parameters](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/test-parameters.md)
-5. [preparing-tests-through-annotations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-i/preparing-tests-through-annotations.md)
-6. [focus-testing-on-key-areas](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/focus-testing-on-key-areas.md)
-7. [testing-private-methods-and-fields](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/testing-private-methods-and-fields.md)
-8. [junit-specifying-file-locations](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/junit-specifying-file-locations.md)
-9. [use-ignore-to-disable-junit-tests](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/use-ignore-to-disable-junit-tests.md)
-10. [the-robot-utility](https://github.com/enkidevs/curriculum/tree/master/java/testing/testing-ii/the-robot-utility.md)
+:white_check_mark: All content has been tagged with aspects.

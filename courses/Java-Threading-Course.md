@@ -9,7 +9,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -25,11 +24,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [threading](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/threading.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [implementing-the-runnable-interface](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/implementing-the-runnable-interface.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [extending-thread-class](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/extending-thread-class.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [thread-sleep](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/thread-sleep.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [using-thread-join](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/using-thread-join.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [threading](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/threading.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [implementing-the-runnable-interface](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/implementing-the-runnable-interface.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [extending-thread-class](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/extending-thread-class.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [thread-sleep](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/thread-sleep.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [using-thread-join](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/using-thread-join.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -45,10 +44,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [multithreading-use-local-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-use-local-variables.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [multithreading-minimize-locking-scope](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-minimize-locking-scope.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [why-use-volatile-long-or-double](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/why-use-volatile-long-or-double.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [multithreading-use-local-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-use-local-variables.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [multithreading-minimize-locking-scope](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-minimize-locking-scope.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :x: | :x: | :x: |
+| 4 | [why-use-volatile-long-or-double](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/why-use-volatile-long-or-double.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -58,7 +57,7 @@
 
 | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|
-| [thread-safe](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-safe.md) | tetris | :x: | :x: | :x: |
+| [thread-safe](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-safe.md) | tetris | :muscle: workout<br />:squid: deep | :x: | :x: |
 
 #### 3. [synchronization-i](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/README.md)
 
@@ -66,11 +65,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [thread-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/thread-synchronization.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [using-synchronized-statements](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/using-synchronized-statements.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [synchronization-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/synchronization-methods.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [semaphores](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/semaphores.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [monitors](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/monitors.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [thread-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/thread-synchronization.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [using-synchronized-statements](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/using-synchronized-statements.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [synchronization-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/synchronization-methods.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [semaphores](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/semaphores.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [monitors](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/monitors.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -86,11 +85,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [more-on-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/more-on-synchronization.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [declaring-volatile-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/declaring-volatile-variables.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [final-fields-do-not-need-to-be-read-through-synchronized-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/final-fields-do-not-need-to-be-read-through-synchronized-methods.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [thread-interruptions](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/thread-interruptions.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [use-thread-pool-executors](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/use-thread-pool-executors.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [more-on-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/more-on-synchronization.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [declaring-volatile-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/declaring-volatile-variables.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [final-fields-do-not-need-to-be-read-through-synchronized-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/final-fields-do-not-need-to-be-read-through-synchronized-methods.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :x: | :x: | :x: |
+| 4 | [thread-interruptions](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/thread-interruptions.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [use-thread-pool-executors](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/use-thread-pool-executors.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -106,11 +105,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [deadlocks](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlocks.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [deadlock-prevention](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-prevention.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [how-to-avoid-a-deadlock](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/how-to-avoid-a-deadlock.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [deadlock-dynamic-avoidance](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-dynamic-avoidance.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [detection-and-recovery](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/detection-and-recovery.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [deadlocks](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlocks.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [deadlock-prevention](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-prevention.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [how-to-avoid-a-deadlock](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/how-to-avoid-a-deadlock.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [deadlock-dynamic-avoidance](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-dynamic-avoidance.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [detection-and-recovery](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/detection-and-recovery.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -138,15 +137,73 @@
 ### :muscle: Workout
 > Theory put into practice/that’s how you achieve X points
 
-:warning: There are no *insights* tagged with this aspect in threading.
+**Insights**:
+1. [threading](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/threading.md)
+2. [implementing-the-runnable-interface](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/implementing-the-runnable-interface.md)
+3. [extending-thread-class](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/extending-thread-class.md)
+4. [thread-sleep](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/thread-sleep.md)
+5. [using-thread-join](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/using-thread-join.md)
+6. [thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms.md)
+7. [multithreading-use-local-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-use-local-variables.md)
+8. [multithreading-minimize-locking-scope](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-minimize-locking-scope.md)
+9. [why-use-volatile-long-or-double](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/why-use-volatile-long-or-double.md)
+10. [thread-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/thread-synchronization.md)
+11. [using-synchronized-statements](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/using-synchronized-statements.md)
+12. [synchronization-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/synchronization-methods.md)
+13. [semaphores](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/semaphores.md)
+14. [monitors](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/monitors.md)
+15. [more-on-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/more-on-synchronization.md)
+16. [declaring-volatile-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/declaring-volatile-variables.md)
+17. [final-fields-do-not-need-to-be-read-through-synchronized-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/final-fields-do-not-need-to-be-read-through-synchronized-methods.md)
+18. [thread-interruptions](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/thread-interruptions.md)
+19. [use-thread-pool-executors](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/use-thread-pool-executors.md)
+20. [deadlocks](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlocks.md)
+21. [deadlock-prevention](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-prevention.md)
+22. [how-to-avoid-a-deadlock](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/how-to-avoid-a-deadlock.md)
+23. [deadlock-dynamic-avoidance](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-dynamic-avoidance.md)
+24. [detection-and-recovery](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/detection-and-recovery.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in threading.
-:warning: There are no *games* tagged with this aspect in threading.
+**Games**:
+1. [thread-safe](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-safe.md)
+
+
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
-:warning: There are no *insights* tagged with this aspect in threading.
+**Insights**:
+1. [threading](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/threading.md)
+2. [implementing-the-runnable-interface](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/implementing-the-runnable-interface.md)
+3. [extending-thread-class](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/extending-thread-class.md)
+4. [thread-sleep](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/thread-sleep.md)
+5. [using-thread-join](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/using-thread-join.md)
+6. [thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms.md)
+7. [multithreading-use-local-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-use-local-variables.md)
+8. [multithreading-minimize-locking-scope](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-minimize-locking-scope.md)
+9. [why-use-volatile-long-or-double](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/why-use-volatile-long-or-double.md)
+10. [thread-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/thread-synchronization.md)
+11. [using-synchronized-statements](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/using-synchronized-statements.md)
+12. [synchronization-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/synchronization-methods.md)
+13. [semaphores](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/semaphores.md)
+14. [monitors](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/monitors.md)
+15. [more-on-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/more-on-synchronization.md)
+16. [declaring-volatile-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/declaring-volatile-variables.md)
+17. [final-fields-do-not-need-to-be-read-through-synchronized-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/final-fields-do-not-need-to-be-read-through-synchronized-methods.md)
+18. [thread-interruptions](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/thread-interruptions.md)
+19. [use-thread-pool-executors](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/use-thread-pool-executors.md)
+20. [deadlocks](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlocks.md)
+21. [deadlock-prevention](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-prevention.md)
+22. [how-to-avoid-a-deadlock](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/how-to-avoid-a-deadlock.md)
+23. [deadlock-dynamic-avoidance](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-dynamic-avoidance.md)
+24. [detection-and-recovery](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/detection-and-recovery.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in threading.
-:warning: There are no *games* tagged with this aspect in threading.
+**Games**:
+1. [thread-safe](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-safe.md)
+
+
 ### :sparkles: New
 > Recently added/gained traction feature
 
@@ -161,29 +218,4 @@
 :warning: There are no *games* tagged with this aspect in threading.
 
 
-### Content without aspects
-1. [threading](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/threading.md)
-2. [implementing-the-runnable-interface](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/implementing-the-runnable-interface.md)
-3. [extending-thread-class](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/extending-thread-class.md)
-4. [thread-sleep](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/thread-sleep.md)
-5. [using-thread-join](https://github.com/enkidevs/curriculum/tree/master/java/threading/threading/using-thread-join.md)
-6. [thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-sleep-and-thread-yield-do-not-have-synchronization-mechanisms.md)
-7. [multithreading-use-local-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-use-local-variables.md)
-8. [multithreading-minimize-locking-scope](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/multithreading-minimize-locking-scope.md)
-9. [why-use-volatile-long-or-double](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/why-use-volatile-long-or-double.md)
-10. [thread-safe](https://github.com/enkidevs/curriculum/tree/master/java/threading/multithreading/thread-safe.md)
-11. [thread-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/thread-synchronization.md)
-12. [using-synchronized-statements](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/using-synchronized-statements.md)
-13. [synchronization-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/synchronization-methods.md)
-14. [semaphores](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/semaphores.md)
-15. [monitors](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-i/monitors.md)
-16. [more-on-synchronization](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/more-on-synchronization.md)
-17. [declaring-volatile-variables](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/declaring-volatile-variables.md)
-18. [final-fields-do-not-need-to-be-read-through-synchronized-methods](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/final-fields-do-not-need-to-be-read-through-synchronized-methods.md)
-19. [thread-interruptions](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/thread-interruptions.md)
-20. [use-thread-pool-executors](https://github.com/enkidevs/curriculum/tree/master/java/threading/synchronization-ii/use-thread-pool-executors.md)
-21. [deadlocks](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlocks.md)
-22. [deadlock-prevention](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-prevention.md)
-23. [how-to-avoid-a-deadlock](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/how-to-avoid-a-deadlock.md)
-24. [deadlock-dynamic-avoidance](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/deadlock-dynamic-avoidance.md)
-25. [detection-and-recovery](https://github.com/enkidevs/curriculum/tree/master/java/threading/deadlocks/detection-and-recovery.md)
+:white_check_mark: All content has been tagged with aspects.

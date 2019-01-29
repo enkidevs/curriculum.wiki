@@ -9,7 +9,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -25,11 +24,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/what-is-java.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [why-should-i-learn-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/why-should-i-learn-java.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [java-versions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/java-versions.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [java-hello-world](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/java-hello-world.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [compiling-and-running-java-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/compiling-and-running-java-code.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/what-is-java.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [why-should-i-learn-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/why-should-i-learn-java.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [java-versions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/java-versions.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [java-hello-world](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/java-hello-world.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [compiling-and-running-java-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/compiling-and-running-java-code.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -45,11 +44,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [java-identifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-identifiers.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [java-primitives](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-primitives.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [java-strings](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-strings.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [functions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/functions.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [packages](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/packages.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [java-identifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-identifiers.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [java-primitives](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-primitives.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [java-strings](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/java-strings.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [functions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/functions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [packages](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/packages.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -65,11 +64,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [difference-between-jre-and-jdk](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/difference-between-jre-and-jdk.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [different-types-of-variables-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/different-types-of-variables-in-java.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [constant-notation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/constant-notation.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [ternary-operator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/ternary-operator.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [use-meaningful-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/use-meaningful-names.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [difference-between-jre-and-jdk](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/difference-between-jre-and-jdk.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 2 | [different-types-of-variables-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/different-types-of-variables-in-java.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 3 | [constant-notation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/constant-notation.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 4 | [ternary-operator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/ternary-operator.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [use-meaningful-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/use-meaningful-names.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -85,11 +84,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [equals-operation-on-different-data-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/equals-operation-on-different-data-types.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [from-is-included-while-to-is-excluded](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/from-is-included-while-to-is-excluded.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [multiple-relational-operators](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/multiple-relational-operators.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [prefix-and-postfix-of-increment-operators](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/prefix-and-postfix-of-increment-operators.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [use-varargs-when-unsure-about-the-number-of-parameters](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/use-varargs-when-unsure-about-the-number-of-parameters.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [equals-operation-on-different-data-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/equals-operation-on-different-data-types.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
+| 2 | [from-is-included-while-to-is-excluded](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/from-is-included-while-to-is-excluded.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 3 | [multiple-relational-operators](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/multiple-relational-operators.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 4 | [prefix-and-postfix-of-increment-operators](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/prefix-and-postfix-of-increment-operators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [use-varargs-when-unsure-about-the-number-of-parameters](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/use-varargs-when-unsure-about-the-number-of-parameters.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -105,11 +104,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [use-comments-to-explain-the-purpose-of-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/use-comments-to-explain-the-purpose-of-code.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [avoid-excessively-long-comments](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-excessively-long-comments.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [avoid-similar-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-similar-names.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [avoid-synonyms-when-naming](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-synonyms-when-naming.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [follow-existing-project-naming-conventions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/follow-existing-project-naming-conventions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [use-comments-to-explain-the-purpose-of-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/use-comments-to-explain-the-purpose-of-code.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 2 | [avoid-excessively-long-comments](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-excessively-long-comments.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 3 | [avoid-similar-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-similar-names.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 4 | [avoid-synonyms-when-naming](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-synonyms-when-naming.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 5 | [follow-existing-project-naming-conventions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/follow-existing-project-naming-conventions.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -119,7 +118,7 @@
 
 | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|
-| [java-8](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/java-8.md) | tetris | :x: | :x: | :x: |
+| [java-8](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/java-8.md) | tetris | :baby: introduction<br />:sparkles: new | :x: | :x: |
 
 #### 6. [tips-ii](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/README.md)
 
@@ -127,11 +126,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [always-specify-type-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/always-specify-type-parameter.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [common-mistake-on-switch-statements](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/common-mistake-on-switch-statements.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [how-range-operations-work](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/how-range-operations-work.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [short-circuit-evaluation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/short-circuit-evaluation.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [there-is-no-such-thing-as-pass-by-reference-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/there-is-no-such-thing-as-pass-by-reference-in-java.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [always-specify-type-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/always-specify-type-parameter.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 2 | [common-mistake-on-switch-statements](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/common-mistake-on-switch-statements.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [how-range-operations-work](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/how-range-operations-work.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [short-circuit-evaluation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/short-circuit-evaluation.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [there-is-no-such-thing-as-pass-by-reference-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/there-is-no-such-thing-as-pass-by-reference-in-java.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -147,11 +146,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-trade-off-between-short-and-descriptive-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/the-trade-off-between-short-and-descriptive-names.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 2 | [supply-tostring-in-all-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/supply-tostring-in-all-classes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [package-naming-conventions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/package-naming-conventions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [calling-one-constructor-from-another](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/calling-one-constructor-from-another.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [avoid-using-static-variables](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/avoid-using-static-variables.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [the-trade-off-between-short-and-descriptive-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/the-trade-off-between-short-and-descriptive-names.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [supply-tostring-in-all-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/supply-tostring-in-all-classes.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [package-naming-conventions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/package-naming-conventions.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 4 | [calling-one-constructor-from-another](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/calling-one-constructor-from-another.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 5 | [avoid-using-static-variables](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/avoid-using-static-variables.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -167,11 +166,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [updating-interfaces-by-using-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/updating-interfaces-by-using-default-methods.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [instance-methods-are-preferred-over-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/instance-methods-are-preferred-over-default-methods.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [using-static-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/using-static-fields.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [using-inner-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/using-inner-classes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [an-interface-s-methods-do-not-need-to-be-declared-as-public](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/an-interface-s-methods-do-not-need-to-be-declared-as-public.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [updating-interfaces-by-using-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/updating-interfaces-by-using-default-methods.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [instance-methods-are-preferred-over-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/instance-methods-are-preferred-over-default-methods.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 3 | [using-static-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/using-static-fields.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [using-inner-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/using-inner-classes.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [an-interface-s-methods-do-not-need-to-be-declared-as-public](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/an-interface-s-methods-do-not-need-to-be-declared-as-public.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -187,11 +186,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [two-ways-to-use-an-iterator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/two-ways-to-use-an-iterator.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [iterate-without-an-index](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/iterate-without-an-index.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [double-brace-initialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/double-brace-initialization.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [diamond-operator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/diamond-operator.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [implementing-the-comparable-interface-to-give-objects-a-natural-order](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/implementing-the-comparable-interface-to-give-objects-a-natural-order.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [two-ways-to-use-an-iterator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/two-ways-to-use-an-iterator.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [iterate-without-an-index](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/iterate-without-an-index.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 3 | [double-brace-initialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/double-brace-initialization.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [diamond-operator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/diamond-operator.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [implementing-the-comparable-interface-to-give-objects-a-natural-order](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/implementing-the-comparable-interface-to-give-objects-a-natural-order.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -207,11 +206,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [java-memory-management](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/java-memory-management.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [distinction-between-stack-and-heap-memory](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/distinction-between-stack-and-heap-memory.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [only-objects-that-are-not-referenced-are-to-be-garbage-collected](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/only-objects-that-are-not-referenced-are-to-be-garbage-collected.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [stop-the-world-and-garbage-collection](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/stop-the-world-and-garbage-collection.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [why-java-does-not-have-sizeof-like-c-c](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/why-java-does-not-have-sizeof-like-c-c.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [java-memory-management](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/java-memory-management.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [distinction-between-stack-and-heap-memory](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/distinction-between-stack-and-heap-memory.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | :x: | :x: | :x: | :x: | :x: |
+| 3 | [only-objects-that-are-not-referenced-are-to-be-garbage-collected](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/only-objects-that-are-not-referenced-are-to-be-garbage-collected.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
+| 4 | [stop-the-world-and-garbage-collection](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/stop-the-world-and-garbage-collection.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [why-java-does-not-have-sizeof-like-c-c](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/why-java-does-not-have-sizeof-like-c-c.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -227,11 +226,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-a-class](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-a-class.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [what-is-an-object](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-an-object.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [inheritance](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/inheritance.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [polymorphism](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/polymorphism.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [java-interfaces](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/java-interfaces.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-a-class](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-a-class.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [what-is-an-object](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-an-object.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [inheritance](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/inheritance.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [polymorphism](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/polymorphism.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [java-interfaces](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/java-interfaces.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -247,12 +246,12 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [java-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/java-modifiers.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [default-and-public-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/default-and-public-modifiers.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [the-private-and-protected-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-private-and-protected-modifiers.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-static-modifier](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-static-modifier.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [the-final-modifier](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-final-modifier.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 6 | [encapsulation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/encapsulation.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [java-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/java-modifiers.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [default-and-public-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/default-and-public-modifiers.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [the-private-and-protected-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-private-and-protected-modifiers.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-static-modifier](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-static-modifier.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [the-final-modifier](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-final-modifier.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [encapsulation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/encapsulation.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -268,11 +267,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [loose-and-tight-coupling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/loose-and-tight-coupling.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [cohesion](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/cohesion.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [do-not-return-references-to-private-mutable-class-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/do-not-return-references-to-private-mutable-class-members.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [using-an-interface-as-a-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/using-an-interface-as-a-parameter.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [default-constructors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/default-constructors.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [loose-and-tight-coupling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/loose-and-tight-coupling.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [cohesion](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/cohesion.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [do-not-return-references-to-private-mutable-class-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/do-not-return-references-to-private-mutable-class-members.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [using-an-interface-as-a-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/using-an-interface-as-a-parameter.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [default-constructors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/default-constructors.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -288,11 +287,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [uses-of-the-final-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/uses-of-the-final-keyword.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [sibling-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/sibling-classes.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [utility-classes-and-static-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/utility-classes-and-static-methods.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [use-a-copy-constructor-for-non-immutable-objects](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/use-a-copy-constructor-for-non-immutable-objects.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [be-as-specific-as-possible-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/be-as-specific-as-possible-when-catching-exceptions.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [uses-of-the-final-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/uses-of-the-final-keyword.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [sibling-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/sibling-classes.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 3 | [utility-classes-and-static-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/utility-classes-and-static-methods.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [use-a-copy-constructor-for-non-immutable-objects](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/use-a-copy-constructor-for-non-immutable-objects.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [be-as-specific-as-possible-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/be-as-specific-as-possible-when-catching-exceptions.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -308,11 +307,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [catch-multiple-exceptions-in-a-single-catch-block](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/catch-multiple-exceptions-in-a-single-catch-block.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [avoid-empty-catch-blocks](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/avoid-empty-catch-blocks.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [creating-new-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/creating-new-exceptions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [throwing-an-exception](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/throwing-an-exception.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [the-distinction-between-checked-and-unchecked-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/the-distinction-between-checked-and-unchecked-exceptions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [catch-multiple-exceptions-in-a-single-catch-block](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/catch-multiple-exceptions-in-a-single-catch-block.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 2 | [avoid-empty-catch-blocks](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/avoid-empty-catch-blocks.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 3 | [creating-new-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/creating-new-exceptions.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 4 | [throwing-an-exception](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/throwing-an-exception.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 5 | [the-distinction-between-checked-and-unchecked-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/the-distinction-between-checked-and-unchecked-exceptions.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -328,11 +327,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [avoid-unnecessary-exception-handling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/avoid-unnecessary-exception-handling.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [use-descriptive-error-messages-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-descriptive-error-messages-when-catching-exceptions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [retrieving-the-cause-of-an-exception](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/retrieving-the-cause-of-an-exception.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [throwing-chained-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/throwing-chained-exceptions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [use-standard-exceptions-when-possible](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-standard-exceptions-when-possible.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [avoid-unnecessary-exception-handling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/avoid-unnecessary-exception-handling.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 2 | [use-descriptive-error-messages-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-descriptive-error-messages-when-catching-exceptions.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 3 | [retrieving-the-cause-of-an-exception](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/retrieving-the-cause-of-an-exception.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
+| 4 | [throwing-chained-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/throwing-chained-exceptions.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 5 | [use-standard-exceptions-when-possible](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-standard-exceptions-when-possible.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -348,11 +347,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [singleton-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/singleton-pattern.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [static-factory-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/static-factory-methods.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [facade-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/facade-pattern.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [don-t-repeat-yourself-dry-principle](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/don-t-repeat-yourself-dry-principle.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [hashing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/hashing.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [singleton-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/singleton-pattern.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 2 | [static-factory-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/static-factory-methods.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 3 | [facade-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/facade-pattern.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [don-t-repeat-yourself-dry-principle](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/don-t-repeat-yourself-dry-principle.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 5 | [hashing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/hashing.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -368,11 +367,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [converting-stack-trace-to-a-string](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/converting-stack-trace-to-a-string.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [getting-time-based-on-time-zones](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/getting-time-based-on-time-zones.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [measuring-time](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/measuring-time.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [use-locale-class-for-internationalisation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/use-locale-class-for-internationalisation.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [most-common-reason-behind-stack-overflow-error](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/most-common-reason-behind-stack-overflow-error.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [converting-stack-trace-to-a-string](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/converting-stack-trace-to-a-string.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 2 | [getting-time-based-on-time-zones](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/getting-time-based-on-time-zones.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [measuring-time](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/measuring-time.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [use-locale-class-for-internationalisation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/use-locale-class-for-internationalisation.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 5 | [most-common-reason-behind-stack-overflow-error](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/most-common-reason-behind-stack-overflow-error.md) | :white_check_mark: | :squid: deep | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -388,9 +387,9 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [limit-accessibility-of-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/limit-accessibility-of-fields.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [private-constructors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/private-constructors.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [the-distinction-between-overloading-and-overriding-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/the-distinction-between-overloading-and-overriding-methods.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [limit-accessibility-of-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/limit-accessibility-of-fields.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [private-constructors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/private-constructors.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 3 | [the-distinction-between-overloading-and-overriding-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/the-distinction-between-overloading-and-overriding-methods.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -406,11 +405,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [compare-classes-and-not-class-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/compare-classes-and-not-class-names.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [the-abstract-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/the-abstract-keyword.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [abstract-classes-can-have-static-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/abstract-classes-can-have-static-members.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [abstract-class-vs-interface-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/abstract-class-vs-interface-in-java.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [template-methods-in-abstract-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/template-methods-in-abstract-classes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [compare-classes-and-not-class-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/compare-classes-and-not-class-names.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [the-abstract-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/the-abstract-keyword.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [abstract-classes-can-have-static-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/abstract-classes-can-have-static-members.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 4 | [abstract-class-vs-interface-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/abstract-class-vs-interface-in-java.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 5 | [template-methods-in-abstract-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/template-methods-in-abstract-classes.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -426,11 +425,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [defining-static-methods-within-an-interface](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/defining-static-methods-within-an-interface.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [fields-with-java-reflection-api](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/fields-with-java-reflection-api.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [floating-garbage-and-how-to-deal-with-it](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/floating-garbage-and-how-to-deal-with-it.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [increase-permgen-space-as-to-avoid-outofmemory-errors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/increase-permgen-space-as-to-avoid-outofmemory-errors.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [creating-a-defensive-copy-of-an-object-to-guarantee-immutability](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/creating-a-defensive-copy-of-an-object-to-guarantee-immutability.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [defining-static-methods-within-an-interface](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/defining-static-methods-within-an-interface.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [fields-with-java-reflection-api](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/fields-with-java-reflection-api.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [floating-garbage-and-how-to-deal-with-it](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/floating-garbage-and-how-to-deal-with-it.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 4 | [increase-permgen-space-as-to-avoid-outofmemory-errors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/increase-permgen-space-as-to-avoid-outofmemory-errors.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [creating-a-defensive-copy-of-an-object-to-guarantee-immutability](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/creating-a-defensive-copy-of-an-object-to-guarantee-immutability.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -446,11 +445,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-serialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/what-is-serialization.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [serializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serializing.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [deserializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/deserializing.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [serial-version-u-i-d](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serial-version-u-i-d.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [checking-if-a-class-is-serializable](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/checking-if-a-class-is-serializable.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [what-is-serialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/what-is-serialization.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [serializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serializing.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [deserializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/deserializing.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [serial-version-u-i-d](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serial-version-u-i-d.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [checking-if-a-class-is-serializable](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/checking-if-a-class-is-serializable.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -466,11 +465,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [java-8-lambda-expressions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/java-8-lambda-expressions.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [use-lazy-initialization-to-defer-creating-an-object-until-it-s-used](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/use-lazy-initialization-to-defer-creating-an-object-until-it-s-used.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [prevent-exceptions-while-logging-data](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/prevent-exceptions-while-logging-data.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [throwing-proper-exceptions-for-unfinished-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/throwing-proper-exceptions-for-unfinished-code.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [generating-a-compact-java-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/generating-a-compact-java-code.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [java-8-lambda-expressions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/java-8-lambda-expressions.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:sparkles: new | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [use-lazy-initialization-to-defer-creating-an-object-until-it-s-used](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/use-lazy-initialization-to-defer-creating-an-object-until-it-s-used.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 3 | [prevent-exceptions-while-logging-data](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/prevent-exceptions-while-logging-data.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 4 | [throwing-proper-exceptions-for-unfinished-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/throwing-proper-exceptions-for-unfinished-code.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 5 | [generating-a-compact-java-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/generating-a-compact-java-code.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -486,9 +485,9 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-are-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/what-are-annotations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [retention-and-inherited-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/retention-and-inherited-annotations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [variable-argument-function](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/variable-argument-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-are-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/what-are-annotations.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [retention-and-inherited-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/retention-and-inherited-annotations.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [variable-argument-function](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/variable-argument-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -504,11 +503,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [use-override-to-explicitly-indicate-that-a-method-has-been-overridden](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-override-to-explicitly-indicate-that-a-method-has-been-overridden.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 3 | [the-distinction-between-checked-and-unchecked-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/the-distinction-between-checked-and-unchecked-exceptions.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 4 | [using-super-to-access-overriden-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/using-super-to-access-overriden-methods.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 5 | [specifying-an-annotation-retention-policy](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/specifying-an-annotation-retention-policy.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
+| 1 | [use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 2 | [use-override-to-explicitly-indicate-that-a-method-has-been-overridden](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-override-to-explicitly-indicate-that-a-method-has-been-overridden.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 3 | [the-distinction-between-checked-and-unchecked-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/the-distinction-between-checked-and-unchecked-exceptions.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 4 | [using-super-to-access-overriden-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/using-super-to-access-overriden-methods.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 5 | [specifying-an-annotation-retention-policy](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/specifying-an-annotation-retention-policy.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -524,11 +523,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [declaring-repeatable-annotation-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/declaring-repeatable-annotation-types.md) | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: |
-| 2 | [including-annotations-in-javadoc](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/including-annotations-in-javadoc.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [restricting-an-annotation-s-application-by-using-target](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/restricting-an-annotation-s-application-by-using-target.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [suppressing-warnings-using-suppresswarnings](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/suppressing-warnings-using-suppresswarnings.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [using-the-deprecated-annotation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/using-the-deprecated-annotation.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [declaring-repeatable-annotation-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/declaring-repeatable-annotation-types.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:sparkles: new | :x: | :x: | :x: | :x: | :x: |
+| 2 | [including-annotations-in-javadoc](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/including-annotations-in-javadoc.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [restricting-an-annotation-s-application-by-using-target](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/restricting-an-annotation-s-application-by-using-target.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [suppressing-warnings-using-suppresswarnings](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/suppressing-warnings-using-suppresswarnings.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [using-the-deprecated-annotation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/using-the-deprecated-annotation.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -550,36 +549,7 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in fundamentals.
-:warning: There are no *exercises* tagged with this aspect in fundamentals.
-:warning: There are no *games* tagged with this aspect in fundamentals.
-### :muscle: Workout
-> Theory put into practice/that’s how you achieve X points
-
-:warning: There are no *insights* tagged with this aspect in fundamentals.
-:warning: There are no *exercises* tagged with this aspect in fundamentals.
-:warning: There are no *games* tagged with this aspect in fundamentals.
-### :squid: Deep
-> Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
-
-:warning: There are no *insights* tagged with this aspect in fundamentals.
-:warning: There are no *exercises* tagged with this aspect in fundamentals.
-:warning: There are no *games* tagged with this aspect in fundamentals.
-### :sparkles: New
-> Recently added/gained traction feature
-
-:warning: There are no *insights* tagged with this aspect in fundamentals.
-:warning: There are no *exercises* tagged with this aspect in fundamentals.
-:warning: There are no *games* tagged with this aspect in fundamentals.
-### :crystal_ball: Obscura
-> Stories, obscure details that don’t specifically relate to a learning objective
-
-:warning: There are no *insights* tagged with this aspect in fundamentals.
-:warning: There are no *exercises* tagged with this aspect in fundamentals.
-:warning: There are no *games* tagged with this aspect in fundamentals.
-
-
-### Content without aspects
+**Insights**:
 1. [what-is-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/what-is-java.md)
 2. [why-should-i-learn-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/why-should-i-learn-java.md)
 3. [java-versions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/java-versions.md)
@@ -605,106 +575,236 @@
 23. [avoid-similar-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-similar-names.md)
 24. [avoid-synonyms-when-naming](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-synonyms-when-naming.md)
 25. [follow-existing-project-naming-conventions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/follow-existing-project-naming-conventions.md)
-26. [java-8](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/java-8.md)
-27. [always-specify-type-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/always-specify-type-parameter.md)
-28. [common-mistake-on-switch-statements](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/common-mistake-on-switch-statements.md)
-29. [how-range-operations-work](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/how-range-operations-work.md)
-30. [short-circuit-evaluation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/short-circuit-evaluation.md)
-31. [there-is-no-such-thing-as-pass-by-reference-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/there-is-no-such-thing-as-pass-by-reference-in-java.md)
-32. [the-trade-off-between-short-and-descriptive-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/the-trade-off-between-short-and-descriptive-names.md)
-33. [supply-tostring-in-all-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/supply-tostring-in-all-classes.md)
-34. [package-naming-conventions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/package-naming-conventions.md)
-35. [calling-one-constructor-from-another](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/calling-one-constructor-from-another.md)
-36. [avoid-using-static-variables](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/avoid-using-static-variables.md)
-37. [updating-interfaces-by-using-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/updating-interfaces-by-using-default-methods.md)
-38. [instance-methods-are-preferred-over-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/instance-methods-are-preferred-over-default-methods.md)
-39. [using-static-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/using-static-fields.md)
-40. [using-inner-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/using-inner-classes.md)
-41. [an-interface-s-methods-do-not-need-to-be-declared-as-public](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/an-interface-s-methods-do-not-need-to-be-declared-as-public.md)
-42. [two-ways-to-use-an-iterator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/two-ways-to-use-an-iterator.md)
-43. [iterate-without-an-index](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/iterate-without-an-index.md)
-44. [double-brace-initialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/double-brace-initialization.md)
-45. [diamond-operator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/diamond-operator.md)
-46. [implementing-the-comparable-interface-to-give-objects-a-natural-order](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/implementing-the-comparable-interface-to-give-objects-a-natural-order.md)
-47. [java-memory-management](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/java-memory-management.md)
-48. [distinction-between-stack-and-heap-memory](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/distinction-between-stack-and-heap-memory.md)
-49. [only-objects-that-are-not-referenced-are-to-be-garbage-collected](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/only-objects-that-are-not-referenced-are-to-be-garbage-collected.md)
-50. [stop-the-world-and-garbage-collection](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/stop-the-world-and-garbage-collection.md)
-51. [why-java-does-not-have-sizeof-like-c-c](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/why-java-does-not-have-sizeof-like-c-c.md)
-52. [what-is-a-class](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-a-class.md)
-53. [what-is-an-object](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-an-object.md)
-54. [inheritance](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/inheritance.md)
-55. [polymorphism](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/polymorphism.md)
-56. [java-interfaces](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/java-interfaces.md)
-57. [java-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/java-modifiers.md)
-58. [default-and-public-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/default-and-public-modifiers.md)
-59. [the-private-and-protected-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-private-and-protected-modifiers.md)
-60. [the-static-modifier](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-static-modifier.md)
-61. [the-final-modifier](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-final-modifier.md)
-62. [encapsulation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/encapsulation.md)
-63. [loose-and-tight-coupling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/loose-and-tight-coupling.md)
-64. [cohesion](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/cohesion.md)
-65. [do-not-return-references-to-private-mutable-class-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/do-not-return-references-to-private-mutable-class-members.md)
-66. [using-an-interface-as-a-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/using-an-interface-as-a-parameter.md)
-67. [default-constructors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/default-constructors.md)
-68. [uses-of-the-final-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/uses-of-the-final-keyword.md)
-69. [sibling-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/sibling-classes.md)
-70. [utility-classes-and-static-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/utility-classes-and-static-methods.md)
-71. [use-a-copy-constructor-for-non-immutable-objects](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/use-a-copy-constructor-for-non-immutable-objects.md)
-72. [be-as-specific-as-possible-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/be-as-specific-as-possible-when-catching-exceptions.md)
-73. [catch-multiple-exceptions-in-a-single-catch-block](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/catch-multiple-exceptions-in-a-single-catch-block.md)
-74. [avoid-empty-catch-blocks](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/avoid-empty-catch-blocks.md)
-75. [creating-new-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/creating-new-exceptions.md)
-76. [throwing-an-exception](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/throwing-an-exception.md)
-77. [the-distinction-between-checked-and-unchecked-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/the-distinction-between-checked-and-unchecked-exceptions.md)
-78. [avoid-unnecessary-exception-handling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/avoid-unnecessary-exception-handling.md)
-79. [use-descriptive-error-messages-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-descriptive-error-messages-when-catching-exceptions.md)
-80. [retrieving-the-cause-of-an-exception](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/retrieving-the-cause-of-an-exception.md)
-81. [throwing-chained-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/throwing-chained-exceptions.md)
-82. [use-standard-exceptions-when-possible](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-standard-exceptions-when-possible.md)
-83. [singleton-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/singleton-pattern.md)
-84. [static-factory-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/static-factory-methods.md)
-85. [facade-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/facade-pattern.md)
-86. [don-t-repeat-yourself-dry-principle](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/don-t-repeat-yourself-dry-principle.md)
-87. [hashing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/hashing.md)
-88. [converting-stack-trace-to-a-string](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/converting-stack-trace-to-a-string.md)
-89. [getting-time-based-on-time-zones](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/getting-time-based-on-time-zones.md)
-90. [measuring-time](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/measuring-time.md)
-91. [use-locale-class-for-internationalisation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/use-locale-class-for-internationalisation.md)
-92. [most-common-reason-behind-stack-overflow-error](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/most-common-reason-behind-stack-overflow-error.md)
-93. [limit-accessibility-of-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/limit-accessibility-of-fields.md)
-94. [private-constructors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/private-constructors.md)
-95. [the-distinction-between-overloading-and-overriding-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/the-distinction-between-overloading-and-overriding-methods.md)
-96. [compare-classes-and-not-class-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/compare-classes-and-not-class-names.md)
-97. [the-abstract-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/the-abstract-keyword.md)
-98. [abstract-classes-can-have-static-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/abstract-classes-can-have-static-members.md)
-99. [abstract-class-vs-interface-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/abstract-class-vs-interface-in-java.md)
-100. [template-methods-in-abstract-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/template-methods-in-abstract-classes.md)
-101. [defining-static-methods-within-an-interface](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/defining-static-methods-within-an-interface.md)
-102. [fields-with-java-reflection-api](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/fields-with-java-reflection-api.md)
-103. [floating-garbage-and-how-to-deal-with-it](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/floating-garbage-and-how-to-deal-with-it.md)
-104. [increase-permgen-space-as-to-avoid-outofmemory-errors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/increase-permgen-space-as-to-avoid-outofmemory-errors.md)
-105. [creating-a-defensive-copy-of-an-object-to-guarantee-immutability](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/creating-a-defensive-copy-of-an-object-to-guarantee-immutability.md)
-106. [what-is-serialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/what-is-serialization.md)
-107. [serializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serializing.md)
-108. [deserializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/deserializing.md)
-109. [serial-version-u-i-d](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serial-version-u-i-d.md)
-110. [checking-if-a-class-is-serializable](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/checking-if-a-class-is-serializable.md)
-111. [java-8-lambda-expressions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/java-8-lambda-expressions.md)
-112. [use-lazy-initialization-to-defer-creating-an-object-until-it-s-used](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/use-lazy-initialization-to-defer-creating-an-object-until-it-s-used.md)
-113. [prevent-exceptions-while-logging-data](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/prevent-exceptions-while-logging-data.md)
-114. [throwing-proper-exceptions-for-unfinished-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/throwing-proper-exceptions-for-unfinished-code.md)
-115. [generating-a-compact-java-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/generating-a-compact-java-code.md)
-116. [what-are-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/what-are-annotations.md)
-117. [retention-and-inherited-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/retention-and-inherited-annotations.md)
-118. [variable-argument-function](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/variable-argument-function.md)
-119. [use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method.md)
-120. [use-override-to-explicitly-indicate-that-a-method-has-been-overridden](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-override-to-explicitly-indicate-that-a-method-has-been-overridden.md)
-121. [the-distinction-between-checked-and-unchecked-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/the-distinction-between-checked-and-unchecked-exceptions.md)
-122. [using-super-to-access-overriden-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/using-super-to-access-overriden-methods.md)
-123. [specifying-an-annotation-retention-policy](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/specifying-an-annotation-retention-policy.md)
-124. [declaring-repeatable-annotation-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/declaring-repeatable-annotation-types.md)
-125. [including-annotations-in-javadoc](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/including-annotations-in-javadoc.md)
-126. [restricting-an-annotation-s-application-by-using-target](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/restricting-an-annotation-s-application-by-using-target.md)
-127. [suppressing-warnings-using-suppresswarnings](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/suppressing-warnings-using-suppresswarnings.md)
-128. [using-the-deprecated-annotation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/using-the-deprecated-annotation.md)
+26. [common-mistake-on-switch-statements](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/common-mistake-on-switch-statements.md)
+27. [how-range-operations-work](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/how-range-operations-work.md)
+28. [the-trade-off-between-short-and-descriptive-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/the-trade-off-between-short-and-descriptive-names.md)
+29. [package-naming-conventions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/package-naming-conventions.md)
+30. [using-static-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/using-static-fields.md)
+31. [using-inner-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/using-inner-classes.md)
+32. [an-interface-s-methods-do-not-need-to-be-declared-as-public](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/an-interface-s-methods-do-not-need-to-be-declared-as-public.md)
+33. [two-ways-to-use-an-iterator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/two-ways-to-use-an-iterator.md)
+34. [iterate-without-an-index](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/iterate-without-an-index.md)
+35. [diamond-operator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/diamond-operator.md)
+36. [distinction-between-stack-and-heap-memory](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/distinction-between-stack-and-heap-memory.md)
+37. [only-objects-that-are-not-referenced-are-to-be-garbage-collected](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/only-objects-that-are-not-referenced-are-to-be-garbage-collected.md)
+38. [what-is-a-class](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-a-class.md)
+39. [what-is-an-object](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/what-is-an-object.md)
+40. [inheritance](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/inheritance.md)
+41. [polymorphism](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/polymorphism.md)
+42. [java-interfaces](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/java-interfaces.md)
+43. [java-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/java-modifiers.md)
+44. [default-and-public-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/default-and-public-modifiers.md)
+45. [the-private-and-protected-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-private-and-protected-modifiers.md)
+46. [the-static-modifier](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-static-modifier.md)
+47. [the-final-modifier](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-final-modifier.md)
+48. [encapsulation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/encapsulation.md)
+49. [loose-and-tight-coupling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/loose-and-tight-coupling.md)
+50. [cohesion](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/cohesion.md)
+51. [default-constructors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/default-constructors.md)
+52. [be-as-specific-as-possible-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/be-as-specific-as-possible-when-catching-exceptions.md)
+53. [catch-multiple-exceptions-in-a-single-catch-block](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/catch-multiple-exceptions-in-a-single-catch-block.md)
+54. [creating-new-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/creating-new-exceptions.md)
+55. [throwing-an-exception](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/throwing-an-exception.md)
+56. [the-distinction-between-checked-and-unchecked-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/the-distinction-between-checked-and-unchecked-exceptions.md)
+57. [use-descriptive-error-messages-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-descriptive-error-messages-when-catching-exceptions.md)
+58. [retrieving-the-cause-of-an-exception](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/retrieving-the-cause-of-an-exception.md)
+59. [use-standard-exceptions-when-possible](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-standard-exceptions-when-possible.md)
+60. [don-t-repeat-yourself-dry-principle](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/don-t-repeat-yourself-dry-principle.md)
+61. [measuring-time](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/measuring-time.md)
+62. [limit-accessibility-of-fields](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/limit-accessibility-of-fields.md)
+63. [private-constructors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/private-constructors.md)
+64. [the-distinction-between-overloading-and-overriding-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-interface-tips/the-distinction-between-overloading-and-overriding-methods.md)
+65. [the-abstract-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/the-abstract-keyword.md)
+66. [abstract-classes-can-have-static-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/abstract-classes-can-have-static-members.md)
+67. [abstract-class-vs-interface-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/abstract-class-vs-interface-in-java.md)
+68. [template-methods-in-abstract-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/template-methods-in-abstract-classes.md)
+69. [defining-static-methods-within-an-interface](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/defining-static-methods-within-an-interface.md)
+70. [what-is-serialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/what-is-serialization.md)
+71. [throwing-proper-exceptions-for-unfinished-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/throwing-proper-exceptions-for-unfinished-code.md)
+72. [what-are-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/what-are-annotations.md)
+73. [variable-argument-function](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/variable-argument-function.md)
+74. [use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method.md)
+75. [use-override-to-explicitly-indicate-that-a-method-has-been-overridden](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-override-to-explicitly-indicate-that-a-method-has-been-overridden.md)
+76. [the-distinction-between-checked-and-unchecked-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/the-distinction-between-checked-and-unchecked-exceptions.md)
+77. [using-super-to-access-overriden-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/using-super-to-access-overriden-methods.md)
+78. [including-annotations-in-javadoc](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/including-annotations-in-javadoc.md)
+79. [restricting-an-annotation-s-application-by-using-target](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/restricting-an-annotation-s-application-by-using-target.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in fundamentals.
+**Games**:
+1. [java-8](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/java-8.md)
+
+
+### :muscle: Workout
+> Theory put into practice/that’s how you achieve X points
+
+**Insights**:
+1. [functions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/java-basics/functions.md)
+2. [ternary-operator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/ternary-operator.md)
+3. [equals-operation-on-different-data-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/equals-operation-on-different-data-types.md)
+4. [use-varargs-when-unsure-about-the-number-of-parameters](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/use-varargs-when-unsure-about-the-number-of-parameters.md)
+5. [always-specify-type-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/always-specify-type-parameter.md)
+6. [supply-tostring-in-all-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/supply-tostring-in-all-classes.md)
+7. [avoid-using-static-variables](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/avoid-using-static-variables.md)
+8. [updating-interfaces-by-using-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/updating-interfaces-by-using-default-methods.md)
+9. [instance-methods-are-preferred-over-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/instance-methods-are-preferred-over-default-methods.md)
+10. [java-memory-management](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/java-memory-management.md)
+11. [only-objects-that-are-not-referenced-are-to-be-garbage-collected](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/only-objects-that-are-not-referenced-are-to-be-garbage-collected.md)
+12. [stop-the-world-and-garbage-collection](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/stop-the-world-and-garbage-collection.md)
+13. [inheritance](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/inheritance.md)
+14. [polymorphism](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/polymorphism.md)
+15. [java-interfaces](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/object-oriented-paradigm/java-interfaces.md)
+16. [java-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/java-modifiers.md)
+17. [the-private-and-protected-modifiers](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-private-and-protected-modifiers.md)
+18. [the-static-modifier](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-static-modifier.md)
+19. [the-final-modifier](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/modifiers/the-final-modifier.md)
+20. [do-not-return-references-to-private-mutable-class-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/do-not-return-references-to-private-mutable-class-members.md)
+21. [using-an-interface-as-a-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/using-an-interface-as-a-parameter.md)
+22. [uses-of-the-final-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/uses-of-the-final-keyword.md)
+23. [sibling-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/sibling-classes.md)
+24. [use-a-copy-constructor-for-non-immutable-objects](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/use-a-copy-constructor-for-non-immutable-objects.md)
+25. [retrieving-the-cause-of-an-exception](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/retrieving-the-cause-of-an-exception.md)
+26. [singleton-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/singleton-pattern.md)
+27. [static-factory-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/static-factory-methods.md)
+28. [hashing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/hashing.md)
+29. [getting-time-based-on-time-zones](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/getting-time-based-on-time-zones.md)
+30. [serial-version-u-i-d](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serial-version-u-i-d.md)
+31. [use-lazy-initialization-to-defer-creating-an-object-until-it-s-used](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/use-lazy-initialization-to-defer-creating-an-object-until-it-s-used.md)
+32. [variable-argument-function](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/variable-argument-function.md)
+33. [including-annotations-in-javadoc](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/including-annotations-in-javadoc.md)
+34. [restricting-an-annotation-s-application-by-using-target](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/restricting-an-annotation-s-application-by-using-target.md)
+35. [suppressing-warnings-using-suppresswarnings](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/suppressing-warnings-using-suppresswarnings.md)
+36. [using-the-deprecated-annotation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/using-the-deprecated-annotation.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in fundamentals.
+:warning: There are no *games* tagged with this aspect in fundamentals.
+### :squid: Deep
+> Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
+
+**Insights**:
+1. [always-specify-type-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/always-specify-type-parameter.md)
+2. [short-circuit-evaluation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/short-circuit-evaluation.md)
+3. [there-is-no-such-thing-as-pass-by-reference-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/there-is-no-such-thing-as-pass-by-reference-in-java.md)
+4. [supply-tostring-in-all-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/supply-tostring-in-all-classes.md)
+5. [calling-one-constructor-from-another](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/calling-one-constructor-from-another.md)
+6. [avoid-using-static-variables](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/avoid-using-static-variables.md)
+7. [updating-interfaces-by-using-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/updating-interfaces-by-using-default-methods.md)
+8. [instance-methods-are-preferred-over-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/instance-methods-are-preferred-over-default-methods.md)
+9. [double-brace-initialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/double-brace-initialization.md)
+10. [implementing-the-comparable-interface-to-give-objects-a-natural-order](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/implementing-the-comparable-interface-to-give-objects-a-natural-order.md)
+11. [java-memory-management](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/java-memory-management.md)
+12. [distinction-between-stack-and-heap-memory](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/distinction-between-stack-and-heap-memory.md)
+13. [stop-the-world-and-garbage-collection](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/stop-the-world-and-garbage-collection.md)
+14. [why-java-does-not-have-sizeof-like-c-c](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/why-java-does-not-have-sizeof-like-c-c.md)
+15. [do-not-return-references-to-private-mutable-class-members](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/do-not-return-references-to-private-mutable-class-members.md)
+16. [using-an-interface-as-a-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-i/using-an-interface-as-a-parameter.md)
+17. [uses-of-the-final-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/uses-of-the-final-keyword.md)
+18. [sibling-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/sibling-classes.md)
+19. [use-a-copy-constructor-for-non-immutable-objects](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/use-a-copy-constructor-for-non-immutable-objects.md)
+20. [throwing-chained-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/throwing-chained-exceptions.md)
+21. [singleton-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/singleton-pattern.md)
+22. [static-factory-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/static-factory-methods.md)
+23. [hashing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/hashing.md)
+24. [converting-stack-trace-to-a-string](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/converting-stack-trace-to-a-string.md)
+25. [use-locale-class-for-internationalisation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/use-locale-class-for-internationalisation.md)
+26. [most-common-reason-behind-stack-overflow-error](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/most-common-reason-behind-stack-overflow-error.md)
+27. [compare-classes-and-not-class-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/compare-classes-and-not-class-names.md)
+28. [fields-with-java-reflection-api](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/fields-with-java-reflection-api.md)
+29. [floating-garbage-and-how-to-deal-with-it](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/floating-garbage-and-how-to-deal-with-it.md)
+30. [increase-permgen-space-as-to-avoid-outofmemory-errors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/increase-permgen-space-as-to-avoid-outofmemory-errors.md)
+31. [creating-a-defensive-copy-of-an-object-to-guarantee-immutability](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/creating-a-defensive-copy-of-an-object-to-guarantee-immutability.md)
+32. [serializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serializing.md)
+33. [deserializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/deserializing.md)
+34. [serial-version-u-i-d](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serial-version-u-i-d.md)
+35. [checking-if-a-class-is-serializable](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/checking-if-a-class-is-serializable.md)
+36. [java-8-lambda-expressions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/java-8-lambda-expressions.md)
+37. [generating-a-compact-java-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/generating-a-compact-java-code.md)
+38. [retention-and-inherited-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/retention-and-inherited-annotations.md)
+39. [specifying-an-annotation-retention-policy](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/specifying-an-annotation-retention-policy.md)
+40. [declaring-repeatable-annotation-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/declaring-repeatable-annotation-types.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in fundamentals.
+:warning: There are no *games* tagged with this aspect in fundamentals.
+### :sparkles: New
+> Recently added/gained traction feature
+
+**Insights**:
+1. [defining-static-methods-within-an-interface](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/defining-static-methods-within-an-interface.md)
+2. [java-8-lambda-expressions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/java-8-lambda-expressions.md)
+3. [declaring-repeatable-annotation-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/declaring-repeatable-annotation-types.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in fundamentals.
+**Games**:
+1. [java-8](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/java-8.md)
+
+
+### :crystal_ball: Obscura
+> Stories, obscure details that don’t specifically relate to a learning objective
+
+**Insights**:
+1. [constant-notation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-i/constant-notation.md)
+2. [from-is-included-while-to-is-excluded](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/operators-ii/from-is-included-while-to-is-excluded.md)
+3. [use-comments-to-explain-the-purpose-of-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/use-comments-to-explain-the-purpose-of-code.md)
+4. [avoid-excessively-long-comments](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-excessively-long-comments.md)
+5. [avoid-similar-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-similar-names.md)
+6. [avoid-synonyms-when-naming](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/avoid-synonyms-when-naming.md)
+7. [follow-existing-project-naming-conventions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-i/follow-existing-project-naming-conventions.md)
+8. [always-specify-type-parameter](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/always-specify-type-parameter.md)
+9. [short-circuit-evaluation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/short-circuit-evaluation.md)
+10. [there-is-no-such-thing-as-pass-by-reference-in-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-ii/there-is-no-such-thing-as-pass-by-reference-in-java.md)
+11. [the-trade-off-between-short-and-descriptive-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/the-trade-off-between-short-and-descriptive-names.md)
+12. [calling-one-constructor-from-another](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/calling-one-constructor-from-another.md)
+13. [avoid-using-static-variables](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iii/avoid-using-static-variables.md)
+14. [instance-methods-are-preferred-over-default-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/default-methods/instance-methods-are-preferred-over-default-methods.md)
+15. [double-brace-initialization](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/double-brace-initialization.md)
+16. [diamond-operator](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/diamond-operator.md)
+17. [implementing-the-comparable-interface-to-give-objects-a-natural-order](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/iteration/implementing-the-comparable-interface-to-give-objects-a-natural-order.md)
+18. [java-memory-management](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/java-memory-management.md)
+19. [stop-the-world-and-garbage-collection](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/stop-the-world-and-garbage-collection.md)
+20. [why-java-does-not-have-sizeof-like-c-c](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/memory/why-java-does-not-have-sizeof-like-c-c.md)
+21. [uses-of-the-final-keyword](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/uses-of-the-final-keyword.md)
+22. [sibling-classes](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/sibling-classes.md)
+23. [utility-classes-and-static-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/utility-classes-and-static-methods.md)
+24. [use-a-copy-constructor-for-non-immutable-objects](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/use-a-copy-constructor-for-non-immutable-objects.md)
+25. [be-as-specific-as-possible-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/class-dependency-ii/be-as-specific-as-possible-when-catching-exceptions.md)
+26. [avoid-empty-catch-blocks](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-i/avoid-empty-catch-blocks.md)
+27. [avoid-unnecessary-exception-handling](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/avoid-unnecessary-exception-handling.md)
+28. [use-descriptive-error-messages-when-catching-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/use-descriptive-error-messages-when-catching-exceptions.md)
+29. [throwing-chained-exceptions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/exceptions-ii/throwing-chained-exceptions.md)
+30. [singleton-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/singleton-pattern.md)
+31. [static-factory-methods](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/static-factory-methods.md)
+32. [facade-pattern](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/facade-pattern.md)
+33. [hashing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/patterns/hashing.md)
+34. [converting-stack-trace-to-a-string](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/converting-stack-trace-to-a-string.md)
+35. [use-locale-class-for-internationalisation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-iv/use-locale-class-for-internationalisation.md)
+36. [compare-classes-and-not-class-names](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/abstract-keyword/compare-classes-and-not-class-names.md)
+37. [floating-garbage-and-how-to-deal-with-it](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/floating-garbage-and-how-to-deal-with-it.md)
+38. [increase-permgen-space-as-to-avoid-outofmemory-errors](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/increase-permgen-space-as-to-avoid-outofmemory-errors.md)
+39. [creating-a-defensive-copy-of-an-object-to-guarantee-immutability](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/immutability/creating-a-defensive-copy-of-an-object-to-guarantee-immutability.md)
+40. [serializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/serializing.md)
+41. [deserializing](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/deserializing.md)
+42. [checking-if-a-class-is-serializable](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/serialization/checking-if-a-class-is-serializable.md)
+43. [java-8-lambda-expressions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/java-8-lambda-expressions.md)
+44. [use-lazy-initialization-to-defer-creating-an-object-until-it-s-used](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/use-lazy-initialization-to-defer-creating-an-object-until-it-s-used.md)
+45. [prevent-exceptions-while-logging-data](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/prevent-exceptions-while-logging-data.md)
+46. [throwing-proper-exceptions-for-unfinished-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/throwing-proper-exceptions-for-unfinished-code.md)
+47. [generating-a-compact-java-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/tips-v/generating-a-compact-java-code.md)
+48. [retention-and-inherited-annotations](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-i/retention-and-inherited-annotations.md)
+49. [use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/use-javadoc-comments-to-describe-the-purpose-of-a-class-or-method.md)
+50. [specifying-an-annotation-retention-policy](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-ii/specifying-an-annotation-retention-policy.md)
+51. [declaring-repeatable-annotation-types](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/declaring-repeatable-annotation-types.md)
+52. [including-annotations-in-javadoc](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/including-annotations-in-javadoc.md)
+53. [restricting-an-annotation-s-application-by-using-target](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/restricting-an-annotation-s-application-by-using-target.md)
+54. [suppressing-warnings-using-suppresswarnings](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/suppressing-warnings-using-suppresswarnings.md)
+55. [using-the-deprecated-annotation](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/annotations-iii/using-the-deprecated-annotation.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in fundamentals.
+:warning: There are no *games* tagged with this aspect in fundamentals.
+
+
+:white_check_mark: All content has been tagged with aspects.
