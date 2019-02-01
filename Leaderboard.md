@@ -1,6 +1,6 @@
 # Contributors Leaderboard
 ## Table of Contents
-- [ January leaderboards](#january-leaderboards)
+- [ February leaderboards](#february-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -11,7 +11,7 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## January leaderboards
+## February leaderboards
 
 ### Open Source Contributors
 <table>
@@ -26,33 +26,9 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/ryanwarsaw">ryanwarsaw</a></td>
-<td>6312</td>
-<td>2269</td>
-<td>1756</td>
-<td>3</td>
-<td>3</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/EwaTrzemzalska">EwaTrzemzalska</a></td>
-<td>269</td>
-<td>128</td>
-<td>1</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/dcambie">dcambie</a></td>
-<td>24</td>
-<td>4</td>
-<td>4</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/therrance">therrance</a></td>
-<td>3</td>
-<td>1</td>
-<td>1</td>
+<td>6282</td>
+<td>2265</td>
+<td>1752</td>
 <td>0</td>
 <td>0</td>
 <td>:heart:</td>
@@ -73,59 +49,27 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/tomwmarshall">tomwmarshall</a></td>
-<td>2978</td>
-<td>1012</td>
-<td>763</td>
-<td>36</td>
-<td>31</td>
+<td>1313</td>
+<td>470</td>
+<td>373</td>
+<td>0</td>
+<td>0</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>1261</td>
-<td>538</td>
-<td>163</td>
-<td>7</td>
-<td>3</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>872</td>
-<td>425</td>
-<td>3</td>
-<td>4</td>
-<td>3</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>849</td>
-<td>315</td>
-<td>129</td>
+<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>222</td>
+<td>95</td>
 <td>20</td>
-<td>14</td>
+<td>12</td>
+<td>0</td>
 <td>:nerd_face:</td>
 </tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>323</td>
-<td>103</td>
-<td>111</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>108</td>
-<td>24</td>
-<td>24</td>
-<td>6</td>
-<td>6</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">7</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>18</td>
-<td>4</td>
-<td>4</td>
-<td>1</td>
-<td>1</td>
+<tr><th scope="row">3</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
+<td>36</td>
+<td>12</td>
+<td>12</td>
+<td>0</td>
+<td>0</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -507,11 +451,11 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>14704</td>
-<td>5812</td>
-<td>2067</td>
-<td>193</td>
-<td>164</td>
+<td>14941</td>
+<td>5907</td>
+<td>2087</td>
+<td>205</td>
+<td>167</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/nickdaminov">nickdaminov</a></td>
@@ -631,4 +575,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 31 Jan 2019 10:01:35 GMT
+> :robot: Last generated at Fri, 01 Feb 2019 10:01:34 GMT
