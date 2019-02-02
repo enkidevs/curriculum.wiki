@@ -9,7 +9,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -25,11 +24,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [workflow-long-running-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-long-running-branches.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [workflow-topic-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-topic-branches.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [squashing-commits](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/squashing-commits.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [git-hub](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/git-hub.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [general-github-workflow](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/general-github-workflow.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [workflow-long-running-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-long-running-branches.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [workflow-topic-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-topic-branches.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [squashing-commits](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/squashing-commits.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [git-hub](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/git-hub.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [general-github-workflow](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/general-github-workflow.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -45,11 +44,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [solving-basic-merge-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/solving-basic-merge-conflicts.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [merging-under-the-hood](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/merging-under-the-hood.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/rebasing.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-golden-rule-of-rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/the-golden-rule-of-rebasing.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [remember-the-results-of-previous-hunk-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/remember-the-results-of-previous-hunk-conflicts.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [solving-basic-merge-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/solving-basic-merge-conflicts.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [merging-under-the-hood](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/merging-under-the-hood.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/rebasing.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-golden-rule-of-rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/the-golden-rule-of-rebasing.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [remember-the-results-of-previous-hunk-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/remember-the-results-of-previous-hunk-conflicts.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -65,11 +64,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [getting-help](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/getting-help.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [modifying-a-previous-commit](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/modifying-a-previous-commit.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [how-to-unstage-a-staged-file](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/how-to-unstage-a-staged-file.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [undo-a-committed-snapshot](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/undo-a-committed-snapshot.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [recover-lost-code](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/recover-lost-code.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [getting-help](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/getting-help.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [modifying-a-previous-commit](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/modifying-a-previous-commit.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [how-to-unstage-a-staged-file](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/how-to-unstage-a-staged-file.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [undo-a-committed-snapshot](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/undo-a-committed-snapshot.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [recover-lost-code](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/recover-lost-code.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -85,11 +84,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [search-by-commit-message-keyword](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-by-commit-message-keyword.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [search-for-commits-by-author](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-for-commits-by-author.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [locate-a-commit-by-its-hash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/locate-a-commit-by-its-hash.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [specify-a-commit-by-its-ancestry](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/specify-a-commit-by-its-ancestry.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [specify-a-range-of-commits-using-double-dot-syntax](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/specify-a-range-of-commits-using-double-dot-syntax.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [search-by-commit-message-keyword](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-by-commit-message-keyword.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [search-for-commits-by-author](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-for-commits-by-author.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [locate-a-commit-by-its-hash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/locate-a-commit-by-its-hash.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [specify-a-commit-by-its-ancestry](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/specify-a-commit-by-its-ancestry.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [specify-a-range-of-commits-using-double-dot-syntax](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/specify-a-range-of-commits-using-double-dot-syntax.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -105,11 +104,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [viewing-your-tracking-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/viewing-your-tracking-branches.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [checkout-the-previous-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/checkout-the-previous-branch.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [move-the-last-commit-to-a-new-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/move-the-last-commit-to-a-new-branch.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [master-and-origin-aren-t-special](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/master-and-origin-aren-t-special.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [prune-remote-tracking-references](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/prune-remote-tracking-references.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [viewing-your-tracking-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/viewing-your-tracking-branches.md) | :white_check_mark: | :muscle: workout<br />:baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [checkout-the-previous-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/checkout-the-previous-branch.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [move-the-last-commit-to-a-new-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/move-the-last-commit-to-a-new-branch.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [master-and-origin-aren-t-special](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/master-and-origin-aren-t-special.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [prune-remote-tracking-references](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/prune-remote-tracking-references.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -125,11 +124,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [logging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/logging.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [limiting-log-output-by-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/limiting-log-output-by-time.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [make-your-log-output-pretty](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/make-your-log-output-pretty.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [show-history-of-a-function](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/show-history-of-a-function.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [view-your-commit-history-in-a-graph](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/view-your-commit-history-in-a-graph.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [logging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/logging.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [limiting-log-output-by-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/limiting-log-output-by-time.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [make-your-log-output-pretty](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/make-your-log-output-pretty.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [show-history-of-a-function](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/show-history-of-a-function.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [view-your-commit-history-in-a-graph](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/view-your-commit-history-in-a-graph.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -145,11 +144,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [intent-to-add](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/intent-to-add.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [interactive-staging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactive-staging.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [interactively-stage-patches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-stage-patches.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [interactively-unstage-changes](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-unstage-changes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [use-short-status-to-make-output-more-compact](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/use-short-status-to-make-output-more-compact.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [intent-to-add](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/intent-to-add.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [interactive-staging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactive-staging.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [interactively-stage-patches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-stage-patches.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [interactively-unstage-changes](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-unstage-changes.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [use-short-status-to-make-output-more-compact](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/use-short-status-to-make-output-more-compact.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -165,11 +164,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [untrack-a-directory-file-without-deleting-it](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/untrack-a-directory-file-without-deleting-it.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [delete-all-untracked-files](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/delete-all-untracked-files.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [create-a-new-branch-from-a-stash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/create-a-new-branch-from-a-stash.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [stashing-changes](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/stashing-changes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [useful-stashing-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/useful-stashing-options.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [untrack-a-directory-file-without-deleting-it](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/untrack-a-directory-file-without-deleting-it.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [delete-all-untracked-files](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/delete-all-untracked-files.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [create-a-new-branch-from-a-stash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/create-a-new-branch-from-a-stash.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [stashing-changes](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/stashing-changes.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [useful-stashing-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/useful-stashing-options.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -185,11 +184,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [cache-your-authentication-details-to-save-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/cache-your-authentication-details-to-save-time.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [sign-your-work-using-gpg](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/sign-your-work-using-gpg.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [avoiding-whitespace-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/avoiding-whitespace-issues.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [overcome-line-ending-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/overcome-line-ending-issues.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [custom-colour-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/custom-colour-options.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [cache-your-authentication-details-to-save-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/cache-your-authentication-details-to-save-time.md) | :white_check_mark: | :squid: deep<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [sign-your-work-using-gpg](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/sign-your-work-using-gpg.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [avoiding-whitespace-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/avoiding-whitespace-issues.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [overcome-line-ending-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/overcome-line-ending-issues.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [custom-colour-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/custom-colour-options.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -205,11 +204,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [you-can-use-git-offline](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/you-can-use-git-offline.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [tracking-shorthands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/tracking-shorthands.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [upstream-tracking-shorthand](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/upstream-tracking-shorthand.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [using-aliases-for-git-commands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/using-aliases-for-git-commands.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [add-autocorrect-to-git](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/add-autocorrect-to-git.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [you-can-use-git-offline](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/you-can-use-git-offline.md) | :white_check_mark: | :baby: introduction<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [tracking-shorthands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/tracking-shorthands.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [upstream-tracking-shorthand](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/upstream-tracking-shorthand.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [using-aliases-for-git-commands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/using-aliases-for-git-commands.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [add-autocorrect-to-git](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/add-autocorrect-to-git.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -231,83 +230,150 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in workflow.
+**Insights**:
+1. [workflow-long-running-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-long-running-branches.md)
+2. [workflow-topic-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-topic-branches.md)
+3. [solving-basic-merge-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/solving-basic-merge-conflicts.md)
+4. [getting-help](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/getting-help.md)
+5. [undo-a-committed-snapshot](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/undo-a-committed-snapshot.md)
+6. [search-by-commit-message-keyword](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-by-commit-message-keyword.md)
+7. [search-for-commits-by-author](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-for-commits-by-author.md)
+8. [locate-a-commit-by-its-hash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/locate-a-commit-by-its-hash.md)
+9. [viewing-your-tracking-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/viewing-your-tracking-branches.md)
+10. [checkout-the-previous-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/checkout-the-previous-branch.md)
+11. [logging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/logging.md)
+12. [untrack-a-directory-file-without-deleting-it](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/untrack-a-directory-file-without-deleting-it.md)
+13. [you-can-use-git-offline](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/you-can-use-git-offline.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in workflow.
 :warning: There are no *games* tagged with this aspect in workflow.
 ### :muscle: Workout
 > Theory put into practice/that’s how you achieve X points
 
-:warning: There are no *insights* tagged with this aspect in workflow.
+**Insights**:
+1. [squashing-commits](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/squashing-commits.md)
+2. [solving-basic-merge-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/solving-basic-merge-conflicts.md)
+3. [merging-under-the-hood](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/merging-under-the-hood.md)
+4. [rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/rebasing.md)
+5. [the-golden-rule-of-rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/the-golden-rule-of-rebasing.md)
+6. [remember-the-results-of-previous-hunk-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/remember-the-results-of-previous-hunk-conflicts.md)
+7. [getting-help](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/getting-help.md)
+8. [how-to-unstage-a-staged-file](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/how-to-unstage-a-staged-file.md)
+9. [undo-a-committed-snapshot](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/undo-a-committed-snapshot.md)
+10. [recover-lost-code](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/recover-lost-code.md)
+11. [search-by-commit-message-keyword](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-by-commit-message-keyword.md)
+12. [search-for-commits-by-author](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-for-commits-by-author.md)
+13. [locate-a-commit-by-its-hash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/locate-a-commit-by-its-hash.md)
+14. [specify-a-commit-by-its-ancestry](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/specify-a-commit-by-its-ancestry.md)
+15. [specify-a-range-of-commits-using-double-dot-syntax](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/specify-a-range-of-commits-using-double-dot-syntax.md)
+16. [viewing-your-tracking-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/viewing-your-tracking-branches.md)
+17. [checkout-the-previous-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/checkout-the-previous-branch.md)
+18. [move-the-last-commit-to-a-new-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/move-the-last-commit-to-a-new-branch.md)
+19. [master-and-origin-aren-t-special](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/master-and-origin-aren-t-special.md)
+20. [prune-remote-tracking-references](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/prune-remote-tracking-references.md)
+21. [logging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/logging.md)
+22. [limiting-log-output-by-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/limiting-log-output-by-time.md)
+23. [make-your-log-output-pretty](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/make-your-log-output-pretty.md)
+24. [show-history-of-a-function](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/show-history-of-a-function.md)
+25. [view-your-commit-history-in-a-graph](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/view-your-commit-history-in-a-graph.md)
+26. [intent-to-add](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/intent-to-add.md)
+27. [interactive-staging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactive-staging.md)
+28. [interactively-stage-patches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-stage-patches.md)
+29. [interactively-unstage-changes](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-unstage-changes.md)
+30. [use-short-status-to-make-output-more-compact](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/use-short-status-to-make-output-more-compact.md)
+31. [untrack-a-directory-file-without-deleting-it](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/untrack-a-directory-file-without-deleting-it.md)
+32. [delete-all-untracked-files](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/delete-all-untracked-files.md)
+33. [create-a-new-branch-from-a-stash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/create-a-new-branch-from-a-stash.md)
+34. [stashing-changes](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/stashing-changes.md)
+35. [useful-stashing-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/useful-stashing-options.md)
+36. [cache-your-authentication-details-to-save-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/cache-your-authentication-details-to-save-time.md)
+37. [sign-your-work-using-gpg](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/sign-your-work-using-gpg.md)
+38. [avoiding-whitespace-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/avoiding-whitespace-issues.md)
+39. [overcome-line-ending-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/overcome-line-ending-issues.md)
+40. [custom-colour-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/custom-colour-options.md)
+41. [tracking-shorthands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/tracking-shorthands.md)
+42. [upstream-tracking-shorthand](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/upstream-tracking-shorthand.md)
+43. [using-aliases-for-git-commands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/using-aliases-for-git-commands.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in workflow.
 :warning: There are no *games* tagged with this aspect in workflow.
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
-:warning: There are no *insights* tagged with this aspect in workflow.
+**Insights**:
+1. [workflow-long-running-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-long-running-branches.md)
+2. [squashing-commits](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/squashing-commits.md)
+3. [merging-under-the-hood](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/merging-under-the-hood.md)
+4. [rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/rebasing.md)
+5. [the-golden-rule-of-rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/the-golden-rule-of-rebasing.md)
+6. [remember-the-results-of-previous-hunk-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/remember-the-results-of-previous-hunk-conflicts.md)
+7. [modifying-a-previous-commit](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/modifying-a-previous-commit.md)
+8. [how-to-unstage-a-staged-file](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/how-to-unstage-a-staged-file.md)
+9. [recover-lost-code](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/recover-lost-code.md)
+10. [specify-a-commit-by-its-ancestry](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/specify-a-commit-by-its-ancestry.md)
+11. [specify-a-range-of-commits-using-double-dot-syntax](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/specify-a-range-of-commits-using-double-dot-syntax.md)
+12. [move-the-last-commit-to-a-new-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/move-the-last-commit-to-a-new-branch.md)
+13. [prune-remote-tracking-references](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/prune-remote-tracking-references.md)
+14. [logging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/logging.md)
+15. [limiting-log-output-by-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/limiting-log-output-by-time.md)
+16. [make-your-log-output-pretty](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/make-your-log-output-pretty.md)
+17. [show-history-of-a-function](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/show-history-of-a-function.md)
+18. [view-your-commit-history-in-a-graph](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/view-your-commit-history-in-a-graph.md)
+19. [intent-to-add](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/intent-to-add.md)
+20. [interactive-staging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactive-staging.md)
+21. [interactively-stage-patches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-stage-patches.md)
+22. [interactively-unstage-changes](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-unstage-changes.md)
+23. [use-short-status-to-make-output-more-compact](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/use-short-status-to-make-output-more-compact.md)
+24. [delete-all-untracked-files](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/delete-all-untracked-files.md)
+25. [create-a-new-branch-from-a-stash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/create-a-new-branch-from-a-stash.md)
+26. [stashing-changes](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/stashing-changes.md)
+27. [useful-stashing-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/useful-stashing-options.md)
+28. [cache-your-authentication-details-to-save-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/cache-your-authentication-details-to-save-time.md)
+29. [sign-your-work-using-gpg](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/sign-your-work-using-gpg.md)
+30. [custom-colour-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/custom-colour-options.md)
+31. [you-can-use-git-offline](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/you-can-use-git-offline.md)
+32. [tracking-shorthands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/tracking-shorthands.md)
+33. [upstream-tracking-shorthand](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/upstream-tracking-shorthand.md)
+34. [using-aliases-for-git-commands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/using-aliases-for-git-commands.md)
+35. [add-autocorrect-to-git](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/add-autocorrect-to-git.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in workflow.
 :warning: There are no *games* tagged with this aspect in workflow.
 ### :sparkles: New
 > Recently added/gained traction feature
 
-:warning: There are no *insights* tagged with this aspect in workflow.
+**Insights**:
+1. [the-golden-rule-of-rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/the-golden-rule-of-rebasing.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in workflow.
 :warning: There are no *games* tagged with this aspect in workflow.
 ### :crystal_ball: Obscura
 > Stories, obscure details that don’t specifically relate to a learning objective
 
-:warning: There are no *insights* tagged with this aspect in workflow.
+**Insights**:
+1. [git-hub](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/git-hub.md)
+2. [general-github-workflow](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/general-github-workflow.md)
+3. [remember-the-results-of-previous-hunk-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/remember-the-results-of-previous-hunk-conflicts.md)
+4. [getting-help](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/getting-help.md)
+5. [modifying-a-previous-commit](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/modifying-a-previous-commit.md)
+6. [master-and-origin-aren-t-special](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/master-and-origin-aren-t-special.md)
+7. [prune-remote-tracking-references](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/prune-remote-tracking-references.md)
+8. [useful-stashing-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/useful-stashing-options.md)
+9. [cache-your-authentication-details-to-save-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/cache-your-authentication-details-to-save-time.md)
+10. [sign-your-work-using-gpg](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/sign-your-work-using-gpg.md)
+11. [avoiding-whitespace-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/avoiding-whitespace-issues.md)
+12. [overcome-line-ending-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/overcome-line-ending-issues.md)
+13. [you-can-use-git-offline](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/you-can-use-git-offline.md)
+14. [tracking-shorthands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/tracking-shorthands.md)
+15. [add-autocorrect-to-git](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/add-autocorrect-to-git.md)
+
+
 :warning: There are no *exercises* tagged with this aspect in workflow.
 :warning: There are no *games* tagged with this aspect in workflow.
 
 
-### Content without aspects
-1. [workflow-long-running-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-long-running-branches.md)
-2. [workflow-topic-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/workflow-topic-branches.md)
-3. [squashing-commits](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/squashing-commits.md)
-4. [git-hub](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/git-hub.md)
-5. [general-github-workflow](https://github.com/enkidevs/curriculum/tree/master/git/workflow/workflow/general-github-workflow.md)
-6. [solving-basic-merge-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/solving-basic-merge-conflicts.md)
-7. [merging-under-the-hood](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/merging-under-the-hood.md)
-8. [rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/rebasing.md)
-9. [the-golden-rule-of-rebasing](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/the-golden-rule-of-rebasing.md)
-10. [remember-the-results-of-previous-hunk-conflicts](https://github.com/enkidevs/curriculum/tree/master/git/workflow/merges/remember-the-results-of-previous-hunk-conflicts.md)
-11. [getting-help](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/getting-help.md)
-12. [modifying-a-previous-commit](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/modifying-a-previous-commit.md)
-13. [how-to-unstage-a-staged-file](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/how-to-unstage-a-staged-file.md)
-14. [undo-a-committed-snapshot](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/undo-a-committed-snapshot.md)
-15. [recover-lost-code](https://github.com/enkidevs/curriculum/tree/master/git/workflow/help/recover-lost-code.md)
-16. [search-by-commit-message-keyword](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-by-commit-message-keyword.md)
-17. [search-for-commits-by-author](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/search-for-commits-by-author.md)
-18. [locate-a-commit-by-its-hash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/locate-a-commit-by-its-hash.md)
-19. [specify-a-commit-by-its-ancestry](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/specify-a-commit-by-its-ancestry.md)
-20. [specify-a-range-of-commits-using-double-dot-syntax](https://github.com/enkidevs/curriculum/tree/master/git/workflow/finding-commits/specify-a-range-of-commits-using-double-dot-syntax.md)
-21. [viewing-your-tracking-branches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/viewing-your-tracking-branches.md)
-22. [checkout-the-previous-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/checkout-the-previous-branch.md)
-23. [move-the-last-commit-to-a-new-branch](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/move-the-last-commit-to-a-new-branch.md)
-24. [master-and-origin-aren-t-special](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/master-and-origin-aren-t-special.md)
-25. [prune-remote-tracking-references](https://github.com/enkidevs/curriculum/tree/master/git/workflow/branches/prune-remote-tracking-references.md)
-26. [logging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/logging.md)
-27. [limiting-log-output-by-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/limiting-log-output-by-time.md)
-28. [make-your-log-output-pretty](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/make-your-log-output-pretty.md)
-29. [show-history-of-a-function](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/show-history-of-a-function.md)
-30. [view-your-commit-history-in-a-graph](https://github.com/enkidevs/curriculum/tree/master/git/workflow/logging/view-your-commit-history-in-a-graph.md)
-31. [intent-to-add](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/intent-to-add.md)
-32. [interactive-staging](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactive-staging.md)
-33. [interactively-stage-patches](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-stage-patches.md)
-34. [interactively-unstage-changes](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/interactively-unstage-changes.md)
-35. [use-short-status-to-make-output-more-compact](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-i/use-short-status-to-make-output-more-compact.md)
-36. [untrack-a-directory-file-without-deleting-it](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/untrack-a-directory-file-without-deleting-it.md)
-37. [delete-all-untracked-files](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/delete-all-untracked-files.md)
-38. [create-a-new-branch-from-a-stash](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/create-a-new-branch-from-a-stash.md)
-39. [stashing-changes](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/stashing-changes.md)
-40. [useful-stashing-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/staging-ii/useful-stashing-options.md)
-41. [cache-your-authentication-details-to-save-time](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/cache-your-authentication-details-to-save-time.md)
-42. [sign-your-work-using-gpg](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/sign-your-work-using-gpg.md)
-43. [avoiding-whitespace-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/avoiding-whitespace-issues.md)
-44. [overcome-line-ending-issues](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/overcome-line-ending-issues.md)
-45. [custom-colour-options](https://github.com/enkidevs/curriculum/tree/master/git/workflow/tips/custom-colour-options.md)
-46. [you-can-use-git-offline](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/you-can-use-git-offline.md)
-47. [tracking-shorthands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/tracking-shorthands.md)
-48. [upstream-tracking-shorthand](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/upstream-tracking-shorthand.md)
-49. [using-aliases-for-git-commands](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/using-aliases-for-git-commands.md)
-50. [add-autocorrect-to-git](https://github.com/enkidevs/curriculum/tree/master/git/workflow/work-smart/add-autocorrect-to-git.md)
+:white_check_mark: All content has been tagged with aspects.
