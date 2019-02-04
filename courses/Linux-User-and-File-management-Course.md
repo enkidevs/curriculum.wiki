@@ -26,11 +26,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [customizing-bash-via-bashrc](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/customizing-bash-via-bashrc.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [what-are-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/what-are-environment-variables.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [understanding-the-path-environment-variable](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/understanding-the-path-environment-variable.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [manipulating-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
-| 5 | [adding-directories-to-your-path](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/adding-directories-to-your-path.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [customizing-bash-via-bashrc](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/customizing-bash-via-bashrc.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [what-are-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/what-are-environment-variables.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [understanding-the-path-environment-variable](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/understanding-the-path-environment-variable.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [manipulating-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
+| 5 | [adding-directories-to-your-path](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/adding-directories-to-your-path.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -66,7 +66,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [set-file-permissions-for-users](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/set-file-permissions-for-users.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [set-file-permissions-for-users](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/set-file-permissions-for-users.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -76,7 +76,7 @@
 
 | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|
-| [sudo-fu](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/sudo-fu.md) | tetris | :x: | :x: | :x: |
+| [sudo-fu](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/sudo-fu.md) | tetris | :muscle: workout | :x: | :x: |
 
 #### 4. [file-management-tips](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/README.md)
 
@@ -104,11 +104,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-a-shell](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/what-is-a-shell.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [the-basics-of-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/the-basics-of-environment-variables.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [quick-cd-tips](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/quick-cd-tips.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [terminal-based-browser](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/terminal-based-browser.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [rapidly-invoke-an-editor-to-write-a-long-complex-or-tricky-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/rapidly-invoke-an-editor-to-write-a-long-complex-or-tricky-command.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [what-is-a-shell](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/what-is-a-shell.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [the-basics-of-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/the-basics-of-environment-variables.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [quick-cd-tips](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/quick-cd-tips.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [terminal-based-browser](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/terminal-based-browser.md) | :white_check_mark: | :crystal_ball: obscura<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [rapidly-invoke-an-editor-to-write-a-long-complex-or-tricky-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/rapidly-invoke-an-editor-to-write-a-long-complex-or-tricky-command.md) | :white_check_mark: | :crystal_ball: obscura<br />:muscle: workout | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -129,7 +129,7 @@
 | 3 | [input-and-output-redirection-with-and](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/input-and-output-redirection-with-and.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [the-basics-of-command-substitution](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-basics-of-command-substitution.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [appending-output-with](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/appending-output-with.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 6 | [difference-between-redirection-and-pipe](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/difference-between-redirection-and-pipe.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [difference-between-redirection-and-pipe](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/difference-between-redirection-and-pipe.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -145,11 +145,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [adding-new-users-with-useradd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/adding-new-users-with-useradd.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [changing-user-passwords-with-passwd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/changing-user-passwords-with-passwd.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 3 | [linux-user-management](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/linux-user-management.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [usermod-recipes](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/usermod-recipes.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [running-a-command-as-another-local-user](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/running-a-command-as-another-local-user.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [adding-new-users-with-useradd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/adding-new-users-with-useradd.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [changing-user-passwords-with-passwd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/changing-user-passwords-with-passwd.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [linux-user-management](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/linux-user-management.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [usermod-recipes](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/usermod-recipes.md) | :white_check_mark: | :muscle: workout<br />:baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [running-a-command-as-another-local-user](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/running-a-command-as-another-local-user.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -205,11 +205,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [conditional-command-execution-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/conditional-command-execution-operator.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [else-statements-using-the-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/else-statements-using-the-operator.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [sequential-execution-using-the-statement-separator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/sequential-execution-using-the-statement-separator.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-test-built-in](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/the-test-built-in.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [compound-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/compound-commands.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [conditional-command-execution-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/conditional-command-execution-operator.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [else-statements-using-the-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/else-statements-using-the-operator.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [sequential-execution-using-the-statement-separator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/sequential-execution-using-the-statement-separator.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-test-built-in](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/the-test-built-in.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [compound-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/compound-commands.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -225,11 +225,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [easy-way-of-sharing-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/easy-way-of-sharing-files.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [finding-file-with-regexes](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/finding-file-with-regexes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [identify-files-using-the-file-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/identify-files-using-the-file-command.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 4 | [working-with-gz-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/working-with-gz-files.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [preserving-permissions-and-structure-with-rsync](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/preserving-permissions-and-structure-with-rsync.md) | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [easy-way-of-sharing-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/easy-way-of-sharing-files.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [finding-file-with-regexes](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/finding-file-with-regexes.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [identify-files-using-the-file-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/identify-files-using-the-file-command.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [working-with-gz-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/working-with-gz-files.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [preserving-permissions-and-structure-with-rsync](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/preserving-permissions-and-structure-with-rsync.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -245,10 +245,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [understanding-umask](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/understanding-umask.md) | :white_check_mark: | :crystal_ball: obscura<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [the-setgid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setgid-permission.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [the-setuid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setuid-permission.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-sticky-bit-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-sticky-bit-permission.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [understanding-umask](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/understanding-umask.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [the-setgid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setgid-permission.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [the-setuid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setuid-permission.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-sticky-bit-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-sticky-bit-permission.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 5 | [making-a-file-unalterable-with-chattr](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/making-a-file-unalterable-with-chattr.md) | :white_check_mark: | :crystal_ball: obscura<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -287,7 +287,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [bash-history-reverse-search](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/bash-history-reverse-search.md) | :white_check_mark: | :muscle: workout<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [bash-history-reverse-search](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/bash-history-reverse-search.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [keep-useful-commands-in-your-shell-history-with-tags](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/keep-useful-commands-in-your-shell-history-with-tags.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [execute-a-command-without-saving-it-in-history](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/execute-a-command-without-saving-it-in-history.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 4 | [terminal-incognito-mode](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/terminal-incognito-mode.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -307,11 +307,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [using-xargs-to-build-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/using-xargs-to-build-commands.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [progress-of-data-through-a-pipe-with-pv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/progress-of-data-through-a-pipe-with-pv.md) | :white_check_mark: | :muscle: workout | :x: | :x: | :x: | :x: | :x: |
+| 1 | [using-xargs-to-build-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/using-xargs-to-build-commands.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 2 | [progress-of-data-through-a-pipe-with-pv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/progress-of-data-through-a-pipe-with-pv.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
 | 3 | [duplicate-pipe-content-with-tee](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/duplicate-pipe-content-with-tee.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [shebang-explained](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/shebang-explained.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [the-2-1-redirection](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/the-2-1-redirection.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [shebang-explained](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/shebang-explained.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [the-2-1-redirection](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/the-2-1-redirection.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -421,22 +421,44 @@
 8. [using-which-to-find-executables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-which-to-find-executables.md)
 9. [using-find-to-search-by-filename](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-find-to-search-by-filename.md)
 10. [using-find-to-search-by-file-size](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-find-to-search-by-file-size.md)
-11. [deleting-non-empty-directories](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/deleting-non-empty-directories.md)
-12. [using-touch-to-alter-files-modification-time](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/using-touch-to-alter-files-modification-time.md)
-13. [the-standard-streams-stdin-stdout-and-stderr](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-standard-streams-stdin-stdout-and-stderr.md)
-14. [the-basics-of-the-pipe-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-basics-of-the-pipe-operator.md)
-15. [input-and-output-redirection-with-and](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/input-and-output-redirection-with-and.md)
-16. [the-basics-of-command-substitution](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-basics-of-command-substitution.md)
-17. [appending-output-with](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/appending-output-with.md)
-18. [users-and-groups-on-linux](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/users-and-groups-on-linux.md)
-19. [file-ownership](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/file-ownership.md)
-20. [changing-file-ownership-with-chown](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-file-ownership-with-chown.md)
-21. [changing-file-permissions-with-chmod](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-file-permissions-with-chmod.md)
-22. [changing-group-membership-with-usermod](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-group-membership-with-usermod.md)
-23. [su-vs-sudo](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/su-vs-sudo.md)
-24. [get-file-permissions-in-octal-form](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/get-file-permissions-in-octal-form.md)
-25. [granting-root-access-to-a-user](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/granting-root-access-to-a-user.md)
-26. [run-previous-command-as-root](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/run-previous-command-as-root.md)
+11. [set-file-permissions-for-users](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/set-file-permissions-for-users.md)
+12. [deleting-non-empty-directories](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/deleting-non-empty-directories.md)
+13. [using-touch-to-alter-files-modification-time](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/using-touch-to-alter-files-modification-time.md)
+14. [what-is-a-shell](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/what-is-a-shell.md)
+15. [the-basics-of-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/the-basics-of-environment-variables.md)
+16. [the-standard-streams-stdin-stdout-and-stderr](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-standard-streams-stdin-stdout-and-stderr.md)
+17. [the-basics-of-the-pipe-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-basics-of-the-pipe-operator.md)
+18. [input-and-output-redirection-with-and](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/input-and-output-redirection-with-and.md)
+19. [the-basics-of-command-substitution](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-basics-of-command-substitution.md)
+20. [appending-output-with](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/appending-output-with.md)
+21. [difference-between-redirection-and-pipe](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/difference-between-redirection-and-pipe.md)
+22. [adding-new-users-with-useradd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/adding-new-users-with-useradd.md)
+23. [changing-user-passwords-with-passwd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/changing-user-passwords-with-passwd.md)
+24. [linux-user-management](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/linux-user-management.md)
+25. [usermod-recipes](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/usermod-recipes.md)
+26. [running-a-command-as-another-local-user](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/running-a-command-as-another-local-user.md)
+27. [users-and-groups-on-linux](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/users-and-groups-on-linux.md)
+28. [file-ownership](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/file-ownership.md)
+29. [changing-file-ownership-with-chown](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-file-ownership-with-chown.md)
+30. [changing-file-permissions-with-chmod](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-file-permissions-with-chmod.md)
+31. [changing-group-membership-with-usermod](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-group-membership-with-usermod.md)
+32. [conditional-command-execution-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/conditional-command-execution-operator.md)
+33. [else-statements-using-the-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/else-statements-using-the-operator.md)
+34. [sequential-execution-using-the-statement-separator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/sequential-execution-using-the-statement-separator.md)
+35. [the-test-built-in](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/the-test-built-in.md)
+36. [compound-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/compound-commands.md)
+37. [understanding-umask](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/understanding-umask.md)
+38. [the-setgid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setgid-permission.md)
+39. [the-setuid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setuid-permission.md)
+40. [the-sticky-bit-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-sticky-bit-permission.md)
+41. [su-vs-sudo](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/su-vs-sudo.md)
+42. [get-file-permissions-in-octal-form](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/get-file-permissions-in-octal-form.md)
+43. [granting-root-access-to-a-user](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/granting-root-access-to-a-user.md)
+44. [run-previous-command-as-root](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/run-previous-command-as-root.md)
+45. [using-xargs-to-build-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/using-xargs-to-build-commands.md)
+46. [progress-of-data-through-a-pipe-with-pv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/progress-of-data-through-a-pipe-with-pv.md)
+47. [shebang-explained](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/shebang-explained.md)
+48. [the-2-1-redirection](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/the-2-1-redirection.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in user-and-file-management.
@@ -445,71 +467,91 @@
 > Theory put into practice/that’s how you achieve X points
 
 **Insights**:
-1. [the-directory-tree](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/the-directory-tree.md)
-2. [matching-multiple-files-with-wildcards](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/matching-multiple-files-with-wildcards.md)
-3. [using-which-to-find-executables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-which-to-find-executables.md)
-4. [using-find-to-search-by-filename](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-find-to-search-by-filename.md)
-5. [using-find-to-search-by-file-size](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-find-to-search-by-file-size.md)
-6. [deleting-non-empty-directories](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/deleting-non-empty-directories.md)
-7. [using-touch-to-alter-files-modification-time](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/using-touch-to-alter-files-modification-time.md)
-8. [wrap-text-with-fold](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/wrap-text-with-fold.md)
-9. [truncate-files-with-cat-instead-of-rm](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/truncate-files-with-cat-instead-of-rm.md)
-10. [deleting-files-in-a-secure-manner](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/deleting-files-in-a-secure-manner.md)
-11. [the-standard-streams-stdin-stdout-and-stderr](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-standard-streams-stdin-stdout-and-stderr.md)
-12. [the-basics-of-the-pipe-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-basics-of-the-pipe-operator.md)
-13. [input-and-output-redirection-with-and](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/input-and-output-redirection-with-and.md)
-14. [the-basics-of-command-substitution](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-basics-of-command-substitution.md)
-15. [appending-output-with](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/appending-output-with.md)
-16. [adding-new-users-with-useradd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/adding-new-users-with-useradd.md)
-17. [changing-user-passwords-with-passwd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/changing-user-passwords-with-passwd.md)
-18. [linux-user-management](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/linux-user-management.md)
-19. [usermod-recipes](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/usermod-recipes.md)
-20. [running-a-command-as-another-local-user](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/running-a-command-as-another-local-user.md)
-21. [users-and-groups-on-linux](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/users-and-groups-on-linux.md)
-22. [file-ownership](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/file-ownership.md)
-23. [changing-file-ownership-with-chown](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-file-ownership-with-chown.md)
-24. [changing-file-permissions-with-chmod](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-file-permissions-with-chmod.md)
-25. [changing-group-membership-with-usermod](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-group-membership-with-usermod.md)
-26. [quick-bash-shortcuts](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/quick-bash-shortcuts.md)
-27. [clear-the-terminal-instantly](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/clear-the-terminal-instantly.md)
-28. [retrieve-previous-arguments](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/retrieve-previous-arguments.md)
-29. [useful-aliasing-in-bash](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/useful-aliasing-in-bash.md)
-30. [find-any-unix-linux-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/find-any-unix-linux-command.md)
-31. [understanding-umask](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/understanding-umask.md)
-32. [the-setgid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setgid-permission.md)
-33. [the-setuid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setuid-permission.md)
-34. [the-sticky-bit-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-sticky-bit-permission.md)
-35. [making-a-file-unalterable-with-chattr](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/making-a-file-unalterable-with-chattr.md)
-36. [granting-root-access-to-a-user](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/granting-root-access-to-a-user.md)
-37. [executing-commands-with-sudo-without-password](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/executing-commands-with-sudo-without-password.md)
-38. [bash-history-reverse-search](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/bash-history-reverse-search.md)
-39. [bash-history-reverse-search](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/bash-history-reverse-search.md)
-40. [keep-useful-commands-in-your-shell-history-with-tags](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/keep-useful-commands-in-your-shell-history-with-tags.md)
-41. [execute-a-command-without-saving-it-in-history](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/execute-a-command-without-saving-it-in-history.md)
-42. [terminal-incognito-mode](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/terminal-incognito-mode.md)
-43. [clear-bash-history](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/clear-bash-history.md)
-44. [using-xargs-to-build-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/using-xargs-to-build-commands.md)
-45. [progress-of-data-through-a-pipe-with-pv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/progress-of-data-through-a-pipe-with-pv.md)
-46. [duplicate-pipe-content-with-tee](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/duplicate-pipe-content-with-tee.md)
-47. [shebang-explained](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/shebang-explained.md)
-48. [the-2-1-redirection](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/the-2-1-redirection.md)
-49. [get-to-know-your-commands-with-type](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/get-to-know-your-commands-with-type.md)
-50. [fast-file-indexing-with-updatedb-and-locate](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/fast-file-indexing-with-updatedb-and-locate.md)
-51. [best-password-generation-utilities](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/best-password-generation-utilities.md)
-52. [random-password-generator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/random-password-generator.md)
-53. [find-the-unknown-process-preventing-deleting-of-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/find-the-unknown-process-preventing-deleting-of-files.md)
+1. [customizing-bash-via-bashrc](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/customizing-bash-via-bashrc.md)
+2. [what-are-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/what-are-environment-variables.md)
+3. [understanding-the-path-environment-variable](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/understanding-the-path-environment-variable.md)
+4. [manipulating-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables.md)
+5. [adding-directories-to-your-path](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/adding-directories-to-your-path.md)
+6. [the-directory-tree](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/the-directory-tree.md)
+7. [matching-multiple-files-with-wildcards](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/matching-multiple-files-with-wildcards.md)
+8. [using-which-to-find-executables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-which-to-find-executables.md)
+9. [using-find-to-search-by-filename](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-find-to-search-by-filename.md)
+10. [using-find-to-search-by-file-size](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-find-to-search-by-file-size.md)
+11. [deleting-non-empty-directories](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/deleting-non-empty-directories.md)
+12. [using-touch-to-alter-files-modification-time](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/using-touch-to-alter-files-modification-time.md)
+13. [wrap-text-with-fold](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/wrap-text-with-fold.md)
+14. [truncate-files-with-cat-instead-of-rm](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/truncate-files-with-cat-instead-of-rm.md)
+15. [deleting-files-in-a-secure-manner](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/deleting-files-in-a-secure-manner.md)
+16. [what-is-a-shell](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/what-is-a-shell.md)
+17. [the-basics-of-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/the-basics-of-environment-variables.md)
+18. [quick-cd-tips](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/quick-cd-tips.md)
+19. [terminal-based-browser](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/terminal-based-browser.md)
+20. [rapidly-invoke-an-editor-to-write-a-long-complex-or-tricky-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/rapidly-invoke-an-editor-to-write-a-long-complex-or-tricky-command.md)
+21. [the-standard-streams-stdin-stdout-and-stderr](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-standard-streams-stdin-stdout-and-stderr.md)
+22. [the-basics-of-the-pipe-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-basics-of-the-pipe-operator.md)
+23. [input-and-output-redirection-with-and](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/input-and-output-redirection-with-and.md)
+24. [the-basics-of-command-substitution](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/the-basics-of-command-substitution.md)
+25. [appending-output-with](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/appending-output-with.md)
+26. [difference-between-redirection-and-pipe](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/difference-between-redirection-and-pipe.md)
+27. [adding-new-users-with-useradd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/adding-new-users-with-useradd.md)
+28. [changing-user-passwords-with-passwd](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/changing-user-passwords-with-passwd.md)
+29. [linux-user-management](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/linux-user-management.md)
+30. [usermod-recipes](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/usermod-recipes.md)
+31. [running-a-command-as-another-local-user](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/running-a-command-as-another-local-user.md)
+32. [users-and-groups-on-linux](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/users-and-groups-on-linux.md)
+33. [file-ownership](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/file-ownership.md)
+34. [changing-file-ownership-with-chown](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-file-ownership-with-chown.md)
+35. [changing-file-permissions-with-chmod](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-file-permissions-with-chmod.md)
+36. [changing-group-membership-with-usermod](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/changing-group-membership-with-usermod.md)
+37. [quick-bash-shortcuts](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/quick-bash-shortcuts.md)
+38. [clear-the-terminal-instantly](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/clear-the-terminal-instantly.md)
+39. [retrieve-previous-arguments](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/retrieve-previous-arguments.md)
+40. [useful-aliasing-in-bash](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/useful-aliasing-in-bash.md)
+41. [find-any-unix-linux-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/find-any-unix-linux-command.md)
+42. [conditional-command-execution-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/conditional-command-execution-operator.md)
+43. [else-statements-using-the-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/else-statements-using-the-operator.md)
+44. [sequential-execution-using-the-statement-separator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/sequential-execution-using-the-statement-separator.md)
+45. [the-test-built-in](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/the-test-built-in.md)
+46. [compound-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/compound-commands.md)
+47. [easy-way-of-sharing-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/easy-way-of-sharing-files.md)
+48. [finding-file-with-regexes](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/finding-file-with-regexes.md)
+49. [identify-files-using-the-file-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/identify-files-using-the-file-command.md)
+50. [working-with-gz-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/working-with-gz-files.md)
+51. [preserving-permissions-and-structure-with-rsync](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/preserving-permissions-and-structure-with-rsync.md)
+52. [understanding-umask](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/understanding-umask.md)
+53. [the-setgid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setgid-permission.md)
+54. [the-setuid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setuid-permission.md)
+55. [the-sticky-bit-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-sticky-bit-permission.md)
+56. [making-a-file-unalterable-with-chattr](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/making-a-file-unalterable-with-chattr.md)
+57. [granting-root-access-to-a-user](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/granting-root-access-to-a-user.md)
+58. [executing-commands-with-sudo-without-password](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/executing-commands-with-sudo-without-password.md)
+59. [bash-history-reverse-search](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/bash-history-reverse-search.md)
+60. [keep-useful-commands-in-your-shell-history-with-tags](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/keep-useful-commands-in-your-shell-history-with-tags.md)
+61. [execute-a-command-without-saving-it-in-history](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/execute-a-command-without-saving-it-in-history.md)
+62. [terminal-incognito-mode](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/terminal-incognito-mode.md)
+63. [clear-bash-history](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/clear-bash-history.md)
+64. [using-xargs-to-build-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/using-xargs-to-build-commands.md)
+65. [progress-of-data-through-a-pipe-with-pv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/progress-of-data-through-a-pipe-with-pv.md)
+66. [duplicate-pipe-content-with-tee](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/duplicate-pipe-content-with-tee.md)
+67. [shebang-explained](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/shebang-explained.md)
+68. [the-2-1-redirection](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/the-2-1-redirection.md)
+69. [get-to-know-your-commands-with-type](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/get-to-know-your-commands-with-type.md)
+70. [fast-file-indexing-with-updatedb-and-locate](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/fast-file-indexing-with-updatedb-and-locate.md)
+71. [best-password-generation-utilities](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/best-password-generation-utilities.md)
+72. [random-password-generator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/random-password-generator.md)
+73. [find-the-unknown-process-preventing-deleting-of-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/find-the-unknown-process-preventing-deleting-of-files.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in user-and-file-management.
-:warning: There are no *games* tagged with this aspect in user-and-file-management.
+**Games**:
+1. [sudo-fu](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/sudo-fu.md)
+
+
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
 **Insights**:
-1. [understanding-umask](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/understanding-umask.md)
-2. [the-setgid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setgid-permission.md)
-3. [the-setuid-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-setuid-permission.md)
-4. [the-sticky-bit-permission](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/the-sticky-bit-permission.md)
+1. [preserving-permissions-and-structure-with-rsync](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/preserving-permissions-and-structure-with-rsync.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in user-and-file-management.
@@ -524,8 +566,9 @@
 > Stories, obscure details that don’t specifically relate to a learning objective
 
 **Insights**:
-1. [understanding-umask](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/understanding-umask.md)
-2. [making-a-file-unalterable-with-chattr](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/making-a-file-unalterable-with-chattr.md)
+1. [terminal-based-browser](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/terminal-based-browser.md)
+2. [rapidly-invoke-an-editor-to-write-a-long-complex-or-tricky-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/rapidly-invoke-an-editor-to-write-a-long-complex-or-tricky-command.md)
+3. [making-a-file-unalterable-with-chattr](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/making-a-file-unalterable-with-chattr.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in user-and-file-management.
@@ -533,22 +576,4 @@
 
 
 ### Content without aspects
-1. [set-file-permissions-for-users](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/set-file-permissions-for-users.md)
-2. [sudo-fu](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/sudo-fu.md)
-3. [what-is-a-shell](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/what-is-a-shell.md)
-4. [the-basics-of-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/the-basics-of-environment-variables.md)
-5. [quick-cd-tips](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/quick-cd-tips.md)
-6. [terminal-based-browser](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/terminal-based-browser.md)
-7. [rapidly-invoke-an-editor-to-write-a-long-complex-or-tricky-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/rapidly-invoke-an-editor-to-write-a-long-complex-or-tricky-command.md)
-8. [difference-between-redirection-and-pipe](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/difference-between-redirection-and-pipe.md)
-9. [conditional-command-execution-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/conditional-command-execution-operator.md)
-10. [else-statements-using-the-operator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/else-statements-using-the-operator.md)
-11. [sequential-execution-using-the-statement-separator](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/sequential-execution-using-the-statement-separator.md)
-12. [the-test-built-in](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/the-test-built-in.md)
-13. [compound-commands](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/compound-commands.md)
-14. [easy-way-of-sharing-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/easy-way-of-sharing-files.md)
-15. [finding-file-with-regexes](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/finding-file-with-regexes.md)
-16. [identify-files-using-the-file-command](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/identify-files-using-the-file-command.md)
-17. [working-with-gz-files](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/working-with-gz-files.md)
-18. [preserving-permissions-and-structure-with-rsync](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/preserving-permissions-and-structure-with-rsync.md)
-19. [know-your-rights](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/know-your-rights.md)
+1. [know-your-rights](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/know-your-rights.md)
