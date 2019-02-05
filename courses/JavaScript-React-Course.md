@@ -9,7 +9,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -25,11 +24,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-is-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [what-is-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-is-jsx.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [one-way-data-binding](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/one-way-data-binding.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [what-i-need-to-use-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-i-need-to-use-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [why-use-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/why-use-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [what-is-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-is-react.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [what-is-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-is-jsx.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [one-way-data-binding](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/one-way-data-binding.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [what-i-need-to-use-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-i-need-to-use-react.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [why-use-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/why-use-react.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -45,11 +44,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-react-element](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/the-react-element.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [the-react-component](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/the-react-component.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [what-are-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/what-are-props.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [what-is-state](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/what-is-state.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [functional-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/functional-components.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [the-react-element](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/the-react-element.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [the-react-component](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/the-react-component.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [what-are-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/what-are-props.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [what-is-state](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/what-is-state.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [functional-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/functional-components.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -65,11 +64,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-component-lifecycle](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/the-component-lifecycle.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [component-lifecycle-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/component-lifecycle-methods.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [rendering-multiple-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/rendering-multiple-components.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [forms-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/forms-in-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [event-handling-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/event-handling-in-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [the-component-lifecycle](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/the-component-lifecycle.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [component-lifecycle-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/component-lifecycle-methods.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [rendering-multiple-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/rendering-multiple-components.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [forms-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/forms-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [event-handling-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/event-handling-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -85,11 +84,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [conditional-rendering-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/conditional-rendering-part-1.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [conditional-rendering-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/conditional-rendering-part-2.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [the-ref-callback-attribute](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/the-ref-callback-attribute.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [jsx-spread-attributes](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/jsx-spread-attributes.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [destructuring-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/destructuring-arguments.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [conditional-rendering-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/conditional-rendering-part-1.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [conditional-rendering-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/conditional-rendering-part-2.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [the-ref-callback-attribute](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/the-ref-callback-attribute.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [jsx-spread-attributes](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/jsx-spread-attributes.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [destructuring-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/destructuring-arguments.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -105,11 +104,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [immutability-helpers-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/immutability-helpers-in-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [load-initial-data-via-ajax](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/load-initial-data-via-ajax.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [reactdom-render-ref](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/reactdom-render-ref.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [null-value-for-controlled-components-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/null-value-for-controlled-components-in-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [keyed-fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/keyed-fragments-in-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [immutability-helpers-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/immutability-helpers-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [load-initial-data-via-ajax](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/load-initial-data-via-ajax.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [reactdom-render-ref](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/reactdom-render-ref.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [null-value-for-controlled-components-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/null-value-for-controlled-components-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [keyed-fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/keyed-fragments-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -125,11 +124,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [dangerously-set-innerhtml](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/dangerously-set-innerhtml.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/if-else-statements-in-jsx-and-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/self-closing-tags-in-jsx.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [using-false-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/using-false-in-jsx.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/react-in-line-styles.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [dangerously-set-innerhtml](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/dangerously-set-innerhtml.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/if-else-statements-in-jsx-and-react.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/self-closing-tags-in-jsx.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [using-false-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/using-false-in-jsx.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/react-in-line-styles.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -145,11 +144,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [prop-validation](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/prop-validation.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [default-values-for-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/default-values-for-props.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [enhanced-prop-validation](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/enhanced-prop-validation.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [custom-validations-for-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-validations-for-props.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [custom-proptype-s-to-be-required](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-proptype-s-to-be-required.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [prop-validation](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/prop-validation.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [default-values-for-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/default-values-for-props.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [enhanced-prop-validation](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/enhanced-prop-validation.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [custom-validations-for-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-validations-for-props.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [custom-proptype-s-to-be-required](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-proptype-s-to-be-required.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -165,11 +164,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [children-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/children-in-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [dealing-with-this-props-children](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/dealing-with-this-props-children.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [type-of-the-children-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/type-of-the-children-props.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [specify-a-single-child](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/specify-a-single-child.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [props-in-getinitialstate-is-an-anti-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/props-in-getinitialstate-is-an-anti-pattern.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [children-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/children-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [dealing-with-this-props-children](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/dealing-with-this-props-children.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [type-of-the-children-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/type-of-the-children-props.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [specify-a-single-child](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/specify-a-single-child.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [props-in-getinitialstate-is-an-anti-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/props-in-getinitialstate-is-an-anti-pattern.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -185,11 +184,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [clone-elements-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/clone-elements-in-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [componentwillreceiveprops-not-triggered-after-mounting](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/componentwillreceiveprops-not-triggered-after-mounting.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [shallow-compare-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shallow-compare-in-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [use-proptypes-on-stateless-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/use-proptypes-on-stateless-components.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [clone-elements-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/clone-elements-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [componentwillreceiveprops-not-triggered-after-mounting](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/componentwillreceiveprops-not-triggered-after-mounting.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [shallow-compare-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shallow-compare-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [use-proptypes-on-stateless-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/use-proptypes-on-stateless-components.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -205,10 +204,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [use-redux-with-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/use-redux-with-react.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [the-redux-store](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/the-redux-store.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [understanding-pure-impure-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/understanding-pure-impure-functions.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [export-selectors-with-related-reducers](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/export-selectors-with-related-reducers.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [use-redux-with-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/use-redux-with-react.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [the-redux-store](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/the-redux-store.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [understanding-pure-impure-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/understanding-pure-impure-functions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [export-selectors-with-related-reducers](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/export-selectors-with-related-reducers.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -224,10 +223,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [async-flow-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/async-flow-in-redux.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [avoid-array-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-array-mutations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [avoid-object-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-object-mutations.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [combine-reducers-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/combine-reducers-in-redux.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [async-flow-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/async-flow-in-redux.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [avoid-array-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-array-mutations.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [avoid-object-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-object-mutations.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [combine-reducers-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/combine-reducers-in-redux.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -249,36 +248,7 @@
 ### :baby: Introduction
 > If you are being introduced to the topic for the first time
 
-:warning: There are no *insights* tagged with this aspect in react.
-:warning: There are no *exercises* tagged with this aspect in react.
-:warning: There are no *games* tagged with this aspect in react.
-### :muscle: Workout
-> Theory put into practice/that’s how you achieve X points
-
-:warning: There are no *insights* tagged with this aspect in react.
-:warning: There are no *exercises* tagged with this aspect in react.
-:warning: There are no *games* tagged with this aspect in react.
-### :squid: Deep
-> Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
-
-:warning: There are no *insights* tagged with this aspect in react.
-:warning: There are no *exercises* tagged with this aspect in react.
-:warning: There are no *games* tagged with this aspect in react.
-### :sparkles: New
-> Recently added/gained traction feature
-
-:warning: There are no *insights* tagged with this aspect in react.
-:warning: There are no *exercises* tagged with this aspect in react.
-:warning: There are no *games* tagged with this aspect in react.
-### :crystal_ball: Obscura
-> Stories, obscure details that don’t specifically relate to a learning objective
-
-:warning: There are no *insights* tagged with this aspect in react.
-:warning: There are no *exercises* tagged with this aspect in react.
-:warning: There are no *games* tagged with this aspect in react.
-
-
-### Content without aspects
+**Insights**:
 1. [what-is-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-is-react.md)
 2. [what-is-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/what-is-jsx.md)
 3. [one-way-data-binding](https://github.com/enkidevs/curriculum/tree/master/javascript/react/intro-react/one-way-data-binding.md)
@@ -292,43 +262,90 @@
 11. [the-component-lifecycle](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/the-component-lifecycle.md)
 12. [component-lifecycle-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/component-lifecycle-methods.md)
 13. [rendering-multiple-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/rendering-multiple-components.md)
-14. [forms-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/forms-in-react.md)
-15. [event-handling-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/event-handling-in-react.md)
-16. [conditional-rendering-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/conditional-rendering-part-1.md)
-17. [conditional-rendering-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/conditional-rendering-part-2.md)
-18. [the-ref-callback-attribute](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/the-ref-callback-attribute.md)
-19. [jsx-spread-attributes](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/jsx-spread-attributes.md)
-20. [destructuring-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/destructuring-arguments.md)
-21. [immutability-helpers-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/immutability-helpers-in-react.md)
-22. [load-initial-data-via-ajax](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/load-initial-data-via-ajax.md)
-23. [reactdom-render-ref](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/reactdom-render-ref.md)
-24. [null-value-for-controlled-components-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/null-value-for-controlled-components-in-react.md)
-25. [keyed-fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/keyed-fragments-in-react.md)
-26. [dangerously-set-innerhtml](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/dangerously-set-innerhtml.md)
-27. [if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/if-else-statements-in-jsx-and-react.md)
-28. [self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/self-closing-tags-in-jsx.md)
-29. [using-false-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/using-false-in-jsx.md)
-30. [react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/react-in-line-styles.md)
-31. [prop-validation](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/prop-validation.md)
-32. [default-values-for-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/default-values-for-props.md)
-33. [enhanced-prop-validation](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/enhanced-prop-validation.md)
-34. [custom-validations-for-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-validations-for-props.md)
-35. [custom-proptype-s-to-be-required](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-proptype-s-to-be-required.md)
-36. [children-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/children-in-react.md)
-37. [dealing-with-this-props-children](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/dealing-with-this-props-children.md)
-38. [type-of-the-children-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/type-of-the-children-props.md)
-39. [specify-a-single-child](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/specify-a-single-child.md)
-40. [props-in-getinitialstate-is-an-anti-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/props-in-getinitialstate-is-an-anti-pattern.md)
-41. [clone-elements-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/clone-elements-in-react.md)
-42. [componentwillreceiveprops-not-triggered-after-mounting](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/componentwillreceiveprops-not-triggered-after-mounting.md)
-43. [shallow-compare-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shallow-compare-in-react.md)
-44. [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md)
-45. [use-proptypes-on-stateless-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/use-proptypes-on-stateless-components.md)
-46. [use-redux-with-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/use-redux-with-react.md)
-47. [the-redux-store](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/the-redux-store.md)
-48. [understanding-pure-impure-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/understanding-pure-impure-functions.md)
-49. [export-selectors-with-related-reducers](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/export-selectors-with-related-reducers.md)
-50. [async-flow-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/async-flow-in-redux.md)
-51. [avoid-array-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-array-mutations.md)
-52. [avoid-object-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-object-mutations.md)
-53. [combine-reducers-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/combine-reducers-in-redux.md)
+14. [conditional-rendering-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/conditional-rendering-part-1.md)
+15. [conditional-rendering-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/conditional-rendering-part-2.md)
+16. [prop-validation](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/prop-validation.md)
+17. [default-values-for-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/default-values-for-props.md)
+18. [use-redux-with-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/use-redux-with-react.md)
+19. [the-redux-store](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/the-redux-store.md)
+20. [understanding-pure-impure-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/understanding-pure-impure-functions.md)
+21. [export-selectors-with-related-reducers](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/export-selectors-with-related-reducers.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in react.
+:warning: There are no *games* tagged with this aspect in react.
+### :muscle: Workout
+> Theory put into practice/that’s how you achieve X points
+
+**Insights**:
+1. [if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/if-else-statements-in-jsx-and-react.md)
+2. [self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/self-closing-tags-in-jsx.md)
+3. [react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/react-in-line-styles.md)
+4. [type-of-the-children-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/type-of-the-children-props.md)
+5. [specify-a-single-child](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/specify-a-single-child.md)
+6. [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md)
+7. [use-proptypes-on-stateless-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/use-proptypes-on-stateless-components.md)
+8. [understanding-pure-impure-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-i/understanding-pure-impure-functions.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in react.
+:warning: There are no *games* tagged with this aspect in react.
+### :squid: Deep
+> Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
+
+**Insights**:
+1. [functional-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/fundamentals/functional-components.md)
+2. [forms-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/forms-in-react.md)
+3. [event-handling-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-i/event-handling-in-react.md)
+4. [the-ref-callback-attribute](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/the-ref-callback-attribute.md)
+5. [jsx-spread-attributes](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/jsx-spread-attributes.md)
+6. [destructuring-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/react/basics-ii/destructuring-arguments.md)
+7. [immutability-helpers-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/immutability-helpers-in-react.md)
+8. [load-initial-data-via-ajax](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/load-initial-data-via-ajax.md)
+9. [reactdom-render-ref](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/reactdom-render-ref.md)
+10. [null-value-for-controlled-components-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/null-value-for-controlled-components-in-react.md)
+11. [keyed-fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/keyed-fragments-in-react.md)
+12. [dangerously-set-innerhtml](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/dangerously-set-innerhtml.md)
+13. [if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/if-else-statements-in-jsx-and-react.md)
+14. [self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/self-closing-tags-in-jsx.md)
+15. [using-false-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/using-false-in-jsx.md)
+16. [react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/react-in-line-styles.md)
+17. [enhanced-prop-validation](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/enhanced-prop-validation.md)
+18. [custom-validations-for-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-validations-for-props.md)
+19. [custom-proptype-s-to-be-required](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-i/custom-proptype-s-to-be-required.md)
+20. [children-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/children-in-react.md)
+21. [dealing-with-this-props-children](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/dealing-with-this-props-children.md)
+22. [type-of-the-children-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/type-of-the-children-props.md)
+23. [specify-a-single-child](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/specify-a-single-child.md)
+24. [props-in-getinitialstate-is-an-anti-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/props-in-getinitialstate-is-an-anti-pattern.md)
+25. [clone-elements-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/clone-elements-in-react.md)
+26. [componentwillreceiveprops-not-triggered-after-mounting](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/componentwillreceiveprops-not-triggered-after-mounting.md)
+27. [shallow-compare-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shallow-compare-in-react.md)
+28. [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md)
+29. [use-proptypes-on-stateless-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/use-proptypes-on-stateless-components.md)
+30. [async-flow-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/async-flow-in-redux.md)
+31. [avoid-array-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-array-mutations.md)
+32. [avoid-object-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-object-mutations.md)
+33. [combine-reducers-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/combine-reducers-in-redux.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in react.
+:warning: There are no *games* tagged with this aspect in react.
+### :sparkles: New
+> Recently added/gained traction feature
+
+:warning: There are no *insights* tagged with this aspect in react.
+:warning: There are no *exercises* tagged with this aspect in react.
+:warning: There are no *games* tagged with this aspect in react.
+### :crystal_ball: Obscura
+> Stories, obscure details that don’t specifically relate to a learning objective
+
+**Insights**:
+1. [componentwillreceiveprops-not-triggered-after-mounting](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/componentwillreceiveprops-not-triggered-after-mounting.md)
+
+
+:warning: There are no *exercises* tagged with this aspect in react.
+:warning: There are no *games* tagged with this aspect in react.
+
+
+:white_check_mark: All content has been tagged with aspects.

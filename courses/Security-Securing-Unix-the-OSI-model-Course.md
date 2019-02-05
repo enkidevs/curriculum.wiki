@@ -10,7 +10,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -26,7 +25,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [introducing-the-osi-model](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/osi-model/introducing-the-osi-model.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [introducing-the-osi-model](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/osi-model/introducing-the-osi-model.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -42,8 +41,8 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [identifying-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/identifying-the-physical-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [securing-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/securing-the-physical-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [identifying-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/identifying-the-physical-layer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [securing-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/securing-the-physical-layer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -76,8 +75,8 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [identifying-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/identifying-the-network-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [securing-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/securing-the-network-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [identifying-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/identifying-the-network-layer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [securing-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/securing-the-network-layer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -93,8 +92,8 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [identifying-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/identifying-the-transport-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [securing-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/securing-the-transport-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [identifying-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/identifying-the-transport-layer.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [securing-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/securing-the-transport-layer.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -110,8 +109,8 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [identifying-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/identifying-the-session-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [securing-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/securing-the-session-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [identifying-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/identifying-the-session-layer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [securing-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/securing-the-session-layer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -127,8 +126,8 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [identifying-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/identifying-the-presentation-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [securing-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/securing-the-presentation-layer.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [identifying-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/identifying-the-presentation-layer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [securing-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/securing-the-presentation-layer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -194,10 +193,21 @@
 > If you are being introduced to the topic for the first time
 
 **Insights**:
-1. [identifying-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/identifying-the-data-link-layer.md)
-2. [securing-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/securing-the-data-link-layer.md)
-3. [identifying-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/identifying-the-application-layer.md)
-4. [securing-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/securing-the-application-layer.md)
+1. [introducing-the-osi-model](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/osi-model/introducing-the-osi-model.md)
+2. [identifying-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/identifying-the-physical-layer.md)
+3. [securing-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/securing-the-physical-layer.md)
+4. [identifying-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/identifying-the-data-link-layer.md)
+5. [securing-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/securing-the-data-link-layer.md)
+6. [identifying-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/identifying-the-network-layer.md)
+7. [securing-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/securing-the-network-layer.md)
+8. [identifying-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/identifying-the-transport-layer.md)
+9. [securing-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/securing-the-transport-layer.md)
+10. [identifying-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/identifying-the-session-layer.md)
+11. [securing-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/securing-the-session-layer.md)
+12. [identifying-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/identifying-the-presentation-layer.md)
+13. [securing-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/securing-the-presentation-layer.md)
+14. [identifying-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/identifying-the-application-layer.md)
+15. [securing-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/securing-the-application-layer.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in securing-unix-the-osi-model.
@@ -206,10 +216,18 @@
 > Theory put into practice/that’s how you achieve X points
 
 **Insights**:
-1. [identifying-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/identifying-the-data-link-layer.md)
-2. [securing-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/securing-the-data-link-layer.md)
-3. [identifying-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/identifying-the-application-layer.md)
-4. [securing-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/securing-the-application-layer.md)
+1. [identifying-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/identifying-the-physical-layer.md)
+2. [securing-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/securing-the-physical-layer.md)
+3. [identifying-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/identifying-the-data-link-layer.md)
+4. [securing-the-data-link-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/data-link-layer/securing-the-data-link-layer.md)
+5. [identifying-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/identifying-the-network-layer.md)
+6. [securing-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/securing-the-network-layer.md)
+7. [identifying-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/identifying-the-session-layer.md)
+8. [securing-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/securing-the-session-layer.md)
+9. [identifying-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/identifying-the-presentation-layer.md)
+10. [securing-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/securing-the-presentation-layer.md)
+11. [identifying-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/identifying-the-application-layer.md)
+12. [securing-the-application-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/application-layer/securing-the-application-layer.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in securing-unix-the-osi-model.
@@ -234,15 +252,4 @@
 :warning: There are no *games* tagged with this aspect in securing-unix-the-osi-model.
 
 
-### Content without aspects
-1. [introducing-the-osi-model](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/osi-model/introducing-the-osi-model.md)
-2. [identifying-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/identifying-the-physical-layer.md)
-3. [securing-the-physical-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/physical-layer/securing-the-physical-layer.md)
-4. [identifying-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/identifying-the-network-layer.md)
-5. [securing-the-network-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/network-layer/securing-the-network-layer.md)
-6. [identifying-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/identifying-the-transport-layer.md)
-7. [securing-the-transport-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/transport-layer/securing-the-transport-layer.md)
-8. [identifying-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/identifying-the-session-layer.md)
-9. [securing-the-session-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/session-layer/securing-the-session-layer.md)
-10. [identifying-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/identifying-the-presentation-layer.md)
-11. [securing-the-presentation-layer](https://github.com/enkidevs/curriculum/tree/master/security/securing-unix-the-osi-model/presentation-layer/securing-the-presentation-layer.md)
+:white_check_mark: All content has been tagged with aspects.

@@ -10,7 +10,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -85,8 +84,8 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [the-http-module-for-servers](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/the-http-module-for-servers.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | node-standard-library-os.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [http-server-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/http-server-in-node.md) | :white_check_mark: | :x: | node-standard-library-os.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [basic-web-server-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/basic-web-server-with-express.md) | :white_check_mark: | :x: | express-server.0: 10<br />express-server.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [http-server-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/http-server-in-node.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | node-standard-library-os.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [basic-web-server-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/basic-web-server-with-express.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | express-server.0: 10<br />express-server.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [custom-node-repl-server](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/custom-node-repl-server.md) | :white_check_mark: | :muscle: workout | express-server.0: 10<br />express-server.1: 10<br />use-modules.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
@@ -197,11 +196,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [easy-way-to-deliver-html-pages-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/easy-way-to-deliver-html-pages-with-express.md) | :white_check_mark: | :x: | express-server.0: 10<br />express-server.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [response-object-additional-properties-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/response-object-additional-properties-in-express.md) | :white_check_mark: | :x: | express-server.1: 10<br />express-server.7: 10<br />express-server.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [body-parser-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/body-parser-in-express.md) | :white_check_mark: | :x: | express-server.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [error-handler-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/error-handler-in-express.md) | :white_check_mark: | :x: | express-server.1: 10<br />express-server.9: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [using-express-4-0-router](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/using-express-4-0-router.md) | :white_check_mark: | :x: | express-server.1: 10<br />express-server.2: 10<br />express-server.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [easy-way-to-deliver-html-pages-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/easy-way-to-deliver-html-pages-with-express.md) | :white_check_mark: | :baby: introduction | express-server.0: 10<br />express-server.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [response-object-additional-properties-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/response-object-additional-properties-in-express.md) | :white_check_mark: | :baby: introduction | express-server.1: 10<br />express-server.7: 10<br />express-server.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [body-parser-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/body-parser-in-express.md) | :white_check_mark: | :baby: introduction | express-server.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [error-handler-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/error-handler-in-express.md) | :white_check_mark: | :baby: introduction | express-server.1: 10<br />express-server.9: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [using-express-4-0-router](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/using-express-4-0-router.md) | :white_check_mark: | :baby: introduction | express-server.1: 10<br />express-server.2: 10<br />express-server.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -217,11 +216,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [session-handling-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/session-handling-in-express.md) | :white_check_mark: | :x: | express-server.4: 10<br />http-request-response.12: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [cookie-session-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/cookie-session-in-express.md) | :white_check_mark: | :x: | express-server.1: 10<br />express-server.4: 10<br />http-request-response.12: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [gzip-compression-for-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/gzip-compression-for-express.md) | :white_check_mark: | :x: | express-server.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [log-with-morgan-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/log-with-morgan-in-express.md) | :white_check_mark: | :x: | express-server.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [vhost-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/vhost-in-express.md) | :white_check_mark: | :x: | express-server.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [session-handling-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/session-handling-in-express.md) | :white_check_mark: | :baby: introduction | express-server.4: 10<br />http-request-response.12: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [cookie-session-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/cookie-session-in-express.md) | :white_check_mark: | :baby: introduction | express-server.1: 10<br />express-server.4: 10<br />http-request-response.12: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [gzip-compression-for-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/gzip-compression-for-express.md) | :white_check_mark: | :baby: introduction | express-server.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [log-with-morgan-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/log-with-morgan-in-express.md) | :white_check_mark: | :baby: introduction | express-server.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [vhost-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/vhost-in-express.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | express-server.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -240,7 +239,7 @@
 | 1 | [split-your-project-into-components](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/split-your-project-into-components.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:squid: deep | identify-common-design-patterns.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [wrap-common-utilities-in-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/wrap-common-utilities-in-modules.md) | :white_check_mark: | :baby: introduction | npm-publish.0: 10<br />identify-common-design-patterns.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 3 | [use-vulnerability-checking-tools](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/use-vulnerability-checking-tools.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:squid: deep | use-open-source-javascript-packages.2: 10<br />use-open-source-javascript-packages.12: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [process-env-performance](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/process-env-performance.md) | :white_check_mark: | :x: | node-standard-library-os.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [process-env-performance](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/process-env-performance.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | node-standard-library-os.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -276,7 +275,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [automatic-compilation-for-node-with-nodemon](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/automatic-compilation-for-node-with-nodemon.md) | :white_check_mark: | :x: | node-developer-environment.5: 20<br />use-modules.2: 20 | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [automatic-compilation-for-node-with-nodemon](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/automatic-compilation-for-node-with-nodemon.md) | :white_check_mark: | :baby: introduction | node-developer-environment.5: 20<br />use-modules.2: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | node-developer-environment.5: 20<br />use-modules.2: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | node-developer-environment.5: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [bulk-write-in-node-with-cork](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/bulk-write-in-node-with-cork.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | node-standard-library-os.0: 20<br />read-and-write-streams.1: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -412,35 +411,48 @@
 12. [passing-arguments-to-listeners](https://github.com/enkidevs/curriculum/tree/master/javascript/node/events/passing-arguments-to-listeners.md)
 13. [handling-event-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/events/handling-event-errors.md)
 14. [the-http-module-for-servers](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/the-http-module-for-servers.md)
-15. [what-are-node-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/what-are-node-modules.md)
-16. [requiring-and-exporting](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/requiring-and-exporting.md)
-17. [local-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/local-modules.md)
-18. [exports-vs-module-exports-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/exports-vs-module-exports-in-node.md)
-19. [module-patterns](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/module-patterns.md)
-20. [what-are-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/what-are-streams.md)
-21. [readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/readable-streams.md)
-22. [piping-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/piping-readable-streams.md)
-23. [chaining-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/chaining-readable-streams.md)
-24. [writable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/writable-streams.md)
-25. [try-catch-only-for-sync-code](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/try-catch-only-for-sync-code.md)
-26. [first-error-callbacks-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/first-error-callbacks-in-node.md)
-27. [wrapping-errors-in-node-js-using-node-verror](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/wrapping-errors-in-node-js-using-node-verror.md)
-28. [handle-json-parse-error-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/handle-json-parse-error-in-node-js.md)
-29. [uncaughtexception-listener-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/uncaughtexception-listener-in-node-js.md)
-30. [operational-vs-programmer-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/operational-vs-programmer-errors.md)
-31. [handling-operational-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-operational-errors.md)
-32. [handling-programmer-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-programmer-errors.md)
-33. [styling-brackets](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/styling-brackets.md)
-34. [split-your-project-into-components](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/split-your-project-into-components.md)
-35. [wrap-common-utilities-in-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/wrap-common-utilities-in-modules.md)
-36. [use-vulnerability-checking-tools](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/use-vulnerability-checking-tools.md)
-37. [use-conventional-property-names-for-error-handling-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/use-conventional-property-names-for-error-handling-in-node-js.md)
-38. [global-objects-and-environment-variables-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/global-objects-and-environment-variables-in-node.md)
-39. [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md)
-40. [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md)
-41. [bulk-write-in-node-with-cork](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/bulk-write-in-node-with-cork.md)
-42. [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md)
-43. [node-os-module](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-os-module.md)
+15. [http-server-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/http-server-in-node.md)
+16. [basic-web-server-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/basic-web-server-with-express.md)
+17. [what-are-node-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/what-are-node-modules.md)
+18. [requiring-and-exporting](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/requiring-and-exporting.md)
+19. [local-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/local-modules.md)
+20. [exports-vs-module-exports-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/exports-vs-module-exports-in-node.md)
+21. [module-patterns](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/module-patterns.md)
+22. [what-are-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/what-are-streams.md)
+23. [readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/readable-streams.md)
+24. [piping-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/piping-readable-streams.md)
+25. [chaining-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/chaining-readable-streams.md)
+26. [writable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/writable-streams.md)
+27. [try-catch-only-for-sync-code](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/try-catch-only-for-sync-code.md)
+28. [first-error-callbacks-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/first-error-callbacks-in-node.md)
+29. [wrapping-errors-in-node-js-using-node-verror](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/wrapping-errors-in-node-js-using-node-verror.md)
+30. [handle-json-parse-error-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/handle-json-parse-error-in-node-js.md)
+31. [uncaughtexception-listener-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/uncaughtexception-listener-in-node-js.md)
+32. [operational-vs-programmer-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/operational-vs-programmer-errors.md)
+33. [handling-operational-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-operational-errors.md)
+34. [handling-programmer-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-programmer-errors.md)
+35. [styling-brackets](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/styling-brackets.md)
+36. [easy-way-to-deliver-html-pages-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/easy-way-to-deliver-html-pages-with-express.md)
+37. [response-object-additional-properties-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/response-object-additional-properties-in-express.md)
+38. [body-parser-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/body-parser-in-express.md)
+39. [error-handler-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/error-handler-in-express.md)
+40. [using-express-4-0-router](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/using-express-4-0-router.md)
+41. [session-handling-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/session-handling-in-express.md)
+42. [cookie-session-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/cookie-session-in-express.md)
+43. [gzip-compression-for-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/gzip-compression-for-express.md)
+44. [log-with-morgan-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/log-with-morgan-in-express.md)
+45. [vhost-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/vhost-in-express.md)
+46. [split-your-project-into-components](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/split-your-project-into-components.md)
+47. [wrap-common-utilities-in-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/wrap-common-utilities-in-modules.md)
+48. [use-vulnerability-checking-tools](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/use-vulnerability-checking-tools.md)
+49. [use-conventional-property-names-for-error-handling-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/use-conventional-property-names-for-error-handling-in-node-js.md)
+50. [global-objects-and-environment-variables-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/global-objects-and-environment-variables-in-node.md)
+51. [automatic-compilation-for-node-with-nodemon](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/automatic-compilation-for-node-with-nodemon.md)
+52. [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md)
+53. [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md)
+54. [bulk-write-in-node-with-cork](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/bulk-write-in-node-with-cork.md)
+55. [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md)
+56. [node-os-module](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-os-module.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in node.
@@ -458,40 +470,42 @@
 7. [passing-arguments-to-listeners](https://github.com/enkidevs/curriculum/tree/master/javascript/node/events/passing-arguments-to-listeners.md)
 8. [handling-event-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/events/handling-event-errors.md)
 9. [the-http-module-for-servers](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/the-http-module-for-servers.md)
-10. [custom-node-repl-server](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/custom-node-repl-server.md)
-11. [what-are-node-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/what-are-node-modules.md)
-12. [requiring-and-exporting](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/requiring-and-exporting.md)
-13. [local-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/local-modules.md)
-14. [exports-vs-module-exports-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/exports-vs-module-exports-in-node.md)
-15. [module-patterns](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/module-patterns.md)
-16. [what-are-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/what-are-streams.md)
-17. [readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/readable-streams.md)
-18. [piping-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/piping-readable-streams.md)
-19. [chaining-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/chaining-readable-streams.md)
-20. [writable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/writable-streams.md)
-21. [try-catch-only-for-sync-code](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/try-catch-only-for-sync-code.md)
-22. [first-error-callbacks-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/first-error-callbacks-in-node.md)
-23. [wrapping-errors-in-node-js-using-node-verror](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/wrapping-errors-in-node-js-using-node-verror.md)
-24. [handle-json-parse-error-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/handle-json-parse-error-in-node-js.md)
-25. [uncaughtexception-listener-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/uncaughtexception-listener-in-node-js.md)
-26. [handling-operational-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-operational-errors.md)
-27. [handling-programmer-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-programmer-errors.md)
-28. [factories-design-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/factories-design-pattern.md)
-29. [middleware-pipeline-design-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/middleware-pipeline-design-pattern.md)
-30. [process-nexttick-callback-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/process-nexttick-callback-pattern.md)
-31. [use-conventional-property-names-for-error-handling-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/use-conventional-property-names-for-error-handling-in-node-js.md)
-32. [global-objects-and-environment-variables-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/global-objects-and-environment-variables-in-node.md)
-33. [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md)
-34. [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md)
-35. [bulk-write-in-node-with-cork](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/bulk-write-in-node-with-cork.md)
-36. [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md)
-37. [avoid-command-injection](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/avoid-command-injection.md)
-38. [node-os-module](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-os-module.md)
-39. [manage-child-processes-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/manage-child-processes-in-node.md)
-40. [clustering](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/clustering.md)
-41. [the-worker-class](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/the-worker-class.md)
-42. [master-processes-and-worker-processes](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/master-processes-and-worker-processes.md)
-43. [master-and-worker-process-communication](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/master-and-worker-process-communication.md)
+10. [http-server-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/http-server-in-node.md)
+11. [basic-web-server-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/basic-web-server-with-express.md)
+12. [custom-node-repl-server](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/custom-node-repl-server.md)
+13. [what-are-node-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/what-are-node-modules.md)
+14. [requiring-and-exporting](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/requiring-and-exporting.md)
+15. [local-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/local-modules.md)
+16. [exports-vs-module-exports-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/exports-vs-module-exports-in-node.md)
+17. [module-patterns](https://github.com/enkidevs/curriculum/tree/master/javascript/node/modules/module-patterns.md)
+18. [what-are-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/what-are-streams.md)
+19. [readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/readable-streams.md)
+20. [piping-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/piping-readable-streams.md)
+21. [chaining-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/chaining-readable-streams.md)
+22. [writable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/writable-streams.md)
+23. [try-catch-only-for-sync-code](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/try-catch-only-for-sync-code.md)
+24. [first-error-callbacks-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/first-error-callbacks-in-node.md)
+25. [wrapping-errors-in-node-js-using-node-verror](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/wrapping-errors-in-node-js-using-node-verror.md)
+26. [handle-json-parse-error-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/handle-json-parse-error-in-node-js.md)
+27. [uncaughtexception-listener-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/error-handling/uncaughtexception-listener-in-node-js.md)
+28. [handling-operational-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-operational-errors.md)
+29. [handling-programmer-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-programmer-errors.md)
+30. [factories-design-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/factories-design-pattern.md)
+31. [middleware-pipeline-design-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/middleware-pipeline-design-pattern.md)
+32. [process-nexttick-callback-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/process-nexttick-callback-pattern.md)
+33. [use-conventional-property-names-for-error-handling-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/use-conventional-property-names-for-error-handling-in-node-js.md)
+34. [global-objects-and-environment-variables-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/global-objects-and-environment-variables-in-node.md)
+35. [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md)
+36. [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md)
+37. [bulk-write-in-node-with-cork](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/bulk-write-in-node-with-cork.md)
+38. [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md)
+39. [avoid-command-injection](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/avoid-command-injection.md)
+40. [node-os-module](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-os-module.md)
+41. [manage-child-processes-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/manage-child-processes-in-node.md)
+42. [clustering](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/clustering.md)
+43. [the-worker-class](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/the-worker-class.md)
+44. [master-processes-and-worker-processes](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/master-processes-and-worker-processes.md)
+45. [master-and-worker-process-communication](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/master-and-worker-process-communication.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in node.
@@ -504,20 +518,22 @@
 2. [piping-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/piping-readable-streams.md)
 3. [chaining-readable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/chaining-readable-streams.md)
 4. [writable-streams](https://github.com/enkidevs/curriculum/tree/master/javascript/node/streams/writable-streams.md)
-5. [split-your-project-into-components](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/split-your-project-into-components.md)
-6. [use-vulnerability-checking-tools](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/use-vulnerability-checking-tools.md)
-7. [factories-design-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/factories-design-pattern.md)
-8. [process-nexttick-callback-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/process-nexttick-callback-pattern.md)
-9. [use-conventional-property-names-for-error-handling-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/use-conventional-property-names-for-error-handling-in-node-js.md)
-10. [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md)
-11. [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md)
-12. [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md)
-13. [avoid-command-injection](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/avoid-command-injection.md)
-14. [manage-child-processes-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/manage-child-processes-in-node.md)
-15. [clustering](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/clustering.md)
-16. [the-worker-class](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/the-worker-class.md)
-17. [master-processes-and-worker-processes](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/master-processes-and-worker-processes.md)
-18. [master-and-worker-process-communication](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/master-and-worker-process-communication.md)
+5. [vhost-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/vhost-in-express.md)
+6. [split-your-project-into-components](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/split-your-project-into-components.md)
+7. [use-vulnerability-checking-tools](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/use-vulnerability-checking-tools.md)
+8. [process-env-performance](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/process-env-performance.md)
+9. [factories-design-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/factories-design-pattern.md)
+10. [process-nexttick-callback-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/process-nexttick-callback-pattern.md)
+11. [use-conventional-property-names-for-error-handling-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/use-conventional-property-names-for-error-handling-in-node-js.md)
+12. [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md)
+13. [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md)
+14. [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md)
+15. [avoid-command-injection](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/avoid-command-injection.md)
+16. [manage-child-processes-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/manage-child-processes-in-node.md)
+17. [clustering](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/clustering.md)
+18. [the-worker-class](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/the-worker-class.md)
+19. [master-processes-and-worker-processes](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/master-processes-and-worker-processes.md)
+20. [master-and-worker-process-communication](https://github.com/enkidevs/curriculum/tree/master/javascript/node/processes-clustering/master-and-worker-process-communication.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in node.
@@ -536,27 +552,14 @@
 > Stories, obscure details that don’t specifically relate to a learning objective
 
 **Insights**:
-1. [process-nexttick-callback-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/process-nexttick-callback-pattern.md)
-2. [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md)
-3. [avoid-command-injection](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/avoid-command-injection.md)
+1. [process-env-performance](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/process-env-performance.md)
+2. [process-nexttick-callback-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/process-nexttick-callback-pattern.md)
+3. [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md)
+4. [avoid-command-injection](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/avoid-command-injection.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in node.
 :warning: There are no *games* tagged with this aspect in node.
 
 
-### Content without aspects
-1. [http-server-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/http-server-in-node.md)
-2. [basic-web-server-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/web-servers/basic-web-server-with-express.md)
-3. [easy-way-to-deliver-html-pages-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/easy-way-to-deliver-html-pages-with-express.md)
-4. [response-object-additional-properties-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/response-object-additional-properties-in-express.md)
-5. [body-parser-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/body-parser-in-express.md)
-6. [error-handler-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/error-handler-in-express.md)
-7. [using-express-4-0-router](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/using-express-4-0-router.md)
-8. [session-handling-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/session-handling-in-express.md)
-9. [cookie-session-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/cookie-session-in-express.md)
-10. [gzip-compression-for-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/gzip-compression-for-express.md)
-11. [log-with-morgan-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/log-with-morgan-in-express.md)
-12. [vhost-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/vhost-in-express.md)
-13. [process-env-performance](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/process-env-performance.md)
-14. [automatic-compilation-for-node-with-nodemon](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/automatic-compilation-for-node-with-nodemon.md)
+:white_check_mark: All content has been tagged with aspects.

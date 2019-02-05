@@ -9,7 +9,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -347,7 +346,7 @@
 | 1 | [how-to-retrieve-running-java-processes-with-jps](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/how-to-retrieve-running-java-processes-with-jps.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [cpus-count-in-a-system](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/cpus-count-in-a-system.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
 | 3 | [intro-to-hprof](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/intro-to-hprof.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-jhat-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/the-jhat-tool.md) | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-jhat-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/the-jhat-tool.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [intro-to-jconsole](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/intro-to-jconsole.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -522,16 +521,17 @@
 11. [how-and-when-to-use-weakhashmap-class](https://github.com/enkidevs/curriculum/tree/master/java/data-management/data-structures-implementation/how-and-when-to-use-weakhashmap-class.md)
 12. [how-to-retrieve-running-java-processes-with-jps](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/how-to-retrieve-running-java-processes-with-jps.md)
 13. [intro-to-hprof](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/intro-to-hprof.md)
-14. [intro-to-jconsole](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/intro-to-jconsole.md)
-15. [the-jinfo-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jinfo-tool.md)
-16. [intro-to-jstack-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/intro-to-jstack-tool.md)
-17. [the-jmap-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jmap-tool.md)
-18. [java-naming-and-directory-interface-jndi](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/java-naming-and-directory-interface-jndi.md)
-19. [the-concurrent-low-pause-collector-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-concurrent-low-pause-collector-in-java.md)
-20. [control-os-process-es-in-java8](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/control-os-process-es-in-java8.md)
-21. [how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line.md)
-22. [java8-s-new-stampedlock](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/java8-s-new-stampedlock.md)
-23. [jjs-oracle-nashorn-newest-javascript-engine](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/jjs-oracle-nashorn-newest-javascript-engine.md)
+14. [the-jhat-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/the-jhat-tool.md)
+15. [intro-to-jconsole](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/intro-to-jconsole.md)
+16. [the-jinfo-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jinfo-tool.md)
+17. [intro-to-jstack-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/intro-to-jstack-tool.md)
+18. [the-jmap-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jmap-tool.md)
+19. [java-naming-and-directory-interface-jndi](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/java-naming-and-directory-interface-jndi.md)
+20. [the-concurrent-low-pause-collector-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-concurrent-low-pause-collector-in-java.md)
+21. [control-os-process-es-in-java8](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/control-os-process-es-in-java8.md)
+22. [how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line.md)
+23. [java8-s-new-stampedlock](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/java8-s-new-stampedlock.md)
+24. [jjs-oracle-nashorn-newest-javascript-engine](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/jjs-oracle-nashorn-newest-javascript-engine.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in data-management.
@@ -570,21 +570,21 @@
 14. [how-to-retrieve-running-java-processes-with-jps](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/how-to-retrieve-running-java-processes-with-jps.md)
 15. [cpus-count-in-a-system](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/cpus-count-in-a-system.md)
 16. [intro-to-hprof](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/intro-to-hprof.md)
-17. [intro-to-jconsole](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/intro-to-jconsole.md)
-18. [the-jinfo-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jinfo-tool.md)
-19. [intro-to-jstack-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/intro-to-jstack-tool.md)
-20. [the-jmap-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jmap-tool.md)
-21. [java-naming-and-directory-interface-jndi](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/java-naming-and-directory-interface-jndi.md)
-22. [the-concurrent-low-pause-collector-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-concurrent-low-pause-collector-in-java.md)
-23. [control-os-process-es-in-java8](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/control-os-process-es-in-java8.md)
-24. [how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line.md)
-25. [java8-s-new-stampedlock](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/java8-s-new-stampedlock.md)
-26. [jjs-oracle-nashorn-newest-javascript-engine](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/jjs-oracle-nashorn-newest-javascript-engine.md)
+17. [the-jhat-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/the-jhat-tool.md)
+18. [intro-to-jconsole](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/intro-to-jconsole.md)
+19. [the-jinfo-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jinfo-tool.md)
+20. [intro-to-jstack-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/intro-to-jstack-tool.md)
+21. [the-jmap-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-jmap-tool.md)
+22. [java-naming-and-directory-interface-jndi](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/java-naming-and-directory-interface-jndi.md)
+23. [the-concurrent-low-pause-collector-in-java](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-ii/the-concurrent-low-pause-collector-in-java.md)
+24. [control-os-process-es-in-java8](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/control-os-process-es-in-java8.md)
+25. [how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/how-to-check-for-static-dependencies-of-applications-and-libraries-from-the-command-line.md)
+26. [java8-s-new-stampedlock](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/java8-s-new-stampedlock.md)
+27. [jjs-oracle-nashorn-newest-javascript-engine](https://github.com/enkidevs/curriculum/tree/master/java/data-management/file-system-iii/jjs-oracle-nashorn-newest-javascript-engine.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in data-management.
 :warning: There are no *games* tagged with this aspect in data-management.
 
 
-### Content without aspects
-1. [the-jhat-tool](https://github.com/enkidevs/curriculum/tree/master/java/data-management/tools-i/the-jhat-tool.md)
+:white_check_mark: All content has been tagged with aspects.

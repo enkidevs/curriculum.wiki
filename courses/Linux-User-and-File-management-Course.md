@@ -10,7 +10,6 @@
    - [ :squid: Deep](#squid-deep)
    - [ :sparkles: New](#sparkles-new)
    - [ :crystal_ball: Obscura](#crystal_ball-obscura)
-   - [ Content without aspects](#content-without-aspects)
 
 
 ## Content 
@@ -279,7 +278,7 @@
 
 | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|
-| [know-your-rights](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/know-your-rights.md) | fillTheGap | :x: | :x: | :x: |
+| [know-your-rights](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/know-your-rights.md) | fillTheGap | :muscle: workout | :x: | :x: |
 
 #### 14. [terminal-history](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/README.md)
 
@@ -545,6 +544,7 @@
 :warning: There are no *exercises* tagged with this aspect in user-and-file-management.
 **Games**:
 1. [sudo-fu](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/sudo-fu.md)
+2. [know-your-rights](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/know-your-rights.md)
 
 
 ### :squid: Deep
@@ -575,5 +575,4 @@
 :warning: There are no *games* tagged with this aspect in user-and-file-management.
 
 
-### Content without aspects
-1. [know-your-rights](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/know-your-rights.md)
+:white_check_mark: All content has been tagged with aspects.
