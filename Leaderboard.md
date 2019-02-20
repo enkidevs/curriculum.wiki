@@ -80,20 +80,20 @@
 <td>8</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
+<tr><th scope="row">4</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
+<td>46</td>
+<td>13</td>
+<td>13</td>
+<td>2</td>
+<td>1</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">5</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
 <td>36</td>
 <td>4</td>
 <td>22</td>
 <td>1</td>
 <td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>36</td>
-<td>12</td>
-<td>12</td>
-<td>0</td>
-<td>0</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -547,11 +547,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">15</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>132</td>
-<td>28</td>
-<td>28</td>
-<td>8</td>
-<td>8</td>
+<td>142</td>
+<td>29</td>
+<td>29</td>
+<td>10</td>
+<td>9</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/stefanoeb">stefanoeb</a></td>
@@ -607,4 +607,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 19 Feb 2019 10:01:35 GMT
+> :robot: Last generated at Wed, 20 Feb 2019 10:01:37 GMT
