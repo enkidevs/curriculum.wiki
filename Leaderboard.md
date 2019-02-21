@@ -26,11 +26,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/ryanwarsaw">ryanwarsaw</a></td>
-<td>7065</td>
-<td>2627</td>
-<td>1793</td>
-<td>3</td>
-<td>3</td>
+<td>7097</td>
+<td>2638</td>
+<td>1797</td>
+<td>4</td>
+<td>4</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
@@ -81,11 +81,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>46</td>
-<td>13</td>
-<td>13</td>
+<td>60</td>
+<td>16</td>
+<td>16</td>
 <td>2</td>
-<td>1</td>
+<td>2</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -123,11 +123,11 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/ryanwarsaw">ryanwarsaw</a></td>
-<td>7095</td>
-<td>2631</td>
-<td>1797</td>
-<td>6</td>
-<td>6</td>
+<td>7127</td>
+<td>2642</td>
+<td>1801</td>
+<td>7</td>
+<td>7</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/tebba-von-mathenstein">tebba-von-mathenstein</a></td>
@@ -547,11 +547,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">15</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>142</td>
-<td>29</td>
-<td>29</td>
+<td>156</td>
+<td>32</td>
+<td>32</td>
 <td>10</td>
-<td>9</td>
+<td>10</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/stefanoeb">stefanoeb</a></td>
@@ -607,4 +607,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 20 Feb 2019 10:01:37 GMT
+> :robot: Last generated at Thu, 21 Feb 2019 10:01:32 GMT
