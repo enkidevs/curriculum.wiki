@@ -46,7 +46,15 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:nerd_face:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
+<tr><th scope="row">3</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+<td>6</td>
+<td>0</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
 <td>3</td>
 <td>1</td>
 <td>1</td>
@@ -505,10 +513,10 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">18</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>156</td>
+<td>162</td>
 <td>32</td>
 <td>32</td>
-<td>10</td>
+<td>16</td>
 <td>10</td>
 <td>:building_construction:</td>
 </tr>
@@ -565,4 +573,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 15 Mar 2019 10:01:35 GMT
+> :robot: Last generated at Sat, 16 Mar 2019 10:01:24 GMT
