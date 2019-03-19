@@ -30,7 +30,15 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
+<td>95</td>
+<td>19</td>
+<td>21</td>
+<td>6</td>
+<td>6</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
 <td>19</td>
 <td>4</td>
 <td>11</td>
@@ -38,21 +46,13 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
 <td>1</td>
 <td>1</td>
 <td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>6</td>
-<td>0</td>
-<td>0</td>
-<td>6</td>
-<td>0</td>
-<td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
 <td>3</td>
@@ -513,11 +513,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">18</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>162</td>
-<td>32</td>
-<td>32</td>
+<td>251</td>
+<td>51</td>
+<td>53</td>
 <td>16</td>
-<td>10</td>
+<td>16</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">19</th><td><a href="https://github.com/stefanoeb">stefanoeb</a></td>
@@ -573,4 +573,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 18 Mar 2019 10:01:42 GMT
+> :robot: Last generated at Tue, 19 Mar 2019 10:01:42 GMT
