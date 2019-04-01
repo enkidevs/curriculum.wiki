@@ -1,7 +1,7 @@
 # Contributors Leaderboard
 > Join our contributors [community](https://enki.com/community/) and help us in our quest to help and improve developers across the globe!
 ## Table of Contents
-- [ March leaderboards](#march-leaderboards)
+- [ April leaderboards](#april-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -12,59 +12,16 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## March leaderboards
+## April leaderboards
 
 ### Open Source Contributors
 :exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
 Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>95</td>
-<td>19</td>
-<td>21</td>
-<td>6</td>
-<td>6</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>19</td>
-<td>4</td>
-<td>11</td>
-<td>0</td>
-<td>0</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>3</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>:building_construction:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ## Overall leaderboards
 
 ### Open Source Contributors
@@ -573,4 +530,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sun, 31 Mar 2019 10:01:25 GMT
+> :robot: Last generated at Mon, 01 Apr 2019 10:01:39 GMT
