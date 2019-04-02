@@ -19,9 +19,36 @@
 
 Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
-:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
+<table>
+<thead>
+<th scope="col">#</th>
+<th scope="col">Username</th>
+<th scope="col">Total Score</th>
+<th scope="col">Lines Added</th>
+<th scope="col">Lines Removed</th>
+<th scope="col">Total PRs</th>
+<th scope="col">Merged PRs</th>
+<th scope="col">Type</th>
+</thead>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
+<td>200</td>
+<td>67</td>
+<td>60</td>
+<td>1</td>
+<td>1</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:building_construction:</td>
+</tr>
+</tbody>
+</table>
 
-Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ## Overall leaderboards
 
 ### Open Source Contributors
@@ -334,27 +361,27 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1104159</td>
-<td>374458</td>
-<td>353793</td>
-<td>270</td>
+<td>1104260</td>
+<td>374504</td>
+<td>353801</td>
+<td>271</td>
 <td>236</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>283059</td>
-<td>107318</td>
-<td>67854</td>
+<td>299346</td>
+<td>113742</td>
+<td>71288</td>
 <td>109</td>
-<td>92</td>
+<td>93</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>75346</td>
-<td>29826</td>
-<td>14658</td>
-<td>196</td>
-<td>168</td>
+<td>75709</td>
+<td>29943</td>
+<td>14781</td>
+<td>197</td>
+<td>169</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -530,4 +557,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 01 Apr 2019 10:01:39 GMT
+> :robot: Last generated at Tue, 02 Apr 2019 10:01:32 GMT
