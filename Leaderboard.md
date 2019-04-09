@@ -58,11 +58,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>72</td>
+<td>16</td>
 <td>10</td>
-<td>0</td>
-<td>0</td>
 <td>10</td>
-<td>0</td>
+<td>4</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
@@ -444,11 +444,11 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>16553</td>
-<td>6599</td>
-<td>2130</td>
+<td>16615</td>
+<td>6615</td>
+<td>2140</td>
 <td>235</td>
-<td>198</td>
+<td>202</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/nickdaminov">nickdaminov</a></td>
@@ -592,4 +592,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 08 Apr 2019 10:01:33 GMT
+> :robot: Last generated at Tue, 09 Apr 2019 10:01:41 GMT
