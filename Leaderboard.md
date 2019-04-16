@@ -15,28 +15,9 @@
 ## April leaderboards
 
 ### Open Source Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/fargggg">fargggg</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
 <table>
 <thead>
@@ -251,15 +232,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">20</th><td><a href="https://github.com/Madisonkanna">Madisonkanna</a></td>
-<td>13</td>
-<td>2</td>
-<td>2</td>
-<td>2</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">21</th><td><a href="https://github.com/calren">calren</a></td>
+<tr><th scope="row">20</th><td><a href="https://github.com/calren">calren</a></td>
 <td>13</td>
 <td>0</td>
 <td>0</td>
@@ -267,18 +240,26 @@
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">22</th><td><a href="https://github.com/YvesMuyaBenda">YvesMuyaBenda</a></td>
-<td>11</td>
+<tr><th scope="row">21</th><td><a href="https://github.com/Madisonkanna">Madisonkanna</a></td>
+<td>13</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
 <td>1</td>
-<td>3</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">22</th><td><a href="https://github.com/kospl">kospl</a></td>
+<td>11</td>
+<td>2</td>
+<td>1</td>
 <td>1</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">23</th><td><a href="https://github.com/kospl">kospl</a></td>
+<tr><th scope="row">23</th><td><a href="https://github.com/YvesMuyaBenda">YvesMuyaBenda</a></td>
 <td>11</td>
-<td>2</td>
 <td>1</td>
+<td>3</td>
 <td>1</td>
 <td>1</td>
 <td>:heart:</td>
@@ -323,7 +304,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">29</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
+<tr><th scope="row">29</th><td><a href="https://github.com/lklint">lklint</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -331,7 +312,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">30</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
+<tr><th scope="row">30</th><td><a href="https://github.com/SleepyEntropy">SleepyEntropy</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -339,7 +320,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">31</th><td><a href="https://github.com/SleepyEntropy">SleepyEntropy</a></td>
+<tr><th scope="row">31</th><td><a href="https://github.com/SotirisUK">SotirisUK</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -347,7 +328,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">32</th><td><a href="https://github.com/SotirisUK">SotirisUK</a></td>
+<tr><th scope="row">32</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -355,7 +336,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">33</th><td><a href="https://github.com/fargggg">fargggg</a></td>
+<tr><th scope="row">33</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -363,7 +344,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">34</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
+<tr><th scope="row">34</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -372,14 +353,6 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">35</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">36</th><td><a href="https://github.com/lklint">lklint</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -600,4 +573,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 15 Apr 2019 10:01:34 GMT
+> :robot: Last generated at Tue, 16 Apr 2019 10:01:39 GMT
