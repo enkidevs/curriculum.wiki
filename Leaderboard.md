@@ -47,14 +47,22 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>17</td>
 <td>3</td>
-<td>0</td>
-<td>0</td>
 <td>3</td>
-<td>0</td>
+<td>3</td>
+<td>1</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
+<tr><th scope="row">4</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
+<td>15</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+<td>1</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">5</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -489,11 +497,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">15</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>1359</td>
-<td>563</td>
-<td>188</td>
+<td>1373</td>
+<td>566</td>
+<td>191</td>
 <td>15</td>
-<td>6</td>
+<td>7</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/masakistewart">masakistewart</a></td>
@@ -513,11 +521,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">18</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
-<td>251</td>
-<td>51</td>
+<td>266</td>
 <td>53</td>
-<td>16</td>
-<td>16</td>
+<td>55</td>
+<td>20</td>
+<td>17</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">19</th><td><a href="https://github.com/stefanoeb">stefanoeb</a></td>
@@ -573,4 +581,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 22 Apr 2019 10:01:37 GMT
+> :robot: Last generated at Tue, 23 Apr 2019 10:01:37 GMT
