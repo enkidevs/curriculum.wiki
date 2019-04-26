@@ -54,7 +54,7 @@
 | 1 | [sql-numeric-data-types](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/sql-numeric-data-types.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | choose-sql-datatype.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [sql-string-data-types](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/sql-string-data-types.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | choose-sql-datatype.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [sql-text-data-type](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/sql-text-data-type.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [encoding-and-collation](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/encoding-and-collation.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | choose-sql-datatype.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [encoding-and-collation](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/encoding-and-collation.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [add-support-for-other-character-sets](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/add-support-for-other-character-sets.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | choose-sql-datatype.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
@@ -289,21 +289,22 @@
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
 **Insights**:
-1. [add-column](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-column.md)
-2. [add-constraint](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-constraint.md)
-3. [add-default-value](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-default-value.md)
-4. [add-trigger](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-trigger.md)
-5. [add-rule](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-rule.md)
-6. [create-indexes](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/indices/create-indexes.md)
-7. [when-to-add-indexes](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/indices/when-to-add-indexes.md)
-8. [blobs-in-a-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/blobs-in-a-rdbms.md)
-9. [storing-blobs-in-psql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-psql.md)
-10. [storing-blobs-in-mysql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-mysql.md)
-11. [storing-blobs-in-mssql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-mssql.md)
-12. [storing-json-in-an-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-an-rdbms.md)
-13. [storing-json-in-postgresql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-postgresql.md)
-14. [storing-json-in-mysql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-mysql.md)
-15. [storing-json-in-mssql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-mssql.md)
+1. [encoding-and-collation](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/data-types/encoding-and-collation.md)
+2. [add-column](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-column.md)
+3. [add-constraint](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-constraint.md)
+4. [add-default-value](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-default-value.md)
+5. [add-trigger](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-trigger.md)
+6. [add-rule](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/alter/add-rule.md)
+7. [create-indexes](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/indices/create-indexes.md)
+8. [when-to-add-indexes](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/indices/when-to-add-indexes.md)
+9. [blobs-in-a-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/blobs-in-a-rdbms.md)
+10. [storing-blobs-in-psql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-psql.md)
+11. [storing-blobs-in-mysql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-mysql.md)
+12. [storing-blobs-in-mssql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-mssql.md)
+13. [storing-json-in-an-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-an-rdbms.md)
+14. [storing-json-in-postgresql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-postgresql.md)
+15. [storing-json-in-mysql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-mysql.md)
+16. [storing-json-in-mssql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-json/storing-json-in-mssql.md)
 
 
 **Exercises**:

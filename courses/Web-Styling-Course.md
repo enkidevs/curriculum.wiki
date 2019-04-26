@@ -175,7 +175,7 @@
 | 3 | [vertical-centering-fluid-blocks](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertical-centering-fluid-blocks.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 4 | [vertical-centering-with-margin-top](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertical-centering-with-margin-top.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 5 | [vertically-center-text](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertically-center-text.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 6 | [vertically-center-anything](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertically-center-anything.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 6 | [vertically-center-anything](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertically-center-anything.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:sparkles: new | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -817,7 +817,8 @@
 > Recently added/gained traction feature
 
 **Insights**:
-1. [prepare-for-will-change](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/prepare-for-will-change.md)
+1. [vertically-center-anything](https://github.com/enkidevs/curriculum/tree/master/web/styling/centring-recipes/vertically-center-anything.md)
+2. [prepare-for-will-change](https://github.com/enkidevs/curriculum/tree/master/web/styling/animations/prepare-for-will-change.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in styling.
