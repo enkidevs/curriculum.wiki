@@ -15,9 +15,28 @@
 ## April leaderboards
 
 ### Open Source Contributors
-:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
+<table>
+<thead>
+<th scope="col">#</th>
+<th scope="col">Username</th>
+<th scope="col">Total Score</th>
+<th scope="col">Lines Added</th>
+<th scope="col">Lines Removed</th>
+<th scope="col">Total PRs</th>
+<th scope="col">Merged PRs</th>
+<th scope="col">Type</th>
+</thead>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Kriof">Kriof</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+</tbody>
+</table>
 
-Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
 <table>
 <thead>
@@ -55,11 +74,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>58</td>
-<td>14</td>
-<td>14</td>
+<td>89</td>
+<td>21</td>
+<td>16</td>
 <td>6</td>
-<td>2</td>
+<td>5</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
@@ -240,15 +259,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">20</th><td><a href="https://github.com/calren">calren</a></td>
-<td>13</td>
-<td>0</td>
-<td>0</td>
-<td>3</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">21</th><td><a href="https://github.com/Madisonkanna">Madisonkanna</a></td>
+<tr><th scope="row">20</th><td><a href="https://github.com/Madisonkanna">Madisonkanna</a></td>
 <td>13</td>
 <td>2</td>
 <td>2</td>
@@ -256,18 +267,26 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">22</th><td><a href="https://github.com/kospl">kospl</a></td>
-<td>11</td>
+<tr><th scope="row">21</th><td><a href="https://github.com/calren">calren</a></td>
+<td>13</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
 <td>2</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">22</th><td><a href="https://github.com/YvesMuyaBenda">YvesMuyaBenda</a></td>
+<td>11</td>
 <td>1</td>
+<td>3</td>
 <td>1</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">23</th><td><a href="https://github.com/YvesMuyaBenda">YvesMuyaBenda</a></td>
+<tr><th scope="row">23</th><td><a href="https://github.com/kospl">kospl</a></td>
 <td>11</td>
+<td>2</td>
 <td>1</td>
-<td>3</td>
 <td>1</td>
 <td>1</td>
 <td>:heart:</td>
@@ -312,7 +331,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">29</th><td><a href="https://github.com/lklint">lklint</a></td>
+<tr><th scope="row">29</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -320,7 +339,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">30</th><td><a href="https://github.com/SleepyEntropy">SleepyEntropy</a></td>
+<tr><th scope="row">30</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -328,7 +347,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">31</th><td><a href="https://github.com/SotirisUK">SotirisUK</a></td>
+<tr><th scope="row">31</th><td><a href="https://github.com/SleepyEntropy">SleepyEntropy</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -336,7 +355,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">32</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
+<tr><th scope="row">32</th><td><a href="https://github.com/SotirisUK">SotirisUK</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -344,7 +363,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">33</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
+<tr><th scope="row">33</th><td><a href="https://github.com/Kriof">Kriof</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -352,7 +371,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">34</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
+<tr><th scope="row">34</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -361,6 +380,14 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">35</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">36</th><td><a href="https://github.com/lklint">lklint</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -488,20 +515,20 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>12</td>
 <td>:nerd_face:</td>
 </tr>
-<tr><th scope="row">14</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
+<tr><th scope="row">14</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>1445</td>
+<td>584</td>
+<td>204</td>
+<td>18</td>
+<td>11</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">15</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
 <td>1440</td>
 <td>465</td>
 <td>473</td>
 <td>7</td>
 <td>6</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">15</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>1414</td>
-<td>577</td>
-<td>202</td>
-<td>18</td>
-<td>8</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/masakistewart">masakistewart</a></td>
@@ -581,4 +608,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 25 Apr 2019 10:01:42 GMT
+> :robot: Last generated at Fri, 26 Apr 2019 10:01:39 GMT
