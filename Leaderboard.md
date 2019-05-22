@@ -122,6 +122,14 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
+<tr><th scope="row">13</th><td><a href="https://github.com/JollyFuchsia">JollyFuchsia</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
 </tbody>
 </table>
 
@@ -419,7 +427,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">31</th><td><a href="https://github.com/ThePythonDev">ThePythonDev</a></td>
+<tr><th scope="row">31</th><td><a href="https://github.com/mreinecker">mreinecker</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -427,7 +435,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">32</th><td><a href="https://github.com/mreinecker">mreinecker</a></td>
+<tr><th scope="row">32</th><td><a href="https://github.com/Framartin">Framartin</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -443,7 +451,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">34</th><td><a href="https://github.com/Framartin">Framartin</a></td>
+<tr><th scope="row">34</th><td><a href="https://github.com/ThePythonDev">ThePythonDev</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -491,7 +499,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">40</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
+<tr><th scope="row">40</th><td><a href="https://github.com/Kriof">Kriof</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -515,7 +523,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">43</th><td><a href="https://github.com/G1ne">G1ne</a></td>
+<tr><th scope="row">43</th><td><a href="https://github.com/JollyFuchsia">JollyFuchsia</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -523,7 +531,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">44</th><td><a href="https://github.com/kedarkale">kedarkale</a></td>
+<tr><th scope="row">44</th><td><a href="https://github.com/G1ne">G1ne</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -531,7 +539,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">45</th><td><a href="https://github.com/Kriof">Kriof</a></td>
+<tr><th scope="row">45</th><td><a href="https://github.com/iamclaytonray">iamclaytonray</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -548,6 +556,14 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">47</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">48</th><td><a href="https://github.com/kedarkale">kedarkale</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -768,4 +784,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 21 May 2019 10:01:52 GMT
+> :robot: Last generated at Wed, 22 May 2019 10:01:56 GMT
