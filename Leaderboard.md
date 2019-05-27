@@ -66,7 +66,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/UniBreakfast">UniBreakfast</a></td>
+<tr><th scope="row">6</th><td><a href="https://github.com/ThePythonDev">ThePythonDev</a></td>
 <td>10</td>
 <td>1</td>
 <td>1</td>
@@ -74,7 +74,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">7</th><td><a href="https://github.com/aschult5">aschult5</a></td>
+<tr><th scope="row">7</th><td><a href="https://github.com/UniBreakfast">UniBreakfast</a></td>
 <td>10</td>
 <td>1</td>
 <td>1</td>
@@ -82,7 +82,15 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">8</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
+<tr><th scope="row">8</th><td><a href="https://github.com/aschult5">aschult5</a></td>
+<td>10</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">9</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
 <td>10</td>
 <td>1</td>
 <td>2</td>
@@ -90,7 +98,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">9</th><td><a href="https://github.com/mreinecker">mreinecker</a></td>
+<tr><th scope="row">10</th><td><a href="https://github.com/mreinecker">mreinecker</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -98,7 +106,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">10</th><td><a href="https://github.com/JollyFuchsia">JollyFuchsia</a></td>
+<tr><th scope="row">11</th><td><a href="https://github.com/JollyFuchsia">JollyFuchsia</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -106,7 +114,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">11</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<tr><th scope="row">12</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -114,7 +122,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">12</th><td><a href="https://github.com/ODAEL">ODAEL</a></td>
+<tr><th scope="row">13</th><td><a href="https://github.com/ODAEL">ODAEL</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -122,15 +130,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">13</th><td><a href="https://github.com/kedarkale">kedarkale</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">14</th><td><a href="https://github.com/ThePythonDev">ThePythonDev</a></td>
+<tr><th scope="row">14</th><td><a href="https://github.com/kedarkale">kedarkale</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -451,15 +451,15 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">32</th><td><a href="https://github.com/JollyFuchsia">JollyFuchsia</a></td>
-<td>9</td>
+<tr><th scope="row">32</th><td><a href="https://github.com/ThePythonDev">ThePythonDev</a></td>
+<td>10</td>
 <td>1</td>
 <td>1</td>
-<td>1</td>
+<td>2</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">33</th><td><a href="https://github.com/ThePythonDev">ThePythonDev</a></td>
+<tr><th scope="row">33</th><td><a href="https://github.com/JollyFuchsia">JollyFuchsia</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -816,4 +816,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sun, 26 May 2019 10:01:33 GMT
+> :robot: Last generated at Mon, 27 May 2019 10:01:54 GMT
