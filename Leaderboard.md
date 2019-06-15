@@ -74,20 +74,20 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">7</th><td><a href="https://github.com/Mantaur">Mantaur</a></td>
-<td>12</td>
-<td>2</td>
-<td>2</td>
+<tr><th scope="row">7</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<td>13</td>
+<td>4</td>
+<td>4</td>
 <td>1</td>
-<td>1</td>
+<td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">8</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<tr><th scope="row">8</th><td><a href="https://github.com/Mantaur">Mantaur</a></td>
 <td>12</td>
-<td>4</td>
-<td>4</td>
-<td>0</td>
-<td>0</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/QuentinN42">QuentinN42</a></td>
@@ -348,10 +348,10 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">20</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>27</td>
+<td>28</td>
 <td>5</td>
 <td>5</td>
-<td>2</td>
+<td>3</td>
 <td>2</td>
 <td>:heart:</td>
 </tr>
@@ -880,4 +880,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 14 Jun 2019 10:01:53 GMT
+> :robot: Last generated at Sat, 15 Jun 2019 10:01:25 GMT
