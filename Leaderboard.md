@@ -161,7 +161,15 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/nem035">nem035</a></td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/ryanwarsaw">ryanwarsaw</a></td>
+<td>576</td>
+<td>190</td>
+<td>190</td>
+<td>1</td>
+<td>1</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/nem035">nem035</a></td>
 <td>69</td>
 <td>25</td>
 <td>19</td>
@@ -169,7 +177,7 @@
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
 <td>3</td>
 <td>1</td>
 <td>1</td>
@@ -755,20 +763,20 @@
 <td>4</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">10</th><td><a href="https://github.com/stefkn">stefkn</a></td>
+<tr><th scope="row">10</th><td><a href="https://github.com/ryanwarsaw">ryanwarsaw</a></td>
+<td>7703</td>
+<td>2832</td>
+<td>1991</td>
+<td>8</td>
+<td>8</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">11</th><td><a href="https://github.com/stefkn">stefkn</a></td>
 <td>7250</td>
 <td>3456</td>
 <td>331</td>
 <td>2</td>
 <td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">11</th><td><a href="https://github.com/ryanwarsaw">ryanwarsaw</a></td>
-<td>7127</td>
-<td>2642</td>
-<td>1801</td>
-<td>7</td>
-<td>7</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">12</th><td><a href="https://github.com/tomwmarshall">tomwmarshall</a></td>
@@ -880,4 +888,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 18 Jun 2019 10:01:46 GMT
+> :robot: Last generated at Wed, 19 Jun 2019 10:01:44 GMT
