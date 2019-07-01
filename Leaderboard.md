@@ -1,7 +1,7 @@
 # Contributors Leaderboard
 > Join our contributors [community](https://enki.com/community/) and help us in our quest to help and improve developers across the globe!
 ## Table of Contents
-- [ June leaderboards](#june-leaderboards)
+- [ July leaderboards](#july-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -12,230 +12,16 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## June leaderboards
+## July leaderboards
 
 ### Open Source Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>1006</td>
-<td>308</td>
-<td>378</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/kevinlyles">kevinlyles</a></td>
-<td>152</td>
-<td>55</td>
-<td>24</td>
-<td>3</td>
-<td>3</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/PaulVaroutsos">PaulVaroutsos</a></td>
-<td>33</td>
-<td>7</td>
-<td>7</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/ThomasIAm">ThomasIAm</a></td>
-<td>30</td>
-<td>8</td>
-<td>8</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/QuentinN42">QuentinN42</a></td>
-<td>20</td>
-<td>3</td>
-<td>2</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/aschult5">aschult5</a></td>
-<td>16</td>
-<td>5</td>
-<td>6</td>
-<td>0</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">7</th><td><a href="https://github.com/idwpan">idwpan</a></td>
-<td>15</td>
-<td>3</td>
-<td>3</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">8</th><td><a href="https://github.com/ap-r">ap-r</a></td>
-<td>15</td>
-<td>3</td>
-<td>3</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">9</th><td><a href="https://github.com/mani2106">mani2106</a></td>
-<td>15</td>
-<td>3</td>
-<td>3</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">10</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>13</td>
-<td>4</td>
-<td>4</td>
-<td>1</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">11</th><td><a href="https://github.com/Mantaur">Mantaur</a></td>
-<td>12</td>
-<td>2</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">12</th><td><a href="https://github.com/cianical">cianical</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">13</th><td><a href="https://github.com/Shpingalet007">Shpingalet007</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">14</th><td><a href="https://github.com/danners">danners</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">15</th><td><a href="https://github.com/Hollister009">Hollister009</a></td>
-<td>7</td>
-<td>0</td>
-<td>0</td>
-<td>2</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">16</th><td><a href="https://github.com/UniBreakfast">UniBreakfast</a></td>
-<td>6</td>
-<td>2</td>
-<td>2</td>
-<td>0</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">17</th><td><a href="https://github.com/ThePythonDev">ThePythonDev</a></td>
-<td>6</td>
-<td>2</td>
-<td>2</td>
-<td>0</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">18</th><td><a href="https://github.com/sambnh">sambnh</a></td>
-<td>3</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">19</th><td><a href="https://github.com/Niweera">Niweera</a></td>
-<td>3</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">20</th><td><a href="https://github.com/Gabrui">Gabrui</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">21</th><td><a href="https://github.com/Saul-BT">Saul-BT</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/ryanwarsaw">ryanwarsaw</a></td>
-<td>629</td>
-<td>200</td>
-<td>217</td>
-<td>2</td>
-<td>2</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>120</td>
-<td>27</td>
-<td>16</td>
-<td>25</td>
-<td>5</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>69</td>
-<td>25</td>
-<td>19</td>
-<td>0</td>
-<td>0</td>
-<td>:building_construction:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ## Overall leaderboards
 
 ### Open Source Contributors
@@ -683,7 +469,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">55</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
+<tr><th scope="row">55</th><td><a href="https://github.com/lklint">lklint</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -723,7 +509,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">60</th><td><a href="https://github.com/Saul-BT">Saul-BT</a></td>
+<tr><th scope="row">60</th><td><a href="https://github.com/noculture">noculture</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -731,7 +517,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">61</th><td><a href="https://github.com/Gabrui">Gabrui</a></td>
+<tr><th scope="row">61</th><td><a href="https://github.com/Saul-BT">Saul-BT</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -739,7 +525,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">62</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
+<tr><th scope="row">62</th><td><a href="https://github.com/VhatAmI">VhatAmI</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -747,7 +533,7 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">63</th><td><a href="https://github.com/lklint">lklint</a></td>
+<tr><th scope="row">63</th><td><a href="https://github.com/Gabrui">Gabrui</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -756,6 +542,14 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">64</th><td><a href="https://github.com/xp-bar">xp-bar</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">65</th><td><a href="https://github.com/s-h-a-d-o-w">s-h-a-d-o-w</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -976,4 +770,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sun, 30 Jun 2019 10:01:20 GMT
+> :robot: Last generated at Mon, 01 Jul 2019 10:01:25 GMT
