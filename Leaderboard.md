@@ -27,10 +27,10 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Saul-BT">Saul-BT</a></td>
-<td>54</td>
+<td>55</td>
 <td>18</td>
 <td>18</td>
-<td>0</td>
+<td>1</td>
 <td>0</td>
 <td>:heart:</td>
 </tr>
@@ -145,10 +145,10 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">11</th><td><a href="https://github.com/Saul-BT">Saul-BT</a></td>
-<td>89</td>
+<td>90</td>
 <td>30</td>
 <td>23</td>
-<td>1</td>
+<td>2</td>
 <td>1</td>
 <td>:heart:</td>
 </tr>
@@ -609,9 +609,9 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>299346</td>
-<td>113742</td>
-<td>71288</td>
+<td>297128</td>
+<td>112952</td>
+<td>70650</td>
 <td>109</td>
 <td>93</td>
 <td>:building_construction:</td>
@@ -797,4 +797,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 09 Jul 2019 10:01:30 GMT
+> :robot: Last generated at Wed, 10 Jul 2019 10:01:29 GMT
