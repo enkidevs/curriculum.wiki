@@ -52,6 +52,22 @@ This allows different recipes of level combinations such as:
 
 We've deprecated this field in favor of a Standards based approach to quantifying experience. Level now corresponds roughly to Section.
 
+### **Footnotes**
+
+Footnotes are used to elaborate on some information that isn’t necessarily of interest to all users or necessarily relevant to the main topic of the insight but is still useful to indicate the source of the relevant information.
+
+Within Footnotes you can also use both code blocks and code snippets .
+
+The Footnotes field looks like:
+
+```md
+---
+## Footnotes
+
+[1:LSB]
+**LSB** in the `lsb_release` command stands for *Linux Standard Base* which is a joint project by
+```
+
 ### **Type**
 
 Because games are fundamentally insights as well, this field is used to differentiate the type of game.
