@@ -42,15 +42,15 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/f0ru0l0rd">f0ru0l0rd</a></td>
-<td>1</td>
+<tr><th scope="row">3</th><td><a href="https://github.com/PaulVaroutsos">PaulVaroutsos</a></td>
+<td>6</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
-<td>0</td>
+<td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/PaulVaroutsos">PaulVaroutsos</a></td>
+<tr><th scope="row">4</th><td><a href="https://github.com/f0ru0l0rd">f0ru0l0rd</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -62,9 +62,28 @@
 </table>
 
 ### Internal Contributors
-:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
+<table>
+<thead>
+<th scope="col">#</th>
+<th scope="col">Username</th>
+<th scope="col">Total Score</th>
+<th scope="col">Lines Added</th>
+<th scope="col">Lines Removed</th>
+<th scope="col">Total PRs</th>
+<th scope="col">Merged PRs</th>
+<th scope="col">Type</th>
+</thead>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>:building_construction:</td>
+</tr>
+</tbody>
+</table>
 
-Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ## Overall leaderboards
 
 ### Open Source Contributors
@@ -216,20 +235,20 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>4</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">18</th><td><a href="https://github.com/aschult5">aschult5</a></td>
-<td>37</td>
-<td>6</td>
+<tr><th scope="row">18</th><td><a href="https://github.com/PaulVaroutsos">PaulVaroutsos</a></td>
+<td>39</td>
+<td>7</td>
 <td>7</td>
 <td>3</td>
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">19</th><td><a href="https://github.com/PaulVaroutsos">PaulVaroutsos</a></td>
-<td>34</td>
-<td>7</td>
+<tr><th scope="row">19</th><td><a href="https://github.com/aschult5">aschult5</a></td>
+<td>37</td>
+<td>6</td>
 <td>7</td>
 <td>3</td>
-<td>2</td>
+<td>3</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">20</th><td><a href="https://github.com/tgmiller5">tgmiller5</a></td>
@@ -729,9 +748,9 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">14</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>1552</td>
-<td>620</td>
-<td>234</td>
+<td>1555</td>
+<td>621</td>
+<td>235</td>
 <td>18</td>
 <td>12</td>
 <td>:building_construction:</td>
@@ -821,4 +840,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 11 Jul 2019 10:01:33 GMT
+> :robot: Last generated at Fri, 12 Jul 2019 10:01:31 GMT
