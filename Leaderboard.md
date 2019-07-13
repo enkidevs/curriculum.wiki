@@ -50,7 +50,15 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/f0ru0l0rd">f0ru0l0rd</a></td>
+<tr><th scope="row">4</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">5</th><td><a href="https://github.com/f0ru0l0rd">f0ru0l0rd</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -259,20 +267,20 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">21</th><td><a href="https://github.com/G1ne">G1ne</a></td>
+<tr><th scope="row">21</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<td>30</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>2</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">22</th><td><a href="https://github.com/G1ne">G1ne</a></td>
 <td>30</td>
 <td>11</td>
 <td>2</td>
 <td>1</td>
 <td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">22</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>28</td>
-<td>5</td>
-<td>5</td>
-<td>3</td>
-<td>2</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">23</th><td><a href="https://github.com/pinage404">pinage404</a></td>
@@ -840,4 +848,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 12 Jul 2019 10:01:31 GMT
+> :robot: Last generated at Sat, 13 Jul 2019 10:01:20 GMT
