@@ -66,6 +66,14 @@
 <td>0</td>
 <td>:heart:</td>
 </tr>
+<tr><th scope="row">6</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
 </tbody>
 </table>
 
@@ -116,10 +124,10 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>1744</td>
+<td>1745</td>
 <td>614</td>
 <td>486</td>
-<td>5</td>
+<td>6</td>
 <td>5</td>
 <td>:heart:</td>
 </tr>
@@ -848,4 +856,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 15 Jul 2019 10:01:33 GMT
+> :robot: Last generated at Tue, 16 Jul 2019 10:01:30 GMT
