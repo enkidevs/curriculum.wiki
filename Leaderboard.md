@@ -38,6 +38,14 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:nerd_face:</td>
+</tr>
 </tbody>
 </table>
 
@@ -673,10 +681,10 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>17257</td>
+<td>17258</td>
 <td>6702</td>
 <td>2350</td>
-<td>298</td>
+<td>299</td>
 <td>241</td>
 <td>:nerd_face:</td>
 </tr>
@@ -821,4 +829,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 02 Aug 2019 10:01:30 GMT
+> :robot: Last generated at Sat, 03 Aug 2019 10:01:25 GMT
