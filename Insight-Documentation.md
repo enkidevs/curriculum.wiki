@@ -1,4 +1,5 @@
 ### What's an Insight?
+
 An **Insight** is a short article covering a small, well-defined objective. It features metadata for analysis purposes, a practice opportunity, a question designed to test your memory, and a multiple-choice quiz-style question. If you're going to fill in an insight, check out the [[Filling in Stubs]] article for the process.
 
 [Here is an example insight](https://github.com/enkidevs/curriculum/blob/master/linux/system-and-package-management/system-monitoring-ii/finding-open-files-with-lsof.md), [here's how it looks on Enki](https://app.enkipro.com/#/public/insight/5767a0cb47bdc6a758158cd8), and [here is a generator](https://github.com/enkidevs/generator-enki) that will help you create an insight.
@@ -7,56 +8,25 @@ An **Insight** is a short article covering a small, well-defined objective. It f
 
 An insight has some metadata that helps our systems organize and quantify the curriculum. It also helps us understand how well a user understands a given concept. Any metadata is supported, but there are a few that are required.
 
-## Location-based Metadata
-
-### **Topic**
-
-The **topic** usually refers to the language or framework an insight exists within. **Users** _subscribe_ to **Topics**.
-
-Take a look at our [[List of Topics]]
-
-In this GitHub repository, every directory in the first hierarchy level represents a separate topic. To specify the **topic** of an insight simply ensure the insight’s file is placed within the right **topic** directory.
-
-### **Course**
-
-A **course** represents a more specific area of content. Every **course** folder is contained in a **topic** folder. Each topic in the [[List of Topics]] should have it's subtopics listed.
-
 ## `yaml`-based Metadata
 
 The metadata at the top of every insight file is parsed using YAML. It's a human-readable, markdown-format data transport language. The YAML section must have breaks `---` at the top and bottom to be parsed properly. Below are some of the properties of an insight and what they're used for.
 
-### **Author [M]**
+### **Author**
 
-This field should specify the Enki username of the user creating the insight.
+This field should specify the *Enki username* of the user creating the insight.
 
 The author is specified by the following line:
 
-    author: catalin
-
-### **Levels** (deprecated)
-
-The **levels** field indicates the target audience of an insight, experience-wise.
-
-The levels currently available for an insight are:
-
-    - beginner
-    - basic
-    - medium
-    - advanced
-
-This allows different recipes of level combinations such as:
-
-- `beginner` - fit for people with little to no knowledge on the subject
-- `medium` , `advanced` - fit for both confident and experts
-- `beginner` , `basic` , `medium` , `advanced`  - will be seen by all users, regardless of their level
-
-We've deprecated this field in favor of a Standards based approach to quantifying experience. Level now corresponds roughly to Section.
+```yaml
+author: catalin
+```
 
 ### **Footnotes**
 
 Footnotes are used to elaborate on some information that isn’t necessarily of interest to all users or necessarily relevant to the main topic of the insight but is still useful to indicate the source of the relevant information.
 
-Within Footnotes you can also use both code blocks and code snippets .
+Within Footnotes you can use any markdown.
 
 The Footnotes field looks like:
 
@@ -67,41 +37,6 @@ The Footnotes field looks like:
 [1:LSB]
 **LSB** in the `lsb_release` command stands for *Linux Standard Base* which is a joint project by
 ```
-
-### **Type**
-
-Because games are fundamentally insights as well, this field is used to differentiate the type of game.
-
-For **insights**, this field should be set to `normal`.
-
-
-This field should look like:
-```
-    type: normal
-```
-### **Standards**
-
-A Topic's [**standards**](https://github.com/sagelabs/standards/) represent major concepts within the topic that the user should understand. These standards are broken down into more granular ideas as **Objectives** (See [Standards Repo](https://github.com/sagelabs/standards/) for a comprehensive list of standards). All content should have an associated standard.
-
-Standards are defined with the following syntax:
-
-`<topic>.<standard>.<objective #>: <points value>`
-
-This insight, [Double and single quotes](https://raw.githubusercontent.com/enkidevs/curriculum/f4beeefe8bfdf191d6498dc35d0815ed57fa12e5/javascript/core/syntax/double-and-single-quotes.md), is associated with the `2nd` objective of the `javascript-syntax` standard in the `js` topic, so it will list `js.javascript-syntax.2` as one of its standards. 
-
-#### **Points**
-
-Points are a great way to **weight content within a standard**. 
-
-As a general rule, **Insights** are worth **10 points**, while more hands-on **Exercises** and other assessment are worth **1000** points.
-
-### Stub
-**Stubs** are insights that have questions but no accompanying text. Setting the `stub` flag to `true` will only show this insight (and it's entire containing workout) to people who have finished the last section of the course the workout is contained in. It will also show up in the [[List of Stubs]] for others to work on. If you've created a set of questions, create an insight for each question set (a PQ, an RQ, and a QQ) and set the `stub` boolean to `true`, like so:
-```
-    stub: true
-```
-
-
 
 ### **Category**
 
@@ -142,8 +77,9 @@ The possible categories are:
   - the goal is to warn users about common bugs and misconceptions, eg `NaN === NaN` returning `false` in JavaScript.
 
 The **category** field should look like:
-```
-    category: good practice
+
+```yaml
+category: good practice
 ```
 
 ### Aspects
@@ -166,35 +102,12 @@ aspects:
   - obscura
 ```
 
-### Tags
-
-Tags specify what general area of content the insight belongs in, smaller than the course level. `functions` is a good example, `regex` is another.
-
-For example:
-
-```yaml
-tags:
-  strings
-```
-
-### **Notes**
-
-The notes field is the place where internal observations can be made on an insight.
-These are not shown to the user.
-
-Simply add:
-
-```yaml
-notes: 'here is my note'
-```
-
 ### **Links**
 
 The Links field is where you can put additional resources. When a user bookmarks an insight, they are sent these links in an email so they can follow up in their learning. These links should:
 - When possible, link to **canonical documentation**
 - Link to a walkthrough or overview article that goes into depth
 - Link to a **free** course or book that covers the information in the insight
-
 
 To attach **links**, the following format must be used:
 
@@ -205,7 +118,6 @@ links:
 #  - >-
 #   [short-name](full-url){resource-type}
 ```
-
 
 The following options are available for `resource-type`:
 
@@ -252,7 +164,8 @@ If a line of your code is beyond `44` characters, please add a line break at a r
 
 
 The **content** of the insight is specified like:
-```
+
+```md
 ---
 ## Content
 
@@ -265,24 +178,14 @@ ReactDOM.render(<div>{false}</div>,
     
 ```
 
-## How to add images
-1. Images on Enki are supported only in SVG format
-2. Use the https://enkidevs.github.io/svgomg/ tool to upload your SVG
-3. Once uploaded, navigate to ‘Enki Image Code’:
-
-![Preview](https://d2mxuefqeaa7sj.cloudfront.net/s_807FF94CFA7CEE44DBBA8A50F2F53E5F49DA9ACB203A2128D5EF02C3B09B4ECD_1481598513946_file.png)
-
-4. Paste the code displayed into your insight to insert your image.
-5. Preview the insight after submitting your pull request to check the image addition worked.
-
-
 ## Questions
 
 ### Practice Question
 Practice questions are questions presented with the insight. All practice questions should take this into account- you can reference the text. Practice questions should include the most authentic possible practice opportunity- check the objective you're trying to meet and try to create a fill-in-the-blanks challenge that includes code or terminal commands. You can ask them to choose the correct flags to append to a terminal program, for instance, because they can read what they flags are in the insight and pick the right ones.
 
 Practice questions are formatted like this:
-```
+
+```md
 ## Practice
 
 Print "hello world" to the console:
@@ -301,7 +204,8 @@ Revision questions are _assessment questions_. They are presented without the in
 Try to make these questions require as much _critical thought_ as possible- the user should _figure something out_, not just be relied upon to recall details (unless the objective is to memorize the details). Don't include "remembering obscure terminal flags" in this kind of question, instead focus on what a person can be expected to recall before they've had their coffee.
 
 Revision questions are formatted like:
-```
+
+```md
 ## Revision
 
 Print "hello world" to the console:
@@ -324,7 +228,7 @@ The question is the actual question to be presented to the reader once the reade
 
 Answers are always multiple-choice, as these questions are often presented in interaction mediums that can only accept a single input (like the bot, or through email). **You must have a minimum of four potential answers.**
 
-```
+```md
 ---
 ## Quiz
 
@@ -339,3 +243,101 @@ x++;
 * 4
 * 1 
 ```
+
+
+## Experimental Fields
+
+### **Standards**
+
+A Topic's [**standards**](https://github.com/sagelabs/standards/) represent major concepts within the topic that the user should understand. These standards are broken down into more granular ideas as **Objectives** (See [Standards Repo](https://github.com/sagelabs/standards/) for a comprehensive list of standards). All content should have an associated standard.
+
+Standards are defined with the following syntax:
+
+`<topic>.<standard>.<objective #>: <points value>`
+
+This insight, [Double and single quotes](https://raw.githubusercontent.com/enkidevs/curriculum/f4beeefe8bfdf191d6498dc35d0815ed57fa12e5/javascript/core/syntax/double-and-single-quotes.md), is associated with the `2nd` objective of the `javascript-syntax` standard in the `js` topic, so it will list `js.javascript-syntax.2` as one of its standards. 
+
+#### **Points**
+
+Points are a great way to **weight content within a standard**. 
+
+As a general rule, **Insights** are worth **10 points**, while more hands-on **Exercises** and other assessment are worth **1000** points.
+
+## Deprecated fields
+
+## Location-based Metadata
+
+### **Topic**
+
+The **topic** usually refers to the language or framework an insight exists within. **Users** _subscribe_ to **Topics**.
+
+Take a look at our [[List of Topics]]
+
+In this GitHub repository, every directory in the first hierarchy level represents a separate topic. To specify the **topic** of an insight simply ensure the insight’s file is placed within the right **topic** directory.
+
+### **Course**
+
+A **course** represents a more specific area of content. Every **course** folder is contained in a **topic** folder. Each topic in the [[List of Topics]] should have its courses listed.
+
+### **Levels**
+
+The **levels** field indicates the target audience of an insight, experience-wise.
+
+The levels currently available for an insight are:
+
+    - beginner
+    - basic
+    - medium
+    - advanced
+
+This allows different recipes of level combinations such as:
+
+- `beginner` - fit for people with little to no knowledge on the subject
+- `medium` , `advanced` - fit for both confident and experts
+- `beginner` , `basic` , `medium` , `advanced`  - will be seen by all users, regardless of their level
+
+We've deprecated this field in favor of a Standards based approach to quantifying experience. Level now corresponds roughly to Section.
+
+### **Type**
+
+Because games are fundamentally insights as well, this field is used to differentiate the type of game.
+
+For **insights**, this field should be set to `normal`.
+
+This field should look like:
+
+```yaml
+type: normal
+```
+
+### Tags
+
+Tags specify what general area of content the insight belongs in, smaller than the course level. `functions` is a good example, `regex` is another.
+
+For example:
+
+```yaml
+tags:
+  strings
+```
+
+### **Notes**
+
+The notes field is the place where internal observations can be made on an insight.
+These are not shown to the user.
+
+Simply add:
+
+```yaml
+notes: 'here is my note'
+```
+
+## How we used to add images
+1. Images on Enki are supported only in SVG format
+2. Use the https://enkidevs.github.io/svgomg/ tool to upload your SVG
+3. Once uploaded, navigate to ‘Enki Image Code’:
+
+![Preview](https://d2mxuefqeaa7sj.cloudfront.net/s_807FF94CFA7CEE44DBBA8A50F2F53E5F49DA9ACB203A2128D5EF02C3B09B4ECD_1481598513946_file.png)
+
+4. Paste the code displayed into your insight to insert your image.
+5. Preview the insight after submitting your pull request to check the image addition worked.
