@@ -74,11 +74,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>104</td>
-<td>17</td>
-<td>30</td>
+<td>142</td>
+<td>22</td>
+<td>53</td>
 <td>10</td>
-<td>6</td>
+<td>7</td>
 <td>:nerd_face:</td>
 </tr>
 </tbody>
@@ -732,11 +732,11 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>17395</td>
-<td>6725</td>
-<td>2397</td>
+<td>17433</td>
+<td>6730</td>
+<td>2420</td>
 <td>308</td>
-<td>248</td>
+<td>249</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/nickdaminov">nickdaminov</a></td>
@@ -880,4 +880,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 12 Aug 2019 10:01:36 GMT
+> :robot: Last generated at Tue, 13 Aug 2019 10:01:46 GMT
