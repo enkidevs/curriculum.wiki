@@ -448,49 +448,6 @@
 
 :warning: There is no game in this workout.
 
-#### 19. [async](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/README.md)
-
-**Insights**:
-
-| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [async-a-history](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/async-a-history.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | async.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [the-difference-between-parallel-asynchronous-and-concurrent](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/the-difference-between-parallel-asynchronous-and-concurrent.md) | :white_check_mark: | :muscle: workout<br />:baby: introduction<br />:crystal_ball: obscura<br />:squid: deep | async.3: 10<br />async.2: 10<br />use-modules.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [csp-using-js-csp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/csp-using-js-csp.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura<br />:squid: deep | async.3: 10<br />async.2: 10<br />use-modules.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [csp-using-async-csp-and-es7](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/csp-using-async-csp-and-es7.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | async.3: 10<br />async.2: 10<br />use-modules.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [flow-control-using-co](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/flow-control-using-co.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura<br />:squid: deep | async.3: 10<br />async.2: 10<br />use-modules.2: 10<br />es6-functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-
-**Exercises**:
-
-| no | name | type | aspects | standards | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [js-practice-async](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/js-practice-async.md) | codewars | :squid: deep<br />:muscle: workout | async.0: 1000 | :white_check_mark: |
-| 2 | [js-practice-event-loop](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/js-practice-event-loop.md) | codewars | :squid: deep<br />:muscle: workout | async.1: 1000 | :white_check_mark: |
-
-**Game**:
-
-:warning: There is no game in this workout.
-
-#### 20. [async-tips](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/README.md)
-
-**Insights**:
-
-| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [error-first-callbacks](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/error-first-callbacks.md) | :white_check_mark: | :crystal_ball: obscura<br />:muscle: workout<br />:squid: deep | async.0: 10<br />identify-common-design-patterns.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [name-your-callback-functions-to-avoid-callback-hell](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/name-your-callback-functions-to-avoid-callback-hell.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | async.0: 10<br />functions.3: 10<br />control-flow.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [transform-values-into-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/transform-values-into-promises.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | async.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [using-timers-with-extra-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/using-timers-with-extra-arguments.md) | :white_check_mark: | :crystal_ball: obscura<br />:muscle: workout<br />:squid: deep | async.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/inversion-of-control.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | async.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-
-**Exercises**:
-
-:warning: There are no insights in this workout.
-
-**Game**:
-
-:warning: There is no game in this workout.
-
 
 ## Standards
 :white_check_mark: - At least one insight covers this
@@ -555,8 +512,8 @@
 #### :x: Perform and manage asynchronous operations in JavaScript
  0. :white_check_mark: Use callbacks to asynchronously execute code
  1. :x: Explain the event loop in JavaScript
- 2. :white_check_mark: Use Promises to perform sequential asynchronous operations
- 3. :white_check_mark: Use async and await to create asynchronously resolving generator functions
+ 2. :x: Use Promises to perform sequential asynchronous operations
+ 3. :x: Use async and await to create asynchronously resolving generator functions
 #### :white_check_mark: Use and manipulate the execution context of a function in JavaScript
  0. :white_check_mark: Use bind to produce a bound function
  1. :white_check_mark: Use call and apply to call a function with an explicit this value
@@ -655,8 +612,6 @@
 65. [milliseconds-since-epoch](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/milliseconds-since-epoch.md)
 66. [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md)
 67. [performing-a-function-at-timed-intervals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/performing-a-function-at-timed-intervals.md)
-68. [async-a-history](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/async-a-history.md)
-69. [the-difference-between-parallel-asynchronous-and-concurrent](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/the-difference-between-parallel-asynchronous-and-concurrent.md)
 
 
 **Exercises**:
@@ -784,15 +739,6 @@
 64. [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md)
 65. [performing-a-function-at-timed-intervals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/performing-a-function-at-timed-intervals.md)
 66. [avoid-using-with](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/avoid-using-with.md)
-67. [the-difference-between-parallel-asynchronous-and-concurrent](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/the-difference-between-parallel-asynchronous-and-concurrent.md)
-68. [csp-using-js-csp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/csp-using-js-csp.md)
-69. [csp-using-async-csp-and-es7](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/csp-using-async-csp-and-es7.md)
-70. [flow-control-using-co](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/flow-control-using-co.md)
-71. [error-first-callbacks](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/error-first-callbacks.md)
-72. [name-your-callback-functions-to-avoid-callback-hell](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/name-your-callback-functions-to-avoid-callback-hell.md)
-73. [transform-values-into-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/transform-values-into-promises.md)
-74. [using-timers-with-extra-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/using-timers-with-extra-arguments.md)
-75. [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/inversion-of-control.md)
 
 
 **Exercises**:
@@ -837,8 +783,6 @@
 39. [js-practice-number-tostring](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-number-tostring.md)
 40. [js-practice-number-tofixed](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-number-tofixed.md)
 41. [js-practice-date](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/js-practice-date.md)
-42. [js-practice-async](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/js-practice-async.md)
-43. [js-practice-event-loop](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/js-practice-event-loop.md)
 
 
 **Games**:
@@ -874,22 +818,9 @@
 18. [prototype-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/prototype-methods.md)
 19. [meaning-of-polyfill](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/meaning-of-polyfill.md)
 20. [performing-a-function-at-timed-intervals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/performing-a-function-at-timed-intervals.md)
-21. [the-difference-between-parallel-asynchronous-and-concurrent](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/the-difference-between-parallel-asynchronous-and-concurrent.md)
-22. [csp-using-js-csp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/csp-using-js-csp.md)
-23. [csp-using-async-csp-and-es7](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/csp-using-async-csp-and-es7.md)
-24. [flow-control-using-co](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/flow-control-using-co.md)
-25. [error-first-callbacks](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/error-first-callbacks.md)
-26. [name-your-callback-functions-to-avoid-callback-hell](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/name-your-callback-functions-to-avoid-callback-hell.md)
-27. [transform-values-into-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/transform-values-into-promises.md)
-28. [using-timers-with-extra-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/using-timers-with-extra-arguments.md)
-29. [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/inversion-of-control.md)
 
 
-**Exercises**:
-1. [js-practice-async](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/js-practice-async.md)
-2. [js-practice-event-loop](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/js-practice-event-loop.md)
-
-
+:warning: There are no *exercises* tagged with this aspect in core.
 :warning: There are no *games* tagged with this aspect in core.
 ### :sparkles: New
 > Recently added/gained traction feature
@@ -931,15 +862,6 @@
 28. [using-eval](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/using-eval.md)
 29. [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md)
 30. [avoid-using-with](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/avoid-using-with.md)
-31. [async-a-history](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/async-a-history.md)
-32. [the-difference-between-parallel-asynchronous-and-concurrent](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/the-difference-between-parallel-asynchronous-and-concurrent.md)
-33. [csp-using-js-csp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/csp-using-js-csp.md)
-34. [flow-control-using-co](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async/flow-control-using-co.md)
-35. [error-first-callbacks](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/error-first-callbacks.md)
-36. [name-your-callback-functions-to-avoid-callback-hell](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/name-your-callback-functions-to-avoid-callback-hell.md)
-37. [transform-values-into-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/transform-values-into-promises.md)
-38. [using-timers-with-extra-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/using-timers-with-extra-arguments.md)
-39. [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/core/async-tips/inversion-of-control.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in core.
