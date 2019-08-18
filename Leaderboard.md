@@ -42,7 +42,15 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/WBoshoff">WBoshoff</a></td>
+<tr><th scope="row">3</th><td><a href="https://github.com/kevinlyles">kevinlyles</a></td>
+<td>12</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">4</th><td><a href="https://github.com/WBoshoff">WBoshoff</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -172,11 +180,11 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/kevinlyles">kevinlyles</a></td>
-<td>152</td>
-<td>55</td>
-<td>24</td>
-<td>3</td>
-<td>3</td>
+<td>164</td>
+<td>57</td>
+<td>26</td>
+<td>4</td>
+<td>4</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">10</th><td><a href="https://github.com/etrepum">etrepum</a></td>
@@ -888,4 +896,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sat, 17 Aug 2019 10:01:37 GMT
+> :robot: Last generated at Sun, 18 Aug 2019 10:01:39 GMT
