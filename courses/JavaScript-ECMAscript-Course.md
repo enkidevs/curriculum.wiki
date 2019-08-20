@@ -127,7 +127,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/template-literals.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [string-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/string-extensions.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [unicode-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-es6.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [unicode-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-javascript.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [internationalization-localization](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/internationalization-localization.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout<br />:squid: deep | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
@@ -149,8 +149,9 @@
 | 1 | [spread-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-1.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [spread-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-2.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [map-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/map-data-structure.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [set-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/set-data-structure.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [weakmap-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/weakmap-in-es6.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [reflect-api](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/reflect-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [set-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/set-data-structure.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 6 | [weakmap](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/weakmap.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -317,27 +318,6 @@
 |:--:|:--:|:--:|:--:|:--:|
 | [generators-and-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-promises.md) | fillTheGap | :baby: introduction<br />:muscle: workout | :x: | :x: |
 
-#### 15. [master-es6-features](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/README.md)
-
-**Insights**:
-
-| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
-|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [es6-generator-transpiler](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/es6-generator-transpiler.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [reflect-api-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/reflect-api-in-es6.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [tail-call-optimisation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/tail-call-optimisation-in-es6.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [es6-dynamic-property-keys-in-mongo-like-set-clauses](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/es6-dynamic-property-keys-in-mongo-like-set-clauses.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-
-**Exercises**:
-
-:warning: There are no insights in this workout.
-
-**Game**:
-
-| name | type | aspects | standards | done |
-|:--:|:--:|:--:|:--:|:--:|
-| [javascript-hard-mode-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/javascript-hard-mode-ii.md) | fillTheGap | :baby: introduction<br />:muscle: workout | :x: | :x: |
-
 
 ## Standards
 :white_check_mark: - At least one insight covers this
@@ -442,42 +422,39 @@
 22. [defaults-values-apply-only-to-undefined-and-not-to-null](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/defaults-values-apply-only-to-undefined-and-not-to-null.md)
 23. [template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/template-literals.md)
 24. [string-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/string-extensions.md)
-25. [unicode-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-es6.md)
+25. [unicode-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-javascript.md)
 26. [spread-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-1.md)
 27. [spread-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-2.md)
 28. [map-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/map-data-structure.md)
-29. [set-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/set-data-structure.md)
-30. [weakmap-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/weakmap-in-es6.md)
-31. [tagged-template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals.md)
-32. [string-raw](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/string-raw.md)
-33. [classes-and-constructor](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/classes-and-constructor.md)
-34. [extends-super-and-static](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/extends-super-and-static.md)
-35. [introducing-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/introducing-modules.md)
-36. [multiple-functions-in-single-module](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/multiple-functions-in-single-module.md)
-37. [introducing-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/introducing-promises.md)
-38. [how-to-create-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/how-to-create-promises.md)
-39. [promises-reject](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promises-reject.md)
-40. [chaining-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/chaining-promises.md)
-41. [promise-api-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promise-api-methods.md)
-42. [symbol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol.md)
-43. [symbol-registry](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-registry.md)
-44. [why-use-symbols](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols.md)
-45. [why-use-symbols-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols-2.md)
-46. [symbol-special-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-special-properties.md)
-47. [introducing-iterators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-iterators.md)
-48. [iterator-protocol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-protocol.md)
-49. [iterables](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterables.md)
-50. [iterator-usages](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-usages.md)
-51. [introducing-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-generators.md)
-52. [yield](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/yield.md)
-53. [passing-values-to-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/passing-values-to-generators.md)
-54. [generators-and-exceptions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-exceptions.md)
-55. [introducing-proxy](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/introducing-proxy.md)
-56. [proxy-interception-points](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/proxy-interception-points.md)
-57. [es6-generator-transpiler](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/es6-generator-transpiler.md)
-58. [reflect-api-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/reflect-api-in-es6.md)
-59. [tail-call-optimisation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/tail-call-optimisation-in-es6.md)
-60. [es6-dynamic-property-keys-in-mongo-like-set-clauses](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/es6-dynamic-property-keys-in-mongo-like-set-clauses.md)
+29. [reflect-api](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/reflect-api.md)
+30. [set-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/set-data-structure.md)
+31. [weakmap](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/weakmap.md)
+32. [tagged-template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals.md)
+33. [string-raw](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/string-raw.md)
+34. [classes-and-constructor](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/classes-and-constructor.md)
+35. [extends-super-and-static](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/extends-super-and-static.md)
+36. [introducing-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/introducing-modules.md)
+37. [multiple-functions-in-single-module](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/multiple-functions-in-single-module.md)
+38. [introducing-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/introducing-promises.md)
+39. [how-to-create-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/how-to-create-promises.md)
+40. [promises-reject](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promises-reject.md)
+41. [chaining-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/chaining-promises.md)
+42. [promise-api-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promise-api-methods.md)
+43. [symbol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol.md)
+44. [symbol-registry](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-registry.md)
+45. [why-use-symbols](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols.md)
+46. [why-use-symbols-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols-2.md)
+47. [symbol-special-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-special-properties.md)
+48. [introducing-iterators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-iterators.md)
+49. [iterator-protocol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-protocol.md)
+50. [iterables](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterables.md)
+51. [iterator-usages](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-usages.md)
+52. [introducing-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-generators.md)
+53. [yield](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/yield.md)
+54. [passing-values-to-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/passing-values-to-generators.md)
+55. [generators-and-exceptions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-exceptions.md)
+56. [introducing-proxy](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/introducing-proxy.md)
+57. [proxy-interception-points](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/proxy-interception-points.md)
 
 
 **Exercises**:
@@ -499,7 +476,6 @@
 4. [stringing-it-all-together](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/stringing-it-all-together.md)
 5. [iterators-for-of-spreads](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterators-for-of-spreads.md)
 6. [generators-and-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-promises.md)
-7. [javascript-hard-mode-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/javascript-hard-mode-ii.md)
 
 
 ### :muscle: Workout
@@ -526,49 +502,46 @@
 18. [defaults-values-apply-only-to-undefined-and-not-to-null](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/defaults-values-apply-only-to-undefined-and-not-to-null.md)
 19. [template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/template-literals.md)
 20. [string-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/string-extensions.md)
-21. [unicode-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-es6.md)
+21. [unicode-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-javascript.md)
 22. [internationalization-localization](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/internationalization-localization.md)
 23. [spread-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-1.md)
 24. [spread-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-2.md)
 25. [map-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/map-data-structure.md)
-26. [set-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/set-data-structure.md)
-27. [weakmap-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/weakmap-in-es6.md)
-28. [tagged-template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals.md)
-29. [tagged-template-literals-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals-2.md)
-30. [string-raw](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/string-raw.md)
-31. [classes-and-constructor](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/classes-and-constructor.md)
-32. [extends-super-and-static](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/extends-super-and-static.md)
-33. [introducing-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/introducing-modules.md)
-34. [multiple-functions-in-single-module](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/multiple-functions-in-single-module.md)
-35. [introducing-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/introducing-promises.md)
-36. [how-to-create-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/how-to-create-promises.md)
-37. [promises-reject](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promises-reject.md)
-38. [chaining-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/chaining-promises.md)
-39. [promise-api-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promise-api-methods.md)
-40. [error-first-callbacks](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/error-first-callbacks.md)
-41. [name-your-callback-functions-to-avoid-callback-hell](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/name-your-callback-functions-to-avoid-callback-hell.md)
-42. [transform-values-into-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/transform-values-into-promises.md)
-43. [using-timers-with-extra-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/using-timers-with-extra-arguments.md)
-44. [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/inversion-of-control.md)
-45. [symbol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol.md)
-46. [symbol-registry](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-registry.md)
-47. [why-use-symbols](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols.md)
-48. [why-use-symbols-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols-2.md)
-49. [symbol-special-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-special-properties.md)
-50. [introducing-iterators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-iterators.md)
-51. [iterator-protocol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-protocol.md)
-52. [iterables](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterables.md)
-53. [iterator-usages](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-usages.md)
-54. [introducing-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-generators.md)
-55. [yield](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/yield.md)
-56. [passing-values-to-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/passing-values-to-generators.md)
-57. [generators-and-exceptions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-exceptions.md)
-58. [introducing-proxy](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/introducing-proxy.md)
-59. [proxy-interception-points](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/proxy-interception-points.md)
-60. [es6-generator-transpiler](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/es6-generator-transpiler.md)
-61. [reflect-api-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/reflect-api-in-es6.md)
-62. [tail-call-optimisation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/tail-call-optimisation-in-es6.md)
-63. [es6-dynamic-property-keys-in-mongo-like-set-clauses](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/es6-dynamic-property-keys-in-mongo-like-set-clauses.md)
+26. [reflect-api](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/reflect-api.md)
+27. [set-data-structure](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/set-data-structure.md)
+28. [weakmap](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/weakmap.md)
+29. [tagged-template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals.md)
+30. [tagged-template-literals-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals-2.md)
+31. [string-raw](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/string-raw.md)
+32. [classes-and-constructor](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/classes-and-constructor.md)
+33. [extends-super-and-static](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/extends-super-and-static.md)
+34. [introducing-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/introducing-modules.md)
+35. [multiple-functions-in-single-module](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/multiple-functions-in-single-module.md)
+36. [introducing-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/introducing-promises.md)
+37. [how-to-create-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/how-to-create-promises.md)
+38. [promises-reject](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promises-reject.md)
+39. [chaining-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/chaining-promises.md)
+40. [promise-api-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/promises/promise-api-methods.md)
+41. [error-first-callbacks](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/error-first-callbacks.md)
+42. [name-your-callback-functions-to-avoid-callback-hell](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/name-your-callback-functions-to-avoid-callback-hell.md)
+43. [transform-values-into-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/transform-values-into-promises.md)
+44. [using-timers-with-extra-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/using-timers-with-extra-arguments.md)
+45. [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/inversion-of-control.md)
+46. [symbol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol.md)
+47. [symbol-registry](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-registry.md)
+48. [why-use-symbols](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols.md)
+49. [why-use-symbols-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols-2.md)
+50. [symbol-special-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-special-properties.md)
+51. [introducing-iterators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-iterators.md)
+52. [iterator-protocol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-protocol.md)
+53. [iterables](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterables.md)
+54. [iterator-usages](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-usages.md)
+55. [introducing-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-generators.md)
+56. [yield](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/yield.md)
+57. [passing-values-to-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/passing-values-to-generators.md)
+58. [generators-and-exceptions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-exceptions.md)
+59. [introducing-proxy](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/introducing-proxy.md)
+60. [proxy-interception-points](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/proxy-interception-points.md)
 
 
 **Exercises**:
@@ -590,28 +563,26 @@
 4. [stringing-it-all-together](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/stringing-it-all-together.md)
 5. [iterators-for-of-spreads](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterators-for-of-spreads.md)
 6. [generators-and-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/generators-and-promises.md)
-7. [javascript-hard-mode-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/javascript-hard-mode-ii.md)
 
 
 ### :squid: Deep
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
 **Insights**:
-1. [unicode-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-es6.md)
+1. [unicode-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-javascript.md)
 2. [internationalization-localization](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/internationalization-localization.md)
-3. [tagged-template-literals-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals-2.md)
-4. [error-first-callbacks](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/error-first-callbacks.md)
-5. [name-your-callback-functions-to-avoid-callback-hell](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/name-your-callback-functions-to-avoid-callback-hell.md)
-6. [transform-values-into-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/transform-values-into-promises.md)
-7. [using-timers-with-extra-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/using-timers-with-extra-arguments.md)
-8. [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/inversion-of-control.md)
-9. [symbol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol.md)
-10. [symbol-registry](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-registry.md)
-11. [why-use-symbols](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols.md)
-12. [why-use-symbols-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols-2.md)
-13. [symbol-special-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-special-properties.md)
-14. [reflect-api-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/reflect-api-in-es6.md)
-15. [tail-call-optimisation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/tail-call-optimisation-in-es6.md)
+3. [reflect-api](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/reflect-api.md)
+4. [tagged-template-literals-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals-2.md)
+5. [error-first-callbacks](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/error-first-callbacks.md)
+6. [name-your-callback-functions-to-avoid-callback-hell](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/name-your-callback-functions-to-avoid-callback-hell.md)
+7. [transform-values-into-promises](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/transform-values-into-promises.md)
+8. [using-timers-with-extra-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/using-timers-with-extra-arguments.md)
+9. [inversion-of-control](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/async-tips/inversion-of-control.md)
+10. [symbol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol.md)
+11. [symbol-registry](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-registry.md)
+12. [why-use-symbols](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols.md)
+13. [why-use-symbols-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols-2.md)
+14. [symbol-special-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-special-properties.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in ecmascript-2015.
@@ -641,31 +612,29 @@
 16. [defaults-values-apply-only-to-undefined-and-not-to-null](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/defaults-values-apply-only-to-undefined-and-not-to-null.md)
 17. [template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/template-literals.md)
 18. [string-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/string-extensions.md)
-19. [unicode-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-es6.md)
+19. [unicode-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-javascript.md)
 20. [internationalization-localization](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/internationalization-localization.md)
 21. [spread-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-1.md)
 22. [spread-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/spread-part-2.md)
-23. [weakmap-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/weakmap-in-es6.md)
-24. [tagged-template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals.md)
-25. [classes-and-constructor](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/classes-and-constructor.md)
-26. [extends-super-and-static](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/extends-super-and-static.md)
-27. [introducing-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/introducing-modules.md)
-28. [multiple-functions-in-single-module](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/multiple-functions-in-single-module.md)
-29. [symbol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol.md)
-30. [symbol-registry](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-registry.md)
-31. [why-use-symbols](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols.md)
-32. [why-use-symbols-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols-2.md)
-33. [symbol-special-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-special-properties.md)
-34. [introducing-iterators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-iterators.md)
-35. [iterator-protocol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-protocol.md)
-36. [iterables](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterables.md)
-37. [iterator-usages](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-usages.md)
-38. [introducing-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-generators.md)
-39. [introducing-proxy](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/introducing-proxy.md)
-40. [proxy-interception-points](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/proxy-interception-points.md)
-41. [es6-generator-transpiler](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/es6-generator-transpiler.md)
-42. [reflect-api-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/reflect-api-in-es6.md)
-43. [es6-dynamic-property-keys-in-mongo-like-set-clauses](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/master-es6-features/es6-dynamic-property-keys-in-mongo-like-set-clauses.md)
+23. [reflect-api](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/reflect-api.md)
+24. [weakmap](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/spread-map-set-math/weakmap.md)
+25. [tagged-template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-flexibility/tagged-template-literals.md)
+26. [classes-and-constructor](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/classes-and-constructor.md)
+27. [extends-super-and-static](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/extends-super-and-static.md)
+28. [introducing-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/introducing-modules.md)
+29. [multiple-functions-in-single-module](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/classes-modules/multiple-functions-in-single-module.md)
+30. [symbol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol.md)
+31. [symbol-registry](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-registry.md)
+32. [why-use-symbols](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols.md)
+33. [why-use-symbols-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/why-use-symbols-2.md)
+34. [symbol-special-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/symbol/symbol-special-properties.md)
+35. [introducing-iterators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-iterators.md)
+36. [iterator-protocol](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-protocol.md)
+37. [iterables](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterables.md)
+38. [iterator-usages](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/iterator-usages.md)
+39. [introducing-generators](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/iterators-generators/introducing-generators.md)
+40. [introducing-proxy](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/introducing-proxy.md)
+41. [proxy-interception-points](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/generators-proxy/proxy-interception-points.md)
 
 
 **Exercises**:
