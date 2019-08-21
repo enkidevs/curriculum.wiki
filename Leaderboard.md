@@ -27,10 +27,10 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>7393</td>
+<td>7394</td>
 <td>2497</td>
 <td>2275</td>
-<td>24</td>
+<td>25</td>
 <td>20</td>
 <td>:heart:</td>
 </tr>
@@ -105,6 +105,14 @@
 <td>6</td>
 <td>:building_construction:</td>
 </tr>
+<tr><th scope="row">4</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
+<td>9</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>:building_construction:</td>
+</tr>
 </tbody>
 </table>
 
@@ -124,10 +132,10 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>7434</td>
+<td>7435</td>
 <td>2503</td>
 <td>2282</td>
-<td>31</td>
+<td>32</td>
 <td>23</td>
 <td>:heart:</td>
 </tr>
@@ -732,11 +740,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>75709</td>
-<td>29943</td>
-<td>14781</td>
-<td>197</td>
-<td>169</td>
+<td>75718</td>
+<td>29944</td>
+<td>14782</td>
+<td>198</td>
+<td>170</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -912,4 +920,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 20 Aug 2019 10:01:37 GMT
+> :robot: Last generated at Wed, 21 Aug 2019 10:01:40 GMT
