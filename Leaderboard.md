@@ -26,7 +26,15 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/cr0nex">cr0nex</a></td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
+<td>38</td>
+<td>9</td>
+<td>13</td>
+<td>2</td>
+<td>1</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/cr0nex">cr0nex</a></td>
 <td>18</td>
 <td>4</td>
 <td>4</td>
@@ -34,7 +42,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/tseven">tseven</a></td>
+<tr><th scope="row">3</th><td><a href="https://github.com/tseven">tseven</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -42,7 +50,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/kevinlyles">kevinlyles</a></td>
+<tr><th scope="row">4</th><td><a href="https://github.com/kevinlyles">kevinlyles</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -50,7 +58,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/WBoshoff">WBoshoff</a></td>
+<tr><th scope="row">5</th><td><a href="https://github.com/WBoshoff">WBoshoff</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -58,20 +66,12 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/mrcalderon">mrcalderon</a></td>
+<tr><th scope="row">6</th><td><a href="https://github.com/mrcalderon">mrcalderon</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
 <td>1</td>
 <td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
 <td>:heart:</td>
 </tr>
 </tbody>
@@ -156,11 +156,11 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>1867</td>
-<td>650</td>
-<td>524</td>
+<td>1904</td>
+<td>659</td>
+<td>537</td>
+<td>9</td>
 <td>8</td>
-<td>7</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/achatt89">achatt89</a></td>
@@ -555,7 +555,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">52</th><td><a href="https://github.com/Shpingalet007">Shpingalet007</a></td>
+<tr><th scope="row">52</th><td><a href="https://github.com/mrcalderon">mrcalderon</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -587,7 +587,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">56</th><td><a href="https://github.com/mrcalderon">mrcalderon</a></td>
+<tr><th scope="row">56</th><td><a href="https://github.com/Shpingalet007">Shpingalet007</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -944,4 +944,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 26 Aug 2019 10:01:36 GMT
+> :robot: Last generated at Tue, 27 Aug 2019 10:01:44 GMT
