@@ -66,7 +66,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [math-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/math-extensions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/binary-and-octal-notation-in-es6.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [binary-and-octal-notation](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/binary-and-octal-notation.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [number-extensions-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/number-extensions-part-1.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [number-extensions-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/number-extensions-part-2.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
@@ -409,7 +409,7 @@
 9. [method-shorthand](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/method-shorthand.md)
 10. [property-value-shorthand](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/property-value-shorthand.md)
 11. [math-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/math-extensions.md)
-12. [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/binary-and-octal-notation-in-es6.md)
+12. [binary-and-octal-notation](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/binary-and-octal-notation.md)
 13. [number-extensions-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/number-extensions-part-1.md)
 14. [number-extensions-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/number-extensions-part-2.md)
 15. [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md)
@@ -488,7 +488,7 @@
 4. [method-shorthand](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/method-shorthand.md)
 5. [property-value-shorthand](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/property-value-shorthand.md)
 6. [math-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/math-extensions.md)
-7. [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/binary-and-octal-notation-in-es6.md)
+7. [binary-and-octal-notation](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/binary-and-octal-notation.md)
 8. [number-extensions-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/number-extensions-part-1.md)
 9. [number-extensions-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/number-extensions-part-2.md)
 10. [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md)
@@ -600,7 +600,7 @@
 4. [default-function-parameters](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/default-function-parameters.md)
 5. [method-shorthand](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/method-shorthand.md)
 6. [property-value-shorthand](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/function-improvements/property-value-shorthand.md)
-7. [binary-and-octal-notation-in-es6](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/binary-and-octal-notation-in-es6.md)
+7. [binary-and-octal-notation](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/binary-and-octal-notation.md)
 8. [number-extensions-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/number-extensions-part-1.md)
 9. [number-extensions-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/number-extensions/number-extensions-part-2.md)
 10. [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md)
