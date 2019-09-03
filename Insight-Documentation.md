@@ -73,8 +73,8 @@ The possible categories are:
 - `pattern`  
   - the goal is to teach a common pattern or topic-specific way of doing something
   - the insight must explain briefly why this is commonly used
-  - the difference between `idiom` s and `how-to` s is sometimes subtle, but the presentation is typically different because an `idiom` insight should directly present a "pattern" (for the people who recognize to skip the rest of the insight), rather than presenting first a goal and then a way of achieving it
-  - unlike `how-to` s, `idioms` are not necessarily a "good" way of doing something, just a common way (worth learning because you will probably encounter it in existing code and will need to understand it)
+  - the difference between `pattenr`s and `how-to`s is sometimes subtle, but the presentation is typically different because a `pattern` insight should directly present a "pattern" (for the people who recognize to skip the rest of the insight), rather than presenting first a goal and then a way of achieving it
+  - unlike `how-to` s, `pattern`s are not necessarily a "good" way of doing something, just a common way (worth learning because you will probably encounter it in existing code and will need to understand it)
 
 - `caveats`
   - the goal is to warn users about common bugs, gotchas and misconceptions, eg `NaN === NaN` returning `false` in JavaScript.
