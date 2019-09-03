@@ -56,25 +56,28 @@ The possible categories are:
   - it must be a non-trivial feature
   - the title should be the name of the feature/function/method
 
-- `good practice`
+- `best practice`
   - This is to establish Best Practices
   - the **insight** should explain briefly why this is considered a "*good*" habit
   - it should not be black and white, as in "you should always do X", but rather as "you would want to do X under these circumstances" 
   - reviewers should not be too picky if they don't agree 100% with the recommendation (these types of insights will always sound a bit subjective)
+
+- `tip`
+  - This is to give time-saving information that nudges the learner towards the right direction
 
 - `how to`
   - the goal is to teach one way of doing something (typically by combining multiple functions and features)
   - the name of the insight should the name of what we want to teach to do (and NOT the name of the function or method used to do it), eg "Scrape the web with Node.js"
   - to be interesting, the insights must be teaching a particularly good way of doing something (either a short way, an efficient way, an elegant way, or an idiomatic way)
 
-- `pattern / idioms`  
+- `pattern`  
   - the goal is to teach a common pattern or topic-specific way of doing something
   - the insight must explain briefly why this is commonly used
-  - the difference between `idiom` s and `how-to` s is sometimes subtle, but the presentation is typically different because an `idiom` insight should directly present a "pattern" (for the people who recognise to skip the rest of the insight), rather than presenting first a goal and then a way of achieving it
-  - unlike `how-to` s, `idioms` are not necessary a "good" way of doing something, just a common way (worth learning because you will probably encounter it in existing code and will need to understand it)
+  - the difference between `idiom` s and `how-to` s is sometimes subtle, but the presentation is typically different because an `idiom` insight should directly present a "pattern" (for the people who recognize to skip the rest of the insight), rather than presenting first a goal and then a way of achieving it
+  - unlike `how-to` s, `idioms` are not necessarily a "good" way of doing something, just a common way (worth learning because you will probably encounter it in existing code and will need to understand it)
 
-- `caveats / gotchas`
-  - the goal is to warn users about common bugs and misconceptions, eg `NaN === NaN` returning `false` in JavaScript.
+- `caveats`
+  - the goal is to warn users about common bugs, gotchas and misconceptions, eg `NaN === NaN` returning `false` in JavaScript.
 
 The **category** field should look like:
 
