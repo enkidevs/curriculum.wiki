@@ -31,11 +31,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>179</td>
-<td>65</td>
-<td>48</td>
+<td>191</td>
+<td>67</td>
+<td>50</td>
+<td>2</td>
 <td>1</td>
-<td>0</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
@@ -721,11 +721,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>17352</td>
-<td>6292</td>
-<td>4515</td>
-<td>53</td>
-<td>40</td>
+<td>17364</td>
+<td>6294</td>
+<td>4517</td>
+<td>54</td>
+<td>41</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/nickdaminov">nickdaminov</a></td>
@@ -877,4 +877,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 03 Sep 2019 10:01:40 GMT
+> :robot: Last generated at Wed, 04 Sep 2019 10:01:31 GMT
