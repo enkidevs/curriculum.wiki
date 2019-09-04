@@ -82,7 +82,7 @@ The possible categories are:
 The **category** field should look like:
 
 ```yaml
-category: good practice
+category: best practice
 ```
 
 ### Aspects
