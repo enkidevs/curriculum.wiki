@@ -31,19 +31,19 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>240</td>
-<td>73</td>
-<td>57</td>
+<td>384</td>
+<td>124</td>
+<td>93</td>
+<td>8</td>
 <td>7</td>
-<td>6</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>91</td>
-<td>33</td>
-<td>25</td>
-<td>0</td>
-<td>0</td>
+<td>267</td>
+<td>94</td>
+<td>73</td>
+<td>1</td>
+<td>1</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -55,9 +55,9 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>10</td>
-<td>3</td>
-<td>3</td>
+<td>19</td>
+<td>6</td>
+<td>6</td>
 <td>1</td>
 <td>0</td>
 <td>:nerd_face:</td>
@@ -721,19 +721,19 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>17827</td>
-<td>6834</td>
-<td>2538</td>
+<td>18077</td>
+<td>6955</td>
+<td>2541</td>
 <td>316</td>
-<td>261</td>
+<td>262</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>17413</td>
-<td>6300</td>
-<td>4524</td>
-<td>59</td>
-<td>46</td>
+<td>17557</td>
+<td>6351</td>
+<td>4560</td>
+<td>60</td>
+<td>47</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/nickdaminov">nickdaminov</a></td>
@@ -785,11 +785,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">15</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>2053</td>
-<td>717</td>
-<td>565</td>
-<td>9</td>
-<td>9</td>
+<td>2229</td>
+<td>778</td>
+<td>613</td>
+<td>10</td>
+<td>10</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -885,4 +885,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 06 Sep 2019 10:01:26 GMT
+> :robot: Last generated at Sat, 07 Sep 2019 10:01:22 GMT
