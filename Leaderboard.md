@@ -50,11 +50,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>487</td>
-<td>164</td>
-<td>106</td>
+<td>610</td>
+<td>203</td>
+<td>146</td>
 <td>13</td>
-<td>8</td>
+<td>9</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
@@ -65,21 +65,21 @@
 <td>1</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
+<tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>39</td>
+<td>9</td>
+<td>9</td>
+<td>2</td>
+<td>2</td>
+<td>:nerd_face:</td>
+</tr>
+<tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
 <td>24</td>
 <td>6</td>
 <td>6</td>
 <td>1</td>
 <td>1</td>
 <td>:building_construction:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>20</td>
-<td>6</td>
-<td>6</td>
-<td>2</td>
-<td>0</td>
-<td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
 <td>3</td>
@@ -748,19 +748,19 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>18078</td>
-<td>6955</td>
-<td>2541</td>
+<td>18097</td>
+<td>6958</td>
+<td>2544</td>
 <td>317</td>
-<td>262</td>
+<td>264</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>17660</td>
-<td>6391</td>
-<td>4573</td>
+<td>17783</td>
+<td>6430</td>
+<td>4613</td>
 <td>65</td>
-<td>48</td>
+<td>49</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/nickdaminov">nickdaminov</a></td>
@@ -912,4 +912,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 10 Sep 2019 10:01:31 GMT
+> :robot: Last generated at Wed, 11 Sep 2019 10:01:30 GMT
