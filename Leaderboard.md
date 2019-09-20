@@ -27,11 +27,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/ThePythonDev">ThePythonDev</a></td>
-<td>19</td>
-<td>4</td>
-<td>4</td>
+<td>30</td>
+<td>6</td>
+<td>6</td>
 <td>2</td>
-<td>1</td>
+<td>2</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/gerket">gerket</a></td>
@@ -66,9 +66,9 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>1086</td>
-<td>392</td>
-<td>215</td>
+<td>1089</td>
+<td>393</td>
+<td>216</td>
 <td>17</td>
 <td>14</td>
 <td>:building_construction:</td>
@@ -251,20 +251,20 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">17</th><td><a href="https://github.com/mani2106">mani2106</a></td>
+<tr><th scope="row">17</th><td><a href="https://github.com/ThePythonDev">ThePythonDev</a></td>
+<td>51</td>
+<td>9</td>
+<td>9</td>
+<td>4</td>
+<td>4</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">18</th><td><a href="https://github.com/mani2106">mani2106</a></td>
 <td>42</td>
 <td>6</td>
 <td>6</td>
 <td>4</td>
 <td>4</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">18</th><td><a href="https://github.com/ThePythonDev">ThePythonDev</a></td>
-<td>40</td>
-<td>7</td>
-<td>7</td>
-<td>4</td>
-<td>3</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">19</th><td><a href="https://github.com/PaulVaroutsos">PaulVaroutsos</a></td>
@@ -772,9 +772,9 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>18259</td>
-<td>6619</td>
-<td>4682</td>
+<td>18262</td>
+<td>6620</td>
+<td>4683</td>
 <td>69</td>
 <td>54</td>
 <td>:building_construction:</td>
@@ -936,4 +936,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 19 Sep 2019 10:01:29 GMT
+> :robot: Last generated at Fri, 20 Sep 2019 10:01:30 GMT
