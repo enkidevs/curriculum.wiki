@@ -20,6 +20,7 @@ Curriculum pages:
 Topic pages:
 - [[Blockchain-Topic]]
 - [[Comp. Sci.-Topic]]
+- [[Docker-Topic]]
 - [[Git-Topic]]
 - [[Java-Topic]]
 - [[JavaScript-Topic]]
