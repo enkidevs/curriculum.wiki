@@ -15,9 +15,28 @@
 ## October leaderboards
 
 ### Open Source Contributors
-:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
+<table>
+<thead>
+<th scope="col">#</th>
+<th scope="col">Username</th>
+<th scope="col">Total Score</th>
+<th scope="col">Lines Added</th>
+<th scope="col">Lines Removed</th>
+<th scope="col">Total PRs</th>
+<th scope="col">Merged PRs</th>
+<th scope="col">Type</th>
+</thead>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/therrance">therrance</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+</tbody>
+</table>
 
-Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
 :exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
@@ -253,7 +272,15 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">28</th><td><a href="https://github.com/ap-r">ap-r</a></td>
+<tr><th scope="row">28</th><td><a href="https://github.com/therrance">therrance</a></td>
+<td>21</td>
+<td>2</td>
+<td>2</td>
+<td>5</td>
+<td>2</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">29</th><td><a href="https://github.com/ap-r">ap-r</a></td>
 <td>21</td>
 <td>3</td>
 <td>3</td>
@@ -261,20 +288,12 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">29</th><td><a href="https://github.com/slavo3dev">slavo3dev</a></td>
+<tr><th scope="row">30</th><td><a href="https://github.com/slavo3dev">slavo3dev</a></td>
 <td>21</td>
 <td>5</td>
 <td>5</td>
 <td>1</td>
 <td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">30</th><td><a href="https://github.com/therrance">therrance</a></td>
-<td>20</td>
-<td>2</td>
-<td>2</td>
-<td>4</td>
-<td>2</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">31</th><td><a href="https://github.com/cr0nex">cr0nex</a></td>
@@ -850,4 +869,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 01 Oct 2019 10:01:30 GMT
+> :robot: Last generated at Wed, 02 Oct 2019 10:01:28 GMT
