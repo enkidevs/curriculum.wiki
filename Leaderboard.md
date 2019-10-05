@@ -49,7 +49,15 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/nem035">nem035</a></td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>248</td>
+<td>83</td>
+<td>82</td>
+<td>0</td>
+<td>0</td>
+<td>:nerd_face:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/nem035">nem035</a></td>
 <td>48</td>
 <td>15</td>
 <td>12</td>
@@ -57,11 +65,11 @@
 <td>1</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>25</td>
+<tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<td>27</td>
 <td>8</td>
 <td>9</td>
-<td>0</td>
+<td>2</td>
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
@@ -731,21 +739,21 @@
 <td>43</td>
 <td>:nerd_face:</td>
 </tr>
-<tr><th scope="row">7</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>18289</td>
+<tr><th scope="row">7</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>18407</td>
+<td>7059</td>
+<td>2646</td>
+<td>318</td>
+<td>265</td>
+<td>:nerd_face:</td>
+</tr>
+<tr><th scope="row">8</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<td>18291</td>
 <td>6628</td>
 <td>4692</td>
-<td>71</td>
+<td>73</td>
 <td>54</td>
 <td>:building_construction:</td>
-</tr>
-<tr><th scope="row">8</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>18098</td>
-<td>6958</td>
-<td>2544</td>
-<td>318</td>
-<td>264</td>
-<td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/nem035">nem035</a></td>
 <td>14833</td>
@@ -896,4 +904,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 04 Oct 2019 10:01:34 GMT
+> :robot: Last generated at Sat, 05 Oct 2019 10:01:21 GMT
