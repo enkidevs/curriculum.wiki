@@ -1,7 +1,7 @@
 # Contributors Leaderboard
 > Join our contributors [community](https://enki.com/community/) and help us in our quest to help and improve developers across the globe!
 ## Table of Contents
-- [ October leaderboards](#october-leaderboards)
+- [ November leaderboards](#november-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -12,79 +12,12 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## October leaderboards
+## November leaderboards
 
 ### Open Source Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/therrance">therrance</a></td>
-<td>27</td>
-<td>5</td>
-<td>5</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/macdeport">macdeport</a></td>
-<td>27</td>
-<td>3</td>
-<td>3</td>
-<td>3</td>
-<td>3</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/nestorsgarzonc">nestorsgarzonc</a></td>
-<td>24</td>
-<td>5</td>
-<td>2</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/gerket">gerket</a></td>
-<td>18</td>
-<td>4</td>
-<td>4</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/SlimShady32123">SlimShady32123</a></td>
-<td>10</td>
-<td>2</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/jlcx">jlcx</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">7</th><td><a href="https://github.com/DanielAmorimAraujo">DanielAmorimAraujo</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
 <table>
 <thead>
@@ -98,27 +31,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>24752</td>
-<td>8310</td>
-<td>7987</td>
-<td>25</td>
-<td>24</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>4701</td>
-<td>1768</td>
-<td>1164</td>
-<td>1</td>
+<td>226</td>
+<td>87</td>
+<td>52</td>
 <td>0</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>57</td>
-<td>16</td>
-<td>13</td>
-<td>2</td>
-<td>2</td>
+<td>0</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -812,10 +729,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>45403</td>
+<td>45413</td>
 <td>18207</td>
 <td>7340</td>
-<td>319</td>
+<td>329</td>
 <td>266</td>
 <td>:nerd_face:</td>
 </tr>
@@ -992,4 +909,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 31 Oct 2019 10:01:33 GMT
+> :robot: Last generated at Fri, 01 Nov 2019 10:01:34 GMT
