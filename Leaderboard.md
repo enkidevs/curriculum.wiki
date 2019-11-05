@@ -26,7 +26,7 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/6ry0u">6ry0u</a></td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/macdeport">macdeport</a></td>
 <td>18</td>
 <td>2</td>
 <td>2</td>
@@ -34,12 +34,12 @@
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/macdeport">macdeport</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
+<tr><th scope="row">2</th><td><a href="https://github.com/6ry0u">6ry0u</a></td>
+<td>18</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
 <td>:heart:</td>
 </tr>
 </tbody>
@@ -219,7 +219,15 @@
 <td>4</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">17</th><td><a href="https://github.com/mani2106">mani2106</a></td>
+<tr><th scope="row">17</th><td><a href="https://github.com/macdeport">macdeport</a></td>
+<td>45</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">18</th><td><a href="https://github.com/mani2106">mani2106</a></td>
 <td>42</td>
 <td>6</td>
 <td>6</td>
@@ -227,7 +235,7 @@
 <td>4</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">18</th><td><a href="https://github.com/Larsluph">Larsluph</a></td>
+<tr><th scope="row">19</th><td><a href="https://github.com/Larsluph">Larsluph</a></td>
 <td>42</td>
 <td>6</td>
 <td>6</td>
@@ -235,7 +243,7 @@
 <td>4</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">19</th><td><a href="https://github.com/PaulVaroutsos">PaulVaroutsos</a></td>
+<tr><th scope="row">20</th><td><a href="https://github.com/PaulVaroutsos">PaulVaroutsos</a></td>
 <td>39</td>
 <td>7</td>
 <td>7</td>
@@ -243,20 +251,12 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">20</th><td><a href="https://github.com/aschult5">aschult5</a></td>
+<tr><th scope="row">21</th><td><a href="https://github.com/aschult5">aschult5</a></td>
 <td>37</td>
 <td>6</td>
 <td>7</td>
 <td>3</td>
 <td>3</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">21</th><td><a href="https://github.com/macdeport">macdeport</a></td>
-<td>36</td>
-<td>4</td>
-<td>4</td>
-<td>4</td>
-<td>4</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">22</th><td><a href="https://github.com/gerket">gerket</a></td>
@@ -523,7 +523,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">55</th><td><a href="https://github.com/mrcalderon">mrcalderon</a></td>
+<tr><th scope="row">55</th><td><a href="https://github.com/mreinecker">mreinecker</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -539,7 +539,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">57</th><td><a href="https://github.com/ODAEL">ODAEL</a></td>
+<tr><th scope="row">57</th><td><a href="https://github.com/mrcalderon">mrcalderon</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -587,7 +587,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">63</th><td><a href="https://github.com/mreinecker">mreinecker</a></td>
+<tr><th scope="row">63</th><td><a href="https://github.com/ODAEL">ODAEL</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -952,4 +952,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 04 Nov 2019 10:01:34 GMT
+> :robot: Last generated at Tue, 05 Nov 2019 10:01:34 GMT
