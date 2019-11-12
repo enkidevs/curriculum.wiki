@@ -108,7 +108,7 @@
 | 2 | [load-initial-data-via-ajax](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/load-initial-data-via-ajax.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [reactdom-render-ref](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/reactdom-render-ref.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [null-value-for-controlled-components-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/null-value-for-controlled-components-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [keyed-fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/keyed-fragments-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/fragments-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -168,7 +168,7 @@
 | 2 | [dealing-with-this-props-children](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/dealing-with-this-props-children.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [type-of-the-children-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/type-of-the-children-props.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [specify-a-single-child](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/specify-a-single-child.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [props-in-getinitialstate-is-an-anti-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/props-in-getinitialstate-is-an-anti-pattern.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [props-in-constructor-state-is-an-anti-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/props-in-constructor-state-is-an-anti-pattern.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -185,10 +185,9 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [clone-elements-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/clone-elements-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [componentwillreceiveprops-not-triggered-after-mounting](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/componentwillreceiveprops-not-triggered-after-mounting.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [shallow-compare-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shallow-compare-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [use-proptypes-on-stateless-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/use-proptypes-on-stateless-components.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [shallow-compare-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shallow-compare-in-react.md) | :white_check_mark: | :squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [use-proptypes-on-stateless-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/use-proptypes-on-stateless-components.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -304,7 +303,7 @@
 8. [load-initial-data-via-ajax](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/load-initial-data-via-ajax.md)
 9. [reactdom-render-ref](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/reactdom-render-ref.md)
 10. [null-value-for-controlled-components-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/null-value-for-controlled-components-in-react.md)
-11. [keyed-fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/keyed-fragments-in-react.md)
+11. [fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/good-to-know/fragments-in-react.md)
 12. [dangerously-set-innerhtml](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/dangerously-set-innerhtml.md)
 13. [if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/if-else-statements-in-jsx-and-react.md)
 14. [self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/javascript/react/gotchas/self-closing-tags-in-jsx.md)
@@ -317,16 +316,15 @@
 21. [dealing-with-this-props-children](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/dealing-with-this-props-children.md)
 22. [type-of-the-children-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/type-of-the-children-props.md)
 23. [specify-a-single-child](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/specify-a-single-child.md)
-24. [props-in-getinitialstate-is-an-anti-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/props-in-getinitialstate-is-an-anti-pattern.md)
+24. [props-in-constructor-state-is-an-anti-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-ii/props-in-constructor-state-is-an-anti-pattern.md)
 25. [clone-elements-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/clone-elements-in-react.md)
-26. [componentwillreceiveprops-not-triggered-after-mounting](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/componentwillreceiveprops-not-triggered-after-mounting.md)
-27. [shallow-compare-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shallow-compare-in-react.md)
-28. [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md)
-29. [use-proptypes-on-stateless-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/use-proptypes-on-stateless-components.md)
-30. [async-flow-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/async-flow-in-redux.md)
-31. [avoid-array-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-array-mutations.md)
-32. [avoid-object-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-object-mutations.md)
-33. [combine-reducers-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/combine-reducers-in-redux.md)
+26. [shallow-compare-in-react](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shallow-compare-in-react.md)
+27. [shortcut-for-transferring-props](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/shortcut-for-transferring-props.md)
+28. [use-proptypes-on-stateless-components](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/use-proptypes-on-stateless-components.md)
+29. [async-flow-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/async-flow-in-redux.md)
+30. [avoid-array-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-array-mutations.md)
+31. [avoid-object-mutations](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/avoid-object-mutations.md)
+32. [combine-reducers-in-redux](https://github.com/enkidevs/curriculum/tree/master/javascript/react/redux-tips/combine-reducers-in-redux.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in react.
@@ -340,10 +338,7 @@
 ### :crystal_ball: Obscura
 > Stories, obscure details that don’t specifically relate to a learning objective
 
-**Insights**:
-1. [componentwillreceiveprops-not-triggered-after-mounting](https://github.com/enkidevs/curriculum/tree/master/javascript/react/props-iii/componentwillreceiveprops-not-triggered-after-mounting.md)
-
-
+:warning: There are no *insights* tagged with this aspect in react.
 :warning: There are no *exercises* tagged with this aspect in react.
 :warning: There are no *games* tagged with this aspect in react.
 
