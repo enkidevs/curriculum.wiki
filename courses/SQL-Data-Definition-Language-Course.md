@@ -123,7 +123,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [blobs-in-a-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/blobs-in-a-rdbms.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [blobs-in-a-rdbms](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/blobs-in-a-rdbms.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :x: | :x: | :x: |
 | 2 | [storing-blobs-in-psql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-psql.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [storing-blobs-in-mysql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-mysql.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [storing-blobs-in-mssql](https://github.com/enkidevs/curriculum/tree/master/sql/ddl/storing-blobs/storing-blobs-in-mssql.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | choose-sql-datatype.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -186,7 +186,7 @@
  0. :white_check_mark: Create an index on a database table
  1. :x: Modify the properties of an index on a database table
  2. :white_check_mark: Create a clustered index on a database table
- 3. :white_check_mark: Distinguish between effective indicies that improve the performance of table lookups and ineffective indicies that hinder performance
+ 3. :white_check_mark: Distinguish between effective indices that improve the performance of table lookups and ineffective indices that hinder performance
 #### :x: Write statements to create or modify sequences or default values
  0. :x: Write column definitions to create auto-incrementing IDs
  1. :white_check_mark: Write column definitions with default values that are static

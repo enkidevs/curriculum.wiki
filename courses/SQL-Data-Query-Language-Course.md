@@ -170,7 +170,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [connection-strings](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/connection-strings.md) | :white_check_mark: | :muscle: workout | connect-client.0: 10<br />connect-client.1: 10<br />connect-client.2: 10<br />connect-client.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [gui-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/gui-client.md) | :white_check_mark: | :muscle: workout | connect-client.0: 10<br />connect-client.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [command-line-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/command-line-client.md) | :white_check_mark: | :muscle: workout | connect-client.0: 10<br />connect-client.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [command-line-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/command-line-client.md) | :white_check_mark: | :muscle: workout | connect-client.0: 10<br />connect-client.1: 10 | :x: | :x: | :x: | :x: |
 | 4 | [python-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/python-database-packages.md) | :white_check_mark: | :muscle: workout | connect-client.0: 10<br />connect-client.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [node-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/node-database-packages.md) | :white_check_mark: | :muscle: workout | connect-client.0: 10<br />connect-client.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 6 | [java-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/java-database-packages.md) | :white_check_mark: | :muscle: workout | connect-client.0: 10<br />connect-client.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -194,8 +194,8 @@
 #### :white_check_mark: Connect a database client to a database server
  0. :white_check_mark: Connect any database client to a database server on a local host
  1. :white_check_mark: Connect any database client to a database server on a remote host
- 2. :white_check_mark: Break down connection URIs into their component elements (protocol, hostname, credentials, port, database name, etc)
- 3. :white_check_mark: Assemble connection URIs from component elements
+ 2. :white_check_mark: Break down connection URLs into their component elements (protocol, hostname, credentials, port, database name, etc)
+ 3. :white_check_mark: Assemble connection URLs from component elements
 #### :white_check_mark: Write queries to read data from single tables
  0. :white_check_mark: Use the SELECT command to get data from a table
  1. :white_check_mark: Use the WHERE clause to filter rows of data from a table
