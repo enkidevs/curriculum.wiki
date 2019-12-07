@@ -27,11 +27,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/alexr1997">alexr1997</a></td>
-<td>447</td>
-<td>72</td>
-<td>74</td>
-<td>39</td>
-<td>38</td>
+<td>616</td>
+<td>98</td>
+<td>100</td>
+<td>55</td>
+<td>53</td>
 <td>:heart:</td>
 </tr>
 </tbody>
@@ -50,9 +50,9 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>38012</td>
-<td>15502</td>
-<td>6989</td>
+<td>38018</td>
+<td>15504</td>
+<td>6991</td>
 <td>4</td>
 <td>3</td>
 <td>:building_construction:</td>
@@ -132,11 +132,11 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/alexr1997">alexr1997</a></td>
-<td>447</td>
-<td>72</td>
-<td>74</td>
-<td>39</td>
-<td>38</td>
+<td>616</td>
+<td>98</td>
+<td>100</td>
+<td>55</td>
+<td>53</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/MickvdMeijde">MickvdMeijde</a></td>
@@ -788,9 +788,9 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>87305</td>
-<td>32538</td>
-<td>21687</td>
+<td>87311</td>
+<td>32540</td>
+<td>21689</td>
 <td>107</td>
 <td>87</td>
 <td>:building_construction:</td>
@@ -984,4 +984,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 06 Dec 2019 10:01:36 GMT
+> :robot: Last generated at Sat, 07 Dec 2019 10:01:29 GMT
