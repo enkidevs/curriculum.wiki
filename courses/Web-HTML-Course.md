@@ -131,12 +131,12 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [image-types](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-types.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [image-types](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-types.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [image-alt](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-alt.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 3 | [image-title](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-title.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 4 | [image-height-width](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-height-width.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 5 | [image-map](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-map.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 6 | [image-base](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-base.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 6 | [image-base](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-base.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
