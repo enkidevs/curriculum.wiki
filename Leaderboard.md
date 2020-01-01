@@ -1,7 +1,7 @@
 # Contributors Leaderboard
 > Join our contributors [community](https://enki.com/community/) and help us in our quest to help and improve developers across the globe!
 ## Table of Contents
-- [ December leaderboards](#december-leaderboards)
+- [ January leaderboards](#january-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -12,7 +12,7 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## December leaderboards
+## January leaderboards
 
 ### Open Source Contributors
 <table>
@@ -26,76 +26,28 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/alexr1997">alexr1997</a></td>
-<td>616</td>
-<td>98</td>
-<td>100</td>
-<td>55</td>
-<td>53</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/chillinPanda">chillinPanda</a></td>
-<td>51</td>
-<td>7</td>
-<td>7</td>
-<td>5</td>
-<td>5</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/wrekone">wrekone</a></td>
-<td>32</td>
-<td>5</td>
-<td>4</td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/wrekone">wrekone</a></td>
 <td>3</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/mobesa">mobesa</a></td>
 <td>3</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/QuentinN42">QuentinN42</a></td>
-<td>9</td>
+<tr><th scope="row">3</th><td><a href="https://github.com/zykure">zykure</a></td>
+<td>3</td>
 <td>1</td>
 <td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/cmpsoares91">cmpsoares91</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/javiruiz">javiruiz</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">7</th><td><a href="https://github.com/mobesa">mobesa</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">8</th><td><a href="https://github.com/ptitFicus">ptitFicus</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">9</th><td><a href="https://github.com/zykure">zykure</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
+<td>0</td>
+<td>0</td>
 <td>:heart:</td>
 </tr>
 </tbody>
@@ -114,50 +66,10 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>38935</td>
-<td>15778</td>
-<td>7257</td>
-<td>22</td>
-<td>20</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>12</td>
-<td>2</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>12</td>
-<td>2</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>3</td>
-<td>1</td>
-<td>1</td>
+<td>85</td>
+<td>28</td>
+<td>29</td>
 <td>0</td>
-<td>0</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>2</td>
-<td>0</td>
-<td>0</td>
-<td>2</td>
-<td>0</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
@@ -1112,4 +1024,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 31 Dec 2019 10:01:39 GMT
+> :robot: Last generated at Wed, 01 Jan 2020 10:01:31 GMT
