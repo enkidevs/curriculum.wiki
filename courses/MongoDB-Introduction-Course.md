@@ -239,6 +239,25 @@
 
 :warning: There is no game in this workout.
 
+#### 12. [querying-arrays](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [querying-an-array-i](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-i.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [querying-an-array-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-ii.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 3 | [querying-an-array-with-the-size-operator-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-with-the-size-operator-iii.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [querying-an-array-with-the-all-operator-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-with-the-all-operator-iv.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
 
 ## Standards
 :white_check_mark: - At least one insight covers this
@@ -359,6 +378,10 @@
 35. [aggregation-with-accumulators-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iv.md)
 36. [aggregation-with-floor-and-ceil](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-floor-and-ceil.md)
 37. [aggregation-with-mod](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-mod.md)
+38. [querying-an-array-i](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-i.md)
+39. [querying-an-array-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-ii.md)
+40. [querying-an-array-with-the-size-operator-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-with-the-size-operator-iii.md)
+41. [querying-an-array-with-the-all-operator-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-with-the-all-operator-iv.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in intro.
