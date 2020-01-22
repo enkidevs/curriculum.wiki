@@ -25,11 +25,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [html-css-intro](https://github.com/enkidevs/curriculum/tree/master/web/html/web-introduction/html-css-intro.md) | :white_check_mark: | :baby: introduction | syntax-html.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [html-defined](https://github.com/enkidevs/curriculum/tree/master/web/html/web-introduction/html-defined.md) | :white_check_mark: | :baby: introduction | syntax-html.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [css-defined](https://github.com/enkidevs/curriculum/tree/master/web/html/web-introduction/css-defined.md) | :white_check_mark: | :baby: introduction | syntax-html.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [html-css-code](https://github.com/enkidevs/curriculum/tree/master/web/html/web-introduction/html-css-code.md) | :white_check_mark: | :baby: introduction | syntax-html.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [html-css-browser](https://github.com/enkidevs/curriculum/tree/master/web/html/web-introduction/html-css-browser.md) | :white_check_mark: | :baby: introduction | syntax-html.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [html-css-intro](https://github.com/enkidevs/curriculum/tree/master/web/html/web-introduction/html-css-intro.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [html-defined](https://github.com/enkidevs/curriculum/tree/master/web/html/web-introduction/html-defined.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [css-defined](https://github.com/enkidevs/curriculum/tree/master/web/html/web-introduction/css-defined.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [html-css-code](https://github.com/enkidevs/curriculum/tree/master/web/html/web-introduction/html-css-code.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [html-css-browser](https://github.com/enkidevs/curriculum/tree/master/web/html/web-introduction/html-css-browser.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -45,11 +45,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [hypertext-markup-language](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hypertext-markup-language.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />syntax-html.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [headings-and-paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/headings-and-paragraphs.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />markup-text.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hyperlinks.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />markup-text.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [images](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/images.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />syntax-html.1: 10<br />embed-media.0: 10 | :x: | :white_check_mark: | :x: | :x: |
-| 5 | [divisions-and-spans](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/divisions-and-spans.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />layout-html.0: 10 | :x: | :white_check_mark: | :x: | :x: |
+| 1 | [hypertext-markup-language](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hypertext-markup-language.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [headings-and-paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/headings-and-paragraphs.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/hyperlinks.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [images](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/images.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 5 | [divisions-and-spans](https://github.com/enkidevs/curriculum/tree/master/web/html/html-basics/divisions-and-spans.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -65,11 +65,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [html-structure-define](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/html-structure-define.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />syntax-html.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [elements](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/elements.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />syntax-html.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [html-tags](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/html-tags.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />syntax-html.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [attributes](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/attributes.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />syntax-html.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [comments](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/comments.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [html-structure-define](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/html-structure-define.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [elements](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/elements.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [html-tags](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/html-tags.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [attributes](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/attributes.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [comments](https://github.com/enkidevs/curriculum/tree/master/web/html/html-structure/comments.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -88,11 +88,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/paragraphs.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [headings-h1-h6](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/headings-h1-h6.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />markup-text.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [update-images](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/update-images.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />syntax-html.1: 10<br />embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [update-hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/update-hyperlinks.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />markup-text.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [style-element](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/style-element.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />markup-text.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [paragraphs](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/paragraphs.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [headings-h1-h6](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/headings-h1-h6.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [update-images](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/update-images.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [update-hyperlinks](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/update-hyperlinks.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [style-element](https://github.com/enkidevs/curriculum/tree/master/web/html/core-html-elements/style-element.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -112,10 +112,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [doctype](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/doctype.md) | :white_check_mark: | :baby: introduction | syntax-html.3: 10<br />syntax-html.4: 10<br />syntax-html.5: 10<br />metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [html-element](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/html-element.md) | :white_check_mark: | :baby: introduction | syntax-html.3: 10<br />syntax-html.4: 10<br />syntax-html.5: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [head-element](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/head-element.md) | :white_check_mark: | :baby: introduction | syntax-html.3: 10<br />syntax-html.4: 10<br />syntax-html.5: 10<br />metadata.0: 10<br />metadata.1: 10<br />metadata.2: 10<br />metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [optional-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/optional-elements.md) | :white_check_mark: | :baby: introduction | syntax-html.3: 10<br />syntax-html.4: 10<br />syntax-html.5: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [doctype](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/doctype.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [html-element](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/html-element.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [head-element](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/head-element.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [optional-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/web-page-structure/optional-elements.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -132,10 +132,10 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [image-types](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-types.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 2 | [image-alt](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-alt.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [image-title](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-title.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [image-height-width](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-height-width.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [image-map](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-map.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 2 | [image-alt](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-alt.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [image-title](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-title.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [image-height-width](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-height-width.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [image-map](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-map.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [image-base](https://github.com/enkidevs/curriculum/tree/master/web/html/images/image-base.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
@@ -157,7 +157,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [anchor-links](https://github.com/enkidevs/curriculum/tree/master/web/html/links/anchor-links.md) | :white_check_mark: | :baby: introduction | syntax-html.0: 10<br />markup-text.0: 10<br />markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [anchor-links](https://github.com/enkidevs/curriculum/tree/master/web/html/links/anchor-links.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [link-relative-paths](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-relative-paths.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [link-absolute-paths](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-absolute-paths.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [link-target](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-target.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
@@ -180,11 +180,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [ordered-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/ordered-lists.md) | :white_check_mark: | :baby: introduction | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [unordered-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/unordered-lists.md) | :white_check_mark: | :baby: introduction | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [nested-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/nested-lists.md) | :white_check_mark: | :baby: introduction | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [list-orders](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/list-orders.md) | :white_check_mark: | :baby: introduction | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [description-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/description-lists.md) | :white_check_mark: | :baby: introduction | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [ordered-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/ordered-lists.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [unordered-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/unordered-lists.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [nested-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/nested-lists.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [list-orders](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/list-orders.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [description-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/description-lists.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -205,12 +205,12 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [audio](https://github.com/enkidevs/curriculum/tree/master/web/html/media/audio.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | embed-media.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [audio-files](https://github.com/enkidevs/curriculum/tree/master/web/html/media/audio-files.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | embed-media.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [video](https://github.com/enkidevs/curriculum/tree/master/web/html/media/video.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | embed-media.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [video-formats](https://github.com/enkidevs/curriculum/tree/master/web/html/media/video-formats.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | embed-media.1: 10 | :white_check_mark: | :x: | :white_check_mark: | :x: |
-| 5 | [video-subtitles](https://github.com/enkidevs/curriculum/tree/master/web/html/media/video-subtitles.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | embed-media.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 6 | [embed](https://github.com/enkidevs/curriculum/tree/master/web/html/media/embed.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | embed-media.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [audio](https://github.com/enkidevs/curriculum/tree/master/web/html/media/audio.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [audio-files](https://github.com/enkidevs/curriculum/tree/master/web/html/media/audio-files.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [video](https://github.com/enkidevs/curriculum/tree/master/web/html/media/video.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [video-formats](https://github.com/enkidevs/curriculum/tree/master/web/html/media/video-formats.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :white_check_mark: | :x: |
+| 5 | [video-subtitles](https://github.com/enkidevs/curriculum/tree/master/web/html/media/video-subtitles.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [embed](https://github.com/enkidevs/curriculum/tree/master/web/html/media/embed.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -229,11 +229,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [intro-form](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/intro-form.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.0: 10<br />html-forms.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [input-element](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/input-element.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [text-field](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-field.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [text-area](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-area.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.0: 10<br />layout-html.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [submit-and-reset](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/submit-and-reset.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [intro-form](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/intro-form.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [input-element](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/input-element.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [text-field](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-field.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [text-area](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/text-area.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [submit-and-reset](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/submit-and-reset.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -252,11 +252,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [check-boxes](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/check-boxes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [checkbox-groups](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/checkbox-groups.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [radio-buttons](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/radio-buttons.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.5: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [html-select](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/html-select.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [dropdown-list](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/dropdown-list.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | html-forms.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [check-boxes](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/check-boxes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [checkbox-groups](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/checkbox-groups.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [radio-buttons](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/radio-buttons.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [html-select](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/html-select.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [dropdown-list](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/dropdown-list.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -276,11 +276,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [table-tr-and-td](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/table-tr-and-td.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | syntax-html.1: 1000<br />layout-html.1: 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [intro-th](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/intro-th.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | syntax-html.1: 1000<br />layout-html.1: 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [caption](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/caption.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | syntax-html.1: 1000<br />layout-html.1: 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [colgroup-and-col](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/colgroup-and-col.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | syntax-html.1: 1000<br />layout-html.1: 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [thead-tbody-and-tfoot](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/thead-tbody-and-tfoot.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | syntax-html.1: 1000<br />layout-html.1: 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [table-tr-and-td](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/table-tr-and-td.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [intro-th](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/intro-th.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [caption](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/caption.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [colgroup-and-col](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/colgroup-and-col.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [thead-tbody-and-tfoot](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/thead-tbody-and-tfoot.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -295,7 +295,7 @@
 
 | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|
-| [table-it](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/table-it.md) | tetris | :muscle: workout<br />:squid: deep | syntax-html.1: 1000<br />layout-html.1: 1000 | :white_check_mark: |
+| [table-it](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/table-it.md) | tetris | :muscle: workout<br />:squid: deep | :x: | :x: |
 
 #### 13. [meta-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/README.md)
 
@@ -303,13 +303,13 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [meta-intro](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/meta-intro.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | metadata.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [charset](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/charset.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | metadata.0: 10<br />metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [description](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/description.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | metadata.0: 10<br />metadata.1: 10<br />metadata.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [keywords](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/keywords.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | metadata.0: 10<br />metadata.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [author](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/author.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | metadata.0: 10<br />metadata.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 6 | [http-equiv](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/http-equiv.md) | :white_check_mark: | :crystal_ball: obscura<br />:squid: deep | metadata.0: 10<br />metadata.1: 10<br />metadata.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 7 | [robots](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/robots.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | metadata.0: 10<br />metadata.3: 10<br />metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [meta-intro](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/meta-intro.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [charset](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/charset.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [description](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/description.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [keywords](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/keywords.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [author](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/author.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [http-equiv](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/http-equiv.md) | :white_check_mark: | :crystal_ball: obscura<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 7 | [robots](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/robots.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -325,11 +325,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [div](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/div.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | layout-html.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [header](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/header.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [main](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/main.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [nav](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/nav.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [footer](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/footer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [div](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/div.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [header](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/header.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [main](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/main.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [nav](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/nav.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [footer](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/footer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -350,13 +350,13 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [intro-span](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/intro-span.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | layout-html.0: 1000<br />layout-html.2: 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [intro-hr](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/intro-hr.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | layout-html.3: 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [button](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/button.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | layout-html.0: 10<br />html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [button-attributes](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/button-attributes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | layout-html.0: 10<br />html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [meter](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/meter.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 6 | [meter-attributes](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/meter-attributes.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | layout-html.3: 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 7 | [progress](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/progress.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [intro-span](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/intro-span.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [intro-hr](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/intro-hr.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [button](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/button.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [button-attributes](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/button-attributes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [meter](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/meter.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [meter-attributes](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/meter-attributes.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 7 | [progress](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/progress.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -412,12 +412,12 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [placeholder](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/placeholder.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | html-forms.0: 10<br />html-forms.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [range](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/range.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [intro-step](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/intro-step.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [min-and-max](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/min-and-max.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [type-password](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/type-password.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | html-forms.0: 10<br />html-forms.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 6 | [pattern-regexp](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/pattern-regexp.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | html-forms.0: 10<br />html-forms.8: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [placeholder](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/placeholder.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [range](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/range.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [intro-step](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/intro-step.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [min-and-max](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/min-and-max.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [type-password](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/type-password.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [pattern-regexp](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/pattern-regexp.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -437,12 +437,12 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [image-button](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/image-button.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | html-forms.2: 10<br />embed-media.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [formaction](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formaction.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [formenctype](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formenctype.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [formmethod](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formmethod.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [formnovalidate-and-novalidate](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formnovalidate-and-novalidate.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 6 | [formtarget](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formtarget.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | html-forms.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [image-button](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/image-button.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [formaction](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formaction.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [formenctype](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formenctype.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [formmethod](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formmethod.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [formnovalidate-and-novalidate](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formnovalidate-and-novalidate.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [formtarget](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/formtarget.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -460,10 +460,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [autocomplete](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/autocomplete.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | html-forms.9: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [autofocus](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/autofocus.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | html-forms.9: 10<br />dom.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [multiple](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/multiple.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | html-forms.7: 10<br />html-forms.8: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [oninput](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/oninput.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | dom.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [autocomplete](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/autocomplete.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [autofocus](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/autofocus.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [multiple](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/multiple.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [oninput](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/oninput.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [output](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/output.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | dom.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 **Exercises**:
@@ -482,10 +482,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [semantic-containers](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/semantic-containers.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [section](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/section.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [article](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/article.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [aside](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/aside.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | layout-html.0: 10<br />semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [semantic-containers](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/semantic-containers.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [section](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/section.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [article](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/article.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [aside](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/aside.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [figure-and-figcaption](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/figure-and-figcaption.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
@@ -506,12 +506,12 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [intro-cite](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-cite.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [intro-q](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-q.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [blockquotes](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/blockquotes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [address](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/address.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [intro-bdo](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-bdo.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 6 | [intro-bdi](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-bdi.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [intro-cite](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-cite.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [intro-q](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-q.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [blockquotes](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/blockquotes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [address](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/address.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [intro-bdo](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-bdo.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [intro-bdi](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/intro-bdi.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -527,11 +527,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [intro-code](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-code.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [intro-kbd](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-kbd.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [intro-samp](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-samp.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [intro-pre](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-pre.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | markup-text.2: 10<br />layout-html.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [intro-var](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-var.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | semantic-html.0: 10<br />semantic-html.1: 10<br />semantic-html.3: 10<br />markup-text.2: 10<br />layout-html.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [intro-code](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-code.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [intro-kbd](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-kbd.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [intro-samp](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-samp.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [intro-pre](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-pre.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [intro-var](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/intro-var.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -549,13 +549,13 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [doctype-always-first](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/doctype-always-first.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | syntax-html.5: 10<br />syntax-html.3: 10<br />metadata.0: 10<br />syntax-html.6: 10 | :white_check_mark: | :x: | :x: | :x: |
-| 2 | [html-vs-htm](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/html-vs-htm.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | syntax-html.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [lowercase-element-names](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/lowercase-element-names.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | syntax-html.6: 10 | :white_check_mark: | :x: | :x: | :x: |
-| 4 | [close-all-html-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/close-all-html-elements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | syntax-html.2: 10<br />syntax-html.4: 10<br />syntax-html.5: 10<br />syntax-html.6: 10 | :white_check_mark: | :x: | :x: | :x: |
-| 5 | [quote-attribute-values](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/quote-attribute-values.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | syntax-html.6: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 6 | [alt-with-images](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/alt-with-images.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | embed-media.4: 10<br />syntax-html.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 7 | [conditional-comments-ie9](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/conditional-comments-ie9.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura<br />:squid: deep | syntax-html.2: 10<br />syntax-html.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [doctype-always-first](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/doctype-always-first.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [html-vs-htm](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/html-vs-htm.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [lowercase-element-names](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/lowercase-element-names.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [close-all-html-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/close-all-html-elements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 5 | [quote-attribute-values](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/quote-attribute-values.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 6 | [alt-with-images](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/alt-with-images.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 7 | [conditional-comments-ie9](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/conditional-comments-ie9.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -571,10 +571,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [non-breaking-space](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/non-breaking-space.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [greater-and-less-than](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/greater-and-less-than.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [copyright](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/copyright.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [ampersand](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/ampersand.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | markup-text.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [non-breaking-space](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/non-breaking-space.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [greater-and-less-than](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/greater-and-less-than.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [copyright](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/copyright.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [ampersand](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/ampersand.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -609,53 +609,53 @@
 :hammer_and_wrench: - This standard has no objectives yet
 
 #### :x: Identify and evaluate the syntax of HTML
- 0. :white_check_mark: Identify an HTML element
- 1. :white_check_mark: Identify HTML attributes
- 2. :white_check_mark: Distinguish opening and closing HTML elements
- 3. :white_check_mark: Distinguish valid HTML from invalid HTML
- 4. :white_check_mark: Identify the structure of a valid HTML document
- 5. :white_check_mark: Distinguish valid from invalid HTML documents based on their structure
- 6. :white_check_mark: Identify and use commonly-held industry best practices
+ 0. :x: Identify an HTML element
+ 1. :x: Identify HTML attributes
+ 2. :x: Distinguish opening and closing HTML elements
+ 3. :x: Distinguish valid HTML from invalid HTML
+ 4. :x: Identify the structure of a valid HTML document
+ 5. :x: Distinguish valid from invalid HTML documents based on their structure
+ 6. :x: Identify and use commonly-held industry best practices
  7. :x: Identify and use valid global attributes
 #### :x: Markup Text with HTML
- 0. :white_check_mark: Use HTML to add emphasis, bold, or other decoration to text
+ 0. :x: Use HTML to add emphasis, bold, or other decoration to text
  1. :x: Use HTML to add indentation or spacing to text
- 2. :white_check_mark: Use HTML to create headings or other special text elements
+ 2. :x: Use HTML to create headings or other special text elements
  3. :x: Use HTML to link two hypertext documents together
-#### :white_check_mark: Lay out text and other elements with HTML
- 0. :white_check_mark: Use sectioning elements to arrange elements vertically
- 1. :white_check_mark: Use tables to arrange text fields and other elements vertically and horizontally
- 2. :white_check_mark: Use semantic elements to arrange and visually distinguish elements
- 3. :white_check_mark: Use inline elements to affect the presentation of text
- 4. :white_check_mark: Use block elements to affect the presentation of text
-#### :white_check_mark: Embed media with HTML elements
- 0. :white_check_mark: Embed images into an HTML document
- 1. :white_check_mark: Embed video into an HTML document
- 2. :white_check_mark: Embed audio into an HTML document
- 3. :white_check_mark: Embed arbitrary external content
- 4. :white_check_mark: Use attributes to configure embedded media
-#### :white_check_mark: Use HTML forms to collect user input
- 0. :white_check_mark: Use input tags to collect text input from the user
- 1. :white_check_mark: Use form tags to direct the output of a form
- 2. :white_check_mark: Use button elements to create actions for the user
- 3. :white_check_mark: Use label elements and placeholder attributes to label input fields
- 4. :white_check_mark: Use checkboxes and checkbox groups to collect input from the user
- 5. :white_check_mark: Use radio buttons and radio button groups to collect input from the user
- 6. :white_check_mark: Use select and option elements to create dropdown controls and multi-select elements
- 7. :white_check_mark: Use input element types to collect dates, numbers, or other formatted-text inputs from the user
- 8. :white_check_mark: Use input patterns to validate user input
- 9. :white_check_mark: Use autocomplete to improve the user experience
-#### :white_check_mark: Add metadata to HTML Documents
- 0. :white_check_mark: Add metadata to the relevant area of an HTML document
- 1. :white_check_mark: Add metadata that improves the user interface
- 2. :white_check_mark: Add metadata about the authorship of the document
- 3. :white_check_mark: Add metadata about the content of the document
+#### :x: Lay out text and other elements with HTML
+ 0. :x: Use sectioning elements to arrange elements vertically
+ 1. :x: Use tables to arrange text fields and other elements vertically and horizontally
+ 2. :x: Use semantic elements to arrange and visually distinguish elements
+ 3. :x: Use inline elements to affect the presentation of text
+ 4. :x: Use block elements to affect the presentation of text
+#### :x: Embed media with HTML elements
+ 0. :x: Embed images into an HTML document
+ 1. :x: Embed video into an HTML document
+ 2. :x: Embed audio into an HTML document
+ 3. :x: Embed arbitrary external content
+ 4. :x: Use attributes to configure embedded media
+#### :x: Use HTML forms to collect user input
+ 0. :x: Use input tags to collect text input from the user
+ 1. :x: Use form tags to direct the output of a form
+ 2. :x: Use button elements to create actions for the user
+ 3. :x: Use label elements and placeholder attributes to label input fields
+ 4. :x: Use checkboxes and checkbox groups to collect input from the user
+ 5. :x: Use radio buttons and radio button groups to collect input from the user
+ 6. :x: Use select and option elements to create dropdown controls and multi-select elements
+ 7. :x: Use input element types to collect dates, numbers, or other formatted-text inputs from the user
+ 8. :x: Use input patterns to validate user input
+ 9. :x: Use autocomplete to improve the user experience
+#### :x: Add metadata to HTML Documents
+ 0. :x: Add metadata to the relevant area of an HTML document
+ 1. :x: Add metadata that improves the user interface
+ 2. :x: Add metadata about the authorship of the document
+ 3. :x: Add metadata about the content of the document
  4. :white_check_mark: Add metadata about the encoding and version of the document
 #### :x: Use Semantic HTML to communicate about the structure of a document
- 0. :white_check_mark: Recognize semantic HTML tags
- 1. :white_check_mark: Choose the correct HTML tag to communicate about the content of text
+ 0. :x: Recognize semantic HTML tags
+ 1. :x: Choose the correct HTML tag to communicate about the content of text
  2. :x: Choose the correct HTML tag to communicate about the content of embedded media
- 3. :white_check_mark: Structure an HTML document using the most relevant semantic HTML tags
+ 3. :x: Structure an HTML document using the most relevant semantic HTML tags
 ## Aspects
 > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
 >
