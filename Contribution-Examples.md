@@ -79,4 +79,4 @@ To edit the pr, go to our [curriculum](https://github.com/enkidevs/curriculum) p
 
 Since we just created our PR, it will be at the top of the list:
 
-![find-pr](https://img.enkipro.com/fbb533cd9444ce8bd454e8429dc6841a.png)
+![find-pr](https://img.enkipro.com/4f60fd6c8472edc5408225535d82470a.png)
