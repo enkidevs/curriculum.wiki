@@ -1,5 +1,5 @@
 
-Below is a list of guides on how to add/edit the content in the EnkiApp.
+This page will contain a list of guides on how to add/edit the content in the EnkiApp.
 
 
 ## Table of Contents
