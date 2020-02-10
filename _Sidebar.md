@@ -6,6 +6,7 @@ Curriculum Format:
 [[Workout Documentation]]  
 [[Exercise Documentation]]  
 [[Standards Documentation|https://github.com/enkidevs/curriculum/wiki/Writing-Standards-and-Assessments]]  
+[[Contributor Examples|https://github.com/enkidevs/curriculum/wiki/Contribution-Examples]]
 
 Contributors:  
 [[List of Stubs]]  
