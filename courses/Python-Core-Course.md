@@ -77,7 +77,7 @@
 | 3 | [boolean-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/boolean-operators.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/chain-comparison-operators.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 5 | [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-in-operator.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 6 | [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-is-operator.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 6 | [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-is-operator.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 7 | [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-not-operator.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
@@ -124,7 +124,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [built-in-list-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/built-in-list-methods.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [built-in-list-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/built-in-list-methods.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [del-statement-for-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/del-statement-for-lists.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [working-with-set-s](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/working-with-set-s.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [build-in-dictionary-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/build-in-dictionary-methods.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -283,7 +283,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [string-formatting](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-formatting.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | standard-library-data.6: 10<br />data-structures-uses.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [string-formatting](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-formatting.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [string-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-operations.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | standard-library-data.5: 10<br />standard-library-data.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [three-ways-to-substitute-a-substring-of-a-string](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/three-ways-to-substitute-a-substring-of-a-string.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | standard-library-data.6: 10<br />data-structures-uses.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [pythonic-substring-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/pythonic-substring-testing.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | standard-library-data.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -431,7 +431,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [regular-expressions](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/regular-expressions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | data-structures-uses.5: 10<br />native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [regular-expressions](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/regular-expressions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [recipe-to-normalize-text](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/recipe-to-normalize-text.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | data-structures-uses.5: 10<br />native-types-operations.4: 10<br />store-manipulate-data.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [format-text-paragraphs-with-textwrap](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/format-text-paragraphs-with-textwrap.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | data-structures-uses.5: 10<br />native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [stringprep-module](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/stringprep-module.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | data-structures-uses.5: 10<br />native-types-operations.4: 10<br />store-manipulate-data.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
