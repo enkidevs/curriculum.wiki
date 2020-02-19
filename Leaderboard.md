@@ -315,19 +315,19 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">27</th><td><a href="https://github.com/tgmiller5">tgmiller5</a></td>
-<td>32</td>
-<td>0</td>
-<td>0</td>
-<td>17</td>
-<td>3</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">28</th><td><a href="https://github.com/wrekone">wrekone</a></td>
+<tr><th scope="row">27</th><td><a href="https://github.com/wrekone">wrekone</a></td>
 <td>32</td>
 <td>5</td>
 <td>4</td>
 <td>3</td>
+<td>3</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">28</th><td><a href="https://github.com/tgmiller5">tgmiller5</a></td>
+<td>32</td>
+<td>0</td>
+<td>0</td>
+<td>17</td>
 <td>3</td>
 <td>:heart:</td>
 </tr>
@@ -363,7 +363,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">33</th><td><a href="https://github.com/6ry0u">6ry0u</a></td>
+<tr><th scope="row">33</th><td><a href="https://github.com/pinage404">pinage404</a></td>
 <td>27</td>
 <td>3</td>
 <td>3</td>
@@ -371,7 +371,7 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">34</th><td><a href="https://github.com/pinage404">pinage404</a></td>
+<tr><th scope="row">34</th><td><a href="https://github.com/r1oga">r1oga</a></td>
 <td>27</td>
 <td>3</td>
 <td>3</td>
@@ -379,18 +379,18 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">35</th><td><a href="https://github.com/dcambie">dcambie</a></td>
-<td>24</td>
-<td>4</td>
-<td>4</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">36</th><td><a href="https://github.com/nestorsgarzonc">nestorsgarzonc</a></td>
+<tr><th scope="row">35</th><td><a href="https://github.com/nestorsgarzonc">nestorsgarzonc</a></td>
 <td>24</td>
 <td>5</td>
 <td>2</td>
+<td>2</td>
+<td>2</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">36</th><td><a href="https://github.com/dcambie">dcambie</a></td>
+<td>24</td>
+<td>4</td>
+<td>4</td>
 <td>2</td>
 <td>2</td>
 <td>:heart:</td>
@@ -1072,4 +1072,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 18 Feb 2020 10:01:59 GMT
+> :robot: Last generated at Wed, 19 Feb 2020 10:02:00 GMT
