@@ -1,7 +1,7 @@
 # Contributors Leaderboard
 > Join our contributors [community](https://enki.com/community/) and help us in our quest to help and improve developers across the globe!
 ## Table of Contents
-- [ February leaderboards](#february-leaderboards)
+- [ March leaderboards](#march-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -12,7 +12,7 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## February leaderboards
+## March leaderboards
 
 ### Open Source Contributors
 <table>
@@ -26,39 +26,7 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/lkreimann">lkreimann</a></td>
-<td>28</td>
-<td>10</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/pkubiak">pkubiak</a></td>
-<td>28</td>
-<td>8</td>
-<td>6</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/guzalv">guzalv</a></td>
-<td>21</td>
-<td>7</td>
-<td>7</td>
-<td>0</td>
-<td>0</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/bortch">bortch</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/therrance">therrance</a></td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/bortch">bortch</a></td>
 <td>3</td>
 <td>1</td>
 <td>1</td>
@@ -82,20 +50,12 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>404</td>
-<td>116</td>
-<td>98</td>
-<td>14</td>
-<td>12</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
 <td>:building_construction:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>16</td>
-<td>5</td>
-<td>6</td>
-<td>0</td>
-<td>0</td>
-<td>:nerd_face:</td>
 </tr>
 </tbody>
 </table>
@@ -884,10 +844,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
-<td>300341</td>
+<td>300343</td>
 <td>114230</td>
 <td>71301</td>
-<td>110</td>
+<td>112</td>
 <td>94</td>
 <td>:building_construction:</td>
 </tr>
@@ -1088,4 +1048,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sat, 29 Feb 2020 10:01:39 GMT
+> :robot: Last generated at Sun, 01 Mar 2020 10:01:45 GMT
