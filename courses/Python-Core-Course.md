@@ -218,7 +218,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-are-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/what-are-modules.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | modules.0: 10<br />modules.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [the-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-import-statement.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | modules.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [the-from-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-from-import-statement.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | modules.0: 10<br />modules.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [the-from-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-from-import-statement.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [namespace-and-scoping](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/namespace-and-scoping.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [python-packages](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/python-packages.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | modules.0: 10<br />modules.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
@@ -757,7 +757,7 @@
  6. :white_check_mark: Distinguish classes from instances
 #### :x: Use Modules to structure your code
  0. :white_check_mark: Import a module
- 1. :white_check_mark: Import namespaced modules
+ 1. :x: Import namespaced modules
  2. :white_check_mark: Import code from other files
  3. :x: Import code from a folder
  4. :x: Import data
