@@ -49,21 +49,21 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>229</td>
-<td>58</td>
-<td>52</td>
-<td>11</td>
-<td>10</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>3</td>
-<td>0</td>
-<td>0</td>
-<td>3</td>
-<td>0</td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>365</td>
+<td>152</td>
+<td>49</td>
+<td>7</td>
+<td>1</td>
 <td>:nerd_face:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<td>250</td>
+<td>63</td>
+<td>57</td>
+<td>12</td>
+<td>11</td>
+<td>:building_construction:</td>
 </tr>
 </tbody>
 </table>
@@ -860,11 +860,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>92678</td>
-<td>34230</td>
-<td>23371</td>
-<td>162</td>
-<td>137</td>
+<td>92699</td>
+<td>34235</td>
+<td>23376</td>
+<td>163</td>
+<td>138</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -876,11 +876,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>50737</td>
-<td>19820</td>
-<td>9009</td>
-<td>398</td>
-<td>338</td>
+<td>51099</td>
+<td>19972</td>
+<td>9058</td>
+<td>402</td>
+<td>339</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -1056,4 +1056,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 11 Mar 2020 10:02:47 GMT
+> :robot: Last generated at Thu, 12 Mar 2020 10:01:53 GMT
