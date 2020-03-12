@@ -114,9 +114,12 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/what-is-functional-programming.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [lambda-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/lambda-functions.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [why-functional-programming-ii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming-ii.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [why-functional-programming-iii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming-iii.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 5 | [why-functional-programming-iv](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming-iv.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 6 | [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 7 | [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 8 | [lambda-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/lambda-functions.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -261,17 +264,20 @@
 18. [decorators-methods](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/decorators-methods.md)
 19. [what-is-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/what-is-functional-programming.md)
 20. [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md)
-21. [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md)
-22. [lambda-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/lambda-functions.md)
-23. [what-are-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/what-are-generators.md)
-24. [yield-and-next](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/yield-and-next.md)
-25. [generator-of-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/generator-of-generators.md)
-26. [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md)
-27. [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md)
-28. [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md)
-29. [what-is-an-iterable](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-is-an-iterable.md)
-30. [what-are-iterators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-are-iterators.md)
-31. [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md)
+21. [why-functional-programming-ii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming-ii.md)
+22. [why-functional-programming-iii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming-iii.md)
+23. [why-functional-programming-iv](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming-iv.md)
+24. [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md)
+25. [lambda-functions](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/lambda-functions.md)
+26. [what-are-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/what-are-generators.md)
+27. [yield-and-next](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/yield-and-next.md)
+28. [generator-of-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/generator-of-generators.md)
+29. [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md)
+30. [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md)
+31. [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md)
+32. [what-is-an-iterable](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-is-an-iterable.md)
+33. [what-are-iterators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-are-iterators.md)
+34. [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md)
 
 
 **Exercises**:
@@ -380,13 +386,16 @@
 
 **Insights**:
 1. [why-functional-programming](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming.md)
-2. [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md)
-3. [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md)
-4. [benefits-of-using-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/benefits-of-using-generators.md)
-5. [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md)
-6. [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md)
-7. [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md)
-8. [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md)
+2. [why-functional-programming-ii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming-ii.md)
+3. [why-functional-programming-iii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming-iii.md)
+4. [why-functional-programming-iv](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/why-functional-programming-iv.md)
+5. [is-python-a-functional-language](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/is-python-a-functional-language.md)
+6. [functional-particularities-of-python](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/functional-programming/functional-particularities-of-python.md)
+7. [benefits-of-using-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/benefits-of-using-generators.md)
+8. [what-is-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/what-is-immutability.md)
+9. [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md)
+10. [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md)
+11. [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in functional-programming.
