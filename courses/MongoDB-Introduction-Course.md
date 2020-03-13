@@ -224,12 +224,13 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [aggregation-with-accumulators](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [aggregation-with-accumulators-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-ii.md) | :white_check_mark: | :sparkles: new | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 3 | [aggregation-with-accumulators-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iii.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 4 | [aggregation-with-accumulators-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iv.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [aggregation-with-floor-and-ceil](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-floor-and-ceil.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 6 | [aggregation-with-mod](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-mod.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 1 | [aggregation-with-accumulators](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [aggregation-with-accumulators-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-ii.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [aggregation-with-accumulators-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iii.md) | :white_check_mark: | :sparkles: new | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [aggregation-with-accumulators-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iv.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 5 | [aggregation-with-accumulators-v](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-v.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 6 | [aggregation-with-floor-and-ceil](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-floor-and-ceil.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 7 | [aggregation-with-mod](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-mod.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -374,14 +375,15 @@
 31. [aggregation-with-object-expression-operators-i](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregation-with-object-expression-operators-i.md)
 32. [aggregation-with-object-expression-operators-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregation-with-object-expression-operators-ii.md)
 33. [aggregation-with-accumulators](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators.md)
-34. [aggregation-with-accumulators-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iii.md)
+34. [aggregation-with-accumulators-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-ii.md)
 35. [aggregation-with-accumulators-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iv.md)
-36. [aggregation-with-floor-and-ceil](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-floor-and-ceil.md)
-37. [aggregation-with-mod](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-mod.md)
-38. [querying-an-array-i](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-i.md)
-39. [querying-an-array-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-ii.md)
-40. [querying-an-array-with-the-size-operator-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-with-the-size-operator-iii.md)
-41. [querying-an-array-with-the-all-operator-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-with-the-all-operator-iv.md)
+36. [aggregation-with-accumulators-v](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-v.md)
+37. [aggregation-with-floor-and-ceil](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-floor-and-ceil.md)
+38. [aggregation-with-mod](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-mod.md)
+39. [querying-an-array-i](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-i.md)
+40. [querying-an-array-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-ii.md)
+41. [querying-an-array-with-the-size-operator-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-with-the-size-operator-iii.md)
+42. [querying-an-array-with-the-all-operator-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/querying-an-array-with-the-all-operator-iv.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in intro.
@@ -466,8 +468,9 @@
 24. [aggregation-with-accumulators-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-ii.md)
 25. [aggregation-with-accumulators-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iii.md)
 26. [aggregation-with-accumulators-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iv.md)
-27. [aggregation-with-floor-and-ceil](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-floor-and-ceil.md)
-28. [aggregation-with-mod](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-mod.md)
+27. [aggregation-with-accumulators-v](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-v.md)
+28. [aggregation-with-floor-and-ceil](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-floor-and-ceil.md)
+29. [aggregation-with-mod](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-mod.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in intro.

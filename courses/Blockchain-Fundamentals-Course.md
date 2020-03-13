@@ -27,7 +27,9 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-a-blockchain](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/what-is-a-blockchain.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | analyze-blockchain-components.4: 30<br />identify-blockchain-applications.0: 10<br />identify-blockchain-applications.3: 10<br />identify-blockchain-applications.4: 20 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [blockchain-components](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blockchain-components.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | analyze-blockchain-components.4: 40 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [blocks](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blocks.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | analyze-blockchain-components.0: 20<br />analyze-blockchain-components.1: 10<br />analyze-blockchain-components.2: 10<br />analyze-blockchain-components.3: 10<br />analyze-blockchain-components.4: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [blocks](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blocks.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [blocks-ii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blocks-ii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 5 | [blocks-iii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blocks-iii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -64,8 +66,10 @@
 | 1 | [the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/the-ledger.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | analyze-blockchain-components.2: 10<br />identify-blockchain-applications.0: 20<br />identify-blockchain-applications.1: 10<br />analyze-network-security-policy.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [the-utxo-model](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/the-utxo-model.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | identify-blockchain-applications.0: 10<br />identify-blockchain-applications.1: 10<br />analyze-blockchain-components.2: 20<br />analyze-blockchain-components.3: 30 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [consensus](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/consensus.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | architect-blockchain.1: 20<br />analyze-blockchain-components.0: 20<br />analyze-blockchain-components.1: 20<br />analyze-blockchain-components.2: 10<br />analyze-network-security-policy.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [verifying-the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | analyze-blockchain-components.0: 10<br />analyze-blockchain-components.1: 10<br />identify-blockchain-applications.0: 10<br />identify-blockchain-applications.1: 10<br />identify-blockchain-applications.2: 10<br />analyze-network-security-policy.0: 20<br />analyze-network-security-policy.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [malicious-nodes](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/malicious-nodes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | analyze-network-security-policy.8: 40<br />identify-blockchain-applications.2: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [verifying-the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 5 | [verifying-the-ledger-ii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger-ii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 6 | [verifying-the-ledger-iii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger-iii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 7 | [malicious-nodes](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/malicious-nodes.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | analyze-network-security-policy.8: 40<br />identify-blockchain-applications.2: 20 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -337,47 +341,51 @@
 1. [what-is-a-blockchain](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/what-is-a-blockchain.md)
 2. [blockchain-components](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blockchain-components.md)
 3. [blocks](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blocks.md)
-4. [bitcoin](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-bitcoin-blockchain/bitcoin.md)
-5. [the-bitcoin-blockchain](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-bitcoin-blockchain/the-bitcoin-blockchain.md)
-6. [the-bitcoin-block](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-bitcoin-blockchain/the-bitcoin-block.md)
-7. [the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/the-ledger.md)
-8. [the-utxo-model](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/the-utxo-model.md)
-9. [consensus](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/consensus.md)
-10. [verifying-the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger.md)
-11. [malicious-nodes](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/malicious-nodes.md)
-12. [mining](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/mining/mining.md)
-13. [how-can-one-mine](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/mining/how-can-one-mine.md)
-14. [mining-pools](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/mining/mining-pools.md)
-15. [energy-consumption-and-ecology](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/mining/energy-consumption-and-ecology.md)
-16. [identity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/wallets/identity.md)
-17. [wallets](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/wallets/wallets.md)
-18. [keeping-your-wallet-secure](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/wallets/keeping-your-wallet-secure.md)
-19. [anonymity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/anonimity/anonymity.md)
-20. [how-to-de-anonymize-bitcoin](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/anonimity/how-to-de-anonymize-bitcoin.md)
-21. [mixing](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/anonimity/mixing.md)
-22. [altcoins](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/altcoins/altcoins.md)
-23. [why-is-it-worth-having-multiple-coins](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/altcoins/why-is-it-worth-having-multiple-coins.md)
-24. [consensus-algorithms](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/consensus-algorithms/consensus-algorithms.md)
-25. [proof-of-work](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/consensus-algorithms/proof-of-work.md)
-26. [proof-of-stake](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/consensus-algorithms/proof-of-stake.md)
-27. [delegated-proof-of-stake](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/consensus-algorithms/delegated-proof-of-stake.md)
-28. [byzantine-fault-tolerance](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/consensus-algorithms/byzantine-fault-tolerance.md)
-29. [what-are-forks](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/forking/what-are-forks.md)
-30. [forking-to-create-altcoins](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/forking/forking-to-create-altcoins.md)
-31. [forking-to-reverse-transactions](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/forking/forking-to-reverse-transactions.md)
-32. [ethereum-and-ether](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/ethereum-and-ether.md)
-33. [what-does-ethereum-do-differently](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-does-ethereum-do-differently.md)
-34. [what-are-smart-contracts](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-are-smart-contracts.md)
-35. [what-is-solidity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/what-is-solidity.md)
-36. [security-concerns](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/security-concerns.md)
-37. [ether-heists-caused-by-bugs](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/ether-heists-caused-by-bugs.md)
-38. [token-standards](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/token-standards.md)
-39. [erc20-tokens](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/erc20-tokens.md)
-40. [erc721-tokens](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/erc721-tokens.md)
-41. [initial-coin-offerings](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/initial-coin-offerings.md)
-42. [metamask](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/metamask.md)
-43. [myetherwallet](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/myetherwallet.md)
-44. [web3js](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/web3js.md)
+4. [blocks-ii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blocks-ii.md)
+5. [blocks-iii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blocks-iii.md)
+6. [bitcoin](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-bitcoin-blockchain/bitcoin.md)
+7. [the-bitcoin-blockchain](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-bitcoin-blockchain/the-bitcoin-blockchain.md)
+8. [the-bitcoin-block](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-bitcoin-blockchain/the-bitcoin-block.md)
+9. [the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/the-ledger.md)
+10. [the-utxo-model](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/the-utxo-model.md)
+11. [consensus](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/consensus.md)
+12. [verifying-the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger.md)
+13. [verifying-the-ledger-ii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger-ii.md)
+14. [verifying-the-ledger-iii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger-iii.md)
+15. [malicious-nodes](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/malicious-nodes.md)
+16. [mining](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/mining/mining.md)
+17. [how-can-one-mine](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/mining/how-can-one-mine.md)
+18. [mining-pools](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/mining/mining-pools.md)
+19. [energy-consumption-and-ecology](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/mining/energy-consumption-and-ecology.md)
+20. [identity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/wallets/identity.md)
+21. [wallets](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/wallets/wallets.md)
+22. [keeping-your-wallet-secure](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/wallets/keeping-your-wallet-secure.md)
+23. [anonymity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/anonimity/anonymity.md)
+24. [how-to-de-anonymize-bitcoin](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/anonimity/how-to-de-anonymize-bitcoin.md)
+25. [mixing](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/anonimity/mixing.md)
+26. [altcoins](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/altcoins/altcoins.md)
+27. [why-is-it-worth-having-multiple-coins](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/altcoins/why-is-it-worth-having-multiple-coins.md)
+28. [consensus-algorithms](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/consensus-algorithms/consensus-algorithms.md)
+29. [proof-of-work](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/consensus-algorithms/proof-of-work.md)
+30. [proof-of-stake](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/consensus-algorithms/proof-of-stake.md)
+31. [delegated-proof-of-stake](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/consensus-algorithms/delegated-proof-of-stake.md)
+32. [byzantine-fault-tolerance](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/consensus-algorithms/byzantine-fault-tolerance.md)
+33. [what-are-forks](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/forking/what-are-forks.md)
+34. [forking-to-create-altcoins](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/forking/forking-to-create-altcoins.md)
+35. [forking-to-reverse-transactions](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/forking/forking-to-reverse-transactions.md)
+36. [ethereum-and-ether](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/ethereum-and-ether.md)
+37. [what-does-ethereum-do-differently](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-does-ethereum-do-differently.md)
+38. [what-are-smart-contracts](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-are-smart-contracts.md)
+39. [what-is-solidity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/what-is-solidity.md)
+40. [security-concerns](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/security-concerns.md)
+41. [ether-heists-caused-by-bugs](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/ether-heists-caused-by-bugs.md)
+42. [token-standards](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/token-standards.md)
+43. [erc20-tokens](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/erc20-tokens.md)
+44. [erc721-tokens](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/erc721-tokens.md)
+45. [initial-coin-offerings](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/initial-coin-offerings.md)
+46. [metamask](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/metamask.md)
+47. [myetherwallet](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/myetherwallet.md)
+48. [web3js](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/web3js.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in fundamentals.
@@ -389,19 +397,23 @@
 1. [what-is-a-blockchain](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/what-is-a-blockchain.md)
 2. [blockchain-components](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blockchain-components.md)
 3. [blocks](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blocks.md)
-4. [bitcoin](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-bitcoin-blockchain/bitcoin.md)
-5. [the-bitcoin-blockchain](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-bitcoin-blockchain/the-bitcoin-blockchain.md)
-6. [the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/the-ledger.md)
-7. [the-utxo-model](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/the-utxo-model.md)
-8. [consensus](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/consensus.md)
-9. [verifying-the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger.md)
-10. [malicious-nodes](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/malicious-nodes.md)
-11. [forking-to-reverse-transactions](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/forking/forking-to-reverse-transactions.md)
-12. [what-is-solidity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/what-is-solidity.md)
-13. [security-concerns](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/security-concerns.md)
-14. [metamask](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/metamask.md)
-15. [myetherwallet](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/myetherwallet.md)
-16. [web3js](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/web3js.md)
+4. [blocks-ii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blocks-ii.md)
+5. [blocks-iii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-blockchain/blocks-iii.md)
+6. [bitcoin](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-bitcoin-blockchain/bitcoin.md)
+7. [the-bitcoin-blockchain](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/the-bitcoin-blockchain/the-bitcoin-blockchain.md)
+8. [the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/the-ledger.md)
+9. [the-utxo-model](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/the-utxo-model.md)
+10. [consensus](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/consensus.md)
+11. [verifying-the-ledger](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger.md)
+12. [verifying-the-ledger-ii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger-ii.md)
+13. [verifying-the-ledger-iii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/verifying-the-ledger-iii.md)
+14. [malicious-nodes](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/building-the-ledger/malicious-nodes.md)
+15. [forking-to-reverse-transactions](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/forking/forking-to-reverse-transactions.md)
+16. [what-is-solidity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/what-is-solidity.md)
+17. [security-concerns](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/security-concerns.md)
+18. [metamask](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/metamask.md)
+19. [myetherwallet](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/myetherwallet.md)
+20. [web3js](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/web3js.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in fundamentals.
