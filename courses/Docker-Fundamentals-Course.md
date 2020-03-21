@@ -63,9 +63,10 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [docker-images](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-images.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [dockerfile](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/dockerfile.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [docker-image-tags](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-tags.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
-| 4 | [docker-image-registries](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-registries.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [dockerfile-format](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/dockerfile-format.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
+| 3 | [dockerfile-instructions](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/dockerfile-instructions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [docker-image-tags](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-tags.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
+| 5 | [docker-image-registries](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-registries.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -134,11 +135,12 @@
 6. [docker-containers](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/containers/docker-containers.md)
 7. [docker-container-philosophy](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/containers/docker-container-philosophy.md)
 8. [docker-images](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-images.md)
-9. [dockerfile](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/dockerfile.md)
-10. [docker-image-tags](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-tags.md)
-11. [docker-image-registries](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-registries.md)
-12. [docker-volumes](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-volumes.md)
-13. [docker-bind-mounts](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-bind-mounts.md)
+9. [dockerfile-format](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/dockerfile-format.md)
+10. [dockerfile-instructions](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/dockerfile-instructions.md)
+11. [docker-image-tags](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-tags.md)
+12. [docker-image-registries](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-registries.md)
+13. [docker-volumes](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-volumes.md)
+14. [docker-bind-mounts](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-bind-mounts.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in fundamentals.
@@ -155,17 +157,18 @@
 6. [docker-containers](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/containers/docker-containers.md)
 7. [docker-container-philosophy](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/containers/docker-container-philosophy.md)
 8. [docker-images](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-images.md)
-9. [dockerfile](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/dockerfile.md)
-10. [docker-image-tags](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-tags.md)
-11. [docker-image-registries](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-registries.md)
-12. [docker-intro](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-intro.md)
-13. [docker-volumes](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-volumes.md)
-14. [docker-bind-mounts](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-bind-mounts.md)
-15. [docker-tmpfs](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-tmpfs.md)
-16. [docker-networks](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/networking/docker-networks.md)
-17. [docker-port-forwarding](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/networking/docker-port-forwarding.md)
-18. [docker-dns](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/networking/docker-dns.md)
-19. [docker-dns-2](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/networking/docker-dns-2.md)
+9. [dockerfile-format](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/dockerfile-format.md)
+10. [dockerfile-instructions](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/dockerfile-instructions.md)
+11. [docker-image-tags](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-tags.md)
+12. [docker-image-registries](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/images/docker-image-registries.md)
+13. [docker-intro](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-intro.md)
+14. [docker-volumes](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-volumes.md)
+15. [docker-bind-mounts](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-bind-mounts.md)
+16. [docker-tmpfs](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/storage/docker-tmpfs.md)
+17. [docker-networks](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/networking/docker-networks.md)
+18. [docker-port-forwarding](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/networking/docker-port-forwarding.md)
+19. [docker-dns](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/networking/docker-dns.md)
+20. [docker-dns-2](https://github.com/enkidevs/curriculum/tree/master/docker/fundamentals/networking/docker-dns-2.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in fundamentals.
