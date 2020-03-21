@@ -50,19 +50,27 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>3571</td>
-<td>1368</td>
-<td>749</td>
+<td>4301</td>
+<td>1647</td>
+<td>906</td>
 <td>26</td>
-<td>12</td>
+<td>15</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>2341</td>
-<td>875</td>
-<td>500</td>
+<td>3294</td>
+<td>1249</td>
+<td>705</td>
 <td>16</td>
 <td>15</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -860,9 +868,9 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>106695</td>
-<td>39623</td>
-<td>26567</td>
+<td>107648</td>
+<td>39997</td>
+<td>26772</td>
 <td>167</td>
 <td>143</td>
 <td>:building_construction:</td>
@@ -876,11 +884,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>57522</td>
-<td>22787</td>
-<td>9772</td>
+<td>58252</td>
+<td>23066</td>
+<td>9929</td>
 <td>421</td>
-<td>351</td>
+<td>354</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -892,9 +900,9 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>25792</td>
-<td>9060</td>
-<td>7558</td>
+<td>25795</td>
+<td>9061</td>
+<td>7559</td>
 <td>24</td>
 <td>18</td>
 <td>:building_construction:</td>
@@ -1056,4 +1064,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 20 Mar 2020 10:01:55 GMT
+> :robot: Last generated at Sat, 21 Mar 2020 10:05:09 GMT
