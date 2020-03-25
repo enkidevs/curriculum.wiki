@@ -19,6 +19,7 @@ Curriculum pages:
 
 
 Topic pages:
+- [[Airtable-Topic]]
 - [[Blockchain-Topic]]
 - [[Comp. Sci.-Topic]]
 - [[Docker-Topic]]
@@ -31,6 +32,7 @@ Topic pages:
 - [[Python-Topic]]
 - [[React-Topic]]
 - [[Security-Topic]]
+- [[Spreadsheets-Topic]]
 - [[SQL-Topic]]
 - [[Web-Topic]]
 - [[Zapier-Topic]]

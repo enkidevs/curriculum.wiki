@@ -187,8 +187,9 @@
 | 1 | [what-is-an-iterable](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-is-an-iterable.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [what-are-iterators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/what-are-iterators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 5 | [the-itertools-module-ii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module-ii.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 6 | [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -328,7 +329,8 @@
 24. [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md)
 25. [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md)
 26. [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md)
-27. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
+27. [the-itertools-module-ii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module-ii.md)
+28. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
 
 
 **Exercises**:

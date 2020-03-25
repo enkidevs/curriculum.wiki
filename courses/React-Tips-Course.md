@@ -29,6 +29,7 @@
 | 3 | [react-setstate-is-async](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-setstate-is-async.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [react-current-state-and-next-state](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-current-state-and-next-state.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [react-dependency-array-for-useeffect](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-dependency-array-for-useeffect.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 6 | [react-dependency-array-for-useeffect-ii](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-dependency-array-for-useeffect-ii.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -121,9 +122,10 @@
 3. [react-setstate-is-async](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-setstate-is-async.md)
 4. [react-current-state-and-next-state](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-current-state-and-next-state.md)
 5. [react-dependency-array-for-useeffect](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-dependency-array-for-useeffect.md)
-6. [react-if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-if-else-statements-in-jsx-and-react.md)
-7. [react-self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-self-closing-tags-in-jsx.md)
-8. [react-react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-react-in-line-styles.md)
+6. [react-dependency-array-for-useeffect-ii](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-dependency-array-for-useeffect-ii.md)
+7. [react-if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-if-else-statements-in-jsx-and-react.md)
+8. [react-self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-self-closing-tags-in-jsx.md)
+9. [react-react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-react-in-line-styles.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in tips.
@@ -137,20 +139,21 @@
 3. [react-setstate-is-async](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-setstate-is-async.md)
 4. [react-current-state-and-next-state](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-current-state-and-next-state.md)
 5. [react-dependency-array-for-useeffect](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-dependency-array-for-useeffect.md)
-6. [react-immutability-helpers-in-react](https://github.com/enkidevs/curriculum/tree/master/react/tips/good-to-know/react-immutability-helpers-in-react.md)
-7. [react-load-initial-data-via-ajax](https://github.com/enkidevs/curriculum/tree/master/react/tips/good-to-know/react-load-initial-data-via-ajax.md)
-8. [react-reactdom-render-ref](https://github.com/enkidevs/curriculum/tree/master/react/tips/good-to-know/react-reactdom-render-ref.md)
-9. [react-null-value-for-controlled-components-in-react](https://github.com/enkidevs/curriculum/tree/master/react/tips/good-to-know/react-null-value-for-controlled-components-in-react.md)
-10. [react-fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/react/tips/good-to-know/react-fragments-in-react.md)
-11. [react-dangerously-set-innerhtml](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-dangerously-set-innerhtml.md)
-12. [react-if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-if-else-statements-in-jsx-and-react.md)
-13. [react-self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-self-closing-tags-in-jsx.md)
-14. [react-using-false-in-jsx](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-using-false-in-jsx.md)
-15. [react-react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-react-in-line-styles.md)
-16. [react-async-flow-in-redux](https://github.com/enkidevs/curriculum/tree/master/react/tips/redux-tips/react-async-flow-in-redux.md)
-17. [react-avoid-array-mutations](https://github.com/enkidevs/curriculum/tree/master/react/tips/redux-tips/react-avoid-array-mutations.md)
-18. [react-avoid-object-mutations](https://github.com/enkidevs/curriculum/tree/master/react/tips/redux-tips/react-avoid-object-mutations.md)
-19. [react-combine-reducers-in-redux](https://github.com/enkidevs/curriculum/tree/master/react/tips/redux-tips/react-combine-reducers-in-redux.md)
+6. [react-dependency-array-for-useeffect-ii](https://github.com/enkidevs/curriculum/tree/master/react/tips/common-mistakes-in-react/react-dependency-array-for-useeffect-ii.md)
+7. [react-immutability-helpers-in-react](https://github.com/enkidevs/curriculum/tree/master/react/tips/good-to-know/react-immutability-helpers-in-react.md)
+8. [react-load-initial-data-via-ajax](https://github.com/enkidevs/curriculum/tree/master/react/tips/good-to-know/react-load-initial-data-via-ajax.md)
+9. [react-reactdom-render-ref](https://github.com/enkidevs/curriculum/tree/master/react/tips/good-to-know/react-reactdom-render-ref.md)
+10. [react-null-value-for-controlled-components-in-react](https://github.com/enkidevs/curriculum/tree/master/react/tips/good-to-know/react-null-value-for-controlled-components-in-react.md)
+11. [react-fragments-in-react](https://github.com/enkidevs/curriculum/tree/master/react/tips/good-to-know/react-fragments-in-react.md)
+12. [react-dangerously-set-innerhtml](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-dangerously-set-innerhtml.md)
+13. [react-if-else-statements-in-jsx-and-react](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-if-else-statements-in-jsx-and-react.md)
+14. [react-self-closing-tags-in-jsx](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-self-closing-tags-in-jsx.md)
+15. [react-using-false-in-jsx](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-using-false-in-jsx.md)
+16. [react-react-in-line-styles](https://github.com/enkidevs/curriculum/tree/master/react/tips/gotchas/react-react-in-line-styles.md)
+17. [react-async-flow-in-redux](https://github.com/enkidevs/curriculum/tree/master/react/tips/redux-tips/react-async-flow-in-redux.md)
+18. [react-avoid-array-mutations](https://github.com/enkidevs/curriculum/tree/master/react/tips/redux-tips/react-avoid-array-mutations.md)
+19. [react-avoid-object-mutations](https://github.com/enkidevs/curriculum/tree/master/react/tips/redux-tips/react-avoid-object-mutations.md)
+20. [react-combine-reducers-in-redux](https://github.com/enkidevs/curriculum/tree/master/react/tips/redux-tips/react-combine-reducers-in-redux.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in tips.

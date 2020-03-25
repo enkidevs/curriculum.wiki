@@ -71,9 +71,11 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [select](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/select.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-single-table.0: 10<br />read-single-table.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 2 | [where](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-single-table.0: 10<br />read-single-table.1: 10<br />read-single-table.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [where-2](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-single-table.0: 10<br />read-single-table.1: 10<br />read-single-table.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 4 | [where-3](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-3.md) | :white_check_mark: | :muscle: workout | read-single-table.0: 10<br />read-single-table.1: 10<br />read-single-table.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [order-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/order-by-clause.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-single-table.0: 10<br />read-single-table.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 3 | [where-2](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :white_check_mark: | :x: |
+| 4 | [where-3](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-3.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-single-table.0: 10<br />read-single-table.1: 10<br />read-single-table.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 5 | [where-4](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-4.md) | :white_check_mark: | :muscle: workout | read-single-table.0: 10<br />read-single-table.1: 10<br />read-single-table.2: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 6 | [where-5](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-5.md) | :white_check_mark: | :muscle: workout | read-single-table.0: 10<br />read-single-table.1: 10<br />read-single-table.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 7 | [order-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/order-by-clause.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-single-table.0: 10<br />read-single-table.3: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 **Exercises**:
 
@@ -245,12 +247,13 @@
 9. [select](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/select.md)
 10. [where](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where.md)
 11. [where-2](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-2.md)
-12. [order-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/order-by-clause.md)
-13. [insert](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/insert.md)
-14. [update-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/update-clause.md)
-15. [delete-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/delete-clause.md)
-16. [inner-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/inner-join.md)
-17. [left-and-right-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/left-and-right-joins.md)
+12. [where-3](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-3.md)
+13. [order-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/order-by-clause.md)
+14. [insert](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/insert.md)
+15. [update-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/update-clause.md)
+16. [delete-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/delete-clause.md)
+17. [inner-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/inner-join.md)
+18. [left-and-right-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/left-and-right-joins.md)
 
 
 **Exercises**:
@@ -281,27 +284,29 @@
 2. [where](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where.md)
 3. [where-2](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-2.md)
 4. [where-3](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-3.md)
-5. [order-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/order-by-clause.md)
-6. [insert](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/insert.md)
-7. [update-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/update-clause.md)
-8. [delete-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/delete-clause.md)
-9. [group-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/group-by-clause.md)
-10. [sum-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/sum-clause.md)
-11. [count-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/count-clause.md)
-12. [min-and-max-clauses](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/min-and-max-clauses.md)
-13. [distinct-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/distinct-clause.md)
-14. [avg-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/avg-clause.md)
-15. [inner-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/inner-join.md)
-16. [left-and-right-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/left-and-right-joins.md)
-17. [full-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/full-join.md)
-18. [multiple-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/multiple-joins.md)
-19. [union](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/union.md)
-20. [connection-strings](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/connection-strings.md)
-21. [gui-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/gui-client.md)
-22. [command-line-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/command-line-client.md)
-23. [python-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/python-database-packages.md)
-24. [node-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/node-database-packages.md)
-25. [java-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/java-database-packages.md)
+5. [where-4](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-4.md)
+6. [where-5](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/where-5.md)
+7. [order-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/basic-queries/order-by-clause.md)
+8. [insert](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/insert.md)
+9. [update-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/update-clause.md)
+10. [delete-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/write/delete-clause.md)
+11. [group-by-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/group-by-clause.md)
+12. [sum-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/sum-clause.md)
+13. [count-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/count-clause.md)
+14. [min-and-max-clauses](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/min-and-max-clauses.md)
+15. [distinct-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/distinct-clause.md)
+16. [avg-clause](https://github.com/enkidevs/curriculum/tree/master/sql/dql/aggregate-queries/avg-clause.md)
+17. [inner-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/inner-join.md)
+18. [left-and-right-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/left-and-right-joins.md)
+19. [full-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/full-join.md)
+20. [multiple-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/multiple-joins.md)
+21. [union](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/union.md)
+22. [connection-strings](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/connection-strings.md)
+23. [gui-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/gui-client.md)
+24. [command-line-client](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/command-line-client.md)
+25. [python-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/python-database-packages.md)
+26. [node-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/node-database-packages.md)
+27. [java-database-packages](https://github.com/enkidevs/curriculum/tree/master/sql/dql/database-clients/java-database-packages.md)
 
 
 **Exercises**:

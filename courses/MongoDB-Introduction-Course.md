@@ -147,6 +147,7 @@
 | 3 | [aggregation-group](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-group.md) | :white_check_mark: | :sparkles: new | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [aggregation-group-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-group-ii.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [aggregation-sortbycount](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount.md) | :white_check_mark: | :sparkles: new<br />:squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 6 | [aggregation-sortbycount-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount-ii.md) | :white_check_mark: | :sparkles: new<br />:squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -413,11 +414,12 @@
 19. [aggregation-project-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-project-ii.md)
 20. [aggregation-group-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-group-ii.md)
 21. [aggregation-sortbycount](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount.md)
-22. [querying-a-collection-5](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-5.md)
-23. [querying-a-collection-6](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-6.md)
-24. [delete-documents-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-2.md)
-25. [delete-documents-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-3.md)
-26. [projection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/projection.md)
+22. [aggregation-sortbycount-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount-ii.md)
+23. [querying-a-collection-5](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-5.md)
+24. [querying-a-collection-6](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-6.md)
+25. [delete-documents-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-2.md)
+26. [delete-documents-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-3.md)
+27. [projection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/projection.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in intro.
@@ -429,11 +431,12 @@
 1. [query-collection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/query-operators/query-collection.md)
 2. [query-collection-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/query-operators/query-collection-2.md)
 3. [aggregation-sortbycount](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount.md)
-4. [querying-a-collection-5](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-5.md)
-5. [querying-a-collection-6](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-6.md)
-6. [delete-documents-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-2.md)
-7. [delete-documents-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-3.md)
-8. [projection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/projection.md)
+4. [aggregation-sortbycount-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount-ii.md)
+5. [querying-a-collection-5](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-5.md)
+6. [querying-a-collection-6](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-6.md)
+7. [delete-documents-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-2.md)
+8. [delete-documents-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-3.md)
+9. [projection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/projection.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in intro.
@@ -454,23 +457,24 @@
 10. [aggregation-group](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-group.md)
 11. [aggregation-group-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-group-ii.md)
 12. [aggregation-sortbycount](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount.md)
-13. [aggregating-with-add](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-add.md)
-14. [aggregating-with-subtract](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-subtract.md)
-15. [aggregating-with-add-and-subtract](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-add-and-subtract.md)
-16. [aggregating-with-multiply](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-multiply.md)
-17. [aggregating-with-divide](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-divide.md)
-18. [aggregating-with-trunc](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregating-with-trunc.md)
-19. [aggregating-with-round](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregating-with-round.md)
-20. [aggregating-with-round-and-trunc](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregating-with-round-and-trunc.md)
-21. [aggregation-with-object-expression-operators-i](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregation-with-object-expression-operators-i.md)
-22. [aggregation-with-object-expression-operators-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregation-with-object-expression-operators-ii.md)
-23. [aggregation-with-accumulators](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators.md)
-24. [aggregation-with-accumulators-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-ii.md)
-25. [aggregation-with-accumulators-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iii.md)
-26. [aggregation-with-accumulators-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iv.md)
-27. [aggregation-with-accumulators-v](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-v.md)
-28. [aggregation-with-floor-and-ceil](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-floor-and-ceil.md)
-29. [aggregation-with-mod](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-mod.md)
+13. [aggregation-sortbycount-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount-ii.md)
+14. [aggregating-with-add](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-add.md)
+15. [aggregating-with-subtract](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-subtract.md)
+16. [aggregating-with-add-and-subtract](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-add-and-subtract.md)
+17. [aggregating-with-multiply](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-multiply.md)
+18. [aggregating-with-divide](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-divide.md)
+19. [aggregating-with-trunc](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregating-with-trunc.md)
+20. [aggregating-with-round](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregating-with-round.md)
+21. [aggregating-with-round-and-trunc](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregating-with-round-and-trunc.md)
+22. [aggregation-with-object-expression-operators-i](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregation-with-object-expression-operators-i.md)
+23. [aggregation-with-object-expression-operators-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/aggregation-with-object-expression-operators-ii.md)
+24. [aggregation-with-accumulators](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators.md)
+25. [aggregation-with-accumulators-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-ii.md)
+26. [aggregation-with-accumulators-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iii.md)
+27. [aggregation-with-accumulators-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-iv.md)
+28. [aggregation-with-accumulators-v](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-accumulators-v.md)
+29. [aggregation-with-floor-and-ceil](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-floor-and-ceil.md)
+30. [aggregation-with-mod](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/aggregation-with-mod.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in intro.

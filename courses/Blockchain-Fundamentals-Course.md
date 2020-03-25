@@ -214,8 +214,9 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [ethereum-and-ether](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/ethereum-and-ether.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | identify-blockchain-applications.3: 10<br />analyze-smart-contracts.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [what-does-ethereum-do-differently](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-does-ethereum-do-differently.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | identify-blockchain-applications.3: 10<br />analyze-smart-contracts.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [what-are-smart-contracts](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-are-smart-contracts.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | identify-blockchain-applications.3: 10<br />analyze-smart-contracts.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [what-does-ethereum-do-differently](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-does-ethereum-do-differently.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | identify-blockchain-applications.3: 10<br />analyze-smart-contracts.0: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 3 | [what-does-ethereum-do-differently-ii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-does-ethereum-do-differently-ii.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | identify-blockchain-applications.3: 10<br />analyze-smart-contracts.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [what-are-smart-contracts](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-are-smart-contracts.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | identify-blockchain-applications.3: 10<br />analyze-smart-contracts.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
@@ -375,17 +376,18 @@
 35. [forking-to-reverse-transactions](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/forking/forking-to-reverse-transactions.md)
 36. [ethereum-and-ether](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/ethereum-and-ether.md)
 37. [what-does-ethereum-do-differently](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-does-ethereum-do-differently.md)
-38. [what-are-smart-contracts](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-are-smart-contracts.md)
-39. [what-is-solidity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/what-is-solidity.md)
-40. [security-concerns](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/security-concerns.md)
-41. [ether-heists-caused-by-bugs](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/ether-heists-caused-by-bugs.md)
-42. [token-standards](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/token-standards.md)
-43. [erc20-tokens](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/erc20-tokens.md)
-44. [erc721-tokens](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/erc721-tokens.md)
-45. [initial-coin-offerings](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/initial-coin-offerings.md)
-46. [metamask](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/metamask.md)
-47. [myetherwallet](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/myetherwallet.md)
-48. [web3js](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/web3js.md)
+38. [what-does-ethereum-do-differently-ii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-does-ethereum-do-differently-ii.md)
+39. [what-are-smart-contracts](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-are-smart-contracts.md)
+40. [what-is-solidity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/what-is-solidity.md)
+41. [security-concerns](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/security-concerns.md)
+42. [ether-heists-caused-by-bugs](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/ether-heists-caused-by-bugs.md)
+43. [token-standards](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/token-standards.md)
+44. [erc20-tokens](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/erc20-tokens.md)
+45. [erc721-tokens](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/erc721-tokens.md)
+46. [initial-coin-offerings](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-ii/initial-coin-offerings.md)
+47. [metamask](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/metamask.md)
+48. [myetherwallet](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/myetherwallet.md)
+49. [web3js](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-on-the-web/web3js.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in fundamentals.
@@ -438,10 +440,11 @@
 14. [cryptoeconomics](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/cryptoeconomics/cryptoeconomics.md)
 15. [ethereum-and-ether](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/ethereum-and-ether.md)
 16. [what-does-ethereum-do-differently](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-does-ethereum-do-differently.md)
-17. [what-are-smart-contracts](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-are-smart-contracts.md)
-18. [what-is-solidity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/what-is-solidity.md)
-19. [security-concerns](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/security-concerns.md)
-20. [ether-heists-caused-by-bugs](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/ether-heists-caused-by-bugs.md)
+17. [what-does-ethereum-do-differently-ii](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-does-ethereum-do-differently-ii.md)
+18. [what-are-smart-contracts](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/ethereum-i/what-are-smart-contracts.md)
+19. [what-is-solidity](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/what-is-solidity.md)
+20. [security-concerns](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/security-concerns.md)
+21. [ether-heists-caused-by-bugs](https://github.com/enkidevs/curriculum/tree/master/blockchain/fundamentals/solidity/ether-heists-caused-by-bugs.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in fundamentals.
