@@ -13,7 +13,7 @@
 | [Linux](Linux-Topic) | 4 | 40 | 201 | 0 | 3 | 201 | 0 | 101 | 193 | 11 |
 | [MongoDB](MongoDB-Topic) | 1 | 12 | 61 | 0 | 0 | 61 | 0 | 58 | 33 | 1 |
 | [Webflow](Webflow-Topic) | 1 | 8 | 35 | 0 | 0 | 35 | 0 | 32 | 1 | 0 |
-| [Python](Python-Topic) | 2 | 38 | 190 | 55 | 0 | 190 | 145 | 186 | 181 | 13 |
+| [Python](Python-Topic) | 2 | 38 | 190 | 55 | 0 | 190 | 144 | 186 | 181 | 13 |
 | [React](React-Topic) | 3 | 14 | 73 | 0 | 0 | 73 | 0 | 71 | 65 | 0 |
 | [Security](Security-Topic) | 1 | 12 | 51 | 0 | 0 | 51 | 35 | 51 | 51 | 15 |
 | [Spreadsheets](Spreadsheets-Topic) | 1 | 6 | 30 | 0 | 0 | 30 | 0 | 14 | 0 | 0 |
@@ -35,7 +35,7 @@
 | [Linux]([[Linux-Topic]]) | 69.25 % | 0.00 % | 100.00 % | 100.00 % | 50.25 % | 96.02 % | 5.47 % |
 | [MongoDB]([[MongoDB-Topic]]) | 69.84 % | 0.00 % | 100.00 % | 100.00 % | 95.08 % | 54.10 % | 1.64 % |
 | [Webflow]([[Webflow-Topic]]) | 58.86 % | 0.00 % | 100.00 % | 100.00 % | 91.43 % | 2.86 % | 0.00 % |
-| [Python]([[Python-Topic]]) | 93.89 % | 76.32 % | 100.00 % | 100.00 % | 97.89 % | 95.26 % | 6.84 % |
+| [Python]([[Python-Topic]]) | 93.79 % | 75.79 % | 100.00 % | 100.00 % | 97.89 % | 95.26 % | 6.84 % |
 | [React]([[React-Topic]]) | 77.26 % | 0.00 % | 100.00 % | 100.00 % | 97.26 % | 89.04 % | 0.00 % |
 | [Security]([[Security-Topic]]) | 93.73 % | 68.63 % | 100.00 % | 100.00 % | 100.00 % | 100.00 % | 29.41 % |
 | [Spreadsheets]([[Spreadsheets-Topic]]) | 49.33 % | 0.00 % | 100.00 % | 100.00 % | 46.67 % | 0.00 % | 0.00 % |
@@ -46,4 +46,4 @@
 
 
 
-> :robot: Last generated at Wed, 25 Mar 2020 10:11:41 GMT
+> :robot: Last generated at Thu, 26 Mar 2020 10:11:46 GMT

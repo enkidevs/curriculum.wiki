@@ -242,7 +242,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [i-o-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/i-o-functions.md) | :white_check_mark: | :baby: introduction | standard-library-operating-system.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [how-to-open-a-file-object](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/how-to-open-a-file-object.md) | :white_check_mark: | :baby: introduction | standard-library-operating-system.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [reading-from-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/reading-from-files.md) | :white_check_mark: | :baby: introduction | standard-library-operating-system.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [reading-from-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/reading-from-files.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [writing-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/writing-files.md) | :white_check_mark: | :baby: introduction | standard-library-operating-system.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [other-operations-on-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/other-operations-on-files.md) | :white_check_mark: | :baby: introduction | standard-library-operating-system.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
