@@ -50,27 +50,27 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>6866</td>
-<td>2623</td>
-<td>1489</td>
+<td>6936</td>
+<td>2634</td>
+<td>1503</td>
+<td>35</td>
 <td>26</td>
-<td>21</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>3777</td>
-<td>1402</td>
-<td>821</td>
+<td>3786</td>
+<td>1403</td>
+<td>828</td>
 <td>32</td>
 <td>24</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>19</td>
-<td>1</td>
-<td>1</td>
-<td>16</td>
-<td>0</td>
+<td>473</td>
+<td>142</td>
+<td>121</td>
+<td>53</td>
+<td>3</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -868,9 +868,9 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>115845</td>
-<td>43043</td>
-<td>28811</td>
+<td>115854</td>
+<td>43044</td>
+<td>28818</td>
 <td>183</td>
 <td>153</td>
 <td>:building_construction:</td>
@@ -884,11 +884,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>63961</td>
-<td>25562</td>
-<td>10611</td>
-<td>421</td>
-<td>361</td>
+<td>64031</td>
+<td>25573</td>
+<td>10625</td>
+<td>430</td>
+<td>366</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -900,11 +900,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>25811</td>
-<td>9061</td>
-<td>7559</td>
-<td>40</td>
-<td>18</td>
+<td>26265</td>
+<td>9202</td>
+<td>7679</td>
+<td>77</td>
+<td>21</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/mathieudutour">mathieudutour</a></td>
@@ -1064,4 +1064,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 26 Mar 2020 10:01:50 GMT
+> :robot: Last generated at Fri, 27 Mar 2020 10:02:55 GMT
