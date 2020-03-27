@@ -28,7 +28,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [why-learn-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/why-learn-javascript.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [console-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/console-in-javascript.md) | :white_check_mark: | :baby: introduction | javascript-syntax.1: 10<br />standard-library.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [javascript-basics-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-1.md) | :white_check_mark: | :baby: introduction | javascript-syntax.1: 10<br />javascript-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 3 | [javascript-basics-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-1.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [javascript-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-2.md) | :white_check_mark: | :baby: introduction | functions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
@@ -140,7 +140,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | data-types-structures.2: 10<br />evaluate-expressions.6: 10<br />data-types-structures.3: 10<br />data-types-structures.5: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [setting-the-length-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/setting-the-length-of-an-array.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | data-types-structures.3: 10<br />data-types-structures.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/splice.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | evaluate-expressions.6: 1000<br />evaluate-expressions.7: 1000<br />data-types-structures.3: 1000<br />standard-library.4: 1000 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [arrays-can-be-used-as-stack](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays-can-be-used-as-stack.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | data-types-structures.2: 10<br />evaluate-expressions.6: 10<br />data-types-structures.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -323,7 +323,7 @@
 | 2 | [hoisting-applies-only-to-variable-declarations-not-initializations](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting-applies-only-to-variable-declarations-not-initializations.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | functions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [no-block-scope](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/no-block-scope.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | functions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [scope-and-strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/scope-and-strict-mode.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | functions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [closures](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/closures.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [closures](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/closures.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
