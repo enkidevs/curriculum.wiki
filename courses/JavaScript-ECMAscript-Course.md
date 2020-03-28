@@ -85,7 +85,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | es6-extensions-standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [array-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-extensions.md) | :white_check_mark: | :muscle: workout | es6-extensions-standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [array-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-extensions.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [array-copywithin](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-copywithin.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:sparkles: new | es6-extensions-standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [typed-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/typed-arrays.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | es6-extensions-standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
@@ -125,7 +125,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/template-literals.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/template-literals.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [string-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/string-extensions.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [unicode-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-javascript.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [internationalization-localization](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/internationalization-localization.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout<br />:squid: deep | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |

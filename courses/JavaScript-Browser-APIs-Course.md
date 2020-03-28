@@ -30,7 +30,7 @@
 | 2 | [what-is-the-document-object](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/what-is-the-document-object.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [modifying-the-body](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/modifying-the-body.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [get-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/get-elements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [modify-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/modify-elements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [modify-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/intro-browser-js/modify-elements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -53,8 +53,8 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [creating-elements](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/creating-elements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [overwriting-dom-nodes-contents](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/overwriting-dom-nodes-contents.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.0: 10<br />dom.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [write-a-function-to-return-an-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/write-a-function-to-return-an-element.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.0: 10<br />dom.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [write-a-function-to-return-a-complex-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/write-a-function-to-return-a-complex-element.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.0: 10<br />dom.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [write-a-function-to-return-an-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/write-a-function-to-return-an-element.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [write-a-function-to-return-a-complex-element](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/write-a-function-to-return-a-complex-element.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [appending-nodes-to-the-document](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/dom-manipulation/appending-nodes-to-the-document.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | dom.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
@@ -155,7 +155,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [allow-an-element-to-go-fullscreen](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/allow-an-element-to-go-fullscreen.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | browser-apis-browser.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [drawing-with-html5-canvas-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/drawing-with-html5-canvas-api.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | browser-canvas.0: 10<br />browser-canvas.3: 10<br />browser-canvas.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [drawing-with-html5-canvas-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/drawing-with-html5-canvas-api.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [fetch-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/fetch-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | browser-connect-to-remote-hosts.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [permission-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/permission-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | browser-apis-device.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [network-information-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/network-information-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | browser-apis-device.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -195,9 +195,9 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
-#### :white_check_mark: Use the Document object to programmatically create and alter layouts
+#### :x: Use the Document object to programmatically create and alter layouts
  0. :white_check_mark: Create and append elements to the Document
- 1. :white_check_mark: Create complex elements from structured data
+ 1. :x: Create complex elements from structured data
  2. :white_check_mark: Modify the style or state of elements
  3. :white_check_mark: Create events handlers for events relating to Document elements
  4. :white_check_mark: Find elements in the DOM with Document methods
@@ -228,14 +228,14 @@
  1. :x: Use in-browser tooling to profile memory issues and identify memory leaks
  2. :white_check_mark: Use in-browser tooling to analyze runtime performance and improve efficiency
 #### :x: Use the 2D and 3D drawing contexts to create images on a canvas
- 0. :white_check_mark: Create and use the canvas element
+ 0. :x: Create and use the canvas element
  1. :x: Initialize a 2D drawing context from a Canvas element
  2. :x: Initialize a 3D drawing context from a Canvas element
- 3. :white_check_mark: Create shapes with a drawing context
+ 3. :x: Create shapes with a drawing context
  4. :x: Use images on a Canvas
  5. :x: Put text on a Canvas
  6. :x: Transform a shape on a Canvas
- 7. :white_check_mark: Modify the style of elements on a Canvas
+ 7. :x: Modify the style of elements on a Canvas
 ## Aspects
 > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
 >
