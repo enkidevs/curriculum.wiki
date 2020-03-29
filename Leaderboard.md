@@ -66,11 +66,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>2792</td>
-<td>814</td>
-<td>947</td>
-<td>72</td>
-<td>29</td>
+<td>3333</td>
+<td>993</td>
+<td>1095</td>
+<td>82</td>
+<td>34</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -900,11 +900,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>28584</td>
-<td>9874</td>
-<td>8505</td>
-<td>96</td>
-<td>47</td>
+<td>29125</td>
+<td>10053</td>
+<td>8653</td>
+<td>106</td>
+<td>52</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/mathieudutour">mathieudutour</a></td>
@@ -1064,4 +1064,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sat, 28 Mar 2020 10:01:49 GMT
+> :robot: Last generated at Sun, 29 Mar 2020 10:01:50 GMT
