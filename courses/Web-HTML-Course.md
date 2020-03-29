@@ -591,7 +591,8 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [html4-xhtml-and-html5](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | metadata.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [html4-xhtml-and-html5](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :white_check_mark: | :x: |
+| 2 | [html4-xhtml-and-html5-continued](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5-continued.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -651,7 +652,7 @@
  1. :x: Add metadata that improves the user interface
  2. :x: Add metadata about the authorship of the document
  3. :x: Add metadata about the content of the document
- 4. :white_check_mark: Add metadata about the encoding and version of the document
+ 4. :x: Add metadata about the encoding and version of the document
 #### :x: Use Semantic HTML to communicate about the structure of a document
  0. :x: Recognize semantic HTML tags
  1. :x: Choose the correct HTML tag to communicate about the content of text
@@ -798,6 +799,7 @@
 127. [copyright](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/copyright.md)
 128. [ampersand](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/ampersand.md)
 129. [html4-xhtml-and-html5](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5.md)
+130. [html4-xhtml-and-html5-continued](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5-continued.md)
 
 
 **Exercises**:
@@ -944,6 +946,7 @@
 85. [copyright](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/copyright.md)
 86. [ampersand](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/ampersand.md)
 87. [html4-xhtml-and-html5](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5.md)
+88. [html4-xhtml-and-html5-continued](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5-continued.md)
 
 
 **Exercises**:
@@ -1018,6 +1021,7 @@
 55. [copyright](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/copyright.md)
 56. [ampersand](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/ampersand.md)
 57. [html4-xhtml-and-html5](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5.md)
+58. [html4-xhtml-and-html5-continued](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/html4-xhtml-and-html5-continued.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in html.

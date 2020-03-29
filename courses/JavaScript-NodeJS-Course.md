@@ -181,6 +181,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [styling-brackets](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/styling-brackets.md) | :white_check_mark: | :baby: introduction | identify-common-design-patterns.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 2 | [use-eslint](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/use-eslint.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -432,27 +433,28 @@
 33. [handling-operational-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-operational-errors.md)
 34. [handling-programmer-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-programmer-errors.md)
 35. [styling-brackets](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/styling-brackets.md)
-36. [easy-way-to-deliver-html-pages-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/easy-way-to-deliver-html-pages-with-express.md)
-37. [response-object-additional-properties-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/response-object-additional-properties-in-express.md)
-38. [body-parser-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/body-parser-in-express.md)
-39. [error-handler-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/error-handler-in-express.md)
-40. [using-express-4-0-router](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/using-express-4-0-router.md)
-41. [session-handling-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/session-handling-in-express.md)
-42. [cookie-session-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/cookie-session-in-express.md)
-43. [gzip-compression-for-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/gzip-compression-for-express.md)
-44. [log-with-morgan-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/log-with-morgan-in-express.md)
-45. [vhost-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/vhost-in-express.md)
-46. [split-your-project-into-components](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/split-your-project-into-components.md)
-47. [wrap-common-utilities-in-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/wrap-common-utilities-in-modules.md)
-48. [use-vulnerability-checking-tools](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/use-vulnerability-checking-tools.md)
-49. [use-conventional-property-names-for-error-handling-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/use-conventional-property-names-for-error-handling-in-node-js.md)
-50. [global-objects-and-environment-variables-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/global-objects-and-environment-variables-in-node.md)
-51. [automatic-compilation-for-node-with-nodemon](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/automatic-compilation-for-node-with-nodemon.md)
-52. [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md)
-53. [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md)
-54. [bulk-write-in-node-with-cork](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/bulk-write-in-node-with-cork.md)
-55. [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md)
-56. [node-os-module](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-os-module.md)
+36. [use-eslint](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/use-eslint.md)
+37. [easy-way-to-deliver-html-pages-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/easy-way-to-deliver-html-pages-with-express.md)
+38. [response-object-additional-properties-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/response-object-additional-properties-in-express.md)
+39. [body-parser-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/body-parser-in-express.md)
+40. [error-handler-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/error-handler-in-express.md)
+41. [using-express-4-0-router](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/using-express-4-0-router.md)
+42. [session-handling-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/session-handling-in-express.md)
+43. [cookie-session-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/cookie-session-in-express.md)
+44. [gzip-compression-for-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/gzip-compression-for-express.md)
+45. [log-with-morgan-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/log-with-morgan-in-express.md)
+46. [vhost-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express-ii/vhost-in-express.md)
+47. [split-your-project-into-components](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/split-your-project-into-components.md)
+48. [wrap-common-utilities-in-modules](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/wrap-common-utilities-in-modules.md)
+49. [use-vulnerability-checking-tools](https://github.com/enkidevs/curriculum/tree/master/javascript/node/best-practices/use-vulnerability-checking-tools.md)
+50. [use-conventional-property-names-for-error-handling-in-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/use-conventional-property-names-for-error-handling-in-node-js.md)
+51. [global-objects-and-environment-variables-in-node](https://github.com/enkidevs/curriculum/tree/master/javascript/node/patterns/global-objects-and-environment-variables-in-node.md)
+52. [automatic-compilation-for-node-with-nodemon](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/automatic-compilation-for-node-with-nodemon.md)
+53. [how-to-debug-node-js](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/how-to-debug-node-js.md)
+54. [the-built-in-node-debugger](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/the-built-in-node-debugger.md)
+55. [bulk-write-in-node-with-cork](https://github.com/enkidevs/curriculum/tree/master/javascript/node/tools/bulk-write-in-node-with-cork.md)
+56. [node-and-sudo](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-and-sudo.md)
+57. [node-os-module](https://github.com/enkidevs/curriculum/tree/master/javascript/node/quirks/node-os-module.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in node.
