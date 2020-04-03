@@ -28,8 +28,8 @@
 | 1 | [ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/ecmascript.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [const-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/const-part-1.md) | :white_check_mark: | :baby: introduction | new-declaration-keywords.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [const-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/const-part-2.md) | :white_check_mark: | :baby: introduction | new-declaration-keywords.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [let-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/let-part-1.md) | :white_check_mark: | :baby: introduction | new-declaration-keywords.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [let-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/let-part-2.md) | :white_check_mark: | :baby: introduction | new-declaration-keywords.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [let-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/let-part-1.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [let-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/intro-ecmascript/let-part-2.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -87,7 +87,7 @@
 | 1 | [searching-array-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/searching-array-methods.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | es6-extensions-standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [array-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-extensions.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [array-copywithin](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/array-copywithin.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:sparkles: new | es6-extensions-standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [typed-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/typed-arrays.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | es6-extensions-standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [typed-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/array-updates/typed-arrays.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -103,8 +103,8 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [destructuring-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-1.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | destructuring.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [destructuring-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-2.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | destructuring.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [destructuring-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-1.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [destructuring-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-2.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [destructuring-part-3](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/destructuring-part-3.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | destructuring.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [argument-destructuring-with-defaults](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/argument-destructuring-with-defaults.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | destructuring.2: 10 | :white_check_mark: | :x: | :x: | :x: |
 | 5 | [defaults-values-apply-only-to-undefined-and-not-to-null](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/destructuring/defaults-values-apply-only-to-undefined-and-not-to-null.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
@@ -128,7 +128,7 @@
 | 1 | [template-literals](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/template-literals.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [string-extensions](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/string-extensions.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [unicode-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/unicode-in-javascript.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout<br />:squid: deep | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [internationalization-localization](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/internationalization-localization.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout<br />:squid: deep | es6-extensions-standard-library.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [internationalization-localization](https://github.com/enkidevs/curriculum/tree/master/javascript/ecmascript-2015/string-upgrades/internationalization-localization.md) | :white_check_mark: | :sparkles: new<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -326,8 +326,8 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
-#### :white_check_mark: Use new variable declaration keywords to communicate more effectively with other developers
- 0. :white_check_mark: Use let for block-scoped variables
+#### :x: Use new variable declaration keywords to communicate more effectively with other developers
+ 0. :x: Use let for block-scoped variables
  1. :white_check_mark: Use const for variables that will not change
 #### :x: Use extensions to JavaScript’s standard library to perform data analysis and manipulation
  0. :x: Use new Object static methods
@@ -352,7 +352,7 @@
  7. :x: Use the spread operator (...) to spread a collection
 #### :x: Use destructuring syntax to operate on data in collection
  0. :white_check_mark: Use destructuring syntax with arrays
- 1. :white_check_mark: Use destructuring syntax with objects
+ 1. :x: Use destructuring syntax with objects
  2. :white_check_mark: Use destructuring syntax to assign default values in objects
  3. :x: Use destructuring syntax with strings
  4. :x: Use destructuring syntax with computed property names

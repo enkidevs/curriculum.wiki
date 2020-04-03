@@ -27,7 +27,7 @@
 | 1 | [collections-vs-arrays](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/collections-vs-arrays.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [using-arrays-parallelsort](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/using-arrays-parallelsort.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:sparkles: new | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [multidimensional-array-declaration](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/multidimensional-array-declaration.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [copying-an-array-with-system-arraycopy](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/copying-an-array-with-system-arraycopy.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :x: | :x: | :x: |
+| 4 | [copying-an-array-with-system-arraycopy](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/copying-an-array-with-system-arraycopy.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :x: | :x: | :x: |
 | 5 | [arrays-vs-lists](https://github.com/enkidevs/curriculum/tree/master/java/data-management/arrays/arrays-vs-lists.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:

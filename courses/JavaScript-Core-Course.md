@@ -27,16 +27,13 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [why-learn-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/why-learn-javascript.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [console-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/console-in-javascript.md) | :white_check_mark: | :baby: introduction | javascript-syntax.1: 10<br />standard-library.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [javascript-basics-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-1.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [javascript-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-2.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [javascript-basics-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-1.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [javascript-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-2.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [console-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/console-in-javascript.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
-| no | name | type | aspects | standards | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [js-practice-console](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/js-practice-console.md) | glitch | :baby: introduction<br />:muscle: workout | standard-library.3: 1000 | :white_check_mark: |
-| 2 | [js-practice-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/js-practice-basics-part-2.md) | glitch | :x: | javascript-syntax.1: 1000<br />javascript-syntax.2: 1000<br />write-expressions.0: 1000<br />evaluate-expressions.2: 1000 | :x: |
+:warning: There are no insights in this workout.
 
 **Game**:
 
@@ -48,18 +45,15 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [types-introduction](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-introduction.md) | :white_check_mark: | :baby: introduction | evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | evaluate-expressions.10: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/weak-vs-strict-equality-operator.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [types-introduction](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-introduction.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/weak-vs-strict-equality-operator.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [the-difference-between-null-undefined-and-nan](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/the-difference-between-null-undefined-and-nan.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
-| no | name | type | aspects | standards | done |
-|:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [js-practice-glitch-numbers](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/js-practice-glitch-numbers.md) | glitch | :muscle: workout | javascript-syntax.1: 1000<br />javascript-syntax.2: 1000<br />write-expressions.0: 1000<br />evaluate-expressions.0: 1000 | :white_check_mark: |
-| 2 | [js-practice-glitch-math](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/js-practice-glitch-math.md) | glitch | :muscle: workout | javascript-syntax.2: 1000<br />write-expressions.1: 1000<br />evaluate-expressions.1: 1000 | :white_check_mark: |
+:warning: There are no insights in this workout.
 
 **Game**:
 
@@ -73,10 +67,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [if-statement](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/if-statement.md) | :white_check_mark: | :baby: introduction | control-flow.0: 10<br />control-flow.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [loops-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-1.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [loops-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [data-type-comparison-in-switch-statements](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/data-type-comparison-in-switch-statements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | control-flow.2: 10<br />data-types-structures.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [if-statement](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/if-statement.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [js-switch-statement](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-switch-statement.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [loops-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-1.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [loops-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [data-type-comparison-in-switch-statements](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/data-type-comparison-in-switch-statements.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -143,7 +138,7 @@
 | 1 | [arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [setting-the-length-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/setting-the-length-of-an-array.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | data-types-structures.3: 10<br />data-types-structures.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/splice.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | evaluate-expressions.6: 1000<br />evaluate-expressions.7: 1000<br />data-types-structures.3: 1000<br />standard-library.4: 1000 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [arrays-can-be-used-as-stack](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays-can-be-used-as-stack.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | data-types-structures.2: 10<br />evaluate-expressions.6: 10<br />data-types-structures.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [arrays-can-be-used-as-stack](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays-can-be-used-as-stack.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -169,12 +164,11 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [object-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-1.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [object-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [object-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-1.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [object-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [deleting-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/deleting-properties.md) | :white_check_mark: | :baby: introduction | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [keywords-in-hash-keys](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/keywords-in-hash-keys.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura<br />:muscle: workout | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [hasownproperty-method](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/hasownproperty-method.md) | :white_check_mark: | :baby: introduction | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 6 | [converting-to-and-from-json](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/converting-to-and-from-json.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [hasownproperty-method](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/hasownproperty-method.md) | :white_check_mark: | :baby: introduction | data-types-structures.3: 10<br />data-types-structures.4: 10<br />evaluate-expressions.6: 10<br />evaluate-expressions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [converting-to-and-from-json](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/converting-to-and-from-json.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -345,7 +339,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [exceptions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/exceptions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | control-flow.6: 10<br />exceptions.2: 10<br />exceptions.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [debugging](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/debugging.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | exceptions.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [debugging](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/debugging.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [detect-an-error-type](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/detect-an-error-type.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | exceptions.0: 10<br />exceptions.1: 10<br />exceptions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [catch-is-block-scoped](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/catch-is-block-scoped.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | exceptions.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [online-debugging-options](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/online-debugging-options.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :x: | :x: | :x: |
@@ -434,7 +428,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [milliseconds-since-epoch](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/milliseconds-since-epoch.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | standard-library.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | standard-library.5: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 2 | [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [performing-a-function-at-timed-intervals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/performing-a-function-at-timed-intervals.md) | :white_check_mark: | :muscle: workout<br />:baby: introduction<br />:squid: deep | async.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [avoid-using-with](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/avoid-using-with.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | javascript-syntax.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
@@ -456,17 +450,17 @@
 
 :hammer_and_wrench: - This standard has no objectives yet
 
-#### :white_check_mark: Identify JavaScript Syntax
+#### :x: Identify JavaScript Syntax
  0. :white_check_mark: Identify JavaScript control structures
- 1. :white_check_mark: Identify JavaScript statements
+ 1. :x: Identify JavaScript statements
  2. :white_check_mark: Evaluate the validity of JavaScript syntax
-#### :white_check_mark: Identify and use JavaScript's data types and structures and their respective operations
+#### :x: Identify and use JavaScript's data types and structures and their respective operations
  0. :white_check_mark: Identify primitive types in JavaScript
  1. :white_check_mark: Use primitive operators to operate on primitive types
  2. :white_check_mark: Identify data structures in JavaScript
  3. :white_check_mark: Use built-in data structures in JavaScript
  4. :white_check_mark: Perform primitive operations on data structures in JavaScript
- 5. :white_check_mark: Access deeply nested data structures
+ 5. :x: Access deeply nested data structures
  6. :white_check_mark: Functionally iterate over a data structure
 #### :x: Write Javascript Expressions
  0. :white_check_mark: Write simple expressions in JavaScript using each data type
@@ -485,9 +479,9 @@
  9. :white_check_mark: Accurately predict the return value of function or constructor
  10. :white_check_mark: Accurately predict the type of a given expression
 #### :x: Use control flow structures to control the flow of a program in JavaScript
- 0. :white_check_mark: Make a decision about which control flow structure to use in order to execute statements in the correct logical sequence
+ 0. :x: Make a decision about which control flow structure to use in order to execute statements in the correct logical sequence
  1. :white_check_mark: Demonstrate the use of if statements
- 2. :white_check_mark: Demonstrate the use of switch statements
+ 2. :x: Demonstrate the use of switch statements
  3. :x: Demonstrate the use of for, for of, for in loops
  4. :x: Demonstrate the use of while loops
  5. :white_check_mark: Demonstrate the use of creating and calling functions
@@ -502,11 +496,11 @@
  6. :white_check_mark: Use variable scope to effectively encapsulate code by function
  7. :white_check_mark: Use variable scope to effectively constrain the memory use of a parameterized function
  8. :white_check_mark: Distinguish between function expressions and named functions
-#### :white_check_mark: Use the standard library to perform common operations on data with JavaScript
+#### :x: Use the standard library to perform common operations on data with JavaScript
  0. :white_check_mark: Perform common string manipulation tasks
  1. :white_check_mark: Perform math operations, use the Math built-in library
  2. :white_check_mark: Accurately perform type-casting operations
- 3. :white_check_mark: Use Console methods to output data
+ 3. :x: Use Console methods to output data
  4. :white_check_mark: Perform collection manipulation with Array methods (map, filter, reduce, etc)
  5. :white_check_mark: Perform Date manipulation operations, use the Date built-in library
 #### :x: Perform and manage asynchronous operations in JavaScript
@@ -527,12 +521,12 @@
 #### :x: Use prototypes to inherit attributes from another object in JavaScript
  0. :white_check_mark: Set the prototype of a constructor function to inherit methods from another object
  1. :x: Modify an instance using an inherited prototype's method
-#### :white_check_mark: Identify and handle exceptions in JavaScript
+#### :x: Identify and handle exceptions in JavaScript
  0. :white_check_mark: Distinguish JavaScript error types
  1. :white_check_mark: Identify the type of exception thrown from a JavaScript stack trace
  2. :white_check_mark: Use a try..catch block to handle an exception
  3. :white_check_mark: Create and throw a custom error type
- 4. :white_check_mark: Use the debugger statement with a JavaScript debugger
+ 4. :x: Use the debugger statement with a JavaScript debugger
 ## Aspects
 > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
 >
@@ -546,34 +540,34 @@
 
 **Insights**:
 1. [why-learn-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/why-learn-javascript.md)
-2. [console-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/console-in-javascript.md)
-3. [javascript-basics-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-1.md)
-4. [javascript-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-2.md)
+2. [javascript-basics-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-1.md)
+3. [javascript-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/javascript-basics-part-2.md)
+4. [console-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/console-in-javascript.md)
 5. [types-introduction](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-introduction.md)
-6. [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md)
-7. [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md)
-8. [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/weak-vs-strict-equality-operator.md)
+6. [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/weak-vs-strict-equality-operator.md)
+7. [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md)
+8. [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md)
 9. [the-difference-between-null-undefined-and-nan](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/the-difference-between-null-undefined-and-nan.md)
 10. [if-statement](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/if-statement.md)
-11. [loops-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-1.md)
-12. [loops-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-2.md)
-13. [data-type-comparison-in-switch-statements](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/data-type-comparison-in-switch-statements.md)
-14. [declaring-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/declaring-functions.md)
-15. [function-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-arguments.md)
-16. [access-a-function-s-arguments-as-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/access-a-function-s-arguments-as-an-array.md)
-17. [functions-can-be-declared-after-use](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/functions-can-be-declared-after-use.md)
-18. [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/setting-default-values-with-short-circuiting.md)
-19. [javascript-history](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/javascript-history.md)
-20. [javascript-or-ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/javascript-or-ecmascript.md)
-21. [strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/strict-mode.md)
-22. [arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays.md)
-23. [setting-the-length-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/setting-the-length-of-an-array.md)
-24. [splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/splice.md)
-25. [arrays-can-be-used-as-stack](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays-can-be-used-as-stack.md)
-26. [object-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-1.md)
-27. [object-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-2.md)
-28. [deleting-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/deleting-properties.md)
-29. [keywords-in-hash-keys](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/keywords-in-hash-keys.md)
+11. [js-switch-statement](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-switch-statement.md)
+12. [loops-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-1.md)
+13. [loops-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-2.md)
+14. [data-type-comparison-in-switch-statements](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/data-type-comparison-in-switch-statements.md)
+15. [declaring-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/declaring-functions.md)
+16. [function-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-arguments.md)
+17. [access-a-function-s-arguments-as-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/access-a-function-s-arguments-as-an-array.md)
+18. [functions-can-be-declared-after-use](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/functions-can-be-declared-after-use.md)
+19. [setting-default-values-with-short-circuiting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/setting-default-values-with-short-circuiting.md)
+20. [javascript-history](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/javascript-history.md)
+21. [javascript-or-ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/javascript-or-ecmascript.md)
+22. [strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/strict-mode.md)
+23. [arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays.md)
+24. [setting-the-length-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/setting-the-length-of-an-array.md)
+25. [splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/splice.md)
+26. [arrays-can-be-used-as-stack](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays-can-be-used-as-stack.md)
+27. [object-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-1.md)
+28. [object-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-2.md)
+29. [deleting-properties](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/deleting-properties.md)
 30. [hasownproperty-method](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/hasownproperty-method.md)
 31. [converting-to-and-from-json](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/converting-to-and-from-json.md)
 32. [truthy-falsy](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy.md)
@@ -615,50 +609,49 @@
 
 
 **Exercises**:
-1. [js-practice-console](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/js-practice-console.md)
-2. [js-practice-glitch-if](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-glitch-if.md)
-3. [js-practice-if-else](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-if-else.md)
-4. [js-practice-switch-case](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-switch-case.md)
-5. [js-practice-for-loops](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-for-loops.md)
-6. [js-practice-while-loops](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-while-loops.md)
-7. [js-practice-glitch-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/js-practice-glitch-functions.md)
-8. [js-practice-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/js-practice-functions.md)
-9. [js-practice-glitch-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array.md)
-10. [js-practice-glitch-array-access](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array-access.md)
-11. [js-practice-glitch-array-for-loop](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array-for-loop.md)
-12. [js-practice-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-arrays.md)
-13. [js-practice-array-isarray](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-isarray.md)
-14. [js-practice-array-push](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-push.md)
-15. [js-practice-array-splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-splice.md)
-16. [js-practice-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/js-practice-objects.md)
-17. [js-practice-string-slice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-slice.md)
-18. [js-practice-string-indexof](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-indexof.md)
-19. [js-practice-string-concat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-concat.md)
-20. [js-practice-string-touppercase](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-touppercase.md)
-21. [js-practice-string-charat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-charat.md)
-22. [js-practice-string-trim](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-trim.md)
-23. [js-practice-number-tostring](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-number-tostring.md)
-24. [js-practice-math-max](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-max.md)
-25. [js-practice-math-pow](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-pow.md)
-26. [js-practice-math-log](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-log.md)
-27. [js-practice-math-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-random.md)
-28. [js-practice-glitch-array-filter](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-glitch-array-filter.md)
-29. [js-practice-sort-i](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-sort-i.md)
-30. [js-practice-sort-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-sort-ii.md)
-31. [js-practice-array-every](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-every.md)
-32. [js-practice-array-reverse](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-reverse.md)
-33. [js-practice-array-map](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-map.md)
-34. [js-practice-array-filter](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-filter.md)
-35. [js-practice-array-concat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-concat.md)
-36. [js-practice-array-reduce](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-reduce.md)
-37. [js-practice-this](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/js-practice-this.md)
-38. [js-practice-default-parameters](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/js-practice-default-parameters.md)
-39. [js-practice-hoisting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/js-practice-hoisting.md)
-40. [js-practice-closures](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/js-practice-closures.md)
-41. [js-practice-number-tostring](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-number-tostring.md)
-42. [js-practice-number-tofixed](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-number-tofixed.md)
-43. [js-practice-math-round](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-math-round.md)
-44. [js-practice-date](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/js-practice-date.md)
+1. [js-practice-glitch-if](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-glitch-if.md)
+2. [js-practice-if-else](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-if-else.md)
+3. [js-practice-switch-case](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-switch-case.md)
+4. [js-practice-for-loops](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-for-loops.md)
+5. [js-practice-while-loops](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-while-loops.md)
+6. [js-practice-glitch-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/js-practice-glitch-functions.md)
+7. [js-practice-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/js-practice-functions.md)
+8. [js-practice-glitch-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array.md)
+9. [js-practice-glitch-array-access](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array-access.md)
+10. [js-practice-glitch-array-for-loop](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array-for-loop.md)
+11. [js-practice-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-arrays.md)
+12. [js-practice-array-isarray](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-isarray.md)
+13. [js-practice-array-push](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-push.md)
+14. [js-practice-array-splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-splice.md)
+15. [js-practice-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/js-practice-objects.md)
+16. [js-practice-string-slice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-slice.md)
+17. [js-practice-string-indexof](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-indexof.md)
+18. [js-practice-string-concat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-concat.md)
+19. [js-practice-string-touppercase](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-touppercase.md)
+20. [js-practice-string-charat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-charat.md)
+21. [js-practice-string-trim](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-trim.md)
+22. [js-practice-number-tostring](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-number-tostring.md)
+23. [js-practice-math-max](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-max.md)
+24. [js-practice-math-pow](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-pow.md)
+25. [js-practice-math-log](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-log.md)
+26. [js-practice-math-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-random.md)
+27. [js-practice-glitch-array-filter](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-glitch-array-filter.md)
+28. [js-practice-sort-i](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-sort-i.md)
+29. [js-practice-sort-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-sort-ii.md)
+30. [js-practice-array-every](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-every.md)
+31. [js-practice-array-reverse](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-reverse.md)
+32. [js-practice-array-map](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-map.md)
+33. [js-practice-array-filter](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-filter.md)
+34. [js-practice-array-concat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-concat.md)
+35. [js-practice-array-reduce](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-reduce.md)
+36. [js-practice-this](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/js-practice-this.md)
+37. [js-practice-default-parameters](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/js-practice-default-parameters.md)
+38. [js-practice-hoisting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/js-practice-hoisting.md)
+39. [js-practice-closures](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/js-practice-closures.md)
+40. [js-practice-number-tostring](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-number-tostring.md)
+41. [js-practice-number-tofixed](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-number-tofixed.md)
+42. [js-practice-math-round](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-math-round.md)
+43. [js-practice-date](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/js-practice-date.md)
 
 
 **Games**:
@@ -673,9 +666,9 @@
 > Theory put into practice/that’s how you achieve X points
 
 **Insights**:
-1. [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md)
-2. [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md)
-3. [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/weak-vs-strict-equality-operator.md)
+1. [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/weak-vs-strict-equality-operator.md)
+2. [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md)
+3. [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md)
 4. [the-difference-between-null-undefined-and-nan](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/the-difference-between-null-undefined-and-nan.md)
 5. [loops-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/loops-part-2.md)
 6. [data-type-comparison-in-switch-statements](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/data-type-comparison-in-switch-statements.md)
@@ -689,100 +682,96 @@
 14. [arrays-can-be-used-as-stack](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/arrays-can-be-used-as-stack.md)
 15. [object-part-1](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-1.md)
 16. [object-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/object-part-2.md)
-17. [keywords-in-hash-keys](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/keywords-in-hash-keys.md)
-18. [converting-to-and-from-json](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/converting-to-and-from-json.md)
-19. [truthy-falsy](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy.md)
-20. [truthy-falsy-gotchas](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy-gotchas.md)
-21. [be-careful-when-using-typeof](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/be-careful-when-using-typeof.md)
-22. [string-replace](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/string-replace.md)
-23. [multi-line-string-variables](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/multi-line-string-variables.md)
-24. [most-efficient-way-to-build-html-strings](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/most-efficient-way-to-build-html-strings.md)
-25. [using-test-with-regexp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/using-test-with-regexp.md)
-26. [base-conversion](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/base-conversion.md)
-27. [inaccuracy-of-binary-floating-point-format](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/inaccuracy-of-binary-floating-point-format.md)
-28. [parsing-numbers-and-ieee-754](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/parsing-numbers-and-ieee-754.md)
-29. [get-a-random-item-from-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/get-a-random-item-from-an-array.md)
-30. [apply-map-function-to-array-items](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/apply-map-function-to-array-items.md)
-31. [filtering-items-out-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/filtering-items-out-of-an-array.md)
-32. [how-to-merge-two-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/how-to-merge-two-arrays.md)
-33. [shuffle-an-array-using-sort-and-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/shuffle-an-array-using-sort-and-random.md)
-34. [functions-return-undefined-by-default](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-return-undefined-by-default.md)
-35. [check-if-a-function-exists](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/check-if-a-function-exists.md)
-36. [anonymous-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/anonymous-functions.md)
-37. [iife-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/iife-pattern.md)
-38. [functions-are-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-are-objects.md)
-39. [hoisting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting.md)
-40. [hoisting-applies-only-to-variable-declarations-not-initializations](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting-applies-only-to-variable-declarations-not-initializations.md)
-41. [no-block-scope](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/no-block-scope.md)
-42. [scope-and-strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/scope-and-strict-mode.md)
-43. [closures](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/closures.md)
-44. [exceptions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/exceptions.md)
-45. [debugging](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/debugging.md)
-46. [detect-an-error-type](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/detect-an-error-type.md)
-47. [catch-is-block-scoped](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/catch-is-block-scoped.md)
-48. [context-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/context-in-javascript.md)
-49. [changing-a-functions-context-with-fn-call-object](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/changing-a-functions-context-with-fn-call-object.md)
-50. [function-call-method](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/function-call-method.md)
-51. [difference-between-call-and-apply-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/difference-between-call-and-apply-methods.md)
-52. [bind](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/bind.md)
-53. [format-currency-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/format-currency-in-javascript.md)
-54. [easily-generate-a-random-hex-color](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/easily-generate-a-random-hex-color.md)
-55. [round-numbers-to-n-decimals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/round-numbers-to-n-decimals.md)
-56. [using-the-double-tilde](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/using-the-double-tilde.md)
-57. [quick-way-to-format-integers-with-a-fixed-number-of-digits](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/quick-way-to-format-integers-with-a-fixed-number-of-digits.md)
-58. [method-chaining](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/method-chaining.md)
-59. [javascript-compilation](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/javascript-compilation.md)
-60. [prototype-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/prototype-methods.md)
-61. [meaning-of-polyfill](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/meaning-of-polyfill.md)
-62. [using-eval](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/using-eval.md)
-63. [milliseconds-since-epoch](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/milliseconds-since-epoch.md)
-64. [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md)
-65. [performing-a-function-at-timed-intervals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/performing-a-function-at-timed-intervals.md)
-66. [avoid-using-with](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/avoid-using-with.md)
+17. [converting-to-and-from-json](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/converting-to-and-from-json.md)
+18. [truthy-falsy](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy.md)
+19. [truthy-falsy-gotchas](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/truthy-falsy-gotchas.md)
+20. [be-careful-when-using-typeof](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types-ii/be-careful-when-using-typeof.md)
+21. [string-replace](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/string-replace.md)
+22. [multi-line-string-variables](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/multi-line-string-variables.md)
+23. [most-efficient-way-to-build-html-strings](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/most-efficient-way-to-build-html-strings.md)
+24. [using-test-with-regexp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/using-test-with-regexp.md)
+25. [base-conversion](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/base-conversion.md)
+26. [inaccuracy-of-binary-floating-point-format](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/inaccuracy-of-binary-floating-point-format.md)
+27. [parsing-numbers-and-ieee-754](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/parsing-numbers-and-ieee-754.md)
+28. [get-a-random-item-from-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/get-a-random-item-from-an-array.md)
+29. [apply-map-function-to-array-items](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/apply-map-function-to-array-items.md)
+30. [filtering-items-out-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/filtering-items-out-of-an-array.md)
+31. [how-to-merge-two-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/how-to-merge-two-arrays.md)
+32. [shuffle-an-array-using-sort-and-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/shuffle-an-array-using-sort-and-random.md)
+33. [functions-return-undefined-by-default](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-return-undefined-by-default.md)
+34. [check-if-a-function-exists](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/check-if-a-function-exists.md)
+35. [anonymous-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/anonymous-functions.md)
+36. [iife-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/iife-pattern.md)
+37. [functions-are-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-are-objects.md)
+38. [hoisting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting.md)
+39. [hoisting-applies-only-to-variable-declarations-not-initializations](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting-applies-only-to-variable-declarations-not-initializations.md)
+40. [no-block-scope](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/no-block-scope.md)
+41. [scope-and-strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/scope-and-strict-mode.md)
+42. [closures](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/closures.md)
+43. [exceptions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/exceptions.md)
+44. [debugging](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/debugging.md)
+45. [detect-an-error-type](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/detect-an-error-type.md)
+46. [catch-is-block-scoped](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/catch-is-block-scoped.md)
+47. [context-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/context-in-javascript.md)
+48. [changing-a-functions-context-with-fn-call-object](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/changing-a-functions-context-with-fn-call-object.md)
+49. [function-call-method](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/function-call-method.md)
+50. [difference-between-call-and-apply-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/difference-between-call-and-apply-methods.md)
+51. [bind](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/bind.md)
+52. [format-currency-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/format-currency-in-javascript.md)
+53. [easily-generate-a-random-hex-color](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/easily-generate-a-random-hex-color.md)
+54. [round-numbers-to-n-decimals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/round-numbers-to-n-decimals.md)
+55. [using-the-double-tilde](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/using-the-double-tilde.md)
+56. [quick-way-to-format-integers-with-a-fixed-number-of-digits](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/quick-way-to-format-integers-with-a-fixed-number-of-digits.md)
+57. [method-chaining](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/method-chaining.md)
+58. [javascript-compilation](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/javascript-compilation.md)
+59. [prototype-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/prototype-methods.md)
+60. [meaning-of-polyfill](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/meaning-of-polyfill.md)
+61. [using-eval](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/using-eval.md)
+62. [milliseconds-since-epoch](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/milliseconds-since-epoch.md)
+63. [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md)
+64. [performing-a-function-at-timed-intervals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/performing-a-function-at-timed-intervals.md)
+65. [avoid-using-with](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/avoid-using-with.md)
 
 
 **Exercises**:
-1. [js-practice-console](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/js-practice-console.md)
-2. [js-practice-glitch-numbers](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/js-practice-glitch-numbers.md)
-3. [js-practice-glitch-math](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/js-practice-glitch-math.md)
-4. [js-practice-if-else](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-if-else.md)
-5. [js-practice-glitch-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/js-practice-glitch-functions.md)
-6. [js-practice-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/js-practice-functions.md)
-7. [js-practice-glitch-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array.md)
-8. [js-practice-glitch-array-access](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array-access.md)
-9. [js-practice-glitch-array-for-loop](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array-for-loop.md)
-10. [js-practice-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-arrays.md)
-11. [js-practice-array-isarray](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-isarray.md)
-12. [js-practice-array-push](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-push.md)
-13. [js-practice-array-splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-splice.md)
-14. [js-practice-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/js-practice-objects.md)
-15. [js-practice-string-slice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-slice.md)
-16. [js-practice-string-indexof](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-indexof.md)
-17. [js-practice-string-concat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-concat.md)
-18. [js-practice-string-touppercase](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-touppercase.md)
-19. [js-practice-string-charat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-charat.md)
-20. [js-practice-string-trim](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-trim.md)
-21. [js-practice-number-tostring](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-number-tostring.md)
-22. [js-practice-math-max](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-max.md)
-23. [js-practice-math-pow](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-pow.md)
-24. [js-practice-math-log](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-log.md)
-25. [js-practice-math-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-random.md)
-26. [js-practice-glitch-array-filter](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-glitch-array-filter.md)
-27. [js-practice-sort-i](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-sort-i.md)
-28. [js-practice-sort-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-sort-ii.md)
-29. [js-practice-array-every](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-every.md)
-30. [js-practice-array-reverse](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-reverse.md)
-31. [js-practice-array-map](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-map.md)
-32. [js-practice-array-filter](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-filter.md)
-33. [js-practice-array-concat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-concat.md)
-34. [js-practice-array-reduce](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-reduce.md)
-35. [js-practice-this](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/js-practice-this.md)
-36. [js-practice-default-parameters](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/js-practice-default-parameters.md)
-37. [js-practice-hoisting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/js-practice-hoisting.md)
-38. [js-practice-closures](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/js-practice-closures.md)
-39. [js-practice-number-tostring](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-number-tostring.md)
-40. [js-practice-number-tofixed](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-number-tofixed.md)
-41. [js-practice-date](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/js-practice-date.md)
+1. [js-practice-if-else](https://github.com/enkidevs/curriculum/tree/master/javascript/core/flow-control/js-practice-if-else.md)
+2. [js-practice-glitch-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/js-practice-glitch-functions.md)
+3. [js-practice-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/js-practice-functions.md)
+4. [js-practice-glitch-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array.md)
+5. [js-practice-glitch-array-access](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array-access.md)
+6. [js-practice-glitch-array-for-loop](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-glitch-array-for-loop.md)
+7. [js-practice-arrays](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-arrays.md)
+8. [js-practice-array-isarray](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-isarray.md)
+9. [js-practice-array-push](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-push.md)
+10. [js-practice-array-splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/js-practice-array-splice.md)
+11. [js-practice-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/js-practice-objects.md)
+12. [js-practice-string-slice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-slice.md)
+13. [js-practice-string-indexof](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-indexof.md)
+14. [js-practice-string-concat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-concat.md)
+15. [js-practice-string-touppercase](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-touppercase.md)
+16. [js-practice-string-charat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-charat.md)
+17. [js-practice-string-trim](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/js-practice-string-trim.md)
+18. [js-practice-number-tostring](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-number-tostring.md)
+19. [js-practice-math-max](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-max.md)
+20. [js-practice-math-pow](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-pow.md)
+21. [js-practice-math-log](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-log.md)
+22. [js-practice-math-random](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/js-practice-math-random.md)
+23. [js-practice-glitch-array-filter](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-glitch-array-filter.md)
+24. [js-practice-sort-i](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-sort-i.md)
+25. [js-practice-sort-ii](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-sort-ii.md)
+26. [js-practice-array-every](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-every.md)
+27. [js-practice-array-reverse](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-reverse.md)
+28. [js-practice-array-map](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-map.md)
+29. [js-practice-array-filter](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-filter.md)
+30. [js-practice-array-concat](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-concat.md)
+31. [js-practice-array-reduce](https://github.com/enkidevs/curriculum/tree/master/javascript/core/array-methods/js-practice-array-reduce.md)
+32. [js-practice-this](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/js-practice-this.md)
+33. [js-practice-default-parameters](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/js-practice-default-parameters.md)
+34. [js-practice-hoisting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/js-practice-hoisting.md)
+35. [js-practice-closures](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/js-practice-closures.md)
+36. [js-practice-number-tostring](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-number-tostring.md)
+37. [js-practice-number-tofixed](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/js-practice-number-tofixed.md)
+38. [js-practice-date](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/js-practice-date.md)
 
 
 **Games**:
@@ -832,9 +821,9 @@
 > Stories, obscure details that don’t specifically relate to a learning objective
 
 **Insights**:
-1. [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md)
-2. [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md)
-3. [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/weak-vs-strict-equality-operator.md)
+1. [weak-vs-strict-equality-operator](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/weak-vs-strict-equality-operator.md)
+2. [types-undefined-and-null](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-undefined-and-null.md)
+3. [types-boolean-and-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/types-boolean-and-number.md)
 4. [the-difference-between-null-undefined-and-nan](https://github.com/enkidevs/curriculum/tree/master/javascript/core/types/the-difference-between-null-undefined-and-nan.md)
 5. [javascript-history](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/javascript-history.md)
 6. [javascript-or-ecmascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/javascript-or-ecmascript.md)
@@ -842,26 +831,25 @@
 8. [strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/js-history/strict-mode.md)
 9. [setting-the-length-of-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/setting-the-length-of-an-array.md)
 10. [splice](https://github.com/enkidevs/curriculum/tree/master/javascript/core/arrays/splice.md)
-11. [keywords-in-hash-keys](https://github.com/enkidevs/curriculum/tree/master/javascript/core/objects/keywords-in-hash-keys.md)
-12. [most-efficient-way-to-build-html-strings](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/most-efficient-way-to-build-html-strings.md)
-13. [base-conversion](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/base-conversion.md)
-14. [inaccuracy-of-binary-floating-point-format](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/inaccuracy-of-binary-floating-point-format.md)
-15. [parsing-numbers-and-ieee-754](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/parsing-numbers-and-ieee-754.md)
-16. [nan-is-a-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/nan-is-a-number.md)
-17. [functions-are-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-are-objects.md)
-18. [hoisting-applies-only-to-variable-declarations-not-initializations](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting-applies-only-to-variable-declarations-not-initializations.md)
-19. [no-block-scope](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/no-block-scope.md)
-20. [scope-and-strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/scope-and-strict-mode.md)
-21. [debugging](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/debugging.md)
-22. [catch-is-block-scoped](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/catch-is-block-scoped.md)
-23. [online-debugging-options](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/online-debugging-options.md)
-24. [difference-between-call-and-apply-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/difference-between-call-and-apply-methods.md)
-25. [easily-generate-a-random-hex-color](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/easily-generate-a-random-hex-color.md)
-26. [quick-way-to-format-integers-with-a-fixed-number-of-digits](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/quick-way-to-format-integers-with-a-fixed-number-of-digits.md)
-27. [javascript-compilation](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/javascript-compilation.md)
-28. [using-eval](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/using-eval.md)
-29. [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md)
-30. [avoid-using-with](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/avoid-using-with.md)
+11. [most-efficient-way-to-build-html-strings](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/most-efficient-way-to-build-html-strings.md)
+12. [base-conversion](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/base-conversion.md)
+13. [inaccuracy-of-binary-floating-point-format](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/inaccuracy-of-binary-floating-point-format.md)
+14. [parsing-numbers-and-ieee-754](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/parsing-numbers-and-ieee-754.md)
+15. [nan-is-a-number](https://github.com/enkidevs/curriculum/tree/master/javascript/core/numbers/nan-is-a-number.md)
+16. [functions-are-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-are-objects.md)
+17. [hoisting-applies-only-to-variable-declarations-not-initializations](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting-applies-only-to-variable-declarations-not-initializations.md)
+18. [no-block-scope](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/no-block-scope.md)
+19. [scope-and-strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/scope-and-strict-mode.md)
+20. [debugging](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/debugging.md)
+21. [catch-is-block-scoped](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/catch-is-block-scoped.md)
+22. [online-debugging-options](https://github.com/enkidevs/curriculum/tree/master/javascript/core/errors/online-debugging-options.md)
+23. [difference-between-call-and-apply-methods](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/difference-between-call-and-apply-methods.md)
+24. [easily-generate-a-random-hex-color](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/easily-generate-a-random-hex-color.md)
+25. [quick-way-to-format-integers-with-a-fixed-number-of-digits](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/quick-way-to-format-integers-with-a-fixed-number-of-digits.md)
+26. [javascript-compilation](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/javascript-compilation.md)
+27. [using-eval](https://github.com/enkidevs/curriculum/tree/master/javascript/core/in-depth-ii/using-eval.md)
+28. [counting-the-months-from-zero](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/counting-the-months-from-zero.md)
+29. [avoid-using-with](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-ii/avoid-using-with.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in core.
@@ -869,6 +857,5 @@
 
 
 ### Content without aspects
-1. [js-practice-basics-part-2](https://github.com/enkidevs/curriculum/tree/master/javascript/core/intro-js/js-practice-basics-part-2.md)
-2. [js-practice-bind](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/js-practice-bind.md)
-3. [js-practice-call](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/js-practice-call.md)
+1. [js-practice-bind](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/js-practice-bind.md)
+2. [js-practice-call](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-iii/js-practice-call.md)

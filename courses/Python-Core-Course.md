@@ -100,9 +100,9 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [variables-and-types](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/variables-and-types.md) | :white_check_mark: | :baby: introduction | native-types-operations.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [variables-and-types](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/variables-and-types.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [the-fundamental-tuples](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/the-fundamental-tuples.md) | :white_check_mark: | :baby: introduction | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 3 | [lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/lists.md) | :white_check_mark: | :baby: introduction | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/lists.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [dictionary-standard-mapping-type](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/dictionary-standard-mapping-type.md) | :white_check_mark: | :baby: introduction | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
