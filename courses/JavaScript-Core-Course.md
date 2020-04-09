@@ -291,7 +291,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [functions-return-undefined-by-default](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-return-undefined-by-default.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [check-if-a-function-exists](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/check-if-a-function-exists.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.9: 10<br />functions.8: 10<br />control-flow.5: 10<br />control-flow.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [function-constructor-vs-function-expression](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/function-constructor-vs-function-expression.md) | :white_check_mark: | :baby: introduction | functions.0: 10<br />functions.1: 10<br />functions.3: 10<br />functions.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [function-constructor-vs-function-expression](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/function-constructor-vs-function-expression.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [anonymous-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/anonymous-functions.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.4: 10<br />functions.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [iife-pattern](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/iife-pattern.md) | :white_check_mark: | :baby: introduction<br />:squid: deep<br />:muscle: workout | functions.4: 10<br />functions.5: 10<br />functions.6: 10<br />functions.7: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 6 | [functions-are-objects](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-ii/functions-are-objects.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -383,7 +383,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [format-currency-in-javascript](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/format-currency-in-javascript.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | write-expressions.0: 10<br />evaluate-expressions.3: 10<br />standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 2 | [easily-generate-a-random-hex-color](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/easily-generate-a-random-hex-color.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | write-expressions.0: 10<br />evaluate-expressions.3: 10<br />standard-library.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [round-numbers-to-n-decimals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/round-numbers-to-n-decimals.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | write-expressions.0: 10<br />evaluate-expressions.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 3 | [round-numbers-to-n-decimals](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/round-numbers-to-n-decimals.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [using-the-double-tilde](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/using-the-double-tilde.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | write-expressions.0: 10<br />evaluate-expressions.3: 10<br />data-types-structures.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [quick-way-to-format-integers-with-a-fixed-number-of-digits](https://github.com/enkidevs/curriculum/tree/master/javascript/core/recipes-i/quick-way-to-format-integers-with-a-fixed-number-of-digits.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | write-expressions.0: 10<br />evaluate-expressions.3: 10<br />standard-library.1: 10<br />data-types-structures.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
@@ -486,11 +486,11 @@
  4. :x: Demonstrate the use of while loops
  5. :white_check_mark: Demonstrate the use of creating and calling functions
  6. :white_check_mark: Demonstrate the use of using a try..catch block to handle exceptions programmatically
-#### :white_check_mark: Use functions in JavaScript
+#### :x: Use functions in JavaScript
  0. :white_check_mark: Write a function
  1. :white_check_mark: Write a parameterized function
  2. :white_check_mark: Write a parameterized function with defaults
- 3. :white_check_mark: Write a named function
+ 3. :x: Write a named function
  4. :white_check_mark: Write an anonymous function
  5. :white_check_mark: Recognize the rules of variable scope with respect to functions
  6. :white_check_mark: Use variable scope to effectively encapsulate code by function

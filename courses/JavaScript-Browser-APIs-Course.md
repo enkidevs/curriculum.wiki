@@ -158,7 +158,7 @@
 | 2 | [drawing-with-html5-canvas-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/drawing-with-html5-canvas-api.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [fetch-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/fetch-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | browser-connect-to-remote-hosts.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [permission-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/permission-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | browser-apis-device.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [network-information-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/network-information-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | browser-apis-device.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [network-information-api](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/toolbox-ii/network-information-api.md) | :white_check_mark: | :baby: introduction<br />:sparkles: new<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -201,10 +201,10 @@
  2. :white_check_mark: Modify the style or state of elements
  3. :white_check_mark: Create events handlers for events relating to Document elements
  4. :white_check_mark: Find elements in the DOM with Document methods
-#### :white_check_mark: Use modern Browser APIs to interact with the device
+#### :x: Use modern Browser APIs to interact with the device
  0. :white_check_mark: Use modern browser APIs to interact with device performance information, like battery level, memory usage, or storage availability
  1. :white_check_mark: Use modern browser APIs to interact with device location information, like location or accelerometer data
- 2. :white_check_mark: Use modern browser APIs to interact with device ports, such as serial or usb
+ 2. :x: Use modern browser APIs to interact with device ports, such as serial or usb
  3. :white_check_mark: Use other device APIs to take advantage of device capabilities
 #### :white_check_mark: Use built-in Browser APIs to control the browser
  0. :white_check_mark: Use the Geolocation API to determine a browser's physical location
