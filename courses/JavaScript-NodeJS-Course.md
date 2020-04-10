@@ -180,8 +180,8 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [styling-brackets](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/styling-brackets.md) | :white_check_mark: | :baby: introduction | identify-common-design-patterns.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 2 | [use-eslint](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/use-eslint.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [styling-brackets-1](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/styling-brackets-1.md) | :white_check_mark: | :baby: introduction | identify-common-design-patterns.7: 10 | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [styling-brackets-2](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/styling-brackets-2.md) | :white_check_mark: | :baby: introduction | identify-common-design-patterns.7: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 **Exercises**:
 
@@ -432,8 +432,8 @@
 32. [operational-vs-programmer-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/operational-vs-programmer-errors.md)
 33. [handling-operational-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-operational-errors.md)
 34. [handling-programmer-errors](https://github.com/enkidevs/curriculum/tree/master/javascript/node/operational-vs-programmer-errors/handling-programmer-errors.md)
-35. [styling-brackets](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/styling-brackets.md)
-36. [use-eslint](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/use-eslint.md)
+35. [styling-brackets-1](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/styling-brackets-1.md)
+36. [styling-brackets-2](https://github.com/enkidevs/curriculum/tree/master/javascript/node/code-style-recommendations/styling-brackets-2.md)
 37. [easy-way-to-deliver-html-pages-with-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/easy-way-to-deliver-html-pages-with-express.md)
 38. [response-object-additional-properties-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/response-object-additional-properties-in-express.md)
 39. [body-parser-in-express](https://github.com/enkidevs/curriculum/tree/master/javascript/node/express/body-parser-in-express.md)

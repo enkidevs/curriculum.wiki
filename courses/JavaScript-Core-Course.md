@@ -206,10 +206,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [string-replace](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/string-replace.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.3: 10<br />write-expressions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [multi-line-string-variables](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/multi-line-string-variables.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.3: 10<br />write-expressions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [string-replace](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/string-replace.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [multi-line-string-variables](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/multi-line-string-variables.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [most-efficient-way-to-build-html-strings](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/most-efficient-way-to-build-html-strings.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [using-test-with-regexp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/using-test-with-regexp.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | evaluate-expressions.3: 10<br />write-expressions.1: 10<br />standard-library.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 4 | [using-test-with-regexp](https://github.com/enkidevs/curriculum/tree/master/javascript/core/strings-ii/using-test-with-regexp.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -314,7 +314,7 @@
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [hoisting](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [hoisting-applies-only-to-variable-declarations-not-initializations](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting-applies-only-to-variable-declarations-not-initializations.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | functions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [hoisting-applies-only-to-variable-declarations-not-initializations](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/hoisting-applies-only-to-variable-declarations-not-initializations.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [no-block-scope](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/no-block-scope.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [scope-and-strict-mode](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/scope-and-strict-mode.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | functions.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 5 | [closures](https://github.com/enkidevs/curriculum/tree/master/javascript/core/scope/closures.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
@@ -464,7 +464,7 @@
  6. :white_check_mark: Functionally iterate over a data structure
 #### :x: Write Javascript Expressions
  0. :white_check_mark: Write simple expressions in JavaScript using each data type
- 1. :white_check_mark: Compose simple expressions into complex expressions
+ 1. :x: Compose simple expressions into complex expressions
  2. :x: Decompose complex expressions into simple expressions
 #### :x: Evaluate JavaScript Expressions
  0. :x: Accurately predict the return value of simple numeric JavaScript expressions
@@ -497,7 +497,7 @@
  7. :white_check_mark: Use variable scope to effectively constrain the memory use of a parameterized function
  8. :white_check_mark: Distinguish between function expressions and named functions
 #### :x: Use the standard library to perform common operations on data with JavaScript
- 0. :white_check_mark: Perform common string manipulation tasks
+ 0. :x: Perform common string manipulation tasks
  1. :white_check_mark: Perform math operations, use the Math built-in library
  2. :white_check_mark: Accurately perform type-casting operations
  3. :x: Use Console methods to output data
