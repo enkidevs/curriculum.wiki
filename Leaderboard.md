@@ -58,19 +58,19 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>1718</td>
-<td>541</td>
-<td>531</td>
-<td>20</td>
-<td>17</td>
+<td>3717</td>
+<td>1284</td>
+<td>1033</td>
+<td>21</td>
+<td>19</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>412</td>
-<td>92</td>
-<td>136</td>
-<td>22</td>
-<td>14</td>
+<td>453</td>
+<td>97</td>
+<td>141</td>
+<td>28</td>
+<td>18</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kirillongithub">kirillongithub</a></td>
@@ -82,11 +82,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>25</td>
-<td>6</td>
-<td>5</td>
+<td>47</td>
+<td>13</td>
+<td>8</td>
 <td>3</td>
-<td>1</td>
+<td>2</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -900,11 +900,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>118495</td>
-<td>43904</td>
-<td>29591</td>
-<td>206</td>
-<td>178</td>
+<td>120509</td>
+<td>44652</td>
+<td>30098</td>
+<td>207</td>
+<td>180</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -916,27 +916,27 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>67258</td>
-<td>26635</td>
-<td>11577</td>
-<td>456</td>
-<td>391</td>
+<td>67299</td>
+<td>26640</td>
+<td>11582</td>
+<td>462</td>
+<td>395</td>
 <td>:nerd_face:</td>
 </tr>
-<tr><th scope="row">6</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
+<tr><th scope="row">6</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>32259</td>
+<td>10920</td>
+<td>9810</td>
+<td>109</td>
+<td>100</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">7</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
 <td>32182</td>
 <td>13817</td>
 <td>4195</td>
 <td>98</td>
 <td>51</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">7</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>31508</td>
-<td>10675</td>
-<td>9579</td>
-<td>109</td>
-<td>94</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">8</th><td><a href="https://github.com/mathieudutour">mathieudutour</a></td>
@@ -1096,4 +1096,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 09 Apr 2020 10:01:53 GMT
+> :robot: Last generated at Fri, 10 Apr 2020 10:01:51 GMT
