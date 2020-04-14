@@ -1,14 +1,29 @@
 # Getting Started
 
-Hello! Welcome to Enki's open-source developer learning materials. These materials power the Enki ecosystem, and are the combined efforts of many developers worldwide. You can use these materials to teach or train developers, or you can use our system to view them as a curriculum.
+Hello! Welcome to Enki's open-source developer learning materials. These materials power the Enki ecosystem and are the combined efforts of many developers worldwide. You can use these materials to teach or train developers, or you can use our system to view them as a curriculum.
+
+## How to Write Content
+
+You can find general guidelines on how to approach writing content for the Enki App. Depending on the target audience and also being bound to a mobile presentation platform, writing content has its nuances. Check out the [[Content Writing Guidelines]] for more details.
 
 ## How the Curriculum is Organized
 
 First, take a look at the [[List of Topics]].
 
-Each Topic has a top-level folder in the repository. Under each of these Topics, you can find Subtopics or Courses (same thing). Each Course has [Standards](https://github.com/sagelabs/standards) (what's tracked, how we'd assess performance), and Workouts. Under each workout is some number of [[Insights|Insight Documentation]], [[Exercises||Exercise Documentation]], and Games. Each workout ideally has around 5 Insights, 5 Exercises, and 1 Game.
+Each Topic has a top-level folder in the repository. Under each of these Topics, you can find Subtopics or Courses (same thing) Workouts. Under each workout is some number of [[Insights|Insight Documentation]]. Each workout ideally has around 5 Insights.
 
-Standards are the skills you learn in each course or subtopic. [[Workouts|Workout Documentation]] are the individual batches of curriculum you do in a day.
+Here's a top-down view of the curriculum structure:
+
+Topic:
+- Course 1
+   - Workout 1
+      - Insight 1 
+      - Insight 2
+      - ...
+   - ...
+- Course 2
+- ...
+
 
 ## Writing open-source content
 
