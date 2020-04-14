@@ -2,7 +2,7 @@
 
 A Course (or subtopic) represents a specific area of content within a [[Topic|Topic Documentation]]. They are particularly useful when tackling broad topics (such as Java, Python etc.) where further subject-based vision makes sense.
 
-Every course is in a child-parent relationship with a topic. Hence, we place courses as folders **within a topic** to enforce this relationship.
+Every course is in a child-parent relationship with a topic. Hence, we place courses as folders **within a topic** to enforce this relationship. Similarly, we define course folders with a** human-readable slug**.
 
 A valid course folder is accompanied by its `README.md` - the manifest which defines all course-related metadata.
 
