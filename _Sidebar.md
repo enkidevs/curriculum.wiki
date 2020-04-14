@@ -13,7 +13,7 @@
 [[Contributor Examples|https://github.com/enkidevs/curriculum/wiki/Contribution-Examples]] 
 [[Contributor Leaderboard|Leaderboard]]  
 
-**Curriculum overview:  **
+**Curriculum overview:**
 [[Live Topics|List of Topics]]  
 [[Topics in Planning|Proposed Topics]]   
 
