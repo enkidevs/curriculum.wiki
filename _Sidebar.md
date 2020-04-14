@@ -1,5 +1,6 @@
 [[Home]]  
-[[Getting Started Guide]]  
+[[Getting Started Guide]]
+[[Content Writing Guidelines]] 
 
 Curriculum Format:  
 [[Insight Documentation]]  
