@@ -116,6 +116,17 @@ The following options are available for `resource-type`:
 |`article`| An article that discusses the _application_ of a subject (i.e. tutorial) | :page_facing_up: |
 |`discussion`| An online thread related to the subject (StackOverflow) | :speech_balloon: | 
 
+### Tags
+
+Tags specify what general area of content the insight belongs in, smaller than the course level. `functions` is a good example, `regex` is another.
+
+For example:
+
+```yaml
+tags:
+  strings
+```
+
 ## `Markdown`-based data
 
 ## **Title**
@@ -187,7 +198,7 @@ Print "hello world" to the console:
 ```
 
 ### Revision Question
-Revision questions are _assessment questions_. They are presented without the insight. Make sure they cover the same information as the practice question, and make sure it's not about trivia in the insight. They're used for placement tests, and to give points in a standard, and for other dynamic assessment. 
+Revision questions are _assessment questions_. They are presented without the insight. Make sure they cover the same information as the practice question, and make sure it's not about trivia in the insight. They're used for placement tests and for other dynamic assessment. 
 Try to make these questions require as much _critical thought_ as possible- the user should _figure something out_, not just be relied upon to recall details (unless the objective is to memorize the details). Don't include "remembering obscure terminal flags" in this kind of question, instead focus on what a person can be expected to recall before they've had their coffee.
 
 Revision questions are formatted like:
@@ -232,7 +243,7 @@ x++;
 ```
 
 
-## Experimental Fields
+## Custom Fields
 
 
 ### **Footnotes**
@@ -278,3 +289,63 @@ A **course** represents a more specific area of content. Every **course** folder
 
 
 --
+
+## Deprecated fields
+
+> ❗ note that these should not be used anymore; they are here just for reference
+
+### Standards
+
+A Topic's standards represent major concepts within the topic that the user should understand. These standards are broken down into more granular ideas as Objectives (See Standards Repo for a comprehensive list of standards). All content should have an associated standard.
+
+Standards are defined with the following syntax:
+
+<topic>.<standard>.<objective #>: <points value>
+
+This insight, Double and single quotes, is associated with the 2nd objective of the javascript-syntax standard in the js topic, so it will list js.javascript-syntax.2 as one of its standards.
+Points
+
+Points are a great way to weight content within a standard.
+
+As a general rule, Insights are worth 10 points, while more hands-on Exercises and other assessment are worth 1000 points.
+
+### **Levels**
+
+The **levels** field indicates the target audience of an insight, experience-wise.
+
+The levels currently available for an insight are:
+
+    - beginner
+    - basic
+    - medium
+    - advanced
+
+This allows different recipes of level combinations such as:
+
+- `beginner` - fit for people with little to no knowledge on the subject
+- `medium` , `advanced` - fit for both confident and experts
+- `beginner` , `basic` , `medium` , `advanced`  - will be seen by all users, regardless of their level
+
+
+### **Type**
+
+Because games are, fundamentally, insights as well, this field is used to differentiate the type of game.
+
+For **insights**, this field should be set to `normal`.
+
+This field should look like:
+
+```yaml
+type: normal
+```
+
+### **Notes**
+
+The notes field is the place where internal observations can be made on an insight.
+These are not shown to the user.
+
+Simply add:
+
+```yaml
+notes: 'here is my note'
+```
