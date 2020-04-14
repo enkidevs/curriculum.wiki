@@ -4,11 +4,9 @@ Proposed Topics
 
 | Topic        | Discussion        | Working Group Assembled  |
 | ------------ |:-----------------:| ------------------------:|
-| Android      | [[Android Topic]] | ✅                       |
+| Android      | [[Android Topic]] |                        |
 | C++      | [[C++ Topic]] |                        |
 | Angular      | [[Angular Topic]] |                        |
 | Security      | [[Security Topic]] |                        |
 | Machine Learning      | [[Machine Learning Topic]] |                        |
-| Blockchain      | [[Blockchain Topic]] |                 |
-| Devops | [[Devops Topic]] | ✅ |
-| NoSQL | [[NoSQL Topic]] |  |
+| Devops | [[Devops Topic]] |  |
