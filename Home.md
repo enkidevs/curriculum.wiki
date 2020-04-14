@@ -7,7 +7,7 @@ We have adopted the [Contributor Covenant](https://www.contributor-covenant.org/
 
 If you'd like to pioneer content development (eg, write about new stuff that isn't in the list of stubs), you can check out the [[Proposed Topics]] section to propose a topic. If you want to add a subtopic under an existing topic, check out that section's proposed subtopics list. There's a [[List of Topics]] here, with planning and discussion boards, instructional design resources, and links to work in progress.
 
-Read the [[Creating a Course Guide]] and the [[Writing Standards and Assessments]] guide when you're thinking about writing a whole course on this platform, and get in contact with the content team: 
+Check out the [[Content Writing Guidelines]] if you plan to make any kind of addition to the curriculum. Read the [[Creating a Course Guide]] when you're thinking about writing a whole course on this platform, and get in contact with the content team: 
 
 - andrei@enki.com
 - stefan.stojanovic@enki.com 
