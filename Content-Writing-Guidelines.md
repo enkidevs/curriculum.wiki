@@ -32,4 +32,4 @@ The general theme is: what content can create a lot of value for that topic/area
 - Ensure grammar is accurate.
 - Don't use slang, but be informal. Use words and phrasing as how you'd talk to a friendly colleague. Even experiment with playfulness where appropriate -- to make it more fun to read
 - Remove or rephrase paragraphs that are unnecessarily repeated. The content should flow correctly if you read from top to bottom
-- Avoid content - in particular text-heavy - which is not essential or that app users will gloss over. Remove it or move elsewhere (eg. into the Learn More links to an external link).
+- Avoid content - in particular, text-heavy - which is not essential or that app users will gloss over. Remove it or move elsewhere (eg. into the Learn More links to an external link).
