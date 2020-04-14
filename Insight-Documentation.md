@@ -22,22 +22,6 @@ The author is specified by the following line:
 author: catalin
 ```
 
-### **Footnotes**
-
-Footnotes are used to elaborate on some information that isn’t necessarily of interest to all users or necessarily relevant to the main topic of the insight but is still useful to indicate the source of the relevant information.
-
-Within Footnotes you can use any markdown.
-
-The Footnotes field looks like:
-
-```md
----
-## Footnotes
-
-[1:LSB]
-**LSB** in the `lsb_release` command stands for *Linux Standard Base* which is a joint project by
-```
-
 ### **Category**
 
 The category field is a mandatory field.
@@ -250,23 +234,22 @@ x++;
 
 ## Experimental Fields
 
-### **Standards**
 
-A Topic's [**standards**](https://github.com/sagelabs/standards/) represent major concepts within the topic that the user should understand. These standards are broken down into more granular ideas as **Objectives** (See [Standards Repo](https://github.com/sagelabs/standards/) for a comprehensive list of standards). All content should have an associated standard.
+### **Footnotes**
 
-Standards are defined with the following syntax:
+Footnotes are used to elaborate on some information that isn’t necessarily of interest to all users or necessarily relevant to the main topic of the insight but is still useful to indicate the source of the relevant information.
 
-`<topic>.<standard>.<objective #>: <points value>`
+Within Footnotes, you can use any markdown.
 
-This insight, [Double and single quotes](https://raw.githubusercontent.com/enkidevs/curriculum/f4beeefe8bfdf191d6498dc35d0815ed57fa12e5/javascript/core/syntax/double-and-single-quotes.md), is associated with the `2nd` objective of the `javascript-syntax` standard in the `js` topic, so it will list `js.javascript-syntax.2` as one of its standards. 
+The Footnotes field looks like:
 
-#### **Points**
+```md
+---
+## Footnotes
 
-Points are a great way to **weight content within a standard**. 
-
-As a general rule, **Insights** are worth **10 points**, while more hands-on **Exercises** and other assessment are worth **1000** points.
-
-## Deprecated fields
+[1:LSB]
+**LSB** in the `lsb_release` command stands for *Linux Standard Base* which is a joint project by
+```
 
 ## Location-based Metadata
 
@@ -282,58 +265,6 @@ In this GitHub repository, every directory in the first hierarchy level represen
 
 A **course** represents a more specific area of content. Every **course** folder is contained in a **topic** folder. Each topic in the [[List of Topics]] should have its courses listed.
 
-### **Levels**
-
-The **levels** field indicates the target audience of an insight, experience-wise.
-
-The levels currently available for an insight are:
-
-    - beginner
-    - basic
-    - medium
-    - advanced
-
-This allows different recipes of level combinations such as:
-
-- `beginner` - fit for people with little to no knowledge on the subject
-- `medium` , `advanced` - fit for both confident and experts
-- `beginner` , `basic` , `medium` , `advanced`  - will be seen by all users, regardless of their level
-
-We've deprecated this field in favor of a Standards based approach to quantifying experience. Level now corresponds roughly to Section.
-
-### **Type**
-
-Because games are fundamentally insights as well, this field is used to differentiate the type of game.
-
-For **insights**, this field should be set to `normal`.
-
-This field should look like:
-
-```yaml
-type: normal
-```
-
-### Tags
-
-Tags specify what general area of content the insight belongs in, smaller than the course level. `functions` is a good example, `regex` is another.
-
-For example:
-
-```yaml
-tags:
-  strings
-```
-
-### **Notes**
-
-The notes field is the place where internal observations can be made on an insight.
-These are not shown to the user.
-
-Simply add:
-
-```yaml
-notes: 'here is my note'
-```
 
 ## How we used to add images
 1. Images on Enki are supported only in SVG format
@@ -344,3 +275,6 @@ notes: 'here is my note'
 
 4. Paste the code displayed into your insight to insert your image.
 5. Preview the insight after submitting your pull request to check the image addition worked.
+
+
+--
