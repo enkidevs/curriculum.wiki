@@ -2,15 +2,18 @@
 [[Getting Started Guide]]
 [[Content Writing Guidelines]] 
 
-Curriculum Format:  
-[[Insight Documentation]]  
+**Curriculum Format:**
+[[Topic Documentation]
+[[Course Documentation]]
 [[Workout Documentation]]  
+[[Insight Documentation]]  
 
-Contributors:  
+
+**Contributor Resources:**
 [[Contributor Examples|https://github.com/enkidevs/curriculum/wiki/Contribution-Examples]] 
 [[Contributor Leaderboard|Leaderboard]]  
 
-Curriculum pages:  
+**Curriculum overview:  **
 [[Live Topics|List of Topics]]  
 [[Topics in Planning|Proposed Topics]]   
 
