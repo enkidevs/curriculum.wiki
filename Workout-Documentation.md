@@ -17,6 +17,20 @@ Examples:
 
 A workout called in `/javascript/core/javascript-functions` is a workout with the slug `javascript-functions` that is located in the JavaScript Core course, and a workout located in `/python/data-structures/python-functions` is a workout with the slug `python-functions` that is located in the Python Data Structures course.
 
+# Fields Definitions
+
+#### Name
+This field is shown in the app when the user begins the workout. It needs to be short- **less than 20 characters max**.
+
+#### Description
+This field is shown in the app when the user begins the workout. It can be a little longer, but should still remain under 100 characters.
+
+
+#### Insights
+This is the ordered list of Insights, referenced by their slug (the lowercase filename without the extension).
+
+
+
 # Workout Example
 
 A workout's README file looks like this:
@@ -33,17 +47,3 @@ insights:
   - custom-node-repl-server
   - bulk-write-in-node-with-cork
 ```
-
-# Fields Definitions
-
-#### Name
-This field is shown in the app when the user begins the workout. It needs to be short- **less than 20 characters max**.
-
-#### Description
-This field is shown in the app when the user begins the workout. It can be a little longer, but should still remain under 100 characters.
-
-
-#### Insights
-This is the ordered list of Insights, referenced by their slug (the lowercase filename without the extension).
-
-
