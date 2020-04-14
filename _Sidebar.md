@@ -3,7 +3,7 @@
 [[Content Writing Guidelines]] 
 
 **Curriculum Format:**
-[[Topic Documentation]
+[[Topic Documentation]]
 [[Course Documentation]]
 [[Workout Documentation]]  
 [[Insight Documentation]]  
