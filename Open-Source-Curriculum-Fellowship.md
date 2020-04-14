@@ -43,7 +43,7 @@ You will learn:
 
 ## To Apply
 
-Send an email to sherif@enki.com with your cover letter and a link to something like a resume (linkedin counts, just make sure it gives me a good idea of who you are and what you know how to do). 
+Send an email to catalin@enki.com with your cover letter and a link to something like a resume (linkedin counts, just make sure it gives me a good idea of who you are and what you know how to do). 
 
 ## The Application Process
 The first step is to file a Pull Request on an [open issue](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) and have it accepted, which will get you to the first interview. If you file a pull request that fully covers an objective, it will count as your interview project.
@@ -56,7 +56,7 @@ In the first interview, we'll talk over your background and what you'd be most i
 
 We'll create some educational objectives together, and you'll write some questions based on those objectives. From those questions, you'll create insights. **You'll be responsible for creating 1 Workout, consisting of 4-6 Insights, and one Game or Exercise**. 
 
-You will be expected to create a pull request to hold your workout as it's in progress. Draft work should be stored there, and may be commented on by the community. Get a few rounds of feedback from the community and lizTheDeveloper before you submit your work. While your workout is in progress, you are being evaluated on your working style, not your work itself. Curriculum is best written with mindshare, because it is about producing materials that transfer understanding, and you can't test the transfer of understanding alone. 
+You will be expected to create a pull request to hold your workout as it's in progress. Draft work should be stored there, and may be commented on by the community. Get a few rounds of feedback from the community and the internal contributors before you submit your work. While your workout is in progress, you are being evaluated on your working style, not your work itself. Curriculum is best written with mindshare, because it is about producing materials that transfer understanding, and you can't test the transfer of understanding alone. 
 
 Once you are finished, you'll receive a final review, where your finished workout will be evaluated and depending on the results of the evaluation, you'll either be given an offer to join the fellowship or you'll remain a community contributor. Fellowship members in good standing can continue for a second 3-month term or may be given a freelance rate to continue curriculum development.
 
