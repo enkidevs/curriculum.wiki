@@ -4,7 +4,7 @@ An **Insight** is a short article covering a small, well-defined objective. It f
 
 [Here is an example insight](https://github.com/enkidevs/curriculum/blob/master/linux/system-and-package-management/system-monitoring-ii/finding-open-files-with-lsof.md), [here's how it looks on Enki](https://app.enkipro.com/#/public/insight/5767a0cb47bdc6a758158cd8), and [here is a generator](https://github.com/enkidevs/generator-enki) that will help you create an insight.
 
-Similar to all other content types, in the curriculum folder structure, we create insights using slugs for their name. 
+Similar to all other content types, in the curriculum folder structure, we create insights using slugs for their name. **Slugs must be unique across the whole curriculum.**
 
 # Insight Metadata
 
