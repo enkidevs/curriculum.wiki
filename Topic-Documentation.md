@@ -16,7 +16,7 @@ One important caveat to keep in mind is that topics **must have only one CORE co
 This field is shown in the app together with any other more-granular content piece (e.g. Insights, Workouts). It needs to be short- **less than 20 characters max**.
 
 #### Description
-This field is shown in the app when the subscribes to new topics. It can be a little longer, but should still remain under 100 characters.
+This field is shown in the app when the user subscribes to new topics. It can be a little longer, but should still remain under 100 characters.
 
 #### Color
 This is the main colour of a topic and it helps to visually identify any content item in the application. The field must refer to a HEX colour.
