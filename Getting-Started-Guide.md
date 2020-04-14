@@ -10,7 +10,7 @@ You can find general guidelines on how to approach writing content for the Enki 
 
 First, take a look at the [[List of Topics]].
 
-Each Topic has a top-level folder in the repository. Under each of these Topics, you can find Subtopics or Courses (same thing) Workouts. Under each workout is some number of [[Insights|Insight Documentation]]. Each workout ideally has around 5 Insights.
+Each **Topic** has a top-level folder in the repository. Under each of these Topics, you can find Subtopics or **Courses** (same thing), each having its own [[Workouts|Workout Documentation]]. Under each workout is some number of [[Insights|Insight Documentation]]. Each workout ideally has around 5 Insights.
 
 Here's a top-down view of the curriculum structure:
 
