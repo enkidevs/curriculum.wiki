@@ -28,11 +28,7 @@
 | 1 | [customizing-bash-via-bashrc](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/customizing-bash-via-bashrc.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 2 | [what-are-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/what-are-environment-variables.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :white_check_mark: | :x: | :x: |
 | 3 | [understanding-the-path-environment-variable](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/understanding-the-path-environment-variable.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 4 | [manipulating-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
-| 5 | [manipulating-environment-variables-ii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables-ii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 6 | [manipulating-environment-variables-iii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables-iii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 7 | [manipulating-environment-variables-iv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables-iv.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 8 | [adding-directories-to-your-path](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/adding-directories-to-your-path.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [adding-directories-to-your-path](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/adding-directories-to-your-path.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -42,7 +38,26 @@
 
 :warning: There is no game in this workout.
 
-#### 2. [file-management](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/README.md)
+#### 2. [manipulating-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [manipulating-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
+| 2 | [manipulating-environment-variables-ii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables-ii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 3 | [manipulating-environment-variables-iii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables-iii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [manipulating-environment-variables-iv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables-iv.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 3. [file-management](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/README.md)
 
 **Insights**:
 
@@ -62,7 +77,7 @@
 
 :warning: There is no game in this workout.
 
-#### 3. [file-permissions](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/README.md)
+#### 4. [file-permissions](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/README.md)
 
 **Insights**:
 
@@ -81,7 +96,7 @@
 |:--:|:--:|:--:|:--:|:--:|
 | [sudo-fu](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-permissions/sudo-fu.md) | tetris | :muscle: workout | :x: | :x: |
 
-#### 4. [file-management-tips](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/README.md)
+#### 5. [file-management-tips](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips/README.md)
 
 **Insights**:
 
@@ -101,7 +116,7 @@
 
 :warning: There is no game in this workout.
 
-#### 5. [shell](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/README.md)
+#### 6. [shell](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/shell/README.md)
 
 **Insights**:
 
@@ -121,7 +136,7 @@
 
 :warning: There is no game in this workout.
 
-#### 6. [pipelines](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/README.md)
+#### 7. [pipelines](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipelines/README.md)
 
 **Insights**:
 
@@ -142,7 +157,7 @@
 
 :warning: There is no game in this workout.
 
-#### 7. [user-management](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/README.md)
+#### 8. [user-management](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management/README.md)
 
 **Insights**:
 
@@ -162,7 +177,7 @@
 
 :warning: There is no game in this workout.
 
-#### 8. [user-permissions](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/README.md)
+#### 9. [user-permissions](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-permissions/README.md)
 
 **Insights**:
 
@@ -182,7 +197,7 @@
 
 :warning: There is no game in this workout.
 
-#### 9. [terminal-power-user-tips](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/README.md)
+#### 10. [terminal-power-user-tips](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-power-user-tips/README.md)
 
 **Insights**:
 
@@ -202,7 +217,7 @@
 
 :warning: There is no game in this workout.
 
-#### 10. [conditions](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/README.md)
+#### 11. [conditions](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/conditions/README.md)
 
 **Insights**:
 
@@ -222,7 +237,7 @@
 
 :warning: There is no game in this workout.
 
-#### 11. [file-management-tips-ii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/README.md)
+#### 12. [file-management-tips-ii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management-tips-ii/README.md)
 
 **Insights**:
 
@@ -242,7 +257,7 @@
 
 :warning: There is no game in this workout.
 
-#### 12. [default-permissions](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/README.md)
+#### 13. [default-permissions](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/default-permissions/README.md)
 
 **Insights**:
 
@@ -262,7 +277,7 @@
 
 :warning: There is no game in this workout.
 
-#### 13. [super-users-and-root](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/README.md)
+#### 14. [super-users-and-root](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/README.md)
 
 **Insights**:
 
@@ -284,7 +299,7 @@
 |:--:|:--:|:--:|:--:|:--:|
 | [know-your-rights](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/super-users-and-root/know-your-rights.md) | fillTheGap | :muscle: workout | :x: | :x: |
 
-#### 14. [terminal-history](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/README.md)
+#### 15. [terminal-history](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/terminal-history/README.md)
 
 **Insights**:
 
@@ -304,7 +319,7 @@
 
 :warning: There is no game in this workout.
 
-#### 15. [pipeline-tools](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/README.md)
+#### 16. [pipeline-tools](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/pipeline-tools/README.md)
 
 **Insights**:
 
@@ -324,7 +339,7 @@
 
 :warning: There is no game in this workout.
 
-#### 16. [user-management-utilities](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/README.md)
+#### 17. [user-management-utilities](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/user-management-utilities/README.md)
 
 **Insights**:
 
@@ -417,11 +432,11 @@
 1. [customizing-bash-via-bashrc](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/customizing-bash-via-bashrc.md)
 2. [what-are-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/what-are-environment-variables.md)
 3. [understanding-the-path-environment-variable](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/understanding-the-path-environment-variable.md)
-4. [manipulating-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables.md)
-5. [manipulating-environment-variables-ii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables-ii.md)
-6. [manipulating-environment-variables-iii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables-iii.md)
-7. [manipulating-environment-variables-iv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables-iv.md)
-8. [adding-directories-to-your-path](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/adding-directories-to-your-path.md)
+4. [adding-directories-to-your-path](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/adding-directories-to-your-path.md)
+5. [manipulating-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables.md)
+6. [manipulating-environment-variables-ii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables-ii.md)
+7. [manipulating-environment-variables-iii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables-iii.md)
+8. [manipulating-environment-variables-iv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables-iv.md)
 9. [the-directory-tree](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/the-directory-tree.md)
 10. [matching-multiple-files-with-wildcards](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/matching-multiple-files-with-wildcards.md)
 11. [using-which-to-find-executables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-which-to-find-executables.md)
@@ -477,11 +492,11 @@
 1. [customizing-bash-via-bashrc](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/customizing-bash-via-bashrc.md)
 2. [what-are-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/what-are-environment-variables.md)
 3. [understanding-the-path-environment-variable](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/understanding-the-path-environment-variable.md)
-4. [manipulating-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables.md)
-5. [manipulating-environment-variables-ii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables-ii.md)
-6. [manipulating-environment-variables-iii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables-iii.md)
-7. [manipulating-environment-variables-iv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/manipulating-environment-variables-iv.md)
-8. [adding-directories-to-your-path](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/adding-directories-to-your-path.md)
+4. [adding-directories-to-your-path](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/bash-environment/adding-directories-to-your-path.md)
+5. [manipulating-environment-variables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables.md)
+6. [manipulating-environment-variables-ii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables-ii.md)
+7. [manipulating-environment-variables-iii](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables-iii.md)
+8. [manipulating-environment-variables-iv](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/manipulating-environment-variables/manipulating-environment-variables-iv.md)
 9. [the-directory-tree](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/the-directory-tree.md)
 10. [matching-multiple-files-with-wildcards](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/matching-multiple-files-with-wildcards.md)
 11. [using-which-to-find-executables](https://github.com/enkidevs/curriculum/tree/master/linux/user-and-file-management/file-management/using-which-to-find-executables.md)

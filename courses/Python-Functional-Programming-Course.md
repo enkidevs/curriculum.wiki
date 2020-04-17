@@ -167,8 +167,9 @@
 | 2 | [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :x: | :x: | :x: |
 | 4 | [why-types-have-immutability-ii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability-ii.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 5 | [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 6 | [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [avoiding-identity-mutation](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/avoiding-identity-mutation.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 6 | [atomicity-of-failure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/atomicity-of-failure.md) | :white_check_mark: | :muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 7 | [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md) | :white_check_mark: | :muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -325,12 +326,13 @@
 20. [functools-wraps](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/decorators/functools-wraps.md)
 21. [recursive-generator](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/recursive-generator.md)
 22. [generator-of-generators](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/generators/generator-of-generators.md)
-23. [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md)
-24. [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md)
-25. [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md)
-26. [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md)
-27. [the-itertools-module-ii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module-ii.md)
-28. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
+23. [avoiding-identity-mutation](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/avoiding-identity-mutation.md)
+24. [atomicity-of-failure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/atomicity-of-failure.md)
+25. [immutability-gotchas](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/immutability-gotchas.md)
+26. [the-iteration-protocol](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-iteration-protocol.md)
+27. [the-itertools-module](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module.md)
+28. [the-itertools-module-ii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/the-itertools-module-ii.md)
+29. [iterators-applications](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/iterators/iterators-applications.md)
 
 
 **Exercises**:
@@ -404,7 +406,8 @@
 9. [distinguish-the-mutability-of-common-types](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/distinguish-the-mutability-of-common-types.md)
 10. [why-types-have-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability.md)
 11. [why-types-have-immutability-ii](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/why-types-have-immutability-ii.md)
-12. [more-benefits-of-immutability](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/more-benefits-of-immutability.md)
+12. [avoiding-identity-mutation](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/avoiding-identity-mutation.md)
+13. [atomicity-of-failure](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/immutability/atomicity-of-failure.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in functional-programming.

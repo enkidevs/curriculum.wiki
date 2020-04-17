@@ -386,11 +386,6 @@
 | 4 | [sub-and-superscript-sub-and-sup](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/sub-and-superscript-sub-and-sup.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 5 | [editing-s-del-ins](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/editing-s-del-ins.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 6 | [editing-u-mark](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/editing-u-mark.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 7 | [intro-abbr](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/intro-abbr.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 8 | [intro-dfn](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/intro-dfn.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 9 | [small](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/small.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 10 | [intro-time](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/intro-time.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 11 | [intro-wbr](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/intro-wbr.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -402,14 +397,35 @@
 | 4 | [html-multi-element-2-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/html-multi-element-2-codepen-exercise.md) | codepen | :baby: introduction | :x: | :x: |
 | 5 | [html-sup-sub-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/html-sup-sub-codepen-exercise.md) | codepen | :baby: introduction | :x: | :x: |
 | 6 | [html-u-mark-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/html-u-mark-codepen-exercise.md) | codepen | :baby: introduction | :x: | :x: |
-| 7 | [html-dfn-abbr-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/html-dfn-abbr-codepen-exercise.md) | codepen | :baby: introduction | :x: | :x: |
-| 8 | [html-multi-element-3-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/html-multi-element-3-codepen-exercise.md) | codepen | :baby: introduction | :x: | :x: |
 
 **Game**:
 
 :warning: There is no game in this workout.
 
-#### 17. [forms-iii](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/README.md)
+#### 17. [formatting-text-elements-ii](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [intro-abbr](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/intro-abbr.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [intro-dfn](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/intro-dfn.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [small](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/small.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4 | [intro-time](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/intro-time.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 5 | [intro-wbr](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/intro-wbr.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+
+**Exercises**:
+
+| no | name | type | aspects | standards | done |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| 1 | [html-dfn-abbr-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/html-dfn-abbr-codepen-exercise.md) | codepen | :baby: introduction | :x: | :x: |
+| 2 | [html-multi-element-3-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/html-multi-element-3-codepen-exercise.md) | codepen | :baby: introduction | :x: | :x: |
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 18. [forms-iii](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/README.md)
 
 **Insights**:
 
@@ -434,7 +450,7 @@
 
 :warning: There is no game in this workout.
 
-#### 18. [forms-iv](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/README.md)
+#### 19. [forms-iv](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/README.md)
 
 **Insights**:
 
@@ -457,7 +473,7 @@
 
 :warning: There is no game in this workout.
 
-#### 19. [forms-v](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/README.md)
+#### 20. [forms-v](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/README.md)
 
 **Insights**:
 
@@ -479,7 +495,7 @@
 
 :warning: There is no game in this workout.
 
-#### 20. [semantic-sections](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/README.md)
+#### 21. [semantic-sections](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/README.md)
 
 **Insights**:
 
@@ -503,7 +519,7 @@
 
 :warning: There is no game in this workout.
 
-#### 21. [citation-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/README.md)
+#### 22. [citation-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/README.md)
 
 **Insights**:
 
@@ -524,7 +540,7 @@
 
 :warning: There is no game in this workout.
 
-#### 22. [computer-code](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/README.md)
+#### 23. [computer-code](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/README.md)
 
 **Insights**:
 
@@ -546,7 +562,7 @@
 
 :warning: There is no game in this workout.
 
-#### 23. [best-practices](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/README.md)
+#### 24. [best-practices](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/README.md)
 
 **Insights**:
 
@@ -568,7 +584,7 @@
 
 :warning: There is no game in this workout.
 
-#### 24. [html-entities](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/README.md)
+#### 25. [html-entities](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/README.md)
 
 **Insights**:
 
@@ -587,7 +603,7 @@
 
 :warning: There is no game in this workout.
 
-#### 25. [html-versions](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/README.md)
+#### 26. [html-versions](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/README.md)
 
 **Insights**:
 
@@ -758,11 +774,11 @@
 84. [sub-and-superscript-sub-and-sup](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/sub-and-superscript-sub-and-sup.md)
 85. [editing-s-del-ins](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/editing-s-del-ins.md)
 86. [editing-u-mark](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/editing-u-mark.md)
-87. [intro-abbr](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/intro-abbr.md)
-88. [intro-dfn](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/intro-dfn.md)
-89. [small](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/small.md)
-90. [intro-time](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/intro-time.md)
-91. [intro-wbr](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/intro-wbr.md)
+87. [intro-abbr](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/intro-abbr.md)
+88. [intro-dfn](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/intro-dfn.md)
+89. [small](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/small.md)
+90. [intro-time](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/intro-time.md)
+91. [intro-wbr](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/intro-wbr.md)
 92. [placeholder](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/placeholder.md)
 93. [range](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/range.md)
 94. [intro-step](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/intro-step.md)
@@ -845,8 +861,8 @@
 36. [html-multi-element-2-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/html-multi-element-2-codepen-exercise.md)
 37. [html-sup-sub-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/html-sup-sub-codepen-exercise.md)
 38. [html-u-mark-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/html-u-mark-codepen-exercise.md)
-39. [html-dfn-abbr-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/html-dfn-abbr-codepen-exercise.md)
-40. [html-multi-element-3-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/html-multi-element-3-codepen-exercise.md)
+39. [html-dfn-abbr-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/html-dfn-abbr-codepen-exercise.md)
+40. [html-multi-element-3-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/html-multi-element-3-codepen-exercise.md)
 41. [html-create-password-pattern-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/html-create-password-pattern-codepen-exercise.md)
 42. [html-create-new-account-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/html-create-new-account-codepen-exercise.md)
 43. [html-create-account-codepen-exercise](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/html-create-account-codepen-exercise.md)

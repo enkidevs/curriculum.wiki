@@ -76,25 +76,41 @@
 | 2 | [indentation-and-commenting](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/indentation-and-commenting.md) | :white_check_mark: | :baby: introduction | identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [boolean-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/boolean-operators.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/chain-comparison-operators.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| 5 | [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-in-operator.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 6 | [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-is-operator.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 7 | [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-not-operator.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 **Exercises**:
 
 | no | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | 1 | [py-practice-else-if](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-else-if.md) | website | :baby: introduction | native-types-operations.0: 1000<br />control-structures.1: 1000 | :white_check_mark: |
-| 2 | [py-practice-in-not](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-in-not.md) | website | :baby: introduction | native-types-operations.0: 1000<br />native-types-operations.1: 1000<br />native-types-operations.4: 1000 | :white_check_mark: |
-| 3 | [py-practice-control-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-control-structures.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.2: 2000<br />control-structures.3: 3000<br />control-structures.4: 5000 | :white_check_mark: |
-| 4 | [py-practice-flow-control](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-flow-control.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.2: 2000<br />control-structures.4: 5000 | :white_check_mark: |
-| 5 | [py-practice-flow-control-sudoku](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-flow-control-sudoku.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.3: 3000<br />control-structures.4: 5000 | :white_check_mark: |
 
 **Game**:
 
 :warning: There is no game in this workout.
 
-#### 4. [fundamental-data-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/README.md)
+#### 4. [control-structures-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-in-operator.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 2 | [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-is-operator.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-not-operator.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+
+**Exercises**:
+
+| no | name | type | aspects | standards | done |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| 1 | [py-practice-in-not](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-in-not.md) | website | :baby: introduction | native-types-operations.0: 1000<br />native-types-operations.1: 1000<br />native-types-operations.4: 1000 | :white_check_mark: |
+| 2 | [py-practice-control-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-control-structures.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.2: 2000<br />control-structures.3: 3000<br />control-structures.4: 5000 | :white_check_mark: |
+| 3 | [py-practice-flow-control](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-flow-control.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.2: 2000<br />control-structures.4: 5000 | :white_check_mark: |
+| 4 | [py-practice-flow-control-sudoku](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-flow-control-sudoku.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.3: 3000<br />control-structures.4: 5000 | :white_check_mark: |
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 5. [fundamental-data-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/README.md)
 
 **Insights**:
 
@@ -118,7 +134,7 @@
 
 :warning: There is no game in this workout.
 
-#### 5. [fundamental-data-structures-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/README.md)
+#### 6. [fundamental-data-structures-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/README.md)
 
 **Insights**:
 
@@ -139,7 +155,7 @@
 
 :warning: There is no game in this workout.
 
-#### 6. [looping](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/README.md)
+#### 7. [looping](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/README.md)
 
 **Insights**:
 
@@ -164,7 +180,7 @@
 
 :warning: There is no game in this workout.
 
-#### 7. [functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/README.md)
+#### 8. [functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/README.md)
 
 **Insights**:
 
@@ -191,7 +207,7 @@
 
 :warning: There is no game in this workout.
 
-#### 8. [tips](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/README.md)
+#### 9. [tips](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/README.md)
 
 **Insights**:
 
@@ -210,7 +226,7 @@
 
 :warning: There is no game in this workout.
 
-#### 9. [intro-to-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/README.md)
+#### 10. [intro-to-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/README.md)
 
 **Insights**:
 
@@ -234,7 +250,7 @@
 
 :warning: There is no game in this workout.
 
-#### 10. [basic-file-manipulation](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/README.md)
+#### 11. [basic-file-manipulation](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/README.md)
 
 **Insights**:
 
@@ -257,7 +273,7 @@
 
 :warning: There is no game in this workout.
 
-#### 11. [playing-with-time](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/README.md)
+#### 12. [playing-with-time](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/README.md)
 
 **Insights**:
 
@@ -277,7 +293,7 @@
 
 :warning: There is no game in this workout.
 
-#### 12. [working-with-strings](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/README.md)
+#### 13. [working-with-strings](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/README.md)
 
 **Insights**:
 
@@ -299,7 +315,7 @@
 
 :warning: There is no game in this workout.
 
-#### 13. [classes-i](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/README.md)
+#### 14. [classes-i](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/README.md)
 
 **Insights**:
 
@@ -322,7 +338,7 @@
 
 :warning: There is no game in this workout.
 
-#### 14. [classes-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/README.md)
+#### 15. [classes-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/README.md)
 
 **Insights**:
 
@@ -341,7 +357,7 @@
 
 :warning: There is no game in this workout.
 
-#### 15. [utilities-i](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/README.md)
+#### 16. [utilities-i](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/README.md)
 
 **Insights**:
 
@@ -360,7 +376,7 @@
 
 :warning: There is no game in this workout.
 
-#### 16. [is-your-python-healthy](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/README.md)
+#### 17. [is-your-python-healthy](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/README.md)
 
 **Insights**:
 
@@ -383,7 +399,7 @@
 
 :warning: There is no game in this workout.
 
-#### 17. [testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/README.md)
+#### 18. [testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/README.md)
 
 **Insights**:
 
@@ -403,7 +419,7 @@
 
 :warning: There is no game in this workout.
 
-#### 18. [math-recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/README.md)
+#### 19. [math-recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/README.md)
 
 **Insights**:
 
@@ -426,7 +442,7 @@
 
 :warning: There is no game in this workout.
 
-#### 19. [string-recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/README.md)
+#### 20. [string-recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/README.md)
 
 **Insights**:
 
@@ -450,7 +466,7 @@
 
 :warning: There is no game in this workout.
 
-#### 20. [more-on-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/README.md)
+#### 21. [more-on-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/README.md)
 
 **Insights**:
 
@@ -471,7 +487,7 @@
 
 :warning: There is no game in this workout.
 
-#### 21. [more-on-sets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/README.md)
+#### 22. [more-on-sets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/README.md)
 
 **Insights**:
 
@@ -491,7 +507,7 @@
 
 :warning: There is no game in this workout.
 
-#### 22. [more-on-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/README.md)
+#### 23. [more-on-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/README.md)
 
 **Insights**:
 
@@ -510,7 +526,7 @@
 
 :warning: There is no game in this workout.
 
-#### 23. [recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/README.md)
+#### 24. [recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/README.md)
 
 **Insights**:
 
@@ -531,7 +547,7 @@
 
 :warning: There is no game in this workout.
 
-#### 24. [deep-into-collections](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/README.md)
+#### 25. [deep-into-collections](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/README.md)
 
 **Insights**:
 
@@ -551,7 +567,7 @@
 
 :warning: There is no game in this workout.
 
-#### 25. [advanced-queues](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/README.md)
+#### 26. [advanced-queues](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/README.md)
 
 **Insights**:
 
@@ -573,7 +589,7 @@
 
 :warning: There is no game in this workout.
 
-#### 26. [classes-iii](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/README.md)
+#### 27. [classes-iii](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/README.md)
 
 **Insights**:
 
@@ -594,7 +610,7 @@
 
 :warning: There is no game in this workout.
 
-#### 27. [bits-bytes-hexadecimals](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/README.md)
+#### 28. [bits-bytes-hexadecimals](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/README.md)
 
 **Insights**:
 
@@ -616,7 +632,7 @@
 
 :warning: There is no game in this workout.
 
-#### 28. [memory-allocation](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/README.md)
+#### 29. [memory-allocation](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/README.md)
 
 **Insights**:
 
@@ -636,7 +652,7 @@
 
 :warning: There is no game in this workout.
 
-#### 29. [advanced-referencing](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/README.md)
+#### 30. [advanced-referencing](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/README.md)
 
 **Insights**:
 
@@ -656,7 +672,7 @@
 
 :warning: There is no game in this workout.
 
-#### 30. [utilities-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/README.md)
+#### 31. [utilities-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/README.md)
 
 **Insights**:
 
@@ -816,9 +832,9 @@
 12. [indentation-and-commenting](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/indentation-and-commenting.md)
 13. [boolean-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/boolean-operators.md)
 14. [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/chain-comparison-operators.md)
-15. [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-in-operator.md)
-16. [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-is-operator.md)
-17. [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/the-not-operator.md)
+15. [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-in-operator.md)
+16. [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-is-operator.md)
+17. [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-not-operator.md)
 18. [variables-and-types](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/variables-and-types.md)
 19. [the-fundamental-tuples](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/the-fundamental-tuples.md)
 20. [lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/lists.md)
@@ -934,10 +950,10 @@
 3. [py-practice-data-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/py-practice-data-operations.md)
 4. [py-practice-string-manip](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/py-practice-string-manip.md)
 5. [py-practice-else-if](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-else-if.md)
-6. [py-practice-in-not](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-in-not.md)
-7. [py-practice-control-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-control-structures.md)
-8. [py-practice-flow-control](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-flow-control.md)
-9. [py-practice-flow-control-sudoku](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-flow-control-sudoku.md)
+6. [py-practice-in-not](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-in-not.md)
+7. [py-practice-control-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-control-structures.md)
+8. [py-practice-flow-control](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-flow-control.md)
+9. [py-practice-flow-control-sudoku](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-flow-control-sudoku.md)
 10. [py-practice-control-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-control-structure.md)
 11. [py-practice-control-structures2](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-control-structures2.md)
 12. [py-practice-mapping](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-mapping.md)
