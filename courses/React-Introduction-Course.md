@@ -47,10 +47,6 @@
 | 1 | [react-the-react-element](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-the-react-element.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [react-the-react-component](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-the-react-component.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [react-using-react-components](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-using-react-components.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 4 | [react-what-are-props](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-what-are-props.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [react-what-is-state](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-what-is-state.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 6 | [react-function-components](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-function-components.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 7 | [react-data-flow-in-react](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-data-flow-in-react.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -60,7 +56,26 @@
 
 :warning: There is no game in this workout.
 
-#### 3. [basics-i](https://github.com/enkidevs/curriculum/tree/master/react/introduction/basics-i/README.md)
+#### 3. [fundamentals-ii](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals-ii/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [react-what-are-props](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals-ii/react-what-are-props.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [react-what-is-state](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals-ii/react-what-is-state.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [react-function-components](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals-ii/react-function-components.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [react-data-flow-in-react](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals-ii/react-data-flow-in-react.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 4. [basics-i](https://github.com/enkidevs/curriculum/tree/master/react/introduction/basics-i/README.md)
 
 **Insights**:
 
@@ -80,7 +95,7 @@
 
 :warning: There is no game in this workout.
 
-#### 4. [basics-ii](https://github.com/enkidevs/curriculum/tree/master/react/introduction/basics-ii/README.md)
+#### 5. [basics-ii](https://github.com/enkidevs/curriculum/tree/master/react/introduction/basics-ii/README.md)
 
 **Insights**:
 
@@ -100,7 +115,7 @@
 
 :warning: There is no game in this workout.
 
-#### 5. [introduction-to-hooks](https://github.com/enkidevs/curriculum/tree/master/react/introduction/introduction-to-hooks/README.md)
+#### 6. [introduction-to-hooks](https://github.com/enkidevs/curriculum/tree/master/react/introduction/introduction-to-hooks/README.md)
 
 **Insights**:
 
@@ -141,10 +156,10 @@
 6. [react-the-react-element](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-the-react-element.md)
 7. [react-the-react-component](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-the-react-component.md)
 8. [react-using-react-components](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-using-react-components.md)
-9. [react-what-are-props](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-what-are-props.md)
-10. [react-what-is-state](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-what-is-state.md)
-11. [react-function-components](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-function-components.md)
-12. [react-data-flow-in-react](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-data-flow-in-react.md)
+9. [react-what-are-props](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals-ii/react-what-are-props.md)
+10. [react-what-is-state](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals-ii/react-what-is-state.md)
+11. [react-function-components](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals-ii/react-function-components.md)
+12. [react-data-flow-in-react](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals-ii/react-data-flow-in-react.md)
 13. [react-the-component-lifecycle](https://github.com/enkidevs/curriculum/tree/master/react/introduction/basics-i/react-the-component-lifecycle.md)
 14. [react-component-lifecycle-methods](https://github.com/enkidevs/curriculum/tree/master/react/introduction/basics-i/react-component-lifecycle-methods.md)
 15. [react-rendering-multiple-components](https://github.com/enkidevs/curriculum/tree/master/react/introduction/basics-i/react-rendering-multiple-components.md)
@@ -171,7 +186,7 @@
 > Prerequisite knowledge consisting of 2 or more  :baby:/:muscle: workouts
 
 **Insights**:
-1. [react-function-components](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals/react-function-components.md)
+1. [react-function-components](https://github.com/enkidevs/curriculum/tree/master/react/introduction/fundamentals-ii/react-function-components.md)
 2. [react-forms-in-react](https://github.com/enkidevs/curriculum/tree/master/react/introduction/basics-i/react-forms-in-react.md)
 3. [react-event-handling-in-react](https://github.com/enkidevs/curriculum/tree/master/react/introduction/basics-i/react-event-handling-in-react.md)
 4. [react-the-ref-callback-attribute](https://github.com/enkidevs/curriculum/tree/master/react/introduction/basics-ii/react-the-ref-callback-attribute.md)
