@@ -66,10 +66,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>9351</td>
+<td>9362</td>
 <td>3034</td>
 <td>3094</td>
-<td>34</td>
+<td>45</td>
 <td>31</td>
 <td>:nerd_face:</td>
 </tr>
@@ -924,10 +924,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>76197</td>
+<td>76208</td>
 <td>29577</td>
 <td>14535</td>
-<td>468</td>
+<td>479</td>
 <td>408</td>
 <td>:nerd_face:</td>
 </tr>
@@ -1112,4 +1112,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sun, 19 Apr 2020 10:01:47 GMT
+> :robot: Last generated at Mon, 20 Apr 2020 10:01:57 GMT
