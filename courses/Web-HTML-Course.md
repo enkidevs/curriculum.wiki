@@ -161,9 +161,6 @@
 | 2 | [link-relative-paths](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-relative-paths.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 3 | [link-absolute-paths](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-absolute-paths.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 4 | [link-target](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-target.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 5 | [image-link](https://github.com/enkidevs/curriculum/tree/master/web/html/links/image-link.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 6 | [image-mailto](https://github.com/enkidevs/curriculum/tree/master/web/html/links/image-mailto.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 7 | [link-download](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-download.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -173,7 +170,25 @@
 
 :warning: There is no game in this workout.
 
-#### 8. [lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/README.md)
+#### 8. [links-ii](https://github.com/enkidevs/curriculum/tree/master/web/html/links-ii/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [image-link](https://github.com/enkidevs/curriculum/tree/master/web/html/links-ii/image-link.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [image-mailto](https://github.com/enkidevs/curriculum/tree/master/web/html/links-ii/image-mailto.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 3 | [link-download](https://github.com/enkidevs/curriculum/tree/master/web/html/links-ii/link-download.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 9. [lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/README.md)
 
 **Insights**:
 
@@ -198,7 +213,7 @@
 
 :warning: There is no game in this workout.
 
-#### 9. [media](https://github.com/enkidevs/curriculum/tree/master/web/html/media/README.md)
+#### 10. [media](https://github.com/enkidevs/curriculum/tree/master/web/html/media/README.md)
 
 **Insights**:
 
@@ -222,7 +237,7 @@
 
 :warning: There is no game in this workout.
 
-#### 10. [forms](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/README.md)
+#### 11. [forms](https://github.com/enkidevs/curriculum/tree/master/web/html/forms/README.md)
 
 **Insights**:
 
@@ -245,7 +260,7 @@
 
 :warning: There is no game in this workout.
 
-#### 11. [forms-ii](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/README.md)
+#### 12. [forms-ii](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-ii/README.md)
 
 **Insights**:
 
@@ -271,7 +286,7 @@
 
 :warning: There is no game in this workout.
 
-#### 12. [tables](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/README.md)
+#### 13. [tables](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/README.md)
 
 **Insights**:
 
@@ -298,7 +313,7 @@
 |:--:|:--:|:--:|:--:|:--:|
 | [table-it](https://github.com/enkidevs/curriculum/tree/master/web/html/tables/table-it.md) | tetris | :muscle: workout<br />:squid: deep | :x: | :x: |
 
-#### 13. [meta-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/README.md)
+#### 14. [meta-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/meta-elements/README.md)
 
 **Insights**:
 
@@ -320,7 +335,7 @@
 
 :warning: There is no game in this workout.
 
-#### 14. [sectioning-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/README.md)
+#### 15. [sectioning-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/sectioning-elements/README.md)
 
 **Insights**:
 
@@ -345,7 +360,7 @@
 
 :warning: There is no game in this workout.
 
-#### 15. [formatting-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/README.md)
+#### 16. [formatting-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-elements/README.md)
 
 **Insights**:
 
@@ -367,7 +382,7 @@
 
 :warning: There is no game in this workout.
 
-#### 16. [meter-and-progress](https://github.com/enkidevs/curriculum/tree/master/web/html/meter-and-progress/README.md)
+#### 17. [meter-and-progress](https://github.com/enkidevs/curriculum/tree/master/web/html/meter-and-progress/README.md)
 
 **Insights**:
 
@@ -389,7 +404,7 @@
 
 :warning: There is no game in this workout.
 
-#### 17. [formatting-text-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/README.md)
+#### 18. [formatting-text-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements/README.md)
 
 **Insights**:
 
@@ -417,7 +432,7 @@
 
 :warning: There is no game in this workout.
 
-#### 18. [formatting-text-elements-ii](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/README.md)
+#### 19. [formatting-text-elements-ii](https://github.com/enkidevs/curriculum/tree/master/web/html/formatting-text-elements-ii/README.md)
 
 **Insights**:
 
@@ -440,7 +455,7 @@
 
 :warning: There is no game in this workout.
 
-#### 19. [forms-iii](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/README.md)
+#### 20. [forms-iii](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iii/README.md)
 
 **Insights**:
 
@@ -465,7 +480,7 @@
 
 :warning: There is no game in this workout.
 
-#### 20. [forms-iv](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/README.md)
+#### 21. [forms-iv](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-iv/README.md)
 
 **Insights**:
 
@@ -488,7 +503,7 @@
 
 :warning: There is no game in this workout.
 
-#### 21. [forms-v](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/README.md)
+#### 22. [forms-v](https://github.com/enkidevs/curriculum/tree/master/web/html/forms-v/README.md)
 
 **Insights**:
 
@@ -510,7 +525,7 @@
 
 :warning: There is no game in this workout.
 
-#### 22. [semantic-sections](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/README.md)
+#### 23. [semantic-sections](https://github.com/enkidevs/curriculum/tree/master/web/html/semantic-sections/README.md)
 
 **Insights**:
 
@@ -534,7 +549,7 @@
 
 :warning: There is no game in this workout.
 
-#### 23. [citation-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/README.md)
+#### 24. [citation-elements](https://github.com/enkidevs/curriculum/tree/master/web/html/citation-elements/README.md)
 
 **Insights**:
 
@@ -555,7 +570,7 @@
 
 :warning: There is no game in this workout.
 
-#### 24. [computer-code](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/README.md)
+#### 25. [computer-code](https://github.com/enkidevs/curriculum/tree/master/web/html/computer-code/README.md)
 
 **Insights**:
 
@@ -577,7 +592,7 @@
 
 :warning: There is no game in this workout.
 
-#### 25. [best-practices](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/README.md)
+#### 26. [best-practices](https://github.com/enkidevs/curriculum/tree/master/web/html/best-practices/README.md)
 
 **Insights**:
 
@@ -599,7 +614,7 @@
 
 :warning: There is no game in this workout.
 
-#### 26. [html-entities](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/README.md)
+#### 27. [html-entities](https://github.com/enkidevs/curriculum/tree/master/web/html/html-entities/README.md)
 
 **Insights**:
 
@@ -618,7 +633,7 @@
 
 :warning: There is no game in this workout.
 
-#### 27. [html-versions](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/README.md)
+#### 28. [html-versions](https://github.com/enkidevs/curriculum/tree/master/web/html/html-versions/README.md)
 
 **Insights**:
 
@@ -737,9 +752,9 @@
 32. [link-relative-paths](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-relative-paths.md)
 33. [link-absolute-paths](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-absolute-paths.md)
 34. [link-target](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-target.md)
-35. [image-link](https://github.com/enkidevs/curriculum/tree/master/web/html/links/image-link.md)
-36. [image-mailto](https://github.com/enkidevs/curriculum/tree/master/web/html/links/image-mailto.md)
-37. [link-download](https://github.com/enkidevs/curriculum/tree/master/web/html/links/link-download.md)
+35. [image-link](https://github.com/enkidevs/curriculum/tree/master/web/html/links-ii/image-link.md)
+36. [image-mailto](https://github.com/enkidevs/curriculum/tree/master/web/html/links-ii/image-mailto.md)
+37. [link-download](https://github.com/enkidevs/curriculum/tree/master/web/html/links-ii/link-download.md)
 38. [ordered-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/ordered-lists.md)
 39. [unordered-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/unordered-lists.md)
 40. [nested-lists](https://github.com/enkidevs/curriculum/tree/master/web/html/lists/nested-lists.md)

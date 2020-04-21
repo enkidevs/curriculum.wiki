@@ -76,19 +76,16 @@
 
 :warning: There is no game in this workout.
 
-#### 4. [data-validation-filtering-grouping](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/README.md)
+#### 4. [data-types-and-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [data-types](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-types.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | :x: | :x: | :x: | :x: | :x: |
-| 2 | [data-types-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-types-2.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 3 | [data-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-validation.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 4 | [data-validation-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-validation-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
-| 5 | [filters](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/filters.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 6 | [filters-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/filters-2.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :x: | :x: | :x: |
-| 7 | [groups](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/groups.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 1 | [data-types](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-types.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | :x: | :x: | :x: | :x: | :x: |
+| 2 | [data-types-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-types-2.md) | :white_check_mark: | :baby: introduction<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 3 | [data-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [data-validation-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation-2.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -98,7 +95,25 @@
 
 :warning: There is no game in this workout.
 
-#### 5. [intro-to-functions-and-formulas](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/README.md)
+#### 5. [filtering-grouping](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [filters](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/filters.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [filters-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/filters-2.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :x: | :x: | :x: | :x: |
+| 3 | [groups](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/groups.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 6. [intro-to-functions-and-formulas](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/README.md)
 
 **Insights**:
 
@@ -118,7 +133,7 @@
 
 :warning: There is no game in this workout.
 
-#### 6. [charts](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/README.md)
+#### 7. [charts](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/README.md)
 
 **Insights**:
 
@@ -164,10 +179,10 @@
 11. [popular-templates](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/popular-templates.md)
 12. [popular-templates-ii](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/popular-templates-ii.md)
 13. [how-to-make-your-own-template](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/how-to-make-your-own-template.md)
-14. [data-types](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-types.md)
-15. [data-types-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-types-2.md)
-16. [data-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-validation.md)
-17. [data-validation-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-validation-2.md)
+14. [data-types](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-types.md)
+15. [data-types-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-types-2.md)
+16. [data-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation.md)
+17. [data-validation-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation-2.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in introduction.
@@ -183,11 +198,11 @@
 5. [cells-continued](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/cells-continued.md)
 6. [spreadsheets-find-and-replace-example](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/spreadsheets-find-and-replace-example.md)
 7. [how-to-make-your-own-template](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/how-to-make-your-own-template.md)
-8. [data-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-validation.md)
-9. [data-validation-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-validation-2.md)
-10. [filters](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/filters.md)
-11. [filters-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/filters-2.md)
-12. [groups](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/groups.md)
+8. [data-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation.md)
+9. [data-validation-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation-2.md)
+10. [filters](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/filters.md)
+11. [filters-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/filters-2.md)
+12. [groups](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/groups.md)
 13. [what-are-formulas](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/what-are-formulas.md)
 14. [characteristics-of-a-formula](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/characteristics-of-a-formula.md)
 15. [introduction-to-functions](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/introduction-to-functions.md)
@@ -207,11 +222,11 @@
 
 **Insights**:
 1. [how-to-make-your-own-template](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/how-to-make-your-own-template.md)
-2. [data-types](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-types.md)
-3. [data-types-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/data-types-2.md)
-4. [filters](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/filters.md)
-5. [filters-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/filters-2.md)
-6. [groups](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-validation-filtering-grouping/groups.md)
+2. [data-types](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-types.md)
+3. [data-types-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-types-2.md)
+4. [filters](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/filters.md)
+5. [filters-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/filters-2.md)
+6. [groups](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/groups.md)
 7. [what-are-formulas](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/what-are-formulas.md)
 8. [characteristics-of-a-formula](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/characteristics-of-a-formula.md)
 9. [introduction-to-functions](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/introduction-to-functions.md)

@@ -29,7 +29,7 @@
 | 2 | [the-reversed-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-reversed-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [the-zip-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-zip-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [the-sum-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-sum-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [the-all-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-all-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | use-iteration-protocol.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [the-all-built-in-function](https://github.com/enkidevs/curriculum/tree/master/python/functional-programming/arrays-i/the-all-built-in-function.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
