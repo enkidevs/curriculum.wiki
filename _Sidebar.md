@@ -1,8 +1,7 @@
-[[Home]]  
-[[Getting Started Guide]]
-[[Content Writing Guidelines]] 
-
-[[Contributor Leaderboard|Leaderboard]]
+- [[Home]]  
+- [[Getting Started Guide]]
+- [[Content Writing Guidelines]] 
+- [[Contributor Leaderboard|Leaderboard]]
 
 **Curriculum Format:**
 - [[Topic Documentation]]
