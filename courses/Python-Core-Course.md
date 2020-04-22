@@ -405,7 +405,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [unit-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/unit-testing.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | testing.1: 10<br />testing.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [unit-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/unit-testing.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [doctests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/doctests.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | testing.1: 10<br />testing.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [pytest](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/pytest.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | testing.1: 10<br />testing.3: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [mocking-tests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/mocking-tests.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | testing.1: 10<br />testing.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |

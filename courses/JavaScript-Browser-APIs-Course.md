@@ -134,7 +134,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [blobs](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/blobs.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | browser-store-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [blobs](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/blobs.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [filereader-readasdataurl](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasdataurl.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | browser-store-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [filereader-readastext](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readastext.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [filereader-readasarraybuffer](https://github.com/enkidevs/curriculum/tree/master/javascript/browser-apis/reading-writing/filereader-readasarraybuffer.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:squid: deep | browser-store-data.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |

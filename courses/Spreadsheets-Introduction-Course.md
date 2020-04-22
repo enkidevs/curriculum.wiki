@@ -26,8 +26,9 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-are-spreadsheets](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-are-spreadsheets.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
 | 2 | [why-learn-spreadsheets](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/why-learn-spreadsheets.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
-| 3 | [what-can-spreadsheets-do](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-can-spreadsheets-do.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 4 | [what-you-need-to-start](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-you-need-to-start.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 3 | [spreadsheets-features](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/spreadsheets-features.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [spreadsheets-features-ii](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/spreadsheets-features-ii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 5 | [what-you-need-to-start](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-you-need-to-start.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -168,21 +169,22 @@
 **Insights**:
 1. [what-are-spreadsheets](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-are-spreadsheets.md)
 2. [why-learn-spreadsheets](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/why-learn-spreadsheets.md)
-3. [what-can-spreadsheets-do](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-can-spreadsheets-do.md)
-4. [what-you-need-to-start](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-you-need-to-start.md)
-5. [what-is-a-workbook](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/what-is-a-workbook.md)
-6. [what-is-a-sheet](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/what-is-a-sheet.md)
-7. [cells](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/cells.md)
-8. [cells-continued](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/cells-continued.md)
-9. [spreadsheets-find-and-replace-example](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/spreadsheets-find-and-replace-example.md)
-10. [what-are-templates](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/what-are-templates.md)
-11. [popular-templates](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/popular-templates.md)
-12. [popular-templates-ii](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/popular-templates-ii.md)
-13. [how-to-make-your-own-template](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/how-to-make-your-own-template.md)
-14. [data-types](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-types.md)
-15. [data-types-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-types-2.md)
-16. [data-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation.md)
-17. [data-validation-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation-2.md)
+3. [spreadsheets-features](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/spreadsheets-features.md)
+4. [spreadsheets-features-ii](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/spreadsheets-features-ii.md)
+5. [what-you-need-to-start](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-you-need-to-start.md)
+6. [what-is-a-workbook](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/what-is-a-workbook.md)
+7. [what-is-a-sheet](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/what-is-a-sheet.md)
+8. [cells](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/cells.md)
+9. [cells-continued](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/cells-continued.md)
+10. [spreadsheets-find-and-replace-example](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/spreadsheets-find-and-replace-example.md)
+11. [what-are-templates](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/what-are-templates.md)
+12. [popular-templates](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/popular-templates.md)
+13. [popular-templates-ii](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/popular-templates-ii.md)
+14. [how-to-make-your-own-template](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/how-to-make-your-own-template.md)
+15. [data-types](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-types.md)
+16. [data-types-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-types-2.md)
+17. [data-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation.md)
+18. [data-validation-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation-2.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in introduction.
@@ -193,26 +195,27 @@
 **Insights**:
 1. [what-are-spreadsheets](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-are-spreadsheets.md)
 2. [why-learn-spreadsheets](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/why-learn-spreadsheets.md)
-3. [what-can-spreadsheets-do](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-can-spreadsheets-do.md)
-4. [what-is-a-workbook](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/what-is-a-workbook.md)
-5. [cells-continued](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/cells-continued.md)
-6. [spreadsheets-find-and-replace-example](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/spreadsheets-find-and-replace-example.md)
-7. [how-to-make-your-own-template](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/how-to-make-your-own-template.md)
-8. [data-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation.md)
-9. [data-validation-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation-2.md)
-10. [filters](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/filters.md)
-11. [filters-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/filters-2.md)
-12. [groups](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/groups.md)
-13. [what-are-formulas](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/what-are-formulas.md)
-14. [characteristics-of-a-formula](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/characteristics-of-a-formula.md)
-15. [introduction-to-functions](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/introduction-to-functions.md)
-16. [sum-function](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/sum-function.md)
-17. [count-function](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/count-function.md)
-18. [what-are-charts](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/what-are-charts.md)
-19. [why-are-charts-useful](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/why-are-charts-useful.md)
-20. [types-of-charts](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/types-of-charts.md)
-21. [types-of-charts-ii](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/types-of-charts-ii.md)
-22. [how-to-make-a-chart](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/how-to-make-a-chart.md)
+3. [spreadsheets-features](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/spreadsheets-features.md)
+4. [spreadsheets-features-ii](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/spreadsheets-features-ii.md)
+5. [what-is-a-workbook](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/what-is-a-workbook.md)
+6. [cells-continued](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/cells-continued.md)
+7. [spreadsheets-find-and-replace-example](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/basics-of-excel/spreadsheets-find-and-replace-example.md)
+8. [how-to-make-your-own-template](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/templates/how-to-make-your-own-template.md)
+9. [data-validation](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation.md)
+10. [data-validation-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/data-types-and-validation/data-validation-2.md)
+11. [filters](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/filters.md)
+12. [filters-2](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/filters-2.md)
+13. [groups](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/filtering-grouping/groups.md)
+14. [what-are-formulas](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/what-are-formulas.md)
+15. [characteristics-of-a-formula](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/characteristics-of-a-formula.md)
+16. [introduction-to-functions](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/introduction-to-functions.md)
+17. [sum-function](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/sum-function.md)
+18. [count-function](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/intro-to-functions-and-formulas/count-function.md)
+19. [what-are-charts](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/what-are-charts.md)
+20. [why-are-charts-useful](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/why-are-charts-useful.md)
+21. [types-of-charts](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/types-of-charts.md)
+22. [types-of-charts-ii](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/types-of-charts-ii.md)
+23. [how-to-make-a-chart](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/charts/how-to-make-a-chart.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in introduction.
