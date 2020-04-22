@@ -5,19 +5,19 @@
 [[Contributor Leaderboard|Leaderboard]]
 
 **Curriculum Format:**
-[[Topic Documentation]]
-[[Course Documentation]]
-[[Workout Documentation]]  
-[[Insight Documentation]]
+- [[Topic Documentation]]
+- [[Course Documentation]]
+- [[Workout Documentation]]  
+- [[Insight Documentation]]
 
 
 **Contributor Resources:**
-[[Contributor Examples|https://github.com/enkidevs/curriculum/wiki/Contribution-Examples]] 
-[[Contributor Tooling]]
+- [[Contributor Examples|https://github.com/enkidevs/curriculum/wiki/Contribution-Examples]] 
+- [[Contributor Tooling]]
 
 **Curriculum overview:**
-[[Live Topics|List of Topics]]  
-[[Topics in Planning|Proposed Topics]]   
+- [[Live Topics|List of Topics]]  
+- [[Topics in Planning|Proposed Topics]]   
 
 
 
