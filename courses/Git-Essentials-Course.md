@@ -151,7 +151,6 @@
 | 2 | [git-ignore](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/git-ignore.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [check-the-reflog](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/check-the-reflog.md) | :white_check_mark: | :crystal_ball: obscura<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [subdirectory-checkout](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/subdirectory-checkout.md) | :white_check_mark: | :crystal_ball: obscura<br />:squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [reset-vs-revert](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/reset-vs-revert.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -167,11 +166,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [let-s-play-the-blame-game](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/let-s-play-the-blame-game.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [dates-in-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/dates-in-git.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [debug-using-binary-search](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/debug-using-binary-search.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [sharing-data-by-bundling](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/sharing-data-by-bundling.md) | :white_check_mark: | :squid: deep<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [diff-images-using-exiftool](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/diff-images-using-exiftool.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [reset-vs-revert](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/reset-vs-revert.md) | :white_check_mark: | :squid: deep<br />:crystal_ball: obscura<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [let-s-play-the-blame-game](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/let-s-play-the-blame-game.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [dates-in-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/dates-in-git.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [debug-using-binary-search](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/debug-using-binary-search.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -187,12 +185,29 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-a-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/what-is-a-hook.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [useful-commit-hooks](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/useful-commit-hooks.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 3 | [create-a-global-git-commit-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/create-a-global-git-commit-hook.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [using-tags-for-version-control](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/using-tags-for-version-control.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [pushing-tags-to-a-server](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/pushing-tags-to-a-server.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 6 | [revision-tools](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/revision-tools.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 1 | [diff-images-using-exiftool](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/diff-images-using-exiftool.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [what-is-a-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/what-is-a-hook.md) | :white_check_mark: | :baby: introduction<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 3 | [useful-commit-hooks](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/useful-commit-hooks.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :x: | :white_check_mark: | :x: | :x: |
+| 4 | [create-a-global-git-commit-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/create-a-global-git-commit-hook.md) | :white_check_mark: | :muscle: workout<br />:squid: deep<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 10. [features-iv](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [sharing-data-by-bundling](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/sharing-data-by-bundling.md) | :white_check_mark: | :squid: deep<br />:muscle: workout<br />:crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [using-tags-for-version-control](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/using-tags-for-version-control.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [pushing-tags-to-a-server](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/pushing-tags-to-a-server.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [revision-tools](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/revision-tools.md) | :white_check_mark: | :crystal_ball: obscura | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 **Exercises**:
 
@@ -274,15 +289,15 @@
 15. [what-is-rebasing](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/what-is-rebasing.md)
 16. [get-the-most-out-of-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/get-the-most-out-of-git.md)
 17. [subdirectory-checkout](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/subdirectory-checkout.md)
-18. [reset-vs-revert](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/reset-vs-revert.md)
+18. [reset-vs-revert](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/reset-vs-revert.md)
 19. [let-s-play-the-blame-game](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/let-s-play-the-blame-game.md)
 20. [debug-using-binary-search](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/debug-using-binary-search.md)
-21. [sharing-data-by-bundling](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/sharing-data-by-bundling.md)
-22. [diff-images-using-exiftool](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/diff-images-using-exiftool.md)
-23. [useful-commit-hooks](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/useful-commit-hooks.md)
-24. [create-a-global-git-commit-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/create-a-global-git-commit-hook.md)
-25. [using-tags-for-version-control](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/using-tags-for-version-control.md)
-26. [pushing-tags-to-a-server](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/pushing-tags-to-a-server.md)
+21. [diff-images-using-exiftool](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/diff-images-using-exiftool.md)
+22. [useful-commit-hooks](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/useful-commit-hooks.md)
+23. [create-a-global-git-commit-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/create-a-global-git-commit-hook.md)
+24. [sharing-data-by-bundling](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/sharing-data-by-bundling.md)
+25. [using-tags-for-version-control](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/using-tags-for-version-control.md)
+26. [pushing-tags-to-a-server](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/pushing-tags-to-a-server.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in essentials.
@@ -303,14 +318,14 @@
 7. [what-is-rebasing](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/what-is-rebasing.md)
 8. [check-the-reflog](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/check-the-reflog.md)
 9. [subdirectory-checkout](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/subdirectory-checkout.md)
-10. [reset-vs-revert](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/reset-vs-revert.md)
+10. [reset-vs-revert](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/reset-vs-revert.md)
 11. [debug-using-binary-search](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/debug-using-binary-search.md)
-12. [sharing-data-by-bundling](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/sharing-data-by-bundling.md)
-13. [diff-images-using-exiftool](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/diff-images-using-exiftool.md)
-14. [useful-commit-hooks](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/useful-commit-hooks.md)
-15. [create-a-global-git-commit-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/create-a-global-git-commit-hook.md)
-16. [using-tags-for-version-control](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/using-tags-for-version-control.md)
-17. [pushing-tags-to-a-server](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/pushing-tags-to-a-server.md)
+12. [diff-images-using-exiftool](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/diff-images-using-exiftool.md)
+13. [useful-commit-hooks](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/useful-commit-hooks.md)
+14. [create-a-global-git-commit-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/create-a-global-git-commit-hook.md)
+15. [sharing-data-by-bundling](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/sharing-data-by-bundling.md)
+16. [using-tags-for-version-control](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/using-tags-for-version-control.md)
+17. [pushing-tags-to-a-server](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/pushing-tags-to-a-server.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in essentials.
@@ -329,15 +344,15 @@
 2. [git-ignore](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/git-ignore.md)
 3. [check-the-reflog](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/check-the-reflog.md)
 4. [subdirectory-checkout](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/subdirectory-checkout.md)
-5. [reset-vs-revert](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/reset-vs-revert.md)
+5. [reset-vs-revert](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/reset-vs-revert.md)
 6. [let-s-play-the-blame-game](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/let-s-play-the-blame-game.md)
 7. [dates-in-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/dates-in-git.md)
 8. [debug-using-binary-search](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/debug-using-binary-search.md)
-9. [sharing-data-by-bundling](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/sharing-data-by-bundling.md)
-10. [what-is-a-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/what-is-a-hook.md)
-11. [useful-commit-hooks](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/useful-commit-hooks.md)
-12. [create-a-global-git-commit-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/create-a-global-git-commit-hook.md)
-13. [revision-tools](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/revision-tools.md)
+9. [what-is-a-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/what-is-a-hook.md)
+10. [useful-commit-hooks](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/useful-commit-hooks.md)
+11. [create-a-global-git-commit-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/create-a-global-git-commit-hook.md)
+12. [sharing-data-by-bundling](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/sharing-data-by-bundling.md)
+13. [revision-tools](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/revision-tools.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in essentials.
