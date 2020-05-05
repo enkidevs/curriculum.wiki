@@ -18,6 +18,7 @@
 | [Security](Security-Topic) | 1 | 12 | 51 | 0 | 0 | 51 | 35 | 51 | 51 | 15 |
 | [Spreadsheets](Spreadsheets-Topic) | 1 | 7 | 31 | 0 | 0 | 31 | 0 | 15 | 0 | 0 |
 | [SQL](SQL-Topic) | 2 | 14 | 64 | 29 | 0 | 64 | 47 | 62 | 52 | 15 |
+| [TypeScript](TypeScript-Topic) | 1 | 4 | 18 | 0 | 0 | 18 | 0 | 18 | 18 | 0 |
 | [Web](Web-Topic) | 2 | 54 | 271 | 49 | 4 | 271 | 1 | 217 | 260 | 123 |
 | [Zapier](Zapier-Topic) | 1 | 7 | 32 | 0 | 0 | 32 | 0 | 26 | 17 | 0 |
 
@@ -40,10 +41,11 @@
 | [Security]([[Security-Topic]]) | 93.73 % | 68.63 % | 100.00 % | 100.00 % | 100.00 % | 100.00 % | 29.41 % |
 | [Spreadsheets]([[Spreadsheets-Topic]]) | 49.68 % | 0.00 % | 100.00 % | 100.00 % | 48.39 % | 0.00 % | 0.00 % |
 | [SQL]([[SQL-Topic]]) | 90.31 % | 73.44 % | 100.00 % | 100.00 % | 96.88 % | 81.25 % | 23.44 % |
+| [TypeScript]([[TypeScript-Topic]]) | 80.00 % | 0.00 % | 100.00 % | 100.00 % | 100.00 % | 100.00 % | 0.00 % |
 | [Web]([[Web-Topic]]) | 75.28 % | 0.37 % | 100.00 % | 100.00 % | 80.07 % | 95.94 % | 45.39 % |
 | [Zapier]([[Zapier-Topic]]) | 66.88 % | 0.00 % | 100.00 % | 100.00 % | 81.25 % | 53.13 % | 0.00 % |
 
 
 
 
-> :robot: Last generated at Mon, 04 May 2020 10:11:41 GMT
+> :robot: Last generated at Tue, 05 May 2020 10:11:43 GMT

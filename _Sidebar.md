@@ -36,5 +36,6 @@ Topic pages:
 - [[Security-Topic]]
 - [[Spreadsheets-Topic]]
 - [[SQL-Topic]]
+- [[TypeScript-Topic]]
 - [[Web-Topic]]
 - [[Zapier-Topic]]
