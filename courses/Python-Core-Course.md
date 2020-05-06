@@ -42,121 +42,143 @@
 
 :warning: There is no game in this workout.
 
-#### 2. [console-and-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/README.md)
+#### 2. [syntax-and-numerical-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [python-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/python-variables.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [python-data-types](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/python-data-types.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/arithmetic-operators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [more-complex-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/more-complex-arithmetic-operators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [execution-order-of-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/execution-order-of-arithmetic-operators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 1 | [python-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/python-variables.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [python-data-types](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/python-data-types.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/arithmetic-operators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [more-complex-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/more-complex-arithmetic-operators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [execution-order-of-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/execution-order-of-arithmetic-operators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
 | no | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [py-practice-arithmetic-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/py-practice-arithmetic-operations.md) | website | :baby: introduction | native-types-operations.2: 1000 | :white_check_mark: |
-| 2 | [py-practice-data-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/py-practice-data-operations.md) | codewars | :baby: introduction | data-structures-uses.0: 1000<br />data-structures-uses.5: 4000<br />data-structures-uses.3: 3000<br />data-structures-uses.4: 4000<br />native-types-operations.3: 4000 | :white_check_mark: |
-| 3 | [py-practice-string-manip](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/py-practice-string-manip.md) | codewars | :baby: introduction | standard-library-data.3: 2000<br />standard-library-data.5: 2000<br />standard-library-data.6: 3000<br />standard-library-data.8: 3000 | :white_check_mark: |
+| 1 | [py-practice-arithmetic-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/py-practice-arithmetic-operations.md) | website | :baby: introduction | native-types-operations.2: 1000 | :white_check_mark: |
+| 2 | [py-practice-data-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/py-practice-data-operations.md) | codewars | :baby: introduction | data-structures-uses.0: 1000<br />data-structures-uses.5: 4000<br />data-structures-uses.3: 3000<br />data-structures-uses.4: 4000<br />native-types-operations.3: 4000 | :white_check_mark: |
+| 3 | [py-practice-string-manip](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/py-practice-string-manip.md) | codewars | :baby: introduction | standard-library-data.3: 2000<br />standard-library-data.5: 2000<br />standard-library-data.6: 3000<br />standard-library-data.8: 3000 | :white_check_mark: |
 
 **Game**:
 
 :warning: There is no game in this workout.
 
-#### 3. [control-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/README.md)
+#### 3. [control-flow-i](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [if-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/if-statements.md) | :white_check_mark: | :baby: introduction | identify-python-syntax.0: 10<br />native-types-operations.0: 10<br />control-structures.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [indentation-and-commenting](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/indentation-and-commenting.md) | :white_check_mark: | :baby: introduction | identify-python-syntax.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [boolean-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/boolean-operators.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/chain-comparison-operators.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [if-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/if-statements.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [if-elif-else-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/if-elif-else-statements.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [intro-to-booleans](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/intro-to-booleans.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [boolean-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/boolean-operators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [indentation-and-commenting](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/indentation-and-commenting.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
 | no | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [py-practice-else-if](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-else-if.md) | website | :baby: introduction | native-types-operations.0: 1000<br />control-structures.1: 1000 | :white_check_mark: |
+| 1 | [py-practice-else-if](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/py-practice-else-if.md) | website | :baby: introduction | native-types-operations.0: 1000<br />control-structures.1: 1000 | :white_check_mark: |
 
 **Game**:
 
 :warning: There is no game in this workout.
 
-#### 4. [control-structures-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/README.md)
+#### 4. [control-flow-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-in-operator.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-is-operator.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-not-operator.md) | :white_check_mark: | :baby: introduction | native-types-operations.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/chain-comparison-operators.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 2 | [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/the-in-operator.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/the-is-operator.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/the-not-operator.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
 | no | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [py-practice-in-not](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-in-not.md) | website | :baby: introduction | native-types-operations.0: 1000<br />native-types-operations.1: 1000<br />native-types-operations.4: 1000 | :white_check_mark: |
-| 2 | [py-practice-control-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-control-structures.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.2: 2000<br />control-structures.3: 3000<br />control-structures.4: 5000 | :white_check_mark: |
-| 3 | [py-practice-flow-control](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-flow-control.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.2: 2000<br />control-structures.4: 5000 | :white_check_mark: |
-| 4 | [py-practice-flow-control-sudoku](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-flow-control-sudoku.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.3: 3000<br />control-structures.4: 5000 | :white_check_mark: |
+| 1 | [py-practice-in-not](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/py-practice-in-not.md) | website | :baby: introduction | native-types-operations.0: 1000<br />native-types-operations.1: 1000<br />native-types-operations.4: 1000 | :white_check_mark: |
+| 2 | [py-practice-control-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/py-practice-control-structures.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.2: 2000<br />control-structures.3: 3000<br />control-structures.4: 5000 | :white_check_mark: |
+| 3 | [py-practice-flow-control](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/py-practice-flow-control.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.2: 2000<br />control-structures.4: 5000 | :white_check_mark: |
+| 4 | [py-practice-flow-control-sudoku](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/py-practice-flow-control-sudoku.md) | codewars | :baby: introduction | control-structures.0: 1000<br />control-structures.1: 2000<br />control-structures.3: 3000<br />control-structures.4: 5000 | :white_check_mark: |
 
 **Game**:
 
 :warning: There is no game in this workout.
 
-#### 5. [fundamental-data-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/README.md)
+#### 5. [sequential-data-types-i](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [variables-and-types](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/variables-and-types.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [the-fundamental-tuples](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/the-fundamental-tuples.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [tuple-assignment](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/tuple-assignment.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :white_check_mark: | :x: |
-| 4 | [lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/lists.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [dictionary-standard-mapping-type](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/dictionary-standard-mapping-type.md) | :white_check_mark: | :baby: introduction | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [intro-sequential-data-types](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/intro-sequential-data-types.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [the-fundamental-tuples](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/the-fundamental-tuples.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [tuple-assignment](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/tuple-assignment.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [tuple-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/tuple-methods.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
 | no | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [py-practice-control-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-control-structure.md) | codewars | :baby: introduction | native-types-operations.1: 1000<br />native-types-operations.5: 2000<br />native-types-operations.9: 2000<br />data-structures-uses.0: 1000 | :white_check_mark: |
-| 2 | [py-practice-control-structures2](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-control-structures2.md) | codewars | :baby: introduction | native-types-operations.6: 1000<br />control-structures.1: 1000 | :white_check_mark: |
-| 3 | [py-practice-mapping](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-mapping.md) | codewars | :baby: introduction | use-iteration-protocol.0: 1000<br />native-types-operations.1: 1000<br />native-types-operations.2: 1000<br />native-types-operations.3: 2000<br />native-types-operations.4: 4000 | :white_check_mark: |
-| 4 | [py-practice-sequence](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-sequence.md) | codewars | :baby: introduction | native-types-operations.2: 2000<br />native-types-operations.3: 2000<br />native-types-operations.6: 4000 | :white_check_mark: |
+| 1 | [py-practice-control-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/py-practice-control-structure.md) | codewars | :baby: introduction | native-types-operations.1: 1000<br />native-types-operations.5: 2000<br />native-types-operations.9: 2000<br />data-structures-uses.0: 1000 | :white_check_mark: |
+| 2 | [py-practice-control-structures2](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/py-practice-control-structures2.md) | codewars | :baby: introduction | native-types-operations.6: 1000<br />control-structures.1: 1000 | :white_check_mark: |
+| 3 | [py-practice-mapping](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/py-practice-mapping.md) | codewars | :baby: introduction | use-iteration-protocol.0: 1000<br />native-types-operations.1: 1000<br />native-types-operations.2: 1000<br />native-types-operations.3: 2000<br />native-types-operations.4: 4000 | :white_check_mark: |
+| 4 | [py-practice-sequence](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/py-practice-sequence.md) | codewars | :baby: introduction | native-types-operations.2: 2000<br />native-types-operations.3: 2000<br />native-types-operations.6: 4000 | :white_check_mark: |
 
 **Game**:
 
 :warning: There is no game in this workout.
 
-#### 6. [fundamental-data-structures-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/README.md)
+#### 6. [sequential-data-types-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [built-in-list-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/built-in-list-methods.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 2 | [del-statement-for-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/del-statement-for-lists.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.4: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [working-with-set-s](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/working-with-set-s.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [build-in-dictionary-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/build-in-dictionary-methods.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [python-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/python-lists.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [list-methods-i](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/list-methods-i.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [list-methods-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/list-methods-ii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [del-statement-for-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/del-statement-for-lists.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [ranges](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/ranges.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
 | no | name | type | aspects | standards | done |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [py-practice-data-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/py-practice-data-structure.md) | codewars | :baby: introduction<br />:muscle: workout | data-structures-uses.0: 2000<br />data-structures-uses.2: 2000<br />data-structures-uses.3: 3000<br />native-types-operations.3: 3000 | :white_check_mark: |
+| 1 | [py-practice-data-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/py-practice-data-structure.md) | codewars | :baby: introduction<br />:muscle: workout | data-structures-uses.0: 2000<br />data-structures-uses.2: 2000<br />data-structures-uses.3: 3000<br />native-types-operations.3: 3000 | :white_check_mark: |
 
 **Game**:
 
 :warning: There is no game in this workout.
 
-#### 7. [looping](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/README.md)
+#### 7. [unordered-data-types](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [sets-in-python](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/sets-in-python.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [set-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/set-methods.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [dictionary-standard-mapping-type](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/dictionary-standard-mapping-type.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [dictionary-methods-i](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/dictionary-methods-i.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 5 | [dictionary-methods-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/dictionary-methods-ii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 8. [looping](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/README.md)
 
 **Insights**:
 
@@ -181,7 +203,7 @@
 
 :warning: There is no game in this workout.
 
-#### 8. [functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/README.md)
+#### 9. [functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/README.md)
 
 **Insights**:
 
@@ -208,7 +230,7 @@
 
 :warning: There is no game in this workout.
 
-#### 9. [tips](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/README.md)
+#### 10. [tips](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/README.md)
 
 **Insights**:
 
@@ -227,7 +249,7 @@
 
 :warning: There is no game in this workout.
 
-#### 10. [intro-to-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/README.md)
+#### 11. [intro-to-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/README.md)
 
 **Insights**:
 
@@ -251,7 +273,7 @@
 
 :warning: There is no game in this workout.
 
-#### 11. [basic-file-manipulation](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/README.md)
+#### 12. [basic-file-manipulation](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/README.md)
 
 **Insights**:
 
@@ -274,7 +296,7 @@
 
 :warning: There is no game in this workout.
 
-#### 12. [playing-with-time](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/README.md)
+#### 13. [playing-with-time](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/README.md)
 
 **Insights**:
 
@@ -294,7 +316,7 @@
 
 :warning: There is no game in this workout.
 
-#### 13. [working-with-strings](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/README.md)
+#### 14. [working-with-strings](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/README.md)
 
 **Insights**:
 
@@ -316,7 +338,7 @@
 
 :warning: There is no game in this workout.
 
-#### 14. [classes-i](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/README.md)
+#### 15. [classes-i](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/README.md)
 
 **Insights**:
 
@@ -339,7 +361,7 @@
 
 :warning: There is no game in this workout.
 
-#### 15. [classes-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/README.md)
+#### 16. [classes-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/README.md)
 
 **Insights**:
 
@@ -358,7 +380,7 @@
 
 :warning: There is no game in this workout.
 
-#### 16. [utilities-i](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/README.md)
+#### 17. [utilities-i](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/README.md)
 
 **Insights**:
 
@@ -377,7 +399,7 @@
 
 :warning: There is no game in this workout.
 
-#### 17. [is-your-python-healthy](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/README.md)
+#### 18. [is-your-python-healthy](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/README.md)
 
 **Insights**:
 
@@ -400,7 +422,7 @@
 
 :warning: There is no game in this workout.
 
-#### 18. [testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/README.md)
+#### 19. [testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/README.md)
 
 **Insights**:
 
@@ -420,7 +442,7 @@
 
 :warning: There is no game in this workout.
 
-#### 19. [math-recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/README.md)
+#### 20. [math-recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/README.md)
 
 **Insights**:
 
@@ -443,7 +465,7 @@
 
 :warning: There is no game in this workout.
 
-#### 20. [string-recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/README.md)
+#### 21. [string-recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/README.md)
 
 **Insights**:
 
@@ -467,7 +489,7 @@
 
 :warning: There is no game in this workout.
 
-#### 21. [more-on-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/README.md)
+#### 22. [more-on-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/README.md)
 
 **Insights**:
 
@@ -488,7 +510,7 @@
 
 :warning: There is no game in this workout.
 
-#### 22. [more-on-sets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/README.md)
+#### 23. [more-on-sets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/README.md)
 
 **Insights**:
 
@@ -508,7 +530,7 @@
 
 :warning: There is no game in this workout.
 
-#### 23. [more-on-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/README.md)
+#### 24. [more-on-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/README.md)
 
 **Insights**:
 
@@ -527,7 +549,7 @@
 
 :warning: There is no game in this workout.
 
-#### 24. [recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/README.md)
+#### 25. [recipes](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/README.md)
 
 **Insights**:
 
@@ -548,7 +570,7 @@
 
 :warning: There is no game in this workout.
 
-#### 25. [deep-into-collections](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/README.md)
+#### 26. [deep-into-collections](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/README.md)
 
 **Insights**:
 
@@ -568,7 +590,7 @@
 
 :warning: There is no game in this workout.
 
-#### 26. [advanced-queues](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/README.md)
+#### 27. [advanced-queues](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/README.md)
 
 **Insights**:
 
@@ -590,7 +612,7 @@
 
 :warning: There is no game in this workout.
 
-#### 27. [classes-iii](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/README.md)
+#### 28. [classes-iii](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/README.md)
 
 **Insights**:
 
@@ -611,7 +633,7 @@
 
 :warning: There is no game in this workout.
 
-#### 28. [bits-bytes-hexadecimals](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/README.md)
+#### 29. [bits-bytes-hexadecimals](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/README.md)
 
 **Insights**:
 
@@ -633,7 +655,7 @@
 
 :warning: There is no game in this workout.
 
-#### 29. [memory-allocation](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/README.md)
+#### 30. [memory-allocation](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/README.md)
 
 **Insights**:
 
@@ -653,7 +675,7 @@
 
 :warning: There is no game in this workout.
 
-#### 30. [advanced-referencing](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/README.md)
+#### 31. [advanced-referencing](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/README.md)
 
 **Insights**:
 
@@ -673,7 +695,7 @@
 
 :warning: There is no game in this workout.
 
-#### 31. [utilities-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/README.md)
+#### 32. [utilities-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/README.md)
 
 **Insights**:
 
@@ -716,7 +738,7 @@
  1. :white_check_mark: Identify Python statements
  2. :white_check_mark: Evaluate the validity of Python syntax
 #### :x: Identify and use native Types in Python and their respective primitive operations
- 0. :white_check_mark: Recognize and use boolean values and boolean operations
+ 0. :x: Recognize and use boolean values and boolean operations
  1. :x: Recognize and predict the result of a comparison operation between all built-in types
  2. :x: Recognize and effectively use the numeric types and their respective operations
  3. :white_check_mark: Recognize and use built-in iterator types
@@ -728,9 +750,9 @@
  9. :white_check_mark: Recognize and use enumerators and their respective operations
  10. :white_check_mark: Recognize and use error types and their respective causes
  11. :white_check_mark: Recognize and use binary types and their respective operations
-#### :white_check_mark: Use control structures to control the flow of a program in Python
+#### :x: Use control structures to control the flow of a program in Python
  0. :white_check_mark: Make a decision about which control flow structure to use in order to execute statements in the correct logical sequence
- 1. :white_check_mark: Demonstrate the use of if statements
+ 1. :x: Demonstrate the use of if statements
  2. :white_check_mark: Demonstrate the use of for loops
  3. :white_check_mark: Demonstrate the use of while loops
  4. :white_check_mark: Demonstrate the use of creating and calling functions
@@ -824,143 +846,150 @@
 3. [python-versions](https://github.com/enkidevs/curriculum/tree/master/python/core/meet-python/python-versions.md)
 4. [python-environment](https://github.com/enkidevs/curriculum/tree/master/python/core/meet-python/python-environment.md)
 5. [python-hello-world](https://github.com/enkidevs/curriculum/tree/master/python/core/meet-python/python-hello-world.md)
-6. [python-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/python-variables.md)
-7. [python-data-types](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/python-data-types.md)
-8. [arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/arithmetic-operators.md)
-9. [more-complex-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/more-complex-arithmetic-operators.md)
-10. [execution-order-of-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/execution-order-of-arithmetic-operators.md)
-11. [if-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/if-statements.md)
-12. [indentation-and-commenting](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/indentation-and-commenting.md)
-13. [boolean-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/boolean-operators.md)
-14. [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/chain-comparison-operators.md)
-15. [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-in-operator.md)
-16. [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-is-operator.md)
-17. [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/the-not-operator.md)
-18. [variables-and-types](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/variables-and-types.md)
-19. [the-fundamental-tuples](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/the-fundamental-tuples.md)
-20. [tuple-assignment](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/tuple-assignment.md)
-21. [lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/lists.md)
-22. [dictionary-standard-mapping-type](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/dictionary-standard-mapping-type.md)
-23. [built-in-list-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/built-in-list-methods.md)
-24. [del-statement-for-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/del-statement-for-lists.md)
-25. [working-with-set-s](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/working-with-set-s.md)
-26. [build-in-dictionary-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/build-in-dictionary-methods.md)
-27. [for-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/for-loops.md)
-28. [while-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/while-loops.md)
-29. [break-and-continue-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/break-and-continue-statements.md)
-30. [using-else-in-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/using-else-in-loops.md)
-31. [nested-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/nested-loops.md)
-32. [looping-techniques](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/looping-techniques.md)
-33. [defining-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/defining-functions.md)
-34. [calling-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/calling-functions.md)
-35. [py-function-arguments](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-function-arguments.md)
-36. [the-return-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/the-return-statement.md)
-37. [nested-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/nested-functions.md)
-38. [exiting-the-interpreter](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/exiting-the-interpreter.md)
-39. [dynamic-typing](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/dynamic-typing.md)
-40. [following-pep-8-styling-guideline](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/following-pep-8-styling-guideline.md)
-41. [pretty-print-data-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/pretty-print-data-structures.md)
-42. [what-are-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/what-are-modules.md)
-43. [the-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-import-statement.md)
-44. [the-from-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-from-import-statement.md)
-45. [namespace-and-scoping](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/namespace-and-scoping.md)
-46. [python-packages](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/python-packages.md)
-47. [i-o-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/i-o-functions.md)
-48. [how-to-open-a-file-object](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/how-to-open-a-file-object.md)
-49. [reading-from-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/reading-from-files.md)
-50. [writing-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/writing-files.md)
-51. [other-operations-on-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/other-operations-on-files.md)
-52. [playing-with-time](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/playing-with-time.md)
-53. [datetime-module](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-module.md)
-54. [time-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/time-object.md)
-55. [datetime-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-object.md)
-56. [timedelta-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/timedelta-object.md)
-57. [string-formatting](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-formatting.md)
-58. [string-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-operations.md)
-59. [three-ways-to-substitute-a-substring-of-a-string](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/three-ways-to-substitute-a-substring-of-a-string.md)
-60. [pythonic-substring-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/pythonic-substring-testing.md)
-61. [efficient-concatenation-with-join](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/efficient-concatenation-with-join.md)
-62. [creating-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/creating-classes.md)
-63. [class-keywords](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/class-keywords.md)
-64. [using-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/using-classes.md)
-65. [python-inheritance](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/python-inheritance.md)
-66. [method-overriding](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/method-overriding.md)
-67. [class-vs-instance-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/class-vs-instance-variables.md)
-68. [instance-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/instance-objects.md)
-69. [method-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/method-objects.md)
-70. [private-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/private-variables.md)
-71. [check-available-python-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/check-available-python-modules.md)
-72. [how-to-count](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/how-to-count.md)
-73. [schedule-events-with-sched](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/schedule-events-with-sched.md)
-74. [your-own-python-calendar](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/your-own-python-calendar.md)
-75. [errors-and-execeptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/errors-and-execeptions.md)
-76. [exception-handling](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/exception-handling.md)
-77. [built-in-exceptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/built-in-exceptions.md)
-78. [debugging-with-print](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/debugging-with-print.md)
-79. [python-debugger](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/python-debugger.md)
-80. [python-debugger-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/python-debugger-ii.md)
-81. [unit-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/unit-testing.md)
-82. [doctests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/doctests.md)
-83. [pytest](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/pytest.md)
-84. [mocking-tests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/mocking-tests.md)
-85. [nose-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/nose-testing.md)
-86. [generating-random-numbers](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/generating-random-numbers.md)
-87. [python-s-math](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/python-s-math.md)
-88. [python-s-fractions](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/python-s-fractions.md)
-89. [working-with-decimals](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/working-with-decimals.md)
-90. [math-for-complex-numbers](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/math-for-complex-numbers.md)
-91. [regular-expressions](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/regular-expressions.md)
-92. [recipe-to-normalize-text](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/recipe-to-normalize-text.md)
-93. [format-text-paragraphs-with-textwrap](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/format-text-paragraphs-with-textwrap.md)
-94. [stringprep-module](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/stringprep-module.md)
-95. [unicode-character-database-at-your-hands](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/unicode-character-database-at-your-hands.md)
-96. [using-lists-as-queues](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-lists-as-queues.md)
-97. [using-a-list-as-a-stack](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-a-list-as-a-stack.md)
-98. [lists-vs-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/lists-vs-dictionaries.md)
-99. [review-of-sets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/review-of-sets.md)
-100. [set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/set-operations.md)
-101. [complex-set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/complex-set-operations.md)
-102. [immutable-sets-with-frozenset](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/immutable-sets-with-frozenset.md)
-103. [mixing-sets-and-frozensets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/mixing-sets-and-frozensets.md)
-104. [review-of-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/review-of-dictionaries.md)
-105. [dictionary-view-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/dictionary-view-objects.md)
-106. [dictionaries-from-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/dictionaries-from-lists.md)
-107. [keep-things-in-order-with-ordereddict](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/keep-things-in-order-with-ordereddict.md)
-108. [keep-large-lists-sorted-with-bisect](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/keep-large-lists-sorted-with-bisect.md)
-109. [a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture.md)
-110. [parallel-sorting-of-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/parallel-sorting-of-lists.md)
-111. [combining-multiple-lists-item-by-item](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/combining-multiple-lists-item-by-item.md)
-112. [get-more-with-collections](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/get-more-with-collections.md)
-113. [enhance-your-tuple-s](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/enhance-your-tuple-s.md)
-114. [enum](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/enum.md)
-115. [double-ended-queues-with-deque](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/double-ended-queues-with-deque.md)
-116. [best-way-to-implement-a-simple-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/best-way-to-implement-a-simple-queue.md)
-117. [a-thread-safe-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/a-thread-safe-queue.md)
-118. [queue-s-and-threads](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/queue-s-and-threads.md)
-119. [prioritize-your-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/prioritize-your-queue.md)
-120. [special-queue-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/special-queue-methods.md)
-121. [heap-priority-queue-in-python](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/heap-priority-queue-in-python.md)
-122. [metaclasses](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/metaclasses.md)
-123. [special-attributes-of-objects-and-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/special-attributes-of-objects-and-classes.md)
-124. [custom-exceptions-as-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/custom-exceptions-as-classes.md)
-125. [dynamically-create-types](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/dynamically-create-types.md)
+6. [python-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/python-variables.md)
+7. [python-data-types](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/python-data-types.md)
+8. [arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/arithmetic-operators.md)
+9. [more-complex-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/more-complex-arithmetic-operators.md)
+10. [execution-order-of-arithmetic-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/execution-order-of-arithmetic-operators.md)
+11. [if-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/if-statements.md)
+12. [if-elif-else-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/if-elif-else-statements.md)
+13. [intro-to-booleans](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/intro-to-booleans.md)
+14. [boolean-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/boolean-operators.md)
+15. [indentation-and-commenting](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/indentation-and-commenting.md)
+16. [chain-comparison-operators](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/chain-comparison-operators.md)
+17. [the-in-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/the-in-operator.md)
+18. [the-is-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/the-is-operator.md)
+19. [the-not-operator](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/the-not-operator.md)
+20. [intro-sequential-data-types](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/intro-sequential-data-types.md)
+21. [the-fundamental-tuples](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/the-fundamental-tuples.md)
+22. [tuple-assignment](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/tuple-assignment.md)
+23. [tuple-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/tuple-methods.md)
+24. [python-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/python-lists.md)
+25. [list-methods-i](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/list-methods-i.md)
+26. [list-methods-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/list-methods-ii.md)
+27. [del-statement-for-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/del-statement-for-lists.md)
+28. [ranges](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/ranges.md)
+29. [sets-in-python](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/sets-in-python.md)
+30. [set-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/set-methods.md)
+31. [dictionary-standard-mapping-type](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/dictionary-standard-mapping-type.md)
+32. [dictionary-methods-i](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/dictionary-methods-i.md)
+33. [dictionary-methods-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/dictionary-methods-ii.md)
+34. [for-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/for-loops.md)
+35. [while-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/while-loops.md)
+36. [break-and-continue-statements](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/break-and-continue-statements.md)
+37. [using-else-in-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/using-else-in-loops.md)
+38. [nested-loops](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/nested-loops.md)
+39. [looping-techniques](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/looping-techniques.md)
+40. [defining-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/defining-functions.md)
+41. [calling-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/calling-functions.md)
+42. [py-function-arguments](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-function-arguments.md)
+43. [the-return-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/the-return-statement.md)
+44. [nested-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/nested-functions.md)
+45. [exiting-the-interpreter](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/exiting-the-interpreter.md)
+46. [dynamic-typing](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/dynamic-typing.md)
+47. [following-pep-8-styling-guideline](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/following-pep-8-styling-guideline.md)
+48. [pretty-print-data-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/pretty-print-data-structures.md)
+49. [what-are-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/what-are-modules.md)
+50. [the-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-import-statement.md)
+51. [the-from-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-from-import-statement.md)
+52. [namespace-and-scoping](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/namespace-and-scoping.md)
+53. [python-packages](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/python-packages.md)
+54. [i-o-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/i-o-functions.md)
+55. [how-to-open-a-file-object](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/how-to-open-a-file-object.md)
+56. [reading-from-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/reading-from-files.md)
+57. [writing-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/writing-files.md)
+58. [other-operations-on-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/other-operations-on-files.md)
+59. [playing-with-time](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/playing-with-time.md)
+60. [datetime-module](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-module.md)
+61. [time-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/time-object.md)
+62. [datetime-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-object.md)
+63. [timedelta-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/timedelta-object.md)
+64. [string-formatting](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-formatting.md)
+65. [string-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-operations.md)
+66. [three-ways-to-substitute-a-substring-of-a-string](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/three-ways-to-substitute-a-substring-of-a-string.md)
+67. [pythonic-substring-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/pythonic-substring-testing.md)
+68. [efficient-concatenation-with-join](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/efficient-concatenation-with-join.md)
+69. [creating-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/creating-classes.md)
+70. [class-keywords](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/class-keywords.md)
+71. [using-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/using-classes.md)
+72. [python-inheritance](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/python-inheritance.md)
+73. [method-overriding](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/method-overriding.md)
+74. [class-vs-instance-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/class-vs-instance-variables.md)
+75. [instance-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/instance-objects.md)
+76. [method-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/method-objects.md)
+77. [private-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/private-variables.md)
+78. [check-available-python-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/check-available-python-modules.md)
+79. [how-to-count](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/how-to-count.md)
+80. [schedule-events-with-sched](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/schedule-events-with-sched.md)
+81. [your-own-python-calendar](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/your-own-python-calendar.md)
+82. [errors-and-execeptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/errors-and-execeptions.md)
+83. [exception-handling](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/exception-handling.md)
+84. [built-in-exceptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/built-in-exceptions.md)
+85. [debugging-with-print](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/debugging-with-print.md)
+86. [python-debugger](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/python-debugger.md)
+87. [python-debugger-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/python-debugger-ii.md)
+88. [unit-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/unit-testing.md)
+89. [doctests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/doctests.md)
+90. [pytest](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/pytest.md)
+91. [mocking-tests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/mocking-tests.md)
+92. [nose-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/nose-testing.md)
+93. [generating-random-numbers](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/generating-random-numbers.md)
+94. [python-s-math](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/python-s-math.md)
+95. [python-s-fractions](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/python-s-fractions.md)
+96. [working-with-decimals](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/working-with-decimals.md)
+97. [math-for-complex-numbers](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/math-for-complex-numbers.md)
+98. [regular-expressions](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/regular-expressions.md)
+99. [recipe-to-normalize-text](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/recipe-to-normalize-text.md)
+100. [format-text-paragraphs-with-textwrap](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/format-text-paragraphs-with-textwrap.md)
+101. [stringprep-module](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/stringprep-module.md)
+102. [unicode-character-database-at-your-hands](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/unicode-character-database-at-your-hands.md)
+103. [using-lists-as-queues](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-lists-as-queues.md)
+104. [using-a-list-as-a-stack](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-a-list-as-a-stack.md)
+105. [lists-vs-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/lists-vs-dictionaries.md)
+106. [review-of-sets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/review-of-sets.md)
+107. [set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/set-operations.md)
+108. [complex-set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/complex-set-operations.md)
+109. [immutable-sets-with-frozenset](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/immutable-sets-with-frozenset.md)
+110. [mixing-sets-and-frozensets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/mixing-sets-and-frozensets.md)
+111. [review-of-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/review-of-dictionaries.md)
+112. [dictionary-view-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/dictionary-view-objects.md)
+113. [dictionaries-from-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/dictionaries-from-lists.md)
+114. [keep-things-in-order-with-ordereddict](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/keep-things-in-order-with-ordereddict.md)
+115. [keep-large-lists-sorted-with-bisect](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/keep-large-lists-sorted-with-bisect.md)
+116. [a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture.md)
+117. [parallel-sorting-of-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/parallel-sorting-of-lists.md)
+118. [combining-multiple-lists-item-by-item](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/combining-multiple-lists-item-by-item.md)
+119. [get-more-with-collections](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/get-more-with-collections.md)
+120. [enhance-your-tuple-s](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/enhance-your-tuple-s.md)
+121. [enum](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/enum.md)
+122. [double-ended-queues-with-deque](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/double-ended-queues-with-deque.md)
+123. [best-way-to-implement-a-simple-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/best-way-to-implement-a-simple-queue.md)
+124. [a-thread-safe-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/a-thread-safe-queue.md)
+125. [queue-s-and-threads](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/queue-s-and-threads.md)
+126. [prioritize-your-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/prioritize-your-queue.md)
+127. [special-queue-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/special-queue-methods.md)
+128. [heap-priority-queue-in-python](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/heap-priority-queue-in-python.md)
+129. [metaclasses](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/metaclasses.md)
+130. [special-attributes-of-objects-and-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/special-attributes-of-objects-and-classes.md)
+131. [custom-exceptions-as-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/custom-exceptions-as-classes.md)
+132. [dynamically-create-types](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/dynamically-create-types.md)
 
 
 **Exercises**:
 1. [py-practice-print-to-console](https://github.com/enkidevs/curriculum/tree/master/python/core/meet-python/py-practice-print-to-console.md)
-2. [py-practice-arithmetic-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/py-practice-arithmetic-operations.md)
-3. [py-practice-data-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/py-practice-data-operations.md)
-4. [py-practice-string-manip](https://github.com/enkidevs/curriculum/tree/master/python/core/console-and-operators/py-practice-string-manip.md)
-5. [py-practice-else-if](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures/py-practice-else-if.md)
-6. [py-practice-in-not](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-in-not.md)
-7. [py-practice-control-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-control-structures.md)
-8. [py-practice-flow-control](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-flow-control.md)
-9. [py-practice-flow-control-sudoku](https://github.com/enkidevs/curriculum/tree/master/python/core/control-structures-ii/py-practice-flow-control-sudoku.md)
-10. [py-practice-control-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-control-structure.md)
-11. [py-practice-control-structures2](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-control-structures2.md)
-12. [py-practice-mapping](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-mapping.md)
-13. [py-practice-sequence](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures/py-practice-sequence.md)
-14. [py-practice-data-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/py-practice-data-structure.md)
+2. [py-practice-arithmetic-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/py-practice-arithmetic-operations.md)
+3. [py-practice-data-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/py-practice-data-operations.md)
+4. [py-practice-string-manip](https://github.com/enkidevs/curriculum/tree/master/python/core/syntax-and-numerical-operators/py-practice-string-manip.md)
+5. [py-practice-else-if](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-i/py-practice-else-if.md)
+6. [py-practice-in-not](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/py-practice-in-not.md)
+7. [py-practice-control-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/py-practice-control-structures.md)
+8. [py-practice-flow-control](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/py-practice-flow-control.md)
+9. [py-practice-flow-control-sudoku](https://github.com/enkidevs/curriculum/tree/master/python/core/control-flow-ii/py-practice-flow-control-sudoku.md)
+10. [py-practice-control-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/py-practice-control-structure.md)
+11. [py-practice-control-structures2](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/py-practice-control-structures2.md)
+12. [py-practice-mapping](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/py-practice-mapping.md)
+13. [py-practice-sequence](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-i/py-practice-sequence.md)
+14. [py-practice-data-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/py-practice-data-structure.md)
 15. [py-practice-boolean](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/py-practice-boolean.md)
 16. [py-practice-iterable](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/py-practice-iterable.md)
 17. [py-practice-iterable2](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/py-practice-iterable2.md)
@@ -993,112 +1022,115 @@
 > Theory put into practice/that’s how you achieve X points
 
 **Insights**:
-1. [built-in-list-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/built-in-list-methods.md)
-2. [del-statement-for-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/del-statement-for-lists.md)
-3. [working-with-set-s](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/working-with-set-s.md)
-4. [build-in-dictionary-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/build-in-dictionary-methods.md)
-5. [following-pep-8-styling-guideline](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/following-pep-8-styling-guideline.md)
-6. [pretty-print-data-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/pretty-print-data-structures.md)
-7. [what-are-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/what-are-modules.md)
-8. [the-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-import-statement.md)
-9. [the-from-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-from-import-statement.md)
-10. [namespace-and-scoping](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/namespace-and-scoping.md)
-11. [python-packages](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/python-packages.md)
-12. [playing-with-time](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/playing-with-time.md)
-13. [datetime-module](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-module.md)
-14. [time-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/time-object.md)
-15. [datetime-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-object.md)
-16. [timedelta-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/timedelta-object.md)
-17. [string-formatting](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-formatting.md)
-18. [string-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-operations.md)
-19. [three-ways-to-substitute-a-substring-of-a-string](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/three-ways-to-substitute-a-substring-of-a-string.md)
-20. [pythonic-substring-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/pythonic-substring-testing.md)
-21. [efficient-concatenation-with-join](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/efficient-concatenation-with-join.md)
-22. [python-inheritance](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/python-inheritance.md)
-23. [method-overriding](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/method-overriding.md)
-24. [class-vs-instance-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/class-vs-instance-variables.md)
-25. [instance-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/instance-objects.md)
-26. [method-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/method-objects.md)
-27. [private-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/private-variables.md)
-28. [check-available-python-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/check-available-python-modules.md)
-29. [how-to-count](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/how-to-count.md)
-30. [schedule-events-with-sched](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/schedule-events-with-sched.md)
-31. [your-own-python-calendar](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/your-own-python-calendar.md)
-32. [errors-and-execeptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/errors-and-execeptions.md)
-33. [exception-handling](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/exception-handling.md)
-34. [built-in-exceptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/built-in-exceptions.md)
-35. [debugging-with-print](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/debugging-with-print.md)
-36. [python-debugger](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/python-debugger.md)
-37. [python-debugger-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/python-debugger-ii.md)
-38. [unit-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/unit-testing.md)
-39. [doctests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/doctests.md)
-40. [pytest](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/pytest.md)
-41. [mocking-tests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/mocking-tests.md)
-42. [nose-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/nose-testing.md)
-43. [generating-random-numbers](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/generating-random-numbers.md)
-44. [python-s-math](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/python-s-math.md)
-45. [python-s-fractions](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/python-s-fractions.md)
-46. [working-with-decimals](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/working-with-decimals.md)
-47. [math-for-complex-numbers](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/math-for-complex-numbers.md)
-48. [regular-expressions](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/regular-expressions.md)
-49. [recipe-to-normalize-text](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/recipe-to-normalize-text.md)
-50. [format-text-paragraphs-with-textwrap](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/format-text-paragraphs-with-textwrap.md)
-51. [stringprep-module](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/stringprep-module.md)
-52. [unicode-character-database-at-your-hands](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/unicode-character-database-at-your-hands.md)
-53. [using-lists-as-queues](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-lists-as-queues.md)
-54. [using-a-list-as-a-stack](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-a-list-as-a-stack.md)
-55. [lists-vs-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/lists-vs-dictionaries.md)
-56. [review-of-sets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/review-of-sets.md)
-57. [set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/set-operations.md)
-58. [complex-set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/complex-set-operations.md)
-59. [immutable-sets-with-frozenset](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/immutable-sets-with-frozenset.md)
-60. [mixing-sets-and-frozensets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/mixing-sets-and-frozensets.md)
-61. [review-of-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/review-of-dictionaries.md)
-62. [dictionary-view-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/dictionary-view-objects.md)
-63. [dictionaries-from-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/dictionaries-from-lists.md)
-64. [keep-things-in-order-with-ordereddict](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/keep-things-in-order-with-ordereddict.md)
-65. [keep-large-lists-sorted-with-bisect](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/keep-large-lists-sorted-with-bisect.md)
-66. [a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture.md)
-67. [parallel-sorting-of-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/parallel-sorting-of-lists.md)
-68. [combining-multiple-lists-item-by-item](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/combining-multiple-lists-item-by-item.md)
-69. [get-more-with-collections](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/get-more-with-collections.md)
-70. [enhance-your-tuple-s](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/enhance-your-tuple-s.md)
-71. [enum](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/enum.md)
-72. [double-ended-queues-with-deque](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/double-ended-queues-with-deque.md)
-73. [best-way-to-implement-a-simple-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/best-way-to-implement-a-simple-queue.md)
-74. [a-thread-safe-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/a-thread-safe-queue.md)
-75. [queue-s-and-threads](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/queue-s-and-threads.md)
-76. [prioritize-your-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/prioritize-your-queue.md)
-77. [special-queue-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/special-queue-methods.md)
-78. [heap-priority-queue-in-python](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/heap-priority-queue-in-python.md)
-79. [metaclasses](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/metaclasses.md)
-80. [special-attributes-of-objects-and-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/special-attributes-of-objects-and-classes.md)
-81. [custom-exceptions-as-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/custom-exceptions-as-classes.md)
-82. [dynamically-create-types](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/dynamically-create-types.md)
-83. [get-the-most-of-int-s](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/get-the-most-of-int-s.md)
-84. [get-the-most-of-float-s](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/get-the-most-of-float-s.md)
-85. [bytes-type](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/bytes-type.md)
-86. [bytearray-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/bytearray-objects.md)
-87. [operations-with-bytes-and-bytearray](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/operations-with-bytes-and-bytearray.md)
-88. [pointers-and-references-python](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/pointers-and-references-python.md)
-89. [memory-management-of-mutable-types](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/memory-management-of-mutable-types.md)
-90. [copy-vs-deepcopy](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/copy-vs-deepcopy.md)
-91. [python-garbage-collector](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/python-garbage-collector.md)
-92. [memory-leaks](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/memory-leaks.md)
-93. [there-is-more-to-copying](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/there-is-more-to-copying.md)
-94. [context-manager-types-with](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/context-manager-types-with.md)
-95. [implementing-weak-references](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/implementing-weak-references.md)
-96. [weakref-proxies](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/weakref-proxies.md)
-97. [weakref-callbacks](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/weakref-callbacks.md)
-98. [use-struct-to-work-with-binary-data](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/use-struct-to-work-with-binary-data.md)
-99. [coroutine-utility-function](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/coroutine-utility-function.md)
-100. [compare-sequences-with-difflib](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/compare-sequences-with-difflib.md)
-101. [get-the-similarity-ratio-of-two-sequences](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/get-the-similarity-ratio-of-two-sequences.md)
-102. [working-with-junk-data](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/working-with-junk-data.md)
+1. [list-methods-i](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/list-methods-i.md)
+2. [list-methods-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/list-methods-ii.md)
+3. [del-statement-for-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/del-statement-for-lists.md)
+4. [sets-in-python](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/sets-in-python.md)
+5. [set-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/set-methods.md)
+6. [dictionary-methods-i](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/dictionary-methods-i.md)
+7. [dictionary-methods-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/unordered-data-types/dictionary-methods-ii.md)
+8. [following-pep-8-styling-guideline](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/following-pep-8-styling-guideline.md)
+9. [pretty-print-data-structures](https://github.com/enkidevs/curriculum/tree/master/python/core/tips/pretty-print-data-structures.md)
+10. [what-are-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/what-are-modules.md)
+11. [the-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-import-statement.md)
+12. [the-from-import-statement](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/the-from-import-statement.md)
+13. [namespace-and-scoping](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/namespace-and-scoping.md)
+14. [python-packages](https://github.com/enkidevs/curriculum/tree/master/python/core/intro-to-modules/python-packages.md)
+15. [playing-with-time](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/playing-with-time.md)
+16. [datetime-module](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-module.md)
+17. [time-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/time-object.md)
+18. [datetime-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-object.md)
+19. [timedelta-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/timedelta-object.md)
+20. [string-formatting](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-formatting.md)
+21. [string-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/string-operations.md)
+22. [three-ways-to-substitute-a-substring-of-a-string](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/three-ways-to-substitute-a-substring-of-a-string.md)
+23. [pythonic-substring-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/pythonic-substring-testing.md)
+24. [efficient-concatenation-with-join](https://github.com/enkidevs/curriculum/tree/master/python/core/working-with-strings/efficient-concatenation-with-join.md)
+25. [python-inheritance](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/python-inheritance.md)
+26. [method-overriding](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-i/method-overriding.md)
+27. [class-vs-instance-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/class-vs-instance-variables.md)
+28. [instance-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/instance-objects.md)
+29. [method-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/method-objects.md)
+30. [private-variables](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-ii/private-variables.md)
+31. [check-available-python-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/check-available-python-modules.md)
+32. [how-to-count](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/how-to-count.md)
+33. [schedule-events-with-sched](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/schedule-events-with-sched.md)
+34. [your-own-python-calendar](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/your-own-python-calendar.md)
+35. [errors-and-execeptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/errors-and-execeptions.md)
+36. [exception-handling](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/exception-handling.md)
+37. [built-in-exceptions](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/built-in-exceptions.md)
+38. [debugging-with-print](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/debugging-with-print.md)
+39. [python-debugger](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/python-debugger.md)
+40. [python-debugger-ii](https://github.com/enkidevs/curriculum/tree/master/python/core/is-your-python-healthy/python-debugger-ii.md)
+41. [unit-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/unit-testing.md)
+42. [doctests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/doctests.md)
+43. [pytest](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/pytest.md)
+44. [mocking-tests](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/mocking-tests.md)
+45. [nose-testing](https://github.com/enkidevs/curriculum/tree/master/python/core/testing/nose-testing.md)
+46. [generating-random-numbers](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/generating-random-numbers.md)
+47. [python-s-math](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/python-s-math.md)
+48. [python-s-fractions](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/python-s-fractions.md)
+49. [working-with-decimals](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/working-with-decimals.md)
+50. [math-for-complex-numbers](https://github.com/enkidevs/curriculum/tree/master/python/core/math-recipes/math-for-complex-numbers.md)
+51. [regular-expressions](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/regular-expressions.md)
+52. [recipe-to-normalize-text](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/recipe-to-normalize-text.md)
+53. [format-text-paragraphs-with-textwrap](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/format-text-paragraphs-with-textwrap.md)
+54. [stringprep-module](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/stringprep-module.md)
+55. [unicode-character-database-at-your-hands](https://github.com/enkidevs/curriculum/tree/master/python/core/string-recipes/unicode-character-database-at-your-hands.md)
+56. [using-lists-as-queues](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-lists-as-queues.md)
+57. [using-a-list-as-a-stack](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/using-a-list-as-a-stack.md)
+58. [lists-vs-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-lists/lists-vs-dictionaries.md)
+59. [review-of-sets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/review-of-sets.md)
+60. [set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/set-operations.md)
+61. [complex-set-operations](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/complex-set-operations.md)
+62. [immutable-sets-with-frozenset](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/immutable-sets-with-frozenset.md)
+63. [mixing-sets-and-frozensets](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-sets/mixing-sets-and-frozensets.md)
+64. [review-of-dictionaries](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/review-of-dictionaries.md)
+65. [dictionary-view-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/dictionary-view-objects.md)
+66. [dictionaries-from-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/dictionaries-from-lists.md)
+67. [keep-things-in-order-with-ordereddict](https://github.com/enkidevs/curriculum/tree/master/python/core/more-on-dictionaries/keep-things-in-order-with-ordereddict.md)
+68. [keep-large-lists-sorted-with-bisect](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/keep-large-lists-sorted-with-bisect.md)
+69. [a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/a-simple-way-to-select-a-random-item-from-a-list-tuple-data-stucture.md)
+70. [parallel-sorting-of-lists](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/parallel-sorting-of-lists.md)
+71. [combining-multiple-lists-item-by-item](https://github.com/enkidevs/curriculum/tree/master/python/core/recipes/combining-multiple-lists-item-by-item.md)
+72. [get-more-with-collections](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/get-more-with-collections.md)
+73. [enhance-your-tuple-s](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/enhance-your-tuple-s.md)
+74. [enum](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/enum.md)
+75. [double-ended-queues-with-deque](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/double-ended-queues-with-deque.md)
+76. [best-way-to-implement-a-simple-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/deep-into-collections/best-way-to-implement-a-simple-queue.md)
+77. [a-thread-safe-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/a-thread-safe-queue.md)
+78. [queue-s-and-threads](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/queue-s-and-threads.md)
+79. [prioritize-your-queue](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/prioritize-your-queue.md)
+80. [special-queue-methods](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/special-queue-methods.md)
+81. [heap-priority-queue-in-python](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-queues/heap-priority-queue-in-python.md)
+82. [metaclasses](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/metaclasses.md)
+83. [special-attributes-of-objects-and-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/special-attributes-of-objects-and-classes.md)
+84. [custom-exceptions-as-classes](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/custom-exceptions-as-classes.md)
+85. [dynamically-create-types](https://github.com/enkidevs/curriculum/tree/master/python/core/classes-iii/dynamically-create-types.md)
+86. [get-the-most-of-int-s](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/get-the-most-of-int-s.md)
+87. [get-the-most-of-float-s](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/get-the-most-of-float-s.md)
+88. [bytes-type](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/bytes-type.md)
+89. [bytearray-objects](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/bytearray-objects.md)
+90. [operations-with-bytes-and-bytearray](https://github.com/enkidevs/curriculum/tree/master/python/core/bits-bytes-hexadecimals/operations-with-bytes-and-bytearray.md)
+91. [pointers-and-references-python](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/pointers-and-references-python.md)
+92. [memory-management-of-mutable-types](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/memory-management-of-mutable-types.md)
+93. [copy-vs-deepcopy](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/copy-vs-deepcopy.md)
+94. [python-garbage-collector](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/python-garbage-collector.md)
+95. [memory-leaks](https://github.com/enkidevs/curriculum/tree/master/python/core/memory-allocation/memory-leaks.md)
+96. [there-is-more-to-copying](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/there-is-more-to-copying.md)
+97. [context-manager-types-with](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/context-manager-types-with.md)
+98. [implementing-weak-references](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/implementing-weak-references.md)
+99. [weakref-proxies](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/weakref-proxies.md)
+100. [weakref-callbacks](https://github.com/enkidevs/curriculum/tree/master/python/core/advanced-referencing/weakref-callbacks.md)
+101. [use-struct-to-work-with-binary-data](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/use-struct-to-work-with-binary-data.md)
+102. [coroutine-utility-function](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/coroutine-utility-function.md)
+103. [compare-sequences-with-difflib](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/compare-sequences-with-difflib.md)
+104. [get-the-similarity-ratio-of-two-sequences](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/get-the-similarity-ratio-of-two-sequences.md)
+105. [working-with-junk-data](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-ii/working-with-junk-data.md)
 
 
 **Exercises**:
-1. [py-practice-data-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/fundamental-data-structures-ii/py-practice-data-structure.md)
+1. [py-practice-data-structure](https://github.com/enkidevs/curriculum/tree/master/python/core/sequential-data-types-ii/py-practice-data-structure.md)
 2. [py-practice-iterable](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/py-practice-iterable.md)
 3. [py-practice-iterable2](https://github.com/enkidevs/curriculum/tree/master/python/core/looping/py-practice-iterable2.md)
 4. [py-practice-ciphers](https://github.com/enkidevs/curriculum/tree/master/python/core/functions/py-practice-ciphers.md)
