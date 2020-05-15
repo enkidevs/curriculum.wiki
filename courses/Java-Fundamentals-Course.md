@@ -26,7 +26,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-is-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/what-is-java.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
 | 2 | [why-should-i-learn-java](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/why-should-i-learn-java.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [java-versions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/java-versions.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 3 | [java-versions](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/java-versions.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [java-hello-world](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/java-hello-world.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 5 | [compiling-and-running-java-code](https://github.com/enkidevs/curriculum/tree/master/java/fundamentals/intro-to-java/compiling-and-running-java-code.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
