@@ -158,19 +158,16 @@
 
 :warning: There is no game in this workout.
 
-#### 8. [crud](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/README.md)
+#### 8. [delete-query-documents](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [querying-a-collection-5](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-5.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 2 | [querying-a-collection-6](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-6.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [delete-documents-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-2.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [delete-documents-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-3.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
-| 5 | [save-method](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/save-method.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 6 | [projection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/projection.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 7 | [renaming-a-collection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/renaming-a-collection.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 1 | [querying-a-collection-5](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/querying-a-collection-5.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [querying-a-collection-6](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/querying-a-collection-6.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [delete-documents-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/delete-documents-2.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [delete-documents-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/delete-documents-3.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :x: | :x: | :x: |
 
 **Exercises**:
 
@@ -180,7 +177,25 @@
 
 :warning: There is no game in this workout.
 
-#### 9. [arithmetic-aggregation-i](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/README.md)
+#### 9. [project-rename-save](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/project-rename-save/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [save-method](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/project-rename-save/save-method.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [projection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/project-rename-save/projection.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [renaming-a-collection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/project-rename-save/renaming-a-collection.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 10. [arithmetic-aggregation-i](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/README.md)
 
 **Insights**:
 
@@ -200,7 +215,7 @@
 
 :warning: There is no game in this workout.
 
-#### 10. [arithmetic-aggregation-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/README.md)
+#### 11. [arithmetic-aggregation-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-ii/README.md)
 
 **Insights**:
 
@@ -220,7 +235,7 @@
 
 :warning: There is no game in this workout.
 
-#### 11. [aggregation-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/README.md)
+#### 12. [aggregation-iii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iii/README.md)
 
 **Insights**:
 
@@ -238,7 +253,7 @@
 
 :warning: There is no game in this workout.
 
-#### 12. [aggregation-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iv/README.md)
+#### 13. [aggregation-iv](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-iv/README.md)
 
 **Insights**:
 
@@ -257,7 +272,7 @@
 
 :warning: There is no game in this workout.
 
-#### 13. [querying-arrays](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/README.md)
+#### 14. [querying-arrays](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/querying-arrays/README.md)
 
 **Insights**:
 
@@ -381,8 +396,8 @@
 20. [aggregation-sort](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-i/aggregation-sort.md)
 21. [aggregation-project](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-project.md)
 22. [aggregation-project-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-project-ii.md)
-23. [save-method](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/save-method.md)
-24. [renaming-a-collection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/renaming-a-collection.md)
+23. [save-method](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/project-rename-save/save-method.md)
+24. [renaming-a-collection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/project-rename-save/renaming-a-collection.md)
 25. [aggregating-with-add](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-add.md)
 26. [aggregating-with-subtract](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-subtract.md)
 27. [aggregating-with-add-and-subtract](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/arithmetic-aggregation-i/aggregating-with-add-and-subtract.md)
@@ -432,11 +447,11 @@
 21. [aggregation-group-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-group-ii.md)
 22. [aggregation-sortbycount](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount.md)
 23. [aggregation-sortbycount-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount-ii.md)
-24. [querying-a-collection-5](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-5.md)
-25. [querying-a-collection-6](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-6.md)
-26. [delete-documents-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-2.md)
-27. [delete-documents-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-3.md)
-28. [projection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/projection.md)
+24. [querying-a-collection-5](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/querying-a-collection-5.md)
+25. [querying-a-collection-6](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/querying-a-collection-6.md)
+26. [delete-documents-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/delete-documents-2.md)
+27. [delete-documents-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/delete-documents-3.md)
+28. [projection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/project-rename-save/projection.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in intro.
@@ -450,11 +465,11 @@
 3. [query-collection-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/query-operators/query-collection-3.md)
 4. [aggregation-sortbycount](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount.md)
 5. [aggregation-sortbycount-ii](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/aggregation-ii/aggregation-sortbycount-ii.md)
-6. [querying-a-collection-5](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-5.md)
-7. [querying-a-collection-6](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/querying-a-collection-6.md)
-8. [delete-documents-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-2.md)
-9. [delete-documents-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/delete-documents-3.md)
-10. [projection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/crud/projection.md)
+6. [querying-a-collection-5](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/querying-a-collection-5.md)
+7. [querying-a-collection-6](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/querying-a-collection-6.md)
+8. [delete-documents-2](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/delete-documents-2.md)
+9. [delete-documents-3](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/delete-query-documents/delete-documents-3.md)
+10. [projection](https://github.com/enkidevs/curriculum/tree/master/mongodb/intro/project-rename-save/projection.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in intro.

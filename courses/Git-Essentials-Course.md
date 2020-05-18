@@ -18,17 +18,17 @@
 > - first course is the only **core** one, denoted by its manifest
 > - the next course is denoted by the first item of the **next** array in each course manifest
 > - each course has its order of workouts designated by the **sections** field in the same aforementioned manifest
-#### 1. [getting-started](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/README.md)
+#### 1. [intro-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/README.md)
 
 **Insights**:
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [installing-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/installing-git.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
-| 2 | [basic-git-configuration](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/basic-git-configuration.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 3 | [initializing-a-git-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/initializing-a-git-repository.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 4 | [cloning-a-git-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/cloning-a-git-repository.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
-| 5 | [some-common-terminology](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/some-common-terminology.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 1 | [intro-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/intro-git.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 2 | [why-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/why-git.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 3 | [benefits-of-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/benefits-of-git.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 4 | [what-you-will-get-out-of-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/what-you-will-get-out-of-git.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 5 | [installing-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/installing-git.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -38,7 +38,26 @@
 
 :warning: There is no game in this workout.
 
-#### 2. [commits](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/README.md)
+#### 2. [getting-started](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/README.md)
+
+**Insights**:
+
+| no | name | content | aspects | standards | PQ | RQ | Quiz | done |
+|:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
+| 1 | [basic-git-configuration](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/basic-git-configuration.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 2 | [initializing-a-git-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/initializing-a-git-repository.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 3 | [cloning-a-git-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/cloning-a-git-repository.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [some-common-terminology](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/some-common-terminology.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+
+**Exercises**:
+
+:warning: There are no insights in this workout.
+
+**Game**:
+
+:warning: There is no game in this workout.
+
+#### 3. [commits](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/README.md)
 
 **Insights**:
 
@@ -58,7 +77,7 @@
 
 :warning: There is no game in this workout.
 
-#### 3. [fundamentals](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/README.md)
+#### 4. [fundamentals](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/README.md)
 
 **Insights**:
 
@@ -78,7 +97,7 @@
 
 :warning: There is no game in this workout.
 
-#### 4. [local-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/README.md)
+#### 5. [local-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/README.md)
 
 **Insights**:
 
@@ -98,7 +117,7 @@
 
 :warning: There is no game in this workout.
 
-#### 5. [remote-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/README.md)
+#### 6. [remote-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/README.md)
 
 **Insights**:
 
@@ -120,7 +139,7 @@
 |:--:|:--:|:--:|:--:|:--:|
 | [git-erminology](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/git-erminology.md) | fillTheGap | :muscle: workout | :x: | :x: |
 
-#### 6. [branching](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/README.md)
+#### 7. [branching](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/README.md)
 
 **Insights**:
 
@@ -141,7 +160,7 @@
 
 :warning: There is no game in this workout.
 
-#### 7. [features-i](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/README.md)
+#### 8. [features-i](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/README.md)
 
 **Insights**:
 
@@ -160,7 +179,7 @@
 
 :warning: There is no game in this workout.
 
-#### 8. [features-ii](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/README.md)
+#### 9. [features-ii](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/README.md)
 
 **Insights**:
 
@@ -179,7 +198,7 @@
 
 :warning: There is no game in this workout.
 
-#### 9. [features-iii](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/README.md)
+#### 10. [features-iii](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/README.md)
 
 **Insights**:
 
@@ -198,7 +217,7 @@
 
 :warning: There is no game in this workout.
 
-#### 10. [features-iv](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/README.md)
+#### 11. [features-iv](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iv/README.md)
 
 **Insights**:
 
@@ -230,40 +249,44 @@
 > If you are being introduced to the topic for the first time
 
 **Insights**:
-1. [installing-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/installing-git.md)
-2. [basic-git-configuration](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/basic-git-configuration.md)
-3. [initializing-a-git-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/initializing-a-git-repository.md)
-4. [cloning-a-git-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/cloning-a-git-repository.md)
-5. [some-common-terminology](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/some-common-terminology.md)
-6. [what-is-stored-in-a-commit](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/what-is-stored-in-a-commit.md)
-7. [how-to-write-a-git-commit-message](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/how-to-write-a-git-commit-message.md)
-8. [custom-commit-template](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/custom-commit-template.md)
-9. [cherry-pick-a-commit](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/cherry-pick-a-commit.md)
-10. [what-is-a-checksum](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/what-is-a-checksum.md)
-11. [what-is-version-control](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/what-is-version-control.md)
-12. [what-is-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/what-is-git.md)
-13. [how-does-git-work](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/how-does-git-work.md)
-14. [the-git-working-tree](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/the-git-working-tree.md)
-15. [branches-in-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/branches-in-git.md)
-16. [the-local-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/the-local-repository.md)
-17. [working-in-the-local-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/working-in-the-local-repository.md)
-18. [tracking-and-staging-files](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/tracking-and-staging-files.md)
-19. [committing](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/committing.md)
-20. [stashing](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/stashing.md)
-21. [introduction-to-remote-repositories](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/introduction-to-remote-repositories.md)
-22. [working-with-remotes](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/working-with-remotes.md)
-23. [tracking-and-staging-files](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/tracking-and-staging-files.md)
-24. [merging](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/merging.md)
-25. [pushing](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/pushing.md)
-26. [fetching-a-remote-branch](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/fetching-a-remote-branch.md)
-27. [managing-branches](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/managing-branches.md)
-28. [pulling-a-remote-branch](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/pulling-a-remote-branch.md)
-29. [pushing-to-a-remote-branch](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/pushing-to-a-remote-branch.md)
-30. [get-the-most-out-of-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/get-the-most-out-of-git.md)
-31. [git-ignore](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/git-ignore.md)
-32. [let-s-play-the-blame-game](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/let-s-play-the-blame-game.md)
-33. [dates-in-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/dates-in-git.md)
-34. [what-is-a-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/what-is-a-hook.md)
+1. [intro-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/intro-git.md)
+2. [why-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/why-git.md)
+3. [benefits-of-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/benefits-of-git.md)
+4. [what-you-will-get-out-of-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/what-you-will-get-out-of-git.md)
+5. [installing-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/intro-git/installing-git.md)
+6. [basic-git-configuration](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/basic-git-configuration.md)
+7. [initializing-a-git-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/initializing-a-git-repository.md)
+8. [cloning-a-git-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/cloning-a-git-repository.md)
+9. [some-common-terminology](https://github.com/enkidevs/curriculum/tree/master/git/essentials/getting-started/some-common-terminology.md)
+10. [what-is-stored-in-a-commit](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/what-is-stored-in-a-commit.md)
+11. [how-to-write-a-git-commit-message](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/how-to-write-a-git-commit-message.md)
+12. [custom-commit-template](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/custom-commit-template.md)
+13. [cherry-pick-a-commit](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/cherry-pick-a-commit.md)
+14. [what-is-a-checksum](https://github.com/enkidevs/curriculum/tree/master/git/essentials/commits/what-is-a-checksum.md)
+15. [what-is-version-control](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/what-is-version-control.md)
+16. [what-is-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/what-is-git.md)
+17. [how-does-git-work](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/how-does-git-work.md)
+18. [the-git-working-tree](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/the-git-working-tree.md)
+19. [branches-in-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/fundamentals/branches-in-git.md)
+20. [the-local-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/the-local-repository.md)
+21. [working-in-the-local-repository](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/working-in-the-local-repository.md)
+22. [tracking-and-staging-files](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/tracking-and-staging-files.md)
+23. [committing](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/committing.md)
+24. [stashing](https://github.com/enkidevs/curriculum/tree/master/git/essentials/local-repository/stashing.md)
+25. [introduction-to-remote-repositories](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/introduction-to-remote-repositories.md)
+26. [working-with-remotes](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/working-with-remotes.md)
+27. [tracking-and-staging-files](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/tracking-and-staging-files.md)
+28. [merging](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/merging.md)
+29. [pushing](https://github.com/enkidevs/curriculum/tree/master/git/essentials/remote-repository/pushing.md)
+30. [fetching-a-remote-branch](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/fetching-a-remote-branch.md)
+31. [managing-branches](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/managing-branches.md)
+32. [pulling-a-remote-branch](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/pulling-a-remote-branch.md)
+33. [pushing-to-a-remote-branch](https://github.com/enkidevs/curriculum/tree/master/git/essentials/branching/pushing-to-a-remote-branch.md)
+34. [get-the-most-out-of-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/get-the-most-out-of-git.md)
+35. [git-ignore](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-i/git-ignore.md)
+36. [let-s-play-the-blame-game](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/let-s-play-the-blame-game.md)
+37. [dates-in-git](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-ii/dates-in-git.md)
+38. [what-is-a-hook](https://github.com/enkidevs/curriculum/tree/master/git/essentials/features-iii/what-is-a-hook.md)
 
 
 :warning: There are no *exercises* tagged with this aspect in essentials.

@@ -25,10 +25,10 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [what-is-appsec](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/what-is-appsec.md) | :white_check_mark: | :baby: introduction | security-feed.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 2 | [owasp](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/owasp.md) | :white_check_mark: | :baby: introduction | security-feed.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 3 | [owasp-top-ten](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/owasp-top-ten.md) | :white_check_mark: | :baby: introduction | security-feed.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 4 | [automated-tools](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/automated-tools.md) | :white_check_mark: | :baby: introduction | automated-tools.0: 10<br />automated-tools.1: 10<br />automated-tools.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [what-is-appsec](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/what-is-appsec.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 2 | [why-appsec](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/why-appsec.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
+| 3 | [owasp](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/owasp.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
+| 4 | [automated-tools](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/automated-tools.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :x: | :x: | :x: |
 | 5 | [what-else-do-you-need-to-know](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/what-else-do-you-need-to-know.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
@@ -331,13 +331,13 @@
  1. :white_check_mark: Analyze a project's dependencies for security vulnerabilities using an analysis tool
  2. :white_check_mark: Mitigate security vulnerabilities by upgrading vulnerable packages uncovered with an analysis tool
 #### :x: Use community-sourced lists of vulnerability and mitigation techniques to advance your security practice
- 0. :white_check_mark: Identify relevant news sources that discuss vulnerabilities and mitigation strategies in detail
+ 0. :x: Identify relevant news sources that discuss vulnerabilities and mitigation strategies in detail
  1. :white_check_mark: Identify relevant communities that participate in vulnerability research and mitigation
  2. :x: Identify relevant events to participate in the application security industry
-#### :white_check_mark: Use automated tools to scan for vulnerabilities
- 0. :white_check_mark: Use a network monitoring tool to detect vulnerable network devices
+#### :x: Use automated tools to scan for vulnerabilities
+ 0. :x: Use a network monitoring tool to detect vulnerable network devices
  1. :white_check_mark: Use a vulnerability scanner to scan for common application vulnerabilities
- 2. :white_check_mark: Use a cracking tool to thwart cryptographic security measures
+ 2. :x: Use a cracking tool to thwart cryptographic security measures
 ## Aspects
 > Given the insights are tagged with **aspects**, we can filter over the linear content progression and create learning sub-paths.
 >
@@ -351,8 +351,8 @@
 
 **Insights**:
 1. [what-is-appsec](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/what-is-appsec.md)
-2. [owasp](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/owasp.md)
-3. [owasp-top-ten](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/owasp-top-ten.md)
+2. [why-appsec](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/why-appsec.md)
+3. [owasp](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/owasp.md)
 4. [automated-tools](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/automated-tools.md)
 5. [what-else-do-you-need-to-know](https://github.com/enkidevs/curriculum/tree/master/security/appsec/intro/what-else-do-you-need-to-know.md)
 6. [introducing-the-osi-model](https://github.com/enkidevs/curriculum/tree/master/security/appsec/osi-intro/introducing-the-osi-model.md)

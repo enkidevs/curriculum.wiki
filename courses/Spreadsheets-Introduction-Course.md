@@ -26,7 +26,7 @@
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
 | 1 | [what-are-spreadsheets](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-are-spreadsheets.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
 | 2 | [why-learn-spreadsheets](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/why-learn-spreadsheets.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :x: | :x: | :x: | :x: |
-| 3 | [spreadsheets-features](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/spreadsheets-features.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
+| 3 | [spreadsheets-features](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/spreadsheets-features.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [spreadsheets-features-ii](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/spreadsheets-features-ii.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :x: | :x: | :x: |
 | 5 | [what-you-need-to-start](https://github.com/enkidevs/curriculum/tree/master/spreadsheets/introduction/introduction/what-you-need-to-start.md) | :white_check_mark: | :baby: introduction | :x: | :x: | :x: | :x: | :x: |
 
