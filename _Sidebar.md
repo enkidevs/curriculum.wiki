@@ -33,6 +33,7 @@ Topic pages:
 - [[Webflow-Topic]]
 - [[Python-Topic]]
 - [[React-Topic]]
+- [[Regex-Topic]]
 - [[Security-Topic]]
 - [[Spreadsheets-Topic]]
 - [[SQL-Topic]]
