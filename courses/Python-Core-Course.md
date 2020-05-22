@@ -386,7 +386,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [check-available-python-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/check-available-python-modules.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | modules.6: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [check-available-python-modules](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/check-available-python-modules.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [how-to-count](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/how-to-count.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | store-manipulate-data.5: 10<br />modules.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [schedule-events-with-sched](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/schedule-events-with-sched.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | control-structures.5: 10<br />modules.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [your-own-python-calendar](https://github.com/enkidevs/curriculum/tree/master/python/core/utilities-i/your-own-python-calendar.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout<br />:crystal_ball: obscura | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -802,7 +802,7 @@
  3. :x: Import code from a folder
  4. :x: Import data
  5. :x: Import standard library modules
- 6. :white_check_mark: Import modules installed with a package manager
+ 6. :x: Import modules installed with a package manager
  7. :x: Write import statements given the folder structure of a module
  8. :x: Create a module
  9. :x: Create a module with namespaced modules
