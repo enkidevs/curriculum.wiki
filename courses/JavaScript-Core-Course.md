@@ -93,7 +93,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [declaring-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/declaring-functions.md) | :white_check_mark: | :baby: introduction | functions.0: 10<br />functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [declaring-functions](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/declaring-functions.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [function-arguments](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/function-arguments.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 3 | [access-a-function-s-arguments-as-an-array](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/access-a-function-s-arguments-as-an-array.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.1: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [functions-can-be-declared-after-use](https://github.com/enkidevs/curriculum/tree/master/javascript/core/functions-i/functions-can-be-declared-after-use.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | functions.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -511,7 +511,7 @@
  5. :white_check_mark: Demonstrate the use of creating and calling functions
  6. :white_check_mark: Demonstrate the use of using a try..catch block to handle exceptions programmatically
 #### :x: Use functions in JavaScript
- 0. :white_check_mark: Write a function
+ 0. :x: Write a function
  1. :white_check_mark: Write a parameterized function
  2. :x: Write a parameterized function with defaults
  3. :x: Write a named function
