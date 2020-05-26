@@ -27,10 +27,10 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/emmbow">emmbow</a></td>
-<td>3336</td>
+<td>3337</td>
 <td>1596</td>
 <td>120</td>
-<td>4</td>
+<td>5</td>
 <td>4</td>
 <td>:heart:</td>
 </tr>
@@ -114,19 +114,19 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>37931</td>
-<td>12985</td>
-<td>11760</td>
+<td>37975</td>
+<td>12996</td>
+<td>11764</td>
+<td>39</td>
 <td>36</td>
-<td>33</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>13343</td>
-<td>4572</td>
-<td>4181</td>
-<td>3</td>
-<td>3</td>
+<td>13454</td>
+<td>4602</td>
+<td>4214</td>
+<td>6</td>
+<td>6</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
@@ -164,10 +164,10 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/emmbow">emmbow</a></td>
-<td>3336</td>
+<td>3337</td>
 <td>1596</td>
 <td>120</td>
-<td>4</td>
+<td>5</td>
 <td>4</td>
 <td>:heart:</td>
 </tr>
@@ -1012,11 +1012,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>182802</td>
-<td>67136</td>
-<td>47142</td>
-<td>253</td>
-<td>227</td>
+<td>182846</td>
+<td>67147</td>
+<td>47146</td>
+<td>256</td>
+<td>230</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
@@ -1036,11 +1036,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>45906</td>
-<td>15584</td>
-<td>14083</td>
-<td>115</td>
-<td>108</td>
+<td>46017</td>
+<td>15614</td>
+<td>14116</td>
+<td>118</td>
+<td>111</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">7</th><td><a href="https://github.com/sebaraba">sebaraba</a></td>
@@ -1200,4 +1200,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 25 May 2020 10:01:45 GMT
+> :robot: Last generated at Tue, 26 May 2020 10:01:45 GMT
