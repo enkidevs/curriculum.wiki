@@ -272,7 +272,7 @@ To add a glossary reference to an insight, use a markdown syntax for links, whil
 ---
 ## Content
 
-The four principles of [object-oriented programming](https://enki.com/glossary/general/object-oriented-programming.md) are encapsulation, abstraction, inheritance, and polymorphism.
+The four principles of [object-oriented programming](https://enki.com/glossary/general/object-oriented-programming) are encapsulation, abstraction, inheritance, and polymorphism.
 ```
 
 ## Location-based Metadata
