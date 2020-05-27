@@ -8,6 +8,7 @@
 - [[Course Documentation]]
 - [[Workout Documentation]]  
 - [[Insight Documentation]]
+- [[Glossary Documentation]]
 
 
 **Contributor Resources:**
