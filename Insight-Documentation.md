@@ -247,7 +247,6 @@ x++;
 
 ## Custom Fields
 
-
 ### **Footnotes**
 
 Footnotes are used to elaborate on some information that isn’t necessarily of interest to all users or necessarily relevant to the main topic of the insight but is still useful to indicate the source of the relevant information.
@@ -262,6 +261,18 @@ The Footnotes field looks like:
 
 [1:LSB]
 **LSB** in the `lsb_release` command stands for *Linux Standard Base* which is a joint project by
+```
+
+### **Glossary**
+Glossary entries are **global footnotes**. In the app, they are displayed exactly as a footnote. They are meant to help users remember heavily used definitions. Check [[Glossary Documentation]] for more information.
+
+To add a glossary reference to an insight, use a markdown syntax for links, while the links point to `enki.com/glossary/path/to/entry` or `https://enki.com/glossary/path/to/entry`. Read more at [[Glossary Documentation]] on how to determine the right path.
+
+```md
+---
+## Content
+
+The four principles of [object-oriented programming](https://enki.com/glossary/general/object-oriented-programming.md) are encapsulation, abstraction, inheritance, and polymorphism.
 ```
 
 ## Location-based Metadata
