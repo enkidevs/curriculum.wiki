@@ -27,11 +27,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/emmbow">emmbow</a></td>
-<td>3337</td>
-<td>1596</td>
-<td>120</td>
+<td>3346</td>
+<td>1597</td>
+<td>121</td>
+<td>6</td>
 <td>5</td>
-<td>4</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Vairus">Vairus</a></td>
@@ -114,11 +114,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>37975</td>
-<td>12996</td>
-<td>11764</td>
-<td>39</td>
-<td>36</td>
+<td>38091</td>
+<td>13042</td>
+<td>11776</td>
+<td>41</td>
+<td>38</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -130,10 +130,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>6098</td>
+<td>6099</td>
 <td>2429</td>
 <td>1222</td>
-<td>3</td>
+<td>4</td>
 <td>3</td>
 <td>:nerd_face:</td>
 </tr>
@@ -164,11 +164,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/emmbow">emmbow</a></td>
-<td>3337</td>
-<td>1596</td>
-<td>120</td>
+<td>3346</td>
+<td>1597</td>
+<td>121</td>
+<td>6</td>
 <td>5</td>
-<td>4</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/tebba-von-mathenstein">tebba-von-mathenstein</a></td>
@@ -1012,18 +1012,18 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>182846</td>
-<td>67147</td>
-<td>47146</td>
-<td>256</td>
-<td>230</td>
+<td>182962</td>
+<td>67193</td>
+<td>47158</td>
+<td>258</td>
+<td>232</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>93867</td>
+<td>93868</td>
 <td>35900</td>
 <td>19463</td>
-<td>484</td>
+<td>485</td>
 <td>424</td>
 <td>:nerd_face:</td>
 </tr>
@@ -1200,4 +1200,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 26 May 2020 10:01:45 GMT
+> :robot: Last generated at Wed, 27 May 2020 10:01:48 GMT
