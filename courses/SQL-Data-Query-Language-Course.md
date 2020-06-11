@@ -152,7 +152,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [inner-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/inner-join.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-multiple-tables.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| 1 | [inner-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/inner-join.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | 2 | [left-and-right-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/left-and-right-joins.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | read-multiple-tables.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 3 | [full-join](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/full-join.md) | :white_check_mark: | :squid: deep<br />:muscle: workout | read-multiple-tables.0: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | 4 | [multiple-joins](https://github.com/enkidevs/curriculum/tree/master/sql/dql/joins/multiple-joins.md) | :white_check_mark: | :muscle: workout<br />:squid: deep | read-multiple-tables.0: 10<br />read-multiple-tables.1: 10 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
