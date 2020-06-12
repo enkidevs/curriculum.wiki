@@ -43,11 +43,11 @@
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/mickeypash">mickeypash</a></td>
+<td>9</td>
 <td>1</td>
-<td>0</td>
-<td>0</td>
 <td>1</td>
-<td>0</td>
+<td>1</td>
+<td>1</td>
 <td>:heart:</td>
 </tr>
 </tbody>
@@ -66,11 +66,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>793</td>
-<td>233</td>
-<td>236</td>
-<td>16</td>
-<td>15</td>
+<td>937</td>
+<td>277</td>
+<td>275</td>
+<td>18</td>
+<td>18</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -315,11 +315,11 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">27</th><td><a href="https://github.com/tgmiller5">tgmiller5</a></td>
+<tr><th scope="row">27</th><td><a href="https://github.com/mickeypash">mickeypash</a></td>
 <td>32</td>
-<td>0</td>
-<td>0</td>
-<td>17</td>
+<td>5</td>
+<td>4</td>
+<td>3</td>
 <td>3</td>
 <td>:heart:</td>
 </tr>
@@ -331,12 +331,12 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">29</th><td><a href="https://github.com/G1ne">G1ne</a></td>
-<td>30</td>
-<td>11</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
+<tr><th scope="row">29</th><td><a href="https://github.com/tgmiller5">tgmiller5</a></td>
+<td>32</td>
+<td>0</td>
+<td>0</td>
+<td>17</td>
+<td>3</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">30</th><td><a href="https://github.com/ArseniyX">ArseniyX</a></td>
@@ -347,7 +347,15 @@
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">31</th><td><a href="https://github.com/pkubiak">pkubiak</a></td>
+<tr><th scope="row">31</th><td><a href="https://github.com/G1ne">G1ne</a></td>
+<td>30</td>
+<td>11</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">32</th><td><a href="https://github.com/pkubiak">pkubiak</a></td>
 <td>28</td>
 <td>8</td>
 <td>6</td>
@@ -355,18 +363,10 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">32</th><td><a href="https://github.com/lkreimann">lkreimann</a></td>
+<tr><th scope="row">33</th><td><a href="https://github.com/lkreimann">lkreimann</a></td>
 <td>28</td>
 <td>10</td>
 <td>2</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">33</th><td><a href="https://github.com/guzalv">guzalv</a></td>
-<td>27</td>
-<td>7</td>
-<td>7</td>
 <td>1</td>
 <td>1</td>
 <td>:heart:</td>
@@ -379,12 +379,12 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">35</th><td><a href="https://github.com/r1oga">r1oga</a></td>
+<tr><th scope="row">35</th><td><a href="https://github.com/guzalv">guzalv</a></td>
 <td>27</td>
-<td>3</td>
-<td>3</td>
-<td>3</td>
-<td>3</td>
+<td>7</td>
+<td>7</td>
+<td>1</td>
+<td>1</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">36</th><td><a href="https://github.com/pinage404">pinage404</a></td>
@@ -395,19 +395,19 @@
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">37</th><td><a href="https://github.com/nestorsgarzonc">nestorsgarzonc</a></td>
-<td>24</td>
-<td>5</td>
-<td>2</td>
-<td>2</td>
-<td>2</td>
+<tr><th scope="row">37</th><td><a href="https://github.com/r1oga">r1oga</a></td>
+<td>27</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">38</th><td><a href="https://github.com/mickeypash">mickeypash</a></td>
+<tr><th scope="row">38</th><td><a href="https://github.com/dcambie">dcambie</a></td>
 <td>24</td>
 <td>4</td>
-<td>3</td>
-<td>3</td>
+<td>4</td>
+<td>2</td>
 <td>2</td>
 <td>:heart:</td>
 </tr>
@@ -419,10 +419,10 @@
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">40</th><td><a href="https://github.com/dcambie">dcambie</a></td>
+<tr><th scope="row">40</th><td><a href="https://github.com/nestorsgarzonc">nestorsgarzonc</a></td>
 <td>24</td>
-<td>4</td>
-<td>4</td>
+<td>5</td>
+<td>2</td>
 <td>2</td>
 <td>2</td>
 <td>:heart:</td>
@@ -467,7 +467,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">46</th><td><a href="https://github.com/tseven">tseven</a></td>
+<tr><th scope="row">46</th><td><a href="https://github.com/Zorbing">Zorbing</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -475,7 +475,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">47</th><td><a href="https://github.com/slothmaster">slothmaster</a></td>
+<tr><th scope="row">47</th><td><a href="https://github.com/tseven">tseven</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -483,7 +483,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">48</th><td><a href="https://github.com/idwpan">idwpan</a></td>
+<tr><th scope="row">48</th><td><a href="https://github.com/slothmaster">slothmaster</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -491,7 +491,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">49</th><td><a href="https://github.com/Zorbing">Zorbing</a></td>
+<tr><th scope="row">49</th><td><a href="https://github.com/idwpan">idwpan</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -515,7 +515,7 @@
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">52</th><td><a href="https://github.com/mantaur">mantaur</a></td>
+<tr><th scope="row">52</th><td><a href="https://github.com/gegen">gegen</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -523,7 +523,15 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">53</th><td><a href="https://github.com/Saul-BT">Saul-BT</a></td>
+<tr><th scope="row">53</th><td><a href="https://github.com/mantaur">mantaur</a></td>
+<td>12</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">54</th><td><a href="https://github.com/Saul-BT">Saul-BT</a></td>
 <td>12</td>
 <td>0</td>
 <td>0</td>
@@ -531,7 +539,7 @@
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">54</th><td><a href="https://github.com/sfuxion">sfuxion</a></td>
+<tr><th scope="row">55</th><td><a href="https://github.com/sfuxion">sfuxion</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -539,7 +547,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">55</th><td><a href="https://github.com/meetsomto">meetsomto</a></td>
+<tr><th scope="row">56</th><td><a href="https://github.com/meetsomto">meetsomto</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -547,7 +555,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">56</th><td><a href="https://github.com/c-hill1">c-hill1</a></td>
+<tr><th scope="row">57</th><td><a href="https://github.com/c-hill1">c-hill1</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -555,15 +563,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">57</th><td><a href="https://github.com/noculture">noculture</a></td>
-<td>12</td>
-<td>2</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">58</th><td><a href="https://github.com/gegen">gegen</a></td>
+<tr><th scope="row">58</th><td><a href="https://github.com/noculture">noculture</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -972,11 +972,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>183887</td>
-<td>67456</td>
-<td>47425</td>
-<td>280</td>
-<td>254</td>
+<td>184031</td>
+<td>67500</td>
+<td>47464</td>
+<td>282</td>
+<td>257</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
@@ -1160,4 +1160,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Thu, 11 Jun 2020 10:01:53 GMT
+> :robot: Last generated at Fri, 12 Jun 2020 10:01:53 GMT
