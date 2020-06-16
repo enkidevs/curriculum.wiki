@@ -279,7 +279,7 @@
 
 | no | name | content | aspects | standards | PQ | RQ | Quiz | done |
 |:--:|:--:|:--:|:--|:--|:--:|:--:|:--:|:--:|
-| 1 | [i-o-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/i-o-functions.md) | :white_check_mark: | :baby: introduction | standard-library-operating-system.5: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 1 | [i-o-functions](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/i-o-functions.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 2 | [how-to-open-a-file-object](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/how-to-open-a-file-object.md) | :white_check_mark: | :baby: introduction | standard-library-operating-system.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [reading-from-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/reading-from-files.md) | :white_check_mark: | :baby: introduction | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | 4 | [writing-files](https://github.com/enkidevs/curriculum/tree/master/python/core/basic-file-manipulation/writing-files.md) | :white_check_mark: | :baby: introduction | standard-library-operating-system.0: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
@@ -306,7 +306,7 @@
 | 2 | [datetime-module](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-module.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 3 | [time-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/time-object.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | 4 | [datetime-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/datetime-object.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.8: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| 5 | [timedelta-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/timedelta-object.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | native-types-operations.8: 10<br />standard-library-data.2: 10 | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| 5 | [timedelta-object](https://github.com/enkidevs/curriculum/tree/master/python/core/playing-with-time/timedelta-object.md) | :white_check_mark: | :baby: introduction<br />:muscle: workout | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 
 **Exercises**:
 
@@ -766,7 +766,7 @@
 #### :x: Use Python’s standard library to perform common operations on data
  0. :white_check_mark: Use the standard library to generate random numbers
  1. :white_check_mark: Use the standard library to do complex mathematical calculations
- 2. :white_check_mark: Use the standard library to do date math
+ 2. :x: Use the standard library to do date math
  3. :white_check_mark: Use the standard library to do common operations on strings
  4. :x: Use the standard library to interact with binary data
  5. :white_check_mark: Use the standard library to parse formatted strings into data
@@ -779,7 +779,7 @@
  2. :x: Use the standard library to perform network requests
  3. :x: Use the standard library to receive network requests
  4. :x: Use the standard library to persist data to disk
- 5. :white_check_mark: Use the standard library to interact with input and output streams
+ 5. :x: Use the standard library to interact with input and output streams
 #### :x: Use functions in Python
  0. :white_check_mark: Write a function
  1. :white_check_mark: Write a parameterized function
