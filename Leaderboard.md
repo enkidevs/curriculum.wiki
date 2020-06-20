@@ -82,11 +82,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>1656</td>
-<td>483</td>
-<td>533</td>
-<td>27</td>
-<td>26</td>
+<td>10185</td>
+<td>3541</td>
+<td>2920</td>
+<td>33</td>
+<td>30</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
@@ -1004,11 +1004,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>184750</td>
-<td>67706</td>
-<td>47722</td>
-<td>291</td>
-<td>265</td>
+<td>193279</td>
+<td>70764</td>
+<td>50109</td>
+<td>297</td>
+<td>269</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
@@ -1192,4 +1192,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Fri, 19 Jun 2020 10:01:52 GMT
+> :robot: Last generated at Sat, 20 Jun 2020 10:01:47 GMT
