@@ -29,7 +29,24 @@ This field is shown in the app when the user begins the workout. It can be a lit
 #### Insights
 This is the ordered list of Insights, referenced by their slug (the lowercase filename without the extension).
 
+### Aspects
+Aspects are used for filtering, analyzing, and quantifying learning.
 
+Aspects specify what **aspect** of a course a workout contains. Workout metadata can contain one or more of the following to the `aspects`:
+
+- `introduction`: Contains parts of the course that you would show to someone if they were learning about it for the first time.
+- `new`: Updates to the topic or subtopic, recent features, or changes to an API.
+- `workout`: A chance to practice and simply improve your overall understanding of the entire topic.
+- `deep`: A workout requiring the mastery of at least two former workouts. Workouts that requires you to synthesize a lot of things in order to understand. 
+- `obscura`: Details, stories, history, trivia
+
+For example:
+
+```yaml
+aspects:
+  - deep
+  - obscura
+```
 
 # Workout Example
 
@@ -38,7 +55,12 @@ A workout's README file looks like this:
 ```
 name: Tools
 
-description: Enhance your workflow with these tools. 
+description: Enhance your workflow with these tools.
+
+aspects:
+  - introduction
+  - workout
+  - deep
 
 insights:
   - automatic-compilation-for-node-with-nodemon
