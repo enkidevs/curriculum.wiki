@@ -171,16 +171,16 @@ Practice questions are formatted like this:
 Print "hello world" to the console:
 `???.???(???)`
 
-* `console`
-* `log`
-* `"hello world"`
-* `print`
-* `write`
+- `console`
+- `log`
+- `"hello world"`
+- `print`
+- `write`
 
 ```
 
 ### Revision Question
-Revision questions are _assessment questions_. They are presented without the insight. Make sure they cover the same information as the practice question, and make sure it's not about trivia in the insight. They're used for placement tests and for other dynamic assessment. 
+Revision questions are _assessment questions_. They are presented at a later point. Make sure they cover the same information as the practice question, and make sure it's not about trivia in the insight. They're used for placement tests and revision workouts. 
 Try to make these questions require as much _critical thought_ as possible- the user should _figure something out_, not just be relied upon to recall details (unless the objective is to memorize the details). Don't include "remembering obscure terminal flags" in this kind of question, instead focus on what a person can be expected to recall before they've had their coffee.
 
 Revision questions are formatted like:
@@ -191,11 +191,11 @@ Revision questions are formatted like:
 Print "hello world" to the console:
 `???.???(???)`
 
-* `console`
-* `log`
-* `"hello world"`
-* `print`
-* `write`
+- `console`
+- `log`
+- `"hello world"`
+- `print`
+- `write`
 
 ```
 
