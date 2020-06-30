@@ -29,7 +29,7 @@ This field is shown in the app when the user begins the workout. It can be a lit
 #### Insights
 This is the ordered list of Insights, referenced by their slug (the lowercase filename without the extension).
 
-### Aspects
+#### Aspects
 Aspects are used for filtering, analyzing, and quantifying learning.
 
 Aspects specify what **aspect** of a course a workout contains. Workout metadata can contain one or more of the following to the `aspects`:
