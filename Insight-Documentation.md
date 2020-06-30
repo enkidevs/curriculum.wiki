@@ -71,26 +71,6 @@ The **category** field should look like:
 category: best practice
 ```
 
-### Aspects
-
-Aspects are used for filtering, analyzing, and quantifying learning.
-
-Aspects specify what **aspect** of a course an Insight contains. Insight metadata can contain one or more of the following to the `aspects`:
-
-- `introduction`: Contains parts of the course that you would show to someone if they were learning about it for the first time.
-- `new`: Updates to the topic or subtopic, recent features or changes to an API.
-- `workout`: A chance to practice and simply improve your overall understanding of the entire topic.
-- `deep`: An insight requiring the mastery of at least two former workouts. Insights that requires you to synthesize a lot of things in order to understand. 
-- `obscura`: Details, stories, history, trivia
-
-For example:
-
-```yaml
-aspects:
-  - deep
-  - obscura
-```
-
 ### **Links**
 
 The Links field is where you can put additional resources. When a user bookmarks an insight, they are sent these links in an email so they can follow up in their learning. These links should:
@@ -146,7 +126,7 @@ The title is specified after the YAML field, preceded with an `#`
 
 Content should be short and SEXI. 
 
-Short means that they should cover the smallest possible idea in a non-exhaustive way. Typically less than 200 words, plus an image or code example. Brevity is key (think 100-250 words), because these aren't meant to be a wall of text. **An insight is meant to cover only enough for the user to correctly answer the related practice question**.
+Short means that they should cover the smallest possible idea in a non-exhaustive way. Typically less than 200 words, plus an image or code example. Brevity is key (think 100-250 words) because these aren't meant to be a wall of text. **An insight is meant to cover only enough for the user to correctly answer the related practice question**.
 
 SEXI is an acronym for how explanations should be structured. This is a general guideline, not a rule.
 - **S** State: State or define the concept. "Functions are a way to encapsulate and reuse code."
@@ -181,7 +161,7 @@ ReactDOM.render(<div>{false}</div>,
 ## Questions
 
 ### Practice Question
-Practice questions are questions presented with the insight. All practice questions should take this into account- you can reference the text. Practice questions should include the most authentic possible practice opportunity- check the objective you're trying to meet and try to create a fill-in-the-blanks challenge that includes code or terminal commands. You can ask them to choose the correct flags to append to a terminal program, for instance, because they can read what they flags are in the insight and pick the right ones.
+Practice questions are questions presented with the insight. All practice questions should take this into account- you can reference the text. Practice questions should include the most authentic possible practice opportunity- check the objective you're trying to meet and try to create a fill-in-the-blanks challenge that includes code or terminal commands. You can ask them to choose the correct flags to append to a terminal program, for instance, because they can read what the flags are in the insight and pick the right ones.
 
 Practice questions are formatted like this:
 
@@ -371,21 +351,11 @@ This is an insight example which makes use of most of its available features. Th
 ---
 author: mihaiberq
 
-levels:
-
-  - beginner
-
 type: normal
 
 category: must-know
 
-aspects:
-
-  - introduction
-
-
 links:
-
   - '[What is a linked list?](https://www.cs.cmu.edu/~adamchik/15-121/lectures/Linked%20Lists/linked%20lists.html){website}'
 
 parent: the-array-data-structure
