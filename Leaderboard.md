@@ -89,6 +89,14 @@
 <td>0</td>
 <td>:nerd_face:</td>
 </tr>
+<tr><th scope="row">6</th><td><a href="https://github.com/emmbow">emmbow</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:building_construction:</td>
+</tr>
 </tbody>
 </table>
 
@@ -1084,10 +1092,10 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/emmbow">emmbow</a></td>
-<td>4141</td>
+<td>4142</td>
 <td>1883</td>
 <td>333</td>
-<td>7</td>
+<td>8</td>
 <td>7</td>
 <td>:building_construction:</td>
 </tr>
@@ -1176,4 +1184,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sat, 04 Jul 2020 10:01:50 GMT
+> :robot: Last generated at Sun, 05 Jul 2020 10:01:48 GMT
