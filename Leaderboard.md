@@ -27,10 +27,10 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/mickeypash">mickeypash</a></td>
-<td>6</td>
+<td>8</td>
 <td>2</td>
 <td>2</td>
-<td>0</td>
+<td>2</td>
 <td>0</td>
 <td>:heart:</td>
 </tr>
@@ -66,11 +66,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>1491</td>
-<td>702</td>
-<td>74</td>
+<td>1774</td>
+<td>809</td>
+<td>138</td>
 <td>3</td>
-<td>2</td>
+<td>3</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
@@ -203,20 +203,20 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">12</th><td><a href="https://github.com/Drakshin">Drakshin</a></td>
+<tr><th scope="row">12</th><td><a href="https://github.com/mickeypash">mickeypash</a></td>
+<td>88</td>
+<td>15</td>
+<td>14</td>
+<td>9</td>
+<td>7</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">13</th><td><a href="https://github.com/Drakshin">Drakshin</a></td>
 <td>88</td>
 <td>26</td>
 <td>30</td>
 <td>1</td>
 <td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">13</th><td><a href="https://github.com/mickeypash">mickeypash</a></td>
-<td>86</td>
-<td>15</td>
-<td>14</td>
-<td>7</td>
-<td>7</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">14</th><td><a href="https://github.com/ErikBoesen">ErikBoesen</a></td>
@@ -996,11 +996,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>195378</td>
-<td>71660</td>
-<td>50321</td>
+<td>195677</td>
+<td>71768</td>
+<td>50399</td>
 <td>312</td>
-<td>285</td>
+<td>286</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
@@ -1184,4 +1184,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 06 Jul 2020 10:01:55 GMT
+> :robot: Last generated at Wed, 08 Jul 2020 10:01:58 GMT
