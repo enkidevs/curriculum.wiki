@@ -66,11 +66,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>2178</td>
-<td>941</td>
-<td>211</td>
-<td>15</td>
-<td>14</td>
+<td>3042</td>
+<td>1214</td>
+<td>445</td>
+<td>29</td>
+<td>28</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
@@ -996,11 +996,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>196081</td>
-<td>71900</td>
-<td>50472</td>
-<td>324</td>
-<td>297</td>
+<td>196945</td>
+<td>72173</td>
+<td>50706</td>
+<td>338</td>
+<td>311</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
@@ -1184,4 +1184,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 15 Jul 2020 10:01:56 GMT
+> :robot: Last generated at Fri, 17 Jul 2020 10:01:56 GMT
