@@ -4,6 +4,12 @@ You might want to know about the app audience to help with your tone etc. Assume
 - 50% non-technical young professionals who are curious about learning code, and/or how technical tools can help them
 - 50% developers looking to sharpen or build new skills
 
+## Titles
+
+All the titles in our content (Topic, Course, Workout, Insight, or Glossary) should be capitalized according to the [Chicago Manual of Style](https://www.chicagomanualofstyle.org/home.html).
+
+For example, the title `Fetching a remote branch` should be `Fetching a Remote Branch`.
+
 ## Content Types
 
 You've probably already tried the app. Keep in mind that high-level product-wise we try to focus on the most valuable content for users while they're (obviously) on their phones. They're probably relaxing or on-the-go; and not by their desktop.
