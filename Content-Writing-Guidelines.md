@@ -39,3 +39,19 @@ The general theme is: what content can create a lot of value for that topic/area
 - Don't use slang, but be informal. Use words and phrasing as how you'd talk to a friendly colleague. Even experiment with playfulness where appropriate -- to make it more fun to read
 - Remove or rephrase paragraphs that are unnecessarily repeated. The content should flow correctly if you read from top to bottom
 - Avoid content - in particular, text-heavy - which is not essential or that app users will gloss over. Remove it or move elsewhere (eg. into the Learn More links to an external link).
+
+## Changelog
+
+Whenever we make a change in our content we want to store the said change in our [CHANGELOG](https://github.com/enkidevs/curriculum/blob/master/CHANGELOG.md).
+
+This rule will only be enforced for internal contributors, but external contributors are encouraged to follow it as well.
+
+The format is based on Keep a Changelog, and it was adapted for the curriculum repository:
+```md
+## Date
+
+### Type of change
+- [Topic Name - Insight Name - Description of the change](link-to-the-PR-or-commit-where-the-change-was-added)
+```
+
+More details can be found at the top of the [CHANGELOG file](https://github.com/enkidevs/curriculum/blob/master/CHANGELOG.md).
