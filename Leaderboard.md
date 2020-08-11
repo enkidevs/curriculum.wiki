@@ -31,11 +31,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>119</td>
-<td>45</td>
-<td>17</td>
-<td>2</td>
-<td>2</td>
+<td>328</td>
+<td>118</td>
+<td>50</td>
+<td>7</td>
+<td>7</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -47,12 +47,20 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/emmbow">emmbow</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
+<td>18</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
 <td>:building_construction:</td>
+</tr>
+<tr><th scope="row">4</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>6</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>:nerd_face:</td>
 </tr>
 </tbody>
 </table>
@@ -945,11 +953,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>230948</td>
-<td>83986</td>
-<td>60941</td>
-<td>360</td>
-<td>335</td>
+<td>231157</td>
+<td>84059</td>
+<td>60974</td>
+<td>365</td>
+<td>340</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -961,11 +969,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>94051</td>
-<td>35951</td>
-<td>19511</td>
+<td>94062</td>
+<td>35953</td>
+<td>19513</td>
 <td>493</td>
-<td>429</td>
+<td>430</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -993,11 +1001,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/emmbow">emmbow</a></td>
-<td>12861</td>
-<td>6180</td>
-<td>446</td>
+<td>12870</td>
+<td>6181</td>
+<td>447</td>
+<td>11</td>
 <td>10</td>
-<td>9</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">10</th><td><a href="https://github.com/nickdaminov">nickdaminov</a></td>
@@ -1141,4 +1149,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 10 Aug 2020 10:01:53 GMT
+> :robot: Last generated at Tue, 11 Aug 2020 10:01:54 GMT
