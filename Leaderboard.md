@@ -50,11 +50,11 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>455</td>
-<td>161</td>
-<td>67</td>
-<td>11</td>
-<td>11</td>
+<td>506</td>
+<td>179</td>
+<td>76</td>
+<td>12</td>
+<td>12</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -980,11 +980,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>231284</td>
-<td>84102</td>
-<td>60991</td>
-<td>369</td>
-<td>344</td>
+<td>231335</td>
+<td>84120</td>
+<td>61000</td>
+<td>370</td>
+<td>345</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -1176,4 +1176,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 17 Aug 2020 10:01:58 GMT
+> :robot: Last generated at Tue, 18 Aug 2020 10:01:55 GMT
