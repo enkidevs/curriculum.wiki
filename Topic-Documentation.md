@@ -21,6 +21,10 @@ This field is shown in the app when the user subscribes to new topics. It can be
 #### Color
 This is the main colour of a topic and it helps to visually identify any content item in the application. The field must refer to a HEX colour.
 
+When creating the colour, you should convert the `HEX` value to `HSV`. In the new `HSV` value, you should make sure that the `saturation` is equal to `0.35` and the `value` is equal to `1`. Then, you can convert it back to a `HEX` value and add it to the `color` field.
+
+In case you forget to follow the steps above, there is an automated rule which will perform all the checks and return the correct `HEX` value to be used. 
+
 #### Icon
 Similar to the colour, the icon help with the visual identification of topics. It can link to a png image, preferably of smaller dimensions.
 
