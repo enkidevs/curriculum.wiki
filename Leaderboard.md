@@ -82,11 +82,19 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/emmbow">emmbow</a></td>
-<td>18</td>
+<td>19</td>
 <td>2</td>
 <td>2</td>
+<td>3</td>
 <td>2</td>
-<td>2</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">5</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -1036,10 +1044,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">9</th><td><a href="https://github.com/emmbow">emmbow</a></td>
-<td>12870</td>
+<td>12871</td>
 <td>6181</td>
 <td>447</td>
-<td>11</td>
+<td>12</td>
 <td>10</td>
 <td>:building_construction:</td>
 </tr>
@@ -1092,10 +1100,10 @@
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>2651</td>
+<td>2652</td>
 <td>904</td>
 <td>771</td>
-<td>12</td>
+<td>13</td>
 <td>12</td>
 <td>:building_construction:</td>
 </tr>
@@ -1184,4 +1192,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 26 Aug 2020 10:01:55 GMT
+> :robot: Last generated at Thu, 27 Aug 2020 10:01:52 GMT
