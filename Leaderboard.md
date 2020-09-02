@@ -19,9 +19,28 @@
 
 Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
-:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
+<table>
+<thead>
+<th scope="col">#</th>
+<th scope="col">Username</th>
+<th scope="col">Total Score</th>
+<th scope="col">Lines Added</th>
+<th scope="col">Lines Removed</th>
+<th scope="col">Total PRs</th>
+<th scope="col">Merged PRs</th>
+<th scope="col">Type</th>
+</thead>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<td>42</td>
+<td>16</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+<td>:building_construction:</td>
+</tr>
+</tbody>
+</table>
 
-Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ## Overall leaderboards
 
 ### Open Source Contributors
@@ -918,11 +937,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>231506</td>
-<td>84175</td>
-<td>61025</td>
-<td>376</td>
-<td>351</td>
+<td>231548</td>
+<td>84191</td>
+<td>61029</td>
+<td>377</td>
+<td>352</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -1022,11 +1041,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>2652</td>
-<td>904</td>
-<td>771</td>
+<td>2806</td>
+<td>953</td>
+<td>822</td>
 <td>13</td>
-<td>12</td>
+<td>13</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">17</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
@@ -1114,4 +1133,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 01 Sep 2020 10:01:57 GMT
+> :robot: Last generated at Wed, 02 Sep 2020 10:01:59 GMT
