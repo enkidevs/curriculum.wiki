@@ -39,19 +39,19 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>2207</td>
-<td>777</td>
-<td>635</td>
+<td>2223</td>
+<td>784</td>
+<td>637</td>
 <td>3</td>
 <td>3</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>173</td>
+<td>197</td>
 <td>35</td>
 <td>91</td>
-<td>2</td>
-<td>2</td>
+<td>6</td>
+<td>6</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -961,11 +961,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>231896</td>
+<td>231920</td>
 <td>84283</td>
 <td>61187</td>
-<td>378</td>
-<td>353</td>
+<td>382</td>
+<td>357</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -977,9 +977,9 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>132358</td>
-<td>51198</td>
-<td>27289</td>
+<td>132374</td>
+<td>51205</td>
+<td>27291</td>
 <td>498</td>
 <td>435</td>
 <td>:nerd_face:</td>
@@ -1157,4 +1157,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sun, 06 Sep 2020 10:05:04 GMT
+> :robot: Last generated at Mon, 07 Sep 2020 10:05:05 GMT
