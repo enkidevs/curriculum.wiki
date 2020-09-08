@@ -39,27 +39,27 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>2223</td>
+<td>2236</td>
 <td>784</td>
 <td>637</td>
-<td>3</td>
-<td>3</td>
+<td>6</td>
+<td>5</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>197</td>
-<td>35</td>
-<td>91</td>
-<td>6</td>
+<td>326</td>
+<td>82</td>
+<td>125</td>
+<td>7</td>
 <td>6</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>19</td>
+<td>0</td>
+<td>0</td>
+<td>4</td>
 <td>3</td>
-<td>0</td>
-<td>0</td>
-<td>3</td>
-<td>0</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -961,27 +961,27 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>231920</td>
-<td>84283</td>
-<td>61187</td>
-<td>382</td>
+<td>232049</td>
+<td>84330</td>
+<td>61221</td>
+<td>383</td>
 <td>357</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>218862</td>
+<td>218878</td>
 <td>68307</td>
 <td>81514</td>
-<td>134</td>
-<td>120</td>
+<td>135</td>
+<td>123</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>132374</td>
+<td>132387</td>
 <td>51205</td>
 <td>27291</td>
-<td>498</td>
-<td>435</td>
+<td>501</td>
+<td>437</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -1157,4 +1157,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 07 Sep 2020 10:05:05 GMT
+> :robot: Last generated at Tue, 08 Sep 2020 10:05:02 GMT
