@@ -31,10 +31,10 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>9432</td>
+<td>9433</td>
 <td>3523</td>
 <td>2338</td>
-<td>8</td>
+<td>9</td>
 <td>8</td>
 <td>:nerd_face:</td>
 </tr>
@@ -47,8 +47,8 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>2512</td>
-<td>1039</td>
+<td>2522</td>
+<td>1044</td>
 <td>368</td>
 <td>11</td>
 <td>11</td>
@@ -60,6 +60,14 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>6</td>
 <td>4</td>
 <td>3</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">5</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
+<td>32</td>
+<td>10</td>
+<td>6</td>
+<td>1</td>
+<td>1</td>
 <td>:building_construction:</td>
 </tr>
 </tbody>
@@ -961,8 +969,8 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>234235</td>
-<td>85287</td>
+<td>234245</td>
+<td>85292</td>
 <td>61464</td>
 <td>387</td>
 <td>362</td>
@@ -977,10 +985,10 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>139583</td>
+<td>139584</td>
 <td>53944</td>
 <td>28992</td>
-<td>503</td>
+<td>504</td>
 <td>440</td>
 <td>:nerd_face:</td>
 </tr>
@@ -1065,11 +1073,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">16</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>2806</td>
-<td>953</td>
-<td>822</td>
-<td>13</td>
-<td>13</td>
+<td>2838</td>
+<td>963</td>
+<td>828</td>
+<td>14</td>
+<td>14</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">17</th><td><a href="https://github.com/matthewleach">matthewleach</a></td>
@@ -1157,4 +1165,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 15 Sep 2020 10:01:56 GMT
+> :robot: Last generated at Wed, 16 Sep 2020 10:02:00 GMT
