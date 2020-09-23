@@ -31,11 +31,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>9434</td>
-<td>3523</td>
-<td>2338</td>
+<td>12816</td>
+<td>5052</td>
+<td>2657</td>
 <td>10</td>
-<td>8</td>
+<td>9</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/emmbow">emmbow</a></td>
@@ -47,11 +47,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>2522</td>
-<td>1044</td>
-<td>368</td>
-<td>11</td>
-<td>11</td>
+<td>2742</td>
+<td>1111</td>
+<td>400</td>
+<td>20</td>
+<td>20</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -969,11 +969,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>234245</td>
-<td>85292</td>
-<td>61464</td>
-<td>387</td>
-<td>362</td>
+<td>234465</td>
+<td>85359</td>
+<td>61496</td>
+<td>396</td>
+<td>371</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -985,11 +985,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>139585</td>
-<td>53944</td>
-<td>28992</td>
+<td>142967</td>
+<td>55473</td>
+<td>29311</td>
 <td>505</td>
-<td>440</td>
+<td>441</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -1165,4 +1165,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 21 Sep 2020 10:01:58 GMT
+> :robot: Last generated at Wed, 23 Sep 2020 10:01:57 GMT
