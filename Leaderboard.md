@@ -1,7 +1,7 @@
 # Contributors Leaderboard
 > Join our contributors [community](https://enki.com/community/) and help us in our quest to help and improve developers across the globe!
 ## Table of Contents
-- [ September leaderboards](#september-leaderboards)
+- [ October leaderboards](#october-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -12,31 +12,12 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## September leaderboards
+## October leaderboards
 
 ### Open Source Contributors
-<table>
-<thead>
-<th scope="col">#</th>
-<th scope="col">Username</th>
-<th scope="col">Total Score</th>
-<th scope="col">Lines Added</th>
-<th scope="col">Lines Removed</th>
-<th scope="col">Total PRs</th>
-<th scope="col">Merged PRs</th>
-<th scope="col">Type</th>
-</thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/KrastanD">KrastanD</a></td>
-<td>18</td>
-<td>2</td>
-<td>2</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-</tbody>
-</table>
+:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
 
+Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
 <table>
 <thead>
@@ -49,45 +30,21 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>13294</td>
-<td>5194</td>
-<td>2786</td>
-<td>20</td>
-<td>20</td>
-<td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/emmbow">emmbow</a></td>
-<td>5730</td>
-<td>1910</td>
-<td>1910</td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<td>112</td>
+<td>50</td>
+<td>12</td>
 <td>0</td>
 <td>0</td>
 <td>:building_construction:</td>
 </tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>3303</td>
-<td>1317</td>
-<td>525</td>
-<td>24</td>
-<td>24</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>48</td>
-<td>8</td>
+<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>18</td>
 <td>7</td>
-<td>5</td>
 <td>4</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/sourabhv">sourabhv</a></td>
-<td>32</td>
-<td>10</td>
-<td>6</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
+<td>0</td>
+<td>0</td>
+<td>:nerd_face:</td>
 </tr>
 </tbody>
 </table>
@@ -996,11 +953,11 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>235026</td>
-<td>85565</td>
-<td>61621</td>
-<td>400</td>
-<td>375</td>
+<td>235087</td>
+<td>85584</td>
+<td>61626</td>
+<td>403</td>
+<td>378</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
@@ -1192,4 +1149,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 29 Sep 2020 10:01:57 GMT
+> :robot: Last generated at Thu, 01 Oct 2020 10:01:59 GMT
