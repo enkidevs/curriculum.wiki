@@ -30,21 +30,21 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>159</td>
+<td>48</td>
+<td>27</td>
+<td>6</td>
+<td>6</td>
+<td>:nerd_face:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
 <td>112</td>
 <td>50</td>
 <td>12</td>
 <td>0</td>
 <td>0</td>
 <td>:building_construction:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>43</td>
-<td>7</td>
-<td>4</td>
-<td>5</td>
-<td>4</td>
-<td>:nerd_face:</td>
 </tr>
 </tbody>
 </table>
@@ -969,11 +969,11 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>143470</td>
-<td>55615</td>
-<td>29440</td>
-<td>520</td>
-<td>456</td>
+<td>143586</td>
+<td>55656</td>
+<td>29463</td>
+<td>521</td>
+<td>458</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -1149,4 +1149,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Tue, 06 Oct 2020 10:02:00 GMT
+> :robot: Last generated at Sat, 10 Oct 2020 10:01:57 GMT
