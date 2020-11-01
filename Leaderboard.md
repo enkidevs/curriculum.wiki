@@ -1,7 +1,7 @@
 # Contributors Leaderboard
 > Join our contributors [community](https://enki.com/community/) and help us in our quest to help and improve developers across the globe!
 ## Table of Contents
-- [ October leaderboards](#october-leaderboards)
+- [ November leaderboards](#november-leaderboards)
   - [ Open Source Contributors](#open-source-contributors)
   - [ Internal Contributors](#internal-contributors)
 - [ Overall leaderboards](#overall-leaderboards)
@@ -12,7 +12,7 @@
   - [ How we count the score](#how-we-count-the-score)
 
 
-## October leaderboards
+## November leaderboards
 
 ### Open Source Contributors
 <table>
@@ -26,43 +26,19 @@
 <th scope="col">Merged PRs</th>
 <th scope="col">Type</th>
 </thead>
-<tbody><tr><th scope="row">1</th><td><a href="https://github.com/therrance">therrance</a></td>
-<td>21</td>
-<td>3</td>
-<td>3</td>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/jsyme222">jsyme222</a></td>
+<td>6</td>
 <td>2</td>
 <td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">2</th><td><a href="https://github.com/jsyme222">jsyme222</a></td>
-<td>18</td>
-<td>2</td>
-<td>2</td>
-<td>2</td>
-<td>2</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/crosscontrol">crosscontrol</a></td>
-<td>12</td>
-<td>2</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/Jacrys">Jacrys</a></td>
-<td>9</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">5</th><td><a href="https://github.com/UmbralReaper">UmbralReaper</a></td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/Jacrys">Jacrys</a></td>
+<td>3</td>
 <td>1</td>
+<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>:heart:</td>
 </tr>
@@ -82,36 +58,20 @@
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>1576</td>
-<td>573</td>
-<td>358</td>
-<td>12</td>
-<td>12</td>
+<td>328</td>
+<td>116</td>
+<td>96</td>
+<td>0</td>
+<td>0</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>809</td>
-<td>297</td>
-<td>113</td>
-<td>17</td>
-<td>17</td>
+<td>99</td>
+<td>38</td>
+<td>23</td>
+<td>0</td>
+<td>0</td>
 <td>:nerd_face:</td>
-</tr>
-<tr><th scope="row">3</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>133</td>
-<td>46</td>
-<td>35</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
-</tr>
-<tr><th scope="row">4</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
-<td>11</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>:building_construction:</td>
 </tr>
 </tbody>
 </table>
@@ -1248,4 +1208,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Sat, 31 Oct 2020 10:01:55 GMT
+> :robot: Last generated at Sun, 01 Nov 2020 10:01:54 GMT
