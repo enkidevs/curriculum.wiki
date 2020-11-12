@@ -74,10 +74,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>138</td>
+<td>139</td>
 <td>50</td>
 <td>26</td>
-<td>2</td>
+<td>3</td>
 <td>2</td>
 <td>:nerd_face:</td>
 </tr>
@@ -475,7 +475,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">48</th><td><a href="https://github.com/tseven">tseven</a></td>
+<tr><th scope="row">48</th><td><a href="https://github.com/idwpan">idwpan</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -491,7 +491,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">50</th><td><a href="https://github.com/idwpan">idwpan</a></td>
+<tr><th scope="row">50</th><td><a href="https://github.com/slothmaster">slothmaster</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -499,7 +499,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">51</th><td><a href="https://github.com/slothmaster">slothmaster</a></td>
+<tr><th scope="row">51</th><td><a href="https://github.com/tseven">tseven</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -659,7 +659,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">71</th><td><a href="https://github.com/mobesa">mobesa</a></td>
+<tr><th scope="row">71</th><td><a href="https://github.com/yanniee">yanniee</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -699,7 +699,7 @@
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">76</th><td><a href="https://github.com/runzebraslowly">runzebraslowly</a></td>
+<tr><th scope="row">76</th><td><a href="https://github.com/mobesa">mobesa</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -1036,10 +1036,10 @@
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>144275</td>
+<td>144276</td>
 <td>55917</td>
 <td>29552</td>
-<td>534</td>
+<td>535</td>
 <td>471</td>
 <td>:nerd_face:</td>
 </tr>
@@ -1216,4 +1216,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Wed, 11 Nov 2020 10:04:41 GMT
+> :robot: Last generated at Thu, 12 Nov 2020 10:04:41 GMT
