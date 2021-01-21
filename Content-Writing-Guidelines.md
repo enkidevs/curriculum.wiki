@@ -1,3 +1,9 @@
+## General
+
+- The sole purpose of the first sentence is to get you to read the second sentence.
+- People will jog to pleasure but they'll sprint from pain.
+- Specific sells better than generalities.
+
 ## Audience
 
 You might want to know about the app audience to help with your tone etc. Assume for now that it's: 
