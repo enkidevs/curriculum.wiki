@@ -19,9 +19,52 @@
 
 Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ### Internal Contributors
-:exclamation: Nobody contributed to this leaderboard yet. Be the first one to do so!
+<table>
+<thead>
+<th scope="col">#</th>
+<th scope="col">Username</th>
+<th scope="col">Total Score</th>
+<th scope="col">Lines Added</th>
+<th scope="col">Lines Removed</th>
+<th scope="col">Total PRs</th>
+<th scope="col">Merged PRs</th>
+<th scope="col">Type</th>
+</thead>
+<tbody><tr><th scope="row">1</th><td><a href="https://github.com/nem035">nem035</a></td>
+<td>179</td>
+<td>61</td>
+<td>50</td>
+<td>2</td>
+<td>1</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">2</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
+<td>139</td>
+<td>52</td>
+<td>23</td>
+<td>2</td>
+<td>2</td>
+<td>:building_construction:</td>
+</tr>
+<tr><th scope="row">3</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
+<td>11</td>
+<td>2</td>
+<td>2</td>
+<td>5</td>
+<td>0</td>
+<td>:nerd_face:</td>
+</tr>
+<tr><th scope="row">4</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>:building_construction:</td>
+</tr>
+</tbody>
+</table>
 
-Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)!
 ## Overall leaderboards
 
 ### Open Source Contributors
@@ -189,20 +232,20 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">20</th><td><a href="https://github.com/Saul-BT">Saul-BT</a></td>
+<tr><th scope="row">20</th><td><a href="https://github.com/chillinPanda">chillinPanda</a></td>
 <td>51</td>
-<td>9</td>
-<td>9</td>
-<td>4</td>
-<td>4</td>
+<td>7</td>
+<td>7</td>
+<td>5</td>
+<td>5</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">21</th><td><a href="https://github.com/chillinPanda">chillinPanda</a></td>
+<tr><th scope="row">21</th><td><a href="https://github.com/Saul-BT">Saul-BT</a></td>
 <td>51</td>
-<td>7</td>
-<td>7</td>
-<td>5</td>
-<td>5</td>
+<td>9</td>
+<td>9</td>
+<td>4</td>
+<td>4</td>
 <td>:heart:</td>
 </tr>
 <tr><th scope="row">22</th><td><a href="https://github.com/jsyme222">jsyme222</a></td>
@@ -221,7 +264,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>4</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">24</th><td><a href="https://github.com/mani2106">mani2106</a></td>
+<tr><th scope="row">24</th><td><a href="https://github.com/Larsluph">Larsluph</a></td>
 <td>42</td>
 <td>6</td>
 <td>6</td>
@@ -229,7 +272,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>4</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">25</th><td><a href="https://github.com/Larsluph">Larsluph</a></td>
+<tr><th scope="row">25</th><td><a href="https://github.com/mani2106">mani2106</a></td>
 <td>42</td>
 <td>6</td>
 <td>6</td>
@@ -261,19 +304,19 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">29</th><td><a href="https://github.com/tgmiller5">tgmiller5</a></td>
-<td>32</td>
-<td>0</td>
-<td>0</td>
-<td>17</td>
-<td>3</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">30</th><td><a href="https://github.com/wrekone">wrekone</a></td>
+<tr><th scope="row">29</th><td><a href="https://github.com/wrekone">wrekone</a></td>
 <td>32</td>
 <td>5</td>
 <td>4</td>
 <td>3</td>
+<td>3</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">30</th><td><a href="https://github.com/tgmiller5">tgmiller5</a></td>
+<td>32</td>
+<td>0</td>
+<td>0</td>
+<td>17</td>
 <td>3</td>
 <td>:heart:</td>
 </tr>
@@ -293,15 +336,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">33</th><td><a href="https://github.com/Vairus">Vairus</a></td>
-<td>28</td>
-<td>3</td>
-<td>3</td>
-<td>4</td>
-<td>3</td>
-<td>:heart:</td>
-</tr>
-<tr><th scope="row">34</th><td><a href="https://github.com/lkreimann">lkreimann</a></td>
+<tr><th scope="row">33</th><td><a href="https://github.com/lkreimann">lkreimann</a></td>
 <td>28</td>
 <td>10</td>
 <td>2</td>
@@ -309,15 +344,15 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">35</th><td><a href="https://github.com/r1oga">r1oga</a></td>
-<td>27</td>
+<tr><th scope="row">34</th><td><a href="https://github.com/Vairus">Vairus</a></td>
+<td>28</td>
 <td>3</td>
 <td>3</td>
-<td>3</td>
+<td>4</td>
 <td>3</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">36</th><td><a href="https://github.com/guzalv">guzalv</a></td>
+<tr><th scope="row">35</th><td><a href="https://github.com/guzalv">guzalv</a></td>
 <td>27</td>
 <td>7</td>
 <td>7</td>
@@ -325,7 +360,15 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">37</th><td><a href="https://github.com/pinage404">pinage404</a></td>
+<tr><th scope="row">36</th><td><a href="https://github.com/pinage404">pinage404</a></td>
+<td>27</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>:heart:</td>
+</tr>
+<tr><th scope="row">37</th><td><a href="https://github.com/r1oga">r1oga</a></td>
 <td>27</td>
 <td>3</td>
 <td>3</td>
@@ -341,18 +384,18 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">39</th><td><a href="https://github.com/FlexBlur">FlexBlur</a></td>
+<tr><th scope="row">39</th><td><a href="https://github.com/nestorsgarzonc">nestorsgarzonc</a></td>
 <td>24</td>
-<td>4</td>
-<td>4</td>
+<td>5</td>
+<td>2</td>
 <td>2</td>
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">40</th><td><a href="https://github.com/nestorsgarzonc">nestorsgarzonc</a></td>
+<tr><th scope="row">40</th><td><a href="https://github.com/FlexBlur">FlexBlur</a></td>
 <td>24</td>
-<td>5</td>
-<td>2</td>
+<td>4</td>
+<td>4</td>
 <td>2</td>
 <td>2</td>
 <td>:heart:</td>
@@ -413,7 +456,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">48</th><td><a href="https://github.com/Zorbing">Zorbing</a></td>
+<tr><th scope="row">48</th><td><a href="https://github.com/tseven">tseven</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -421,7 +464,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">49</th><td><a href="https://github.com/slothmaster">slothmaster</a></td>
+<tr><th scope="row">49</th><td><a href="https://github.com/chronoscopes">chronoscopes</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -429,7 +472,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">50</th><td><a href="https://github.com/chronoscopes">chronoscopes</a></td>
+<tr><th scope="row">50</th><td><a href="https://github.com/slothmaster">slothmaster</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -437,7 +480,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">51</th><td><a href="https://github.com/tseven">tseven</a></td>
+<tr><th scope="row">51</th><td><a href="https://github.com/Zorbing">Zorbing</a></td>
 <td>15</td>
 <td>3</td>
 <td>3</td>
@@ -445,7 +488,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">52</th><td><a href="https://github.com/ghost">ghost</a></td>
+<tr><th scope="row">52</th><td><a href="https://github.com/calren">calren</a></td>
 <td>13</td>
 <td>0</td>
 <td>0</td>
@@ -453,7 +496,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">53</th><td><a href="https://github.com/calren">calren</a></td>
+<tr><th scope="row">53</th><td><a href="https://github.com/ghost">ghost</a></td>
 <td>13</td>
 <td>0</td>
 <td>0</td>
@@ -461,7 +504,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>2</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">54</th><td><a href="https://github.com/gegen">gegen</a></td>
+<tr><th scope="row">54</th><td><a href="https://github.com/paakay">paakay</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -469,7 +512,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">55</th><td><a href="https://github.com/noculture">noculture</a></td>
+<tr><th scope="row">55</th><td><a href="https://github.com/DejanPerovic">DejanPerovic</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -477,7 +520,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">56</th><td><a href="https://github.com/meetsomto">meetsomto</a></td>
+<tr><th scope="row">56</th><td><a href="https://github.com/noculture">noculture</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -485,7 +528,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">57</th><td><a href="https://github.com/paakay">paakay</a></td>
+<tr><th scope="row">57</th><td><a href="https://github.com/prprcupofcoffee">prprcupofcoffee</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -493,7 +536,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">58</th><td><a href="https://github.com/DejanPerovic">DejanPerovic</a></td>
+<tr><th scope="row">58</th><td><a href="https://github.com/dpshelio">dpshelio</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -501,7 +544,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">59</th><td><a href="https://github.com/prprcupofcoffee">prprcupofcoffee</a></td>
+<tr><th scope="row">59</th><td><a href="https://github.com/meetsomto">meetsomto</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -509,7 +552,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">60</th><td><a href="https://github.com/dpshelio">dpshelio</a></td>
+<tr><th scope="row">60</th><td><a href="https://github.com/gegen">gegen</a></td>
 <td>12</td>
 <td>2</td>
 <td>2</td>
@@ -557,7 +600,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">66</th><td><a href="https://github.com/bortch">bortch</a></td>
+<tr><th scope="row">66</th><td><a href="https://github.com/losanni">losanni</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -565,7 +608,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">67</th><td><a href="https://github.com/Jacrys">Jacrys</a></td>
+<tr><th scope="row">67</th><td><a href="https://github.com/gshel">gshel</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -589,7 +632,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">70</th><td><a href="https://github.com/gshel">gshel</a></td>
+<tr><th scope="row">70</th><td><a href="https://github.com/bortch">bortch</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -621,7 +664,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">74</th><td><a href="https://github.com/mobesa">mobesa</a></td>
+<tr><th scope="row">74</th><td><a href="https://github.com/WBoshoff">WBoshoff</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -629,7 +672,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">75</th><td><a href="https://github.com/losanni">losanni</a></td>
+<tr><th scope="row">75</th><td><a href="https://github.com/cmpsoares91">cmpsoares91</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -653,7 +696,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">78</th><td><a href="https://github.com/cmpsoares91">cmpsoares91</a></td>
+<tr><th scope="row">78</th><td><a href="https://github.com/mobesa">mobesa</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -661,7 +704,7 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>1</td>
 <td>:heart:</td>
 </tr>
-<tr><th scope="row">79</th><td><a href="https://github.com/WBoshoff">WBoshoff</a></td>
+<tr><th scope="row">79</th><td><a href="https://github.com/Jacrys">Jacrys</a></td>
 <td>9</td>
 <td>1</td>
 <td>1</td>
@@ -982,19 +1025,19 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <th scope="col">Type</th>
 </thead>
 <tbody><tr><th scope="row">1</th><td><a href="https://github.com/Loopiezlol">Loopiezlol</a></td>
-<td>1105058</td>
+<td>1105059</td>
 <td>374639</td>
 <td>354316</td>
-<td>274</td>
+<td>275</td>
 <td>238</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">2</th><td><a href="https://github.com/kapnobatai137">kapnobatai137</a></td>
-<td>626858</td>
-<td>221653</td>
-<td>180708</td>
-<td>499</td>
-<td>469</td>
+<td>626997</td>
+<td>221705</td>
+<td>180731</td>
+<td>501</td>
+<td>471</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">3</th><td><a href="https://github.com/lizTheDeveloper">lizTheDeveloper</a></td>
@@ -1006,19 +1049,19 @@ Find good first issues [here](https://github.com/enkidevs/curriculum/issues?q=is
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">4</th><td><a href="https://github.com/nem035">nem035</a></td>
-<td>219071</td>
-<td>68365</td>
-<td>81560</td>
-<td>141</td>
-<td>128</td>
+<td>219250</td>
+<td>68426</td>
+<td>81610</td>
+<td>143</td>
+<td>129</td>
 <td>:building_construction:</td>
 </tr>
 <tr><th scope="row">5</th><td><a href="https://github.com/Stefan-Stojanovic">Stefan-Stojanovic</a></td>
-<td>146529</td>
-<td>56749</td>
-<td>29801</td>
-<td>595</td>
-<td>527</td>
+<td>146599</td>
+<td>56772</td>
+<td>29815</td>
+<td>600</td>
+<td>528</td>
 <td>:nerd_face:</td>
 </tr>
 <tr><th scope="row">6</th><td><a href="https://github.com/mihaiberq">mihaiberq</a></td>
@@ -1194,4 +1237,4 @@ totalScore = (mergedPullRequests * 5) + totalPullRequests +
 Note that `linesAdded` and `linesDeleted` are only counted for the `master` branch, for the start of the week.
 
 
-> :robot: Last generated at Mon, 01 Feb 2021 10:02:09 GMT
+> :robot: Last generated at Tue, 02 Feb 2021 10:02:04 GMT
