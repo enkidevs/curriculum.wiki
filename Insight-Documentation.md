@@ -26,13 +26,13 @@ author: catalin
 
 ### **Category**
 
-The category field is a mandatory field.
-It is used to indicate the user the type of information they are presented with.
+The category field is mandatory.
+It is used to indicate to the user the type of information they are presented with.
 
 The possible categories are:
 
 - `must-know`
-  - the goal is to teach a core feature or fact of the **topic** or **subtopic** (e.g a core feature of `JavaScript` )
+  - the goal is to teach a core feature or fact of the **topic** or **subtopic** (e.g., a core feature of `JavaScript` )
   - a feature or fact should only be considered `must-know` if it's an important characteristic of the topic/language (in other words: *it makes it special*)
   - basic facts and features (expected and commonly found in other languages) should not be considered `must-know`
 
@@ -53,7 +53,7 @@ The possible categories are:
 
 - `how-to`
   - the goal is to teach one way of doing something (typically by combining multiple functions and features)
-  - the name of the insight should the name of what we want to teach to do (and NOT the name of the function or method used to do it), eg "Scrape the web with Node.js"
+  - the name of the insight should the name of what we want to teach to do (and NOT the name of the function or method used to do it), e.g., "Scrape the web with Node.js"
   - to be interesting, the insights must be teaching a particularly good way of doing something (either a short way, an efficient way, an elegant way, or an idiomatic way)
 
 - `pattern`  
@@ -73,7 +73,7 @@ category: best practice
 
 ### **Links**
 
-The Links field is where you can put additional resources. When a user bookmarks an insight, they are sent these links in an email so they can follow up in their learning. These links should:
+The Links field is where you can put additional resources. When a user bookmarks an insight, they are sent these links in an email to follow up on their learning. These links should:
 - When possible, link to **canonical documentation**
 - Link to a walkthrough or overview article that goes into depth
 - Link to a **free** course or book that covers the information in the insight
@@ -131,7 +131,7 @@ Short means that they should cover the smallest possible idea in a non-exhaustiv
 SEXI is an acronym for how explanations should be structured. This is a general guideline, not a rule.
 - **S** State: State or define the concept. "Functions are a way to encapsulate and reuse code."
 - **E** Elaborate: Explain in more detail or qualify the concept. "Functions take an input and produce an output, and  can be composed together to control the flow of a program."
-- **X** Exemplify: Give an example of when you might use this, establish context. "Functions are useful when you need to perform a repeated action and you want to give that action a name." You can also visualize the abstract form here: `function ([arg1, arg2, args...]) {[function body]}`
+- **X** Exemplify: Give an example of when you might use this, establish context. "Functions are useful when you need to perform a repeated action, and you want to give that action a name." You can also visualize the abstract form here: `function ([arg1, arg2, args...]) {[function body]}`
 - **I** Illustrate: Show an example that is not abstract. `function add(a,b) { return a + b }`
 
 Within the article one can use:
@@ -149,7 +149,7 @@ The **content** of the insight is specified like:
 ---
 ## Content
 
-The usage of the `false` keyword in **JSX** and implicitly **React** is worth mentioning because of its volatile behaviour.
+The usage of the `false` keyword in **JSX** and implicitly **React** is worth mentioning because of its volatile behavior.
 
 First of all, `false` is widely used to specify that a **React** element has no child:
     
@@ -159,6 +159,50 @@ ReactDOM.render(<div>{false}</div>,
 ```
 
 ## Questions
+
+### Question Syntax
+
+There are two types of questions; Practice and Revision. Both of them have the same format:
+```md
+Question text?
+
+???
+
+- answer 1
+- answer 2
+- answer 3
+- answer 4
+```
+
+`???` are used as placeholders for answers. 
+
+Answers correspond with `???`. If you have only one `???`, only the top answer (`answer 1`) is correct. 
+
+Here is a sample question from Git:
+
+Log 5 commits:
+
+```bash
+git ??? ??? ???
+
+- `log` First correct answer
+- `-n` Second correct answer
+- `5` Third correct answer
+- `--stat` This and the rest are wrong answers
+- `--show`
+- `--commits`
+- `all`
+- `just`
+- `show`
+- `status`
+```
+
+> ❗ Although answers are written linearly, within the app, they are randomized.
+
+Here is how the above question looks within the app:
+
+![git-logging-pq-enkiapp](https://img.enkipro.com/f2e0500c445a7ac5aa898db926151948.png)
+
 
 ### Practice Question
 Practice questions are questions presented with the insight. All practice questions should take this into account- you can reference the text. Practice questions should include the most authentic possible practice opportunity- check the objective you're trying to meet and try to create a fill-in-the-blanks challenge that includes code or terminal commands. You can ask them to choose the correct flags to append to a terminal program, for instance, because they can read what the flags are in the insight and pick the right ones.
@@ -180,8 +224,8 @@ Print "hello world" to the console:
 ```
 
 ### Revision Question
-Revision questions are _assessment questions_. They are presented at a later point. Make sure they cover the same information as the practice question, and make sure it's not about trivia in the insight. They're used for placement tests and revision workouts. 
-Try to make these questions require as much _critical thought_ as possible- the user should _figure something out_, not just be relied upon to recall details (unless the objective is to memorize the details). Don't include "remembering obscure terminal flags" in this kind of question, instead focus on what a person can be expected to recall before they've had their coffee.
+Revision questions are _assessment questions_. They are presented at a later point. Ensure they cover the same information as the practice question and make sure it's not about trivia in the insight. They're used for placement tests and revision workouts. 
+Try to make these questions require as much _critical thought_ as possible- the user should _figure something out_, not just be relied upon to recall details (unless the objective is to memorize the details). So, for example, don't include "remembering obscure terminal flags" in this kind of question. Instead, focus on what a person can be expected to recall before they've had their coffee.
 
 Revision questions are formatted like:
 
@@ -201,9 +245,9 @@ Print "hello world" to the console:
 
 ### Quiz Question
 
-Quiz Questions are _trivia_ or _gotcha_ questions, requiring either encyclopedic knowledge or the ability to evaluate a deceptive expression in code. Answering them correctly should make you feel smart, and answering them incorrectly should make you feel like you want to review the content.
+Quiz Questions are _trivia_ or _gotcha_ questions requiring either encyclopedic knowledge or the ability to evaluate a deceptive expression in code. Answering them correctly should make you feel smart, and answering them incorrectly should make you feel like you want to review the content.
 
-The **headline** is presented out of context of the question, and should be designed to ["nerd-snipe"](https://imgs.xkcd.com/comics/nerd_sniping.png) the reader. The headline is intended to feel like a challenge.
+The **headline** is presented out of the context of the question, and should be designed to ["nerd-snipe"](https://imgs.xkcd.com/comics/nerd_sniping.png) the reader. The headline is intended to feel like a challenge.
 The question is the actual question to be presented to the reader once the reader "accepts the challenge" of the headline.
 
 Answers are always multiple-choice, as these questions are often presented in interaction mediums that can only accept a single input (like the bot, or through email). **You must have a minimum of four potential answers.**
@@ -233,20 +277,20 @@ Footnotes are used to elaborate on some information that isn’t necessarily of 
 
 Within Footnotes, you can use any markdown.
 
-The Footnotes field looks like:
+The Footnotes field looks like this:
 
 ```md
 ---
 ## Footnotes
 
 [1:LSB]
-**LSB** in the `lsb_release` command stands for *Linux Standard Base* which is a joint project by
+**LSB** in the `lsb_release` command stands for *Linux Standard Base*, which is a joint project by
 ```
 
 ### **Glossary**
 Glossary entries are **global footnotes**. In the app, they are displayed exactly as a footnote. They are meant to help users remember heavily used definitions. Check [[Glossary Documentation]] for more information.
 
-To add a glossary reference to an insight, use a markdown syntax for links, while the links point to `enki.com/glossary/path/to/entry` or `https://enki.com/glossary/path/to/entry`. Read more at [[Glossary Documentation]] on how to determine the right path.
+To add a glossary reference to an insight, use markdown syntax for links, while the links point to `enki.com/glossary/path/to/entry` or `https://enki.com/glossary/path/to/entry`. Read more at [[Glossary Documentation]] on how to determine the right path.
 
 ```md
 ---
@@ -263,7 +307,7 @@ The **topic** usually refers to the language or framework an insight exists with
 
 Take a look at our [[List of Topics]]
 
-In this GitHub repository, every directory in the first hierarchy level represents a separate topic. To specify the **topic** of an insight simply ensure the insight’s file is placed within the right **topic** directory.
+In this GitHub repository, every directory in the first hierarchy level represents a separate topic. Thus, to specify the **topic** of an insight, ensure the insight’s file is placed within the right **topic** directory.
 
 ### **Course**
 
@@ -298,9 +342,9 @@ Standards are defined with the following syntax:
 This insight, Double and single quotes, is associated with the 2nd objective of the javascript-syntax standard in the js topic, so it will list js.javascript-syntax.2 as one of its standards.
 Points
 
-Points are a great way to weight content within a standard.
+Points are a great way to weigh content within a standard.
 
-As a general rule, Insights are worth 10 points, while more hands-on Exercises and other assessment are worth 1000 points.
+As a general rule, Insights are worth 10 points, while more hands-on Exercises and other assessments are worth 1000 points.
 
 ### **Levels**
 
@@ -317,7 +361,7 @@ This allows different recipes of level combinations such as:
 
 - `beginner` - fit for people with little to no knowledge on the subject
 - `medium` , `advanced` - fit for both confident and experts
-- `beginner` , `basic` , `medium` , `advanced`  - will be seen by all users, regardless of their level
+- `beginner`, `basic`, `medium`, `advanced`  - will be seen by all users, regardless of their level
 
 
 ### **Type**
@@ -326,7 +370,7 @@ Because games are, fundamentally, insights as well, this field is used to differ
 
 For **insights**, this field should be set to `normal`.
 
-This field should look like:
+This field should look like this:
 
 ```yaml
 type: normal
@@ -345,7 +389,7 @@ notes: 'here is my note'
 
 # Insight Example
 
-This is an insight example which makes use of most of its available features. This insight will look like [[this|https://app.enkipro.com/#/public/insight/58f77be3d2d15f373906a902]] in the app.
+This is an insight example that makes use of most of its available features. This insight will look like [[this|https://app.enkipro.com/#/public/insight/58f77be3d2d15f373906a902]] in the app.
 
 ```
 ---
@@ -367,7 +411,7 @@ parent: the-array-data-structure
 ---
 ## Content
 
-A **list**, or a **sequence**, is an *abstract*[1] data type that represents a linear chain of values, where the same value can appear more than once. The *list* has a first element, **head**, and a last element, **tail**.
+A **list**, or a **sequence**, is an *abstract*[1] data type representing a linear chain of values, where the same value can appear more than once. The *list* has a first element, **head**, and a last element, **tail**.
 
 Because a list is *linear*[2], each element other than the head and the tail have a unique *predecessor* and a unique *successor*.
 
@@ -383,19 +427,19 @@ The *conga line* is an example of a **SinglyLinkedList** because you cannot see 
 
 ![sll](https://img.enkipro.com/9fc64a4643c8c46b7d2a600fe99a124d.png)
 
-Note: when saying the first one we refer to node `A`, and when saying the last one we refer to node `G`.
+Note: when saying the first one, we refer to node `A`, and when saying the last one, we refer to node `G`.
 
-To make it a **DoublyLinkedList**, everyone would have to use one hand to hold the person in front of them, and their other hand to hold the person behind them. In this case, you would be able to move through in both directions, from *start to finish* and from *finish to start*.
+To make it a **DoublyLinkedList**, everyone would have to use one hand to hold the person in front of them and their other hand to hold the person behind them. In this case, you would be able to move through both directions, from *start to finish* and from *finish to start*.
 
 ![dll](https://img.enkipro.com/dfe8bdeaffa55cb2d4504f4048f2b515.png)
 
 ### Dynamic Array vs. LinkedList
 
-No data structure is well suited for all circumstances. A *LinkedList* may work well in one case, but cause difficulties in another. The same is true for *Arrays*, so it is necessary to understand when to choose one instead of the other.
+No data structure is well suited for all circumstances. A *LinkedList* may work well in one case but cause difficulties in another. The same is true for *Arrays*, so it is necessary to understand when to choose one instead of the other.
 
 A good example to see the differences is the implementation of the *Josephus problem*[4]. If you consider the people in the circle being a *connected list of nodes*, then *deletion* is easy. However, the list will not excel at finding the next person to delete because it has to iterate through *n* nodes.
 
-In contrast to the list, deletion in *dynamic arrays* implies shifting the other elements to maintain the internal structure. Yet, finding the *nth* person is easier, by referencing their position directly.
+In contrast to the list, deletion in *dynamic arrays* implies shifting the other elements to maintain the internal structure. Yet, finding the *nth* person is easier by referencing their position directly.
 
 ---
 ## Practice
@@ -405,10 +449,10 @@ What does a DoublyLinkedList node usually keep track of?
 ???
 
 
-* Its element, the previous node and the next node.
+* Its element, the previous node, and the next node.
 * The previous node and the next node.
 * Its element and the next node.
-* Its element, the previous node and the head of the list.
+* Its element, the previous node, and the head of the list.
 
 ---
 ## Revision
@@ -426,13 +470,13 @@ Which of the following concepts is list-specific?
 ---
 ## Footnotes
 [1:Abstract Data Type]
-Abstract Data Type, or ADT, is a definition of a data type (or a data structure) that only mentions what operations are to be performed but not how these operations will be implemented.
+Abstract Data Type, or ADT, defines a data type (or a data structure) that only mentions what operations are to be performed but not how these operations will be implemented.
 
 [2:Linear Data Structure]
-A linear data structure means that its items are lying on the same level and are not hierarchically structured.
+A linear data structure means that its items lie on the same level and are not hierarchically structured.
 
 [3:Node]
-A node is a data type that contains an element and references to nodes next to it. In other words, from a node instance you can obtain its value and one or more neighbors.
+A node is a data type that contains an element and references to nodes next to it. In other words, from a node instance, you can obtain its value and one or more neighbors.
 
 [4:Josephus problem]
 Also known as *Josephus permutation*, it is a *count-out* game. The game starts with *m* people standing in a circle. Each turn consists of choosing a person to start the counting from and, in the same predefined direction, count up to *n*.
