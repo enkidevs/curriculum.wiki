@@ -7,8 +7,6 @@ If you'd like to pioneer content development (eg, write about new stuff that isn
 
 Check out the [[Content Writing Guidelines]] if you plan to make any kind of addition to the curriculum. Read the [[Creating a Course Guide]] when you're thinking about writing a whole course on this platform, and get in contact with the content team: 
 
-- andrei@enki.com
-- stefan.stojanovic@enki.com 
-
+- content-team@enki.com
 
 If you _really_ like spending time on this, you could apply for the [[Open Source Curriculum Fellowship]]!
