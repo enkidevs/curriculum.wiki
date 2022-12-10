@@ -68,7 +68,7 @@ The possible categories are:
 The **category** field should look like this:
 
 ```yaml
-category: best practice
+category: best-practice
 ```
 
 ### **Links**
@@ -106,7 +106,7 @@ For example:
 
 ```yaml
 tags:
-  strings
+  - strings
 ```
 
 ## `Markdown`-based data
@@ -284,7 +284,7 @@ The Footnotes field looks like this:
 ## Footnotes
 
 [1:LSB]
-**LSB** in the `lsb_release` command stands for *Linux Standard Base*, which is a joint project by
+**LSB** in the `lsb_release` command stands for *Linux Standard Base*.
 ```
 
 ### **Glossary**
