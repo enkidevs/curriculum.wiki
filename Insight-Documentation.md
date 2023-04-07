@@ -65,6 +65,10 @@ The possible categories are:
 - `caveats`
   - the goal is to warn users about common bugs, gotchas and misconceptions, eg `NaN === NaN` returning `false` in JavaScript.
 
+- `hack`
+  - Similar to a tip, it can present a quick and/or simple trick to save time or improve productivity.
+  - For instance, a hacky way to generate dummy data for testing purposes, or an unconventional and creative way of achieving something, like a cool animation in CSS.
+
 The **category** field should look like this:
 
 ```yaml
