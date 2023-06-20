@@ -67,7 +67,22 @@ The possible categories are:
 
 - `hack`
   - Similar to a tip, it can present a quick and/or simple trick to save time or improve productivity.
-  - For instance, a hacky way to generate dummy data for testing purposes, or an unconventional and creative way of achieving something, like a cool animation in CSS.
+  - For instance, a hacky way to generate dummy data for testing purposes or an unconventional and creative way of achieving something, like a cool animation in CSS.
+
+- `coding`
+  - It represents coding insights.
+  - These are insights that use coding playgrounds. Currently, only Python and JavaScript can have a playground.
+  - Coding insights have additional fields called **setupCode** and **startingPoint**. These are used to add explanations for a given coding task as well as give some starting code.
+
+The **setupCode** looks like this:
+```yaml
+setupCode:
+  startingPoint: |
+   # Welcome to the Python coding playground.
+   # Update the statement to output the first thing you'd log if you just landed on Mars!
+   
+   print("That's one small step for man, one giant leap for Python!");
+```
 
 The **category** field should look like this:
 
