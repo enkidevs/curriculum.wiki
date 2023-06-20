@@ -287,6 +287,177 @@ x++;
 * 1 
 ```
 
+## Both the Practice and Revision questions can have one of these two formats:
+  - Type in the gap
+  - Fill in the gap
+
+### Fill in the gap
+  - Multiple choice, you have a set of answers, and you have to select some of them to fill in the gaps.
+
+### Type in the gap
+  - Instead of selecting an answer, the user will now have to type the correct answer.
+
+Example **type-in-the-gap**:
+``````markdown
+
+Complete this expression to check that the variable `word` does not appear in `sentence`:
+
+```python
+word = 'list'
+sentence = 'we know about numbers, strings and booleans'
+
+??? word ??? in sentence:
+  print("Let's learn some more data types!")
+```
+
+- `if`
+- `not`
+- `is`
+- `elif`
+- `else`
+```````
+
+Here's how it looks within the app:
+
+![python-question](https://img.enkipro.com/760bccdcf8fc8bcbecf6ee95b91494c0.png)
+
+And they can have one of these two contexts:
+- standalone
+- relative
+
+The context field will decide whether the question can be served to a user without the insight's context. 
+
+### Relative 
+  - That question can't be answered without the insight's context. 
+
+### Standalone 
+  - The question can be answered without knowing the insight's context.
+
+```yaml
+practiceQuestion:
+  formats:
+    - fill-in-the-gap
+    - type-in-the-gap
+  context: relative
+
+revisionQuestion:
+  formats:
+    - fill-in-the-gap
+  context: standalone
+```
+
+The question can have either of these formats or both. But only one context.
+
+If it has both, the **type-in-the-gap** will be the preferred way.
+
+## When to use **type-in-the-gap**?
+
+The most obvious choice is for questions that only have gaps inside a code block:
+``````markdown
+How would you print "Hello World"?
+
+```py
+???(???)
+```
+
+- print
+- "Hello World"
+``````
+
+You should make sure that the question specifies everything that needs to be filled in the text. Users won't be able to see possible answers; they will only see gaps.
+
+Here's when **not** to use **type-in-the-gap**
+``````markdown
+Complete the print statement:
+
+```py
+???(???)
+```
+
+- print
+- "Hello World"
+``````
+
+This is because users can't know that inside the print statement, they should use "Hello World".
+
+In these cases, to use **type-in-the-gap**, it's appropriate to modify the question's text and answers so that all the information needed to answer the question is present.
+
+Another good example of **type-in-the-gap** is whenever we ask for a specific language keyword. Something that is unique, and there is no alternative to it.
+
+``````markdown
+To log to the console in JavaScript you should use the ??? method.
+
+- console.log
+- console.print
+``````
+
+## When to use **fill-in-the-gap**?
+
+``````markdown
+# Subjective questions where either answer could technically be correct. (we wouldn't have two valid answers in a question; this is purely an example to showcase the detriments of **type-in-the-gap**)
+
+Python is close to the ??? language.
+
+- English
+- C
+
+# Example where 1, one, One, One., should all be correct, so fill-in-the-gap is best
+
+In Airtable, how many primary fields can you have?
+
+???
+
+- One.
+- Two.
+- Five.
+- None.
+
+
+# If the question is phrased "which of the following", then it needs fill in the gap to show those options:
+
+Which of the following commands will be a service-like way to stop `iptables`?
+
+???
+
+- `service iptables stop`
+- `iptables -R DROP`
+- `stop iptables.service`
+- `disable iptables.service`
+``````
+
+### When should you make the context **standalone**?
+
+Start by looking at the question. Can you answer it without needing context from the insight? Then yes.
+
+By context, we mean tables, variable names, file names, and anything that was shown in the insight and isn't shown in the question.
+
+We don't mean concepts that are taught, like how to make a loop. We expect users to know that.
+
+``````markdown
+// relative
+
+Using the same table as in the previous insight, return all the records:
+
+```sql
+SELECT ???
+FROM ???
+```
+
+- *
+- table-name
+
+// standalone
+
+Return all the records from the `students` table:
+
+```sql
+SELECT ???
+FROM ???
+```
+
+- *
+- students
+``````
 
 ## Custom Fields
 
