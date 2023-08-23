@@ -1,8 +1,9 @@
 ## What's an Insight?
 
-An **Insight** is a short article covering a small, well-defined objective. It features metadata for analysis purposes, a practice opportunity, a question designed to test your memory, and a multiple-choice quiz-style question. 
+An **Insight** is a short article covering a small, well-defined objective. It features metadata for analysis purposes and may also contain multiple-choice practice and revision questions. More on that later.
 
 [Here is an example insight](https://github.com/enkidevs/curriculum/blob/master/linux/system-and-package-management/system-monitoring-ii/finding-open-files-with-lsof.md), [here's how it looks on Enki](https://app.enkipro.com/#/public/insight/5767a0cb47bdc6a758158cd8), and [here is a generator](https://github.com/enkidevs/generator-enki) that will help you create an insight.
+
 
 Similar to all other content types, in the curriculum folder structure, we create insights using slugs for their name. **Slugs must be unique across the whole curriculum.**
 
@@ -35,6 +36,11 @@ The possible categories are:
   - the goal is to teach a core feature or fact of the **topic** or **subtopic** (e.g., a core feature of `JavaScript` )
   - a feature or fact should only be considered `must-know` if it's an important characteristic of the topic/language (in other words: *it makes it special*)
   - basic facts and features (expected and commonly found in other languages) should not be considered `must-know`
+
+- `discussion`
+  - the goal is to give the user an opportunity to discuss a topic
+  - Insights with the discussion category should end with some kind of open-ended question, formatted in a quote-block.
+  -  In the Enki app, discussion insights will appear with an extra large button prompting the user to leave a comment.
 
 - `feature`
   - the goal is to teach that something exists (a function, a method, etc..)
@@ -117,6 +123,8 @@ The following options are available for `resource-type`:
 |`article`| An article that discusses the _application_ of a subject (i.e. tutorial) | :page_facing_up: |
 |`discussion`| An online thread related to the subject (StackOverflow) | :speech_balloon: | 
 
+In the Enki app, these links will appear at the end of the insight under `Learn More` 
+
 ### Tags
 
 Tags specify what general area of content the insight belongs in, smaller than the course level. `functions` is a good example, `regex` is another.
@@ -145,7 +153,7 @@ The title is specified after the YAML field, preceded with an `#`
 
 Content should be short and SEXI. 
 
-Short means that they should cover the smallest possible idea in a non-exhaustive way. Typically less than 200 words, plus an image or code example. Brevity is key (think 100-250 words) because these aren't meant to be a wall of text. **An insight is meant to cover only enough for the user to correctly answer the related practice question**.
+Short means that they should cover the smallest possible idea in a non-exhaustive way. Typically less than 100 words, plus an image or code example when possible. Brevity is key because these aren't meant to be a wall of text. **An insight is meant to cover only enough for the user to correctly answer the related practice question**.
 
 SEXI is an acronym for how explanations should be structured. This is a general guideline, not a rule.
 - **S** State: State or define the concept. "Functions are a way to encapsulate and reuse code."
@@ -153,10 +161,14 @@ SEXI is an acronym for how explanations should be structured. This is a general 
 - **X** Exemplify: Give an example of when you might use this, establish context. "Functions are useful when you need to perform a repeated action, and you want to give that action a name." You can also visualize the abstract form here: `function ([arg1, arg2, args...]) {[function body]}`
 - **I** Illustrate: Show an example that is not abstract. `function add(a,b) { return a + b }`
 
-Within the article one can use:
-  - `code blocks`
-  - `footnotes`
-  - SVG Images
+
+
+Content is written in markdown. That means that within an insight one can use:
+  - Code blocks (both inline and multiline)
+  - Footnotes
+  - Images
+  - Tables
+
 
 The maximum permitted column width of the content is `44` chars long. That means no words (or lines within code snippets) should exceed `44` chars.
 If a line of your code is beyond `44` characters, please add a line break at a readable point and continue on the next line with a two-space indent to indicate continuation. This ensures the insight will be readable on a mobile screen.
@@ -179,9 +191,11 @@ ReactDOM.render(<div>{false}</div>,
 
 ## Questions
 
+Every new idea in a workout should be accompanied with practice and revision questions.
+
 ### Question Syntax
 
-There are two types of questions; Practice and Revision. Both of them have the same format:
+Both question types have the same format:
 ```md
 Question text?
 
@@ -216,7 +230,7 @@ git ??? ??? ???
 - `status`
 ```
 
-> ❗ Although answers are written linearly, within the app, they are randomized.
+> ❗ Although answers are written linearly, they are randomized within the app.
 
 Here is how the above question looks within the app:
 
@@ -333,6 +347,10 @@ The context field will decide whether the question can be served to a user witho
 ### Standalone 
   - The question can be answered without knowing the insight's context.
 
+### Metadata
+
+Both practice and revision questions must be mentioned in the metadata for the associated insight:
+
 ```yaml
 practiceQuestion:
   formats:
@@ -346,7 +364,7 @@ revisionQuestion:
   context: standalone
 ```
 
-The question can have either of these formats or both. But only one context.
+Note that a question can have either format or both. But only one context.
 
 If it has both, the **type-in-the-gap** will be the preferred way.
 
@@ -465,9 +483,9 @@ FROM ???
 
 Footnotes are used to elaborate on some information that isn’t necessarily of interest to all users or necessarily relevant to the main topic of the insight but is still useful to indicate the source of the relevant information.
 
-Within Footnotes, you can use any markdown.
 
-The Footnotes field looks like this:
+
+Insert footnotes at the end your insights:
 
 ```md
 ---
@@ -476,6 +494,14 @@ The Footnotes field looks like this:
 [1:LSB]
 **LSB** in the `lsb_release` command stands for *Linux Standard Base*.
 ```
+> You can include any standard markdown within the footnote
+
+
+You can insert a link to the footnote directly in your content like so:
+```md
+To print information about your linux distro use `lsb_release`[1]
+```
+
 
 ### **Glossary**
 Glossary entries are **global footnotes**. In the app, they are displayed exactly as a footnote. They are meant to help users remember heavily used definitions. Check [[Glossary Documentation]] for more information.
@@ -504,15 +530,11 @@ In this GitHub repository, every directory in the first hierarchy level represen
 A **course** represents a more specific area of content. Every **course** folder is contained in a **topic** folder. Each topic in the [[List of Topics]] should have its courses listed.
 
 
-## How we used to add images
-1. Images on Enki are supported only in SVG format
-2. Use the https://enkidevs.github.io/svgomg/ tool to upload your SVG
-3. Once uploaded, navigate to ‘Enki Image Code’:
+## How to add images
 
-![Preview](https://d2mxuefqeaa7sj.cloudfront.net/s_807FF94CFA7CEE44DBBA8A50F2F53E5F49DA9ACB203A2128D5EF02C3B09B4ECD_1481598513946_file.png)
+To prevent deadlinks, you should upload all images you plan to use at [https://beta.enkipro.com/images](https://beta.enkipro.com/images).
 
-4. Paste the code displayed into your insight to insert your image.
-5. Preview the insight after submitting your pull request to check the image addition worked.
+After uploading your image to the Enki servers, you can link to the image as you normally would in markdown.
 
 
 --
